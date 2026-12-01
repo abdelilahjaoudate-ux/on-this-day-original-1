@@ -8,12 +8,12 @@ export const January8Data: DayData = {
       id: "jan8_1",
       year: "1959",
       title: "Fidel Castro Enters Havana in Triumph",
-      text: "Guerrilla commander Fidel Castro rides triumphantly into Havana atop a captured tank to seal Cuba's revolution days after dictator Fulgencio Batista flees.\n[FEATURED_IMAGE]\nTitle: Fidel Castro Enters Havana\nImage URL: https://upload.wikimedia.org/wikipedia/commons/d/db/Fidel_Castro%27s_entry_into_Havana,_1959.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/db/Fidel_Castro%27s_entry_into_Havana,_1959.jpg",
+      text: "Guerrilla commander Fidel Castro rides triumphantly into Havana atop a captured tank to seal Cuba's revolution days after dictator Fulgencio Batista flees.\n[FEATURED_IMAGE]\nTitle: Fidel Castro Enters Havana\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Fidel_Castro%27s_entry_into_Havana%2C_1959.jpg/500px-Fidel_Castro%27s_entry_into_Havana%2C_1959.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Fidel_Castro%27s_entry_into_Havana%2C_1959.jpg/500px-Fidel_Castro%27s_entry_into_Havana%2C_1959.jpg",
       imageLabel: "Fidel Castro Enters Havana",
       featuredImage: {
         title: "Fidel Castro Enters Havana",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/db/Fidel_Castro%27s_entry_into_Havana,_1959.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Fidel_Castro%27s_entry_into_Havana%2C_1959.jpg/500px-Fidel_Castro%27s_entry_into_Havana%2C_1959.jpg"
       },
       article: {
         title: "Fidel Castro's Caravan Enters Havana to Seal the Cuban Revolution",

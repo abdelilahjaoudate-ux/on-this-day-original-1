@@ -8,12 +8,12 @@ export const January6Data: DayData = {
       id: "jan6_1",
       year: "1980",
       title: "Global Positioning System Time Epoch Begins",
-      text: "Orbiting atomic clocks begin ticking at midnight UTC to open the Global Positioning System time epoch that still guides phones, jets, and ships across Earth.\n[FEATURED_IMAGE]\nTitle: Global Positioning System Orbital Satellite\nImage URL: https://upload.wikimedia.org/wikipedia/commons/8/8d/GPS_Satellite_NASA_art-iif.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/8/8d/GPS_Satellite_NASA_art-iif.jpg",
+      text: "Orbiting atomic clocks begin ticking at midnight UTC to open the Global Positioning System time epoch that still guides phones, jets, and ships across Earth.\n[FEATURED_IMAGE]\nTitle: Global Positioning System Orbital Satellite\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/GPS_Satellite_NASA_art-iif.jpg/500px-GPS_Satellite_NASA_art-iif.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/GPS_Satellite_NASA_art-iif.jpg/500px-GPS_Satellite_NASA_art-iif.jpg",
       imageLabel: "Global Positioning System Orbital Satellite",
       featuredImage: {
         title: "Global Positioning System Orbital Satellite",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/8/8d/GPS_Satellite_NASA_art-iif.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/GPS_Satellite_NASA_art-iif.jpg/500px-GPS_Satellite_NASA_art-iif.jpg"
       },
       article: {
         title: "The Start of GPS Time: Synchronizing Atomic Clocks in Orbit",

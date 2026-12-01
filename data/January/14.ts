@@ -8,12 +8,12 @@ export const January14Data: DayData = {
       id: "jan14_1",
       year: "1506",
       title: "Ancient Marble Masterpiece Laocoön and His Sons Unearthed in Rome",
-      text: "Workers unearth the ancient marble sculpture Laocoön and His Sons inside a Roman vineyard, and the discovery inspires Michelangelo and Renaissance art across Europe.\n[FEATURED_IMAGE]\nTitle: Laocoon And His Sons Sculpture\nImage URL: https://upload.wikimedia.org/wikipedia/commons/b/bd/Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg",
+      text: "Workers unearth the ancient marble sculpture Laocoön and His Sons inside a Roman vineyard, and the discovery inspires Michelangelo and Renaissance art across Europe.\n[FEATURED_IMAGE]\nTitle: Laocoon And His Sons Sculpture\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg/500px-Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg/500px-Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg",
       imageLabel: "Laocoon And His Sons Sculpture",
       featuredImage: {
         title: "Laocoon And His Sons Sculpture",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg/500px-Laocoon_Pio-Clementino_Inv1059-1064-1067.jpg"
       },
       article: {
         title: "The Rediscovery of Laocoön and His Sons Reshapes Renaissance Sculpture",

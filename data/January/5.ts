@@ -8,12 +8,12 @@ export const January5Data: DayData = {
       id: "jan5_1",
       year: "1914",
       title: "Henry Ford Doubles Wages and Cuts Shifts to Eight Hours",
-      text: "Automaker Henry Ford stuns Detroit rivals when he doubles factory pay to five dollars a day and cuts shifts to eight hours inside his bustling Highland Park plant.\n[FEATURED_IMAGE]\nTitle: Ford Model T Assembly Line at Highland Park\nImage URL: https://upload.wikimedia.org/wikipedia/commons/2/29/Ford_assembly_line_-_1913.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/2/29/Ford_assembly_line_-_1913.jpg",
+      text: "Automaker Henry Ford stuns Detroit rivals when he doubles factory pay to five dollars a day and cuts shifts to eight hours inside his bustling Highland Park plant.\n[FEATURED_IMAGE]\nTitle: Ford Model T Assembly Line at Highland Park\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Ford_assembly_line_-_1913.jpg/500px-Ford_assembly_line_-_1913.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Ford_assembly_line_-_1913.jpg/500px-Ford_assembly_line_-_1913.jpg",
       imageLabel: "Ford Model T Assembly Line at Highland Park",
       featuredImage: {
         title: "Ford Model T Assembly Line at Highland Park",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/2/29/Ford_assembly_line_-_1913.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Ford_assembly_line_-_1913.jpg/500px-Ford_assembly_line_-_1913.jpg"
       },
       article: {
         title: "Henry Ford's Five-Dollar Workday That Reshaped Modern Industry",
@@ -323,7 +323,7 @@ export const January5Data: DayData = {
       year: "1876",
       name: "Konrad Adenauer",
       description: "First Chancellor of West Germany who led postwar reconstruction (1876 — 1967).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/8/86/Bundesarchiv_B_145_Bild-F078072-0004%2C_Konrad_Adenauer.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Adenauer_Bouserath3.jpg/330px-Adenauer_Bouserath3.jpg"
     },
     {
       year: "1893",
@@ -499,7 +499,7 @@ export const January5Data: DayData = {
         year: "1876",
         name: "Konrad Adenauer",
         description: "First Chancellor of West Germany.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/8/86/Bundesarchiv_B_145_Bild-F078072-0004%2C_Konrad_Adenauer.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Adenauer_Bouserath3.jpg/330px-Adenauer_Bouserath3.jpg"
       },
       { year: "1928", name: "Zulfikar Ali Bhutto", description: "Former Prime Minister of Pakistan." }
     ],
@@ -543,7 +543,7 @@ export const January5Data: DayData = {
         year: "1876",
         name: "Konrad Adenauer",
         description: "German statesman",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/8/86/Bundesarchiv_B_145_Bild-F078072-0004%2C_Konrad_Adenauer.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Adenauer_Bouserath3.jpg/330px-Adenauer_Bouserath3.jpg"
       },
       { year: "1893", name: "Paramahansa Yogananda", description: "Indian yogi & author" },
       { year: "1928", name: "Zulfikar Ali Bhutto", description: "Pakistani leader" },

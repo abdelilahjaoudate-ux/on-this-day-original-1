@@ -9,13 +9,13 @@ export const December3Data: DayData = {
       year: "1854",
       title: "Gold Miners Clash With British Troops at Eureka Stockade",
       imageLabel: "Eureka Stockade Rebellion Clash",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Eureka_stockade_battle.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Eureka_stockade_battle.jpg/500px-Eureka_stockade_battle.jpg",
       featuredImage: {
         title: "Eureka Stockade Rebellion Clash",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Eureka_stockade_battle.jpg",
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Eureka_stockade_battle.jpg/500px-Eureka_stockade_battle.jpg",
         wikipediaPage: "https://en.wikipedia.org/wiki/Eureka_Rebellion"
       },
-      text: "Gold miners protesting colonial license taxes clash with British troops behind a wooden barricade during the Eureka Stockade rebellion in Ballarat, Victoria.\n[FEATURED_IMAGE]\nTitle: Eureka Stockade Rebellion Clash\nImage URL: https://upload.wikimedia.org/wikipedia/commons/0/0d/Eureka_stockade_battle.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Eureka_Rebellion\n[/FEATURED_IMAGE]"
+      text: "Gold miners protesting colonial license taxes clash with British troops behind a wooden barricade during the Eureka Stockade rebellion in Ballarat, Victoria.\n[FEATURED_IMAGE]\nTitle: Eureka Stockade Rebellion Clash\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Eureka_stockade_battle.jpg/500px-Eureka_stockade_battle.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Eureka_Rebellion\n[/FEATURED_IMAGE]"
     },
     {
       id: "dec3_2",
@@ -257,19 +257,19 @@ export const December3Data: DayData = {
       year: "1755 — 1828",
       name: "Gilbert Stuart",
       description: "American portrait painter renowned for his famous portraits of George Washington (1755 — 1828).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/a8/John_Neagle_Gilbert_Stuart.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/John_Neagle_Gilbert_Stuart.jpg/330px-John_Neagle_Gilbert_Stuart.jpg"
     },
     {
       year: "1842 — 1911",
       name: "Ellen Swallow Richards",
       description: "Industrial and environmental chemist who became the first woman admitted to MIT (1842 — 1911).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ellen_Swallow_Richards_1904.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Ellen_Swallow_Richards_1904.jpg/330px-Ellen_Swallow_Richards_1904.jpg"
     },
     {
       year: "1857 — 1924",
       name: "Joseph Conrad",
       description: "Polish-British novelist acclaimed for Heart of Darkness and Lord Jim (1857 — 1924).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/92/Picture_of_Joseph_Conrad.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Picture_of_Joseph_Conrad.jpg/330px-Picture_of_Joseph_Conrad.jpg"
     },
     {
       year: "1886 — 1978",
@@ -281,13 +281,13 @@ export const December3Data: DayData = {
       year: "1895 — 1982",
       name: "Anna Freud",
       description: "Austrian-British psychoanalyst who founded the field of child psychoanalysis (1895 — 1982).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Anna_Freud_1957.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Anna_Freud_1957.jpg/330px-Anna_Freud_1957.jpg"
     },
     {
       year: "1911 — 1979",
       name: "Nino Rota",
       description: "Academy Award-winning Italian composer renowned for The Godfather and Fellini film scores (1911 — 1979).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/02/Nino_Rota.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nino_Rota.jpg/330px-Nino_Rota.jpg"
     }
   ],
   celebrities: [
@@ -295,37 +295,37 @@ export const December3Data: DayData = {
       year: "1960",
       name: "Julianne Moore",
       description: "Academy Award-winning American actress known for Still Alice and Far from Heaven.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472.jpg/330px-Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472.jpg"
     },
     {
       year: "1960",
       name: "Daryl Hannah",
       description: "American actress and environmental activist known for Splash and Blade Runner.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Daryl_Hannah%2C_2013_(cropped).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Daryl_Hannah%2C_2013_%28cropped%29.jpg/330px-Daryl_Hannah%2C_2013_%28cropped%29.jpg"
     },
     {
       year: "1968",
       name: "Brendan Fraser",
       description: "Academy Award-winning Canadian-American actor known for The Whale and The Mummy.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Brendan_Fraser_MFF_2025.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Brendan_Fraser_MFF_2025.jpg/330px-Brendan_Fraser_MFF_2025.jpg"
     },
     {
       year: "1979",
       name: "Tiffany Haddish",
       description: "Grammy and Emmy-winning American stand-up comedian and actress known for Girls Trip.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Tiffany_Haddish_at_Incirlik_(cropped).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Tiffany_Haddish_at_Incirlik_%28cropped%29.jpg/330px-Tiffany_Haddish_at_Incirlik_%28cropped%29.jpg"
     },
     {
       year: "1980",
       name: "Jenna Dewan",
       description: "American actress and dancer known for Step Up and The Rookie.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/49/Jenna_Dewan_at_San_Diego_Comic_Con_2026-2.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Jenna_Dewan_at_San_Diego_Comic_Con_2026-2.jpg/330px-Jenna_Dewan_at_San_Diego_Comic_Con_2026-2.jpg"
     },
     {
       year: "1985",
       name: "Amanda Seyfried",
       description: "Emmy and Golden Globe-winning American actress known for Mank and Mean Girls.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/07/Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._02_(cropped).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg/330px-Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg"
     }
   ],
   deaths: [
@@ -333,37 +333,37 @@ export const December3Data: DayData = {
       year: "1816 — 1888",
       name: "Carl Zeiss",
       description: "German scientific instrument maker and founder of the optical company Carl Zeiss (1816 — 1888).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/6/63/Carl_Zeiss_(6909161791).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Carl_Zeiss_%286909161791%29.jpg/330px-Carl_Zeiss_%286909161791%29.jpg"
     },
     {
       year: "1850 — 1894",
       name: "Robert Louis Stevenson",
       description: "Scottish novelist and poet famed for Treasure Island and Strange Case of Dr Jekyll and Mr Hyde (1850 — 1894).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg/330px-Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg"
     },
     {
       year: "1821 — 1910",
       name: "Mary Baker Eddy",
       description: "American religious leader and author who founded Christian Science (1821 — 1910).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/6/68/Mary_Baker_Eddy.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Mary_Baker_Eddy.jpg/330px-Mary_Baker_Eddy.jpg"
     },
     {
       year: "1841 — 1919",
       name: "Pierre-Auguste Renoir",
       description: "French artist who was a leading painter in the development of the Impressionist style (1841 — 1919).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Renoir_Self-Portrait_1910.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Renoir_Self-Portrait_1910.jpg/330px-Renoir_Self-Portrait_1910.jpg"
     },
     {
       year: "1778 — 1823",
       name: "Giovanni Battista Belzoni",
       description: "Italian explorer and pioneer archaeologist of Egyptian antiquities (1778 — 1823).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/96/Giovanni_Battista_Belzoni_by_William_Brockedon.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Giovanni_Battista_Belzoni_by_William_Brockedon.jpg/330px-Giovanni_Battista_Belzoni_by_William_Brockedon.jpg"
     },
     {
       year: "1967 — 2015",
       name: "Scott Weiland",
       description: "Grammy-winning American rock vocalist best known for Stone Temple Pilots (1967 — 2015).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/53/Scott_Weiland_onstage_with_a_mic--2009-07.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Scott_Weiland_onstage_with_a_mic--2009-07.jpg/330px-Scott_Weiland_onstage_with_a_mic--2009-07.jpg"
     }
   ],
   famousDeathsInHistory: [
@@ -371,37 +371,37 @@ export const December3Data: DayData = {
       year: "1816 — 1888",
       name: "Carl Zeiss",
       description: "German scientific instrument maker and founder of the optical company Carl Zeiss (1816 — 1888).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/6/63/Carl_Zeiss_(6909161791).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Carl_Zeiss_%286909161791%29.jpg/330px-Carl_Zeiss_%286909161791%29.jpg"
     },
     {
       year: "1850 — 1894",
       name: "Robert Louis Stevenson",
       description: "Scottish novelist and poet famed for Treasure Island and Strange Case of Dr Jekyll and Mr Hyde (1850 — 1894).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg/330px-Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg"
     },
     {
       year: "1821 — 1910",
       name: "Mary Baker Eddy",
       description: "American religious leader and author who founded Christian Science (1821 — 1910).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/6/68/Mary_Baker_Eddy.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Mary_Baker_Eddy.jpg/330px-Mary_Baker_Eddy.jpg"
     },
     {
       year: "1841 — 1919",
       name: "Pierre-Auguste Renoir",
       description: "French artist who was a leading painter in the development of the Impressionist style (1841 — 1919).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Renoir_Self-Portrait_1910.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Renoir_Self-Portrait_1910.jpg/330px-Renoir_Self-Portrait_1910.jpg"
     },
     {
       year: "1778 — 1823",
       name: "Giovanni Battista Belzoni",
       description: "Italian explorer and pioneer archaeologist of Egyptian antiquities (1778 — 1823).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/96/Giovanni_Battista_Belzoni_by_William_Brockedon.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Giovanni_Battista_Belzoni_by_William_Brockedon.jpg/330px-Giovanni_Battista_Belzoni_by_William_Brockedon.jpg"
     },
     {
       year: "1967 — 2015",
       name: "Scott Weiland",
       description: "Grammy-winning American rock vocalist best known for Stone Temple Pilots (1967 — 2015).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/53/Scott_Weiland_onstage_with_a_mic--2009-07.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Scott_Weiland_onstage_with_a_mic--2009-07.jpg/330px-Scott_Weiland_onstage_with_a_mic--2009-07.jpg"
     }
   ],
   recordsBroken: [
@@ -481,13 +481,13 @@ export const December3Data: DayData = {
         name: "Joseph Conrad",
         year: "1857 — 1924",
         description: "Author of Heart of Darkness.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/92/Picture_of_Joseph_Conrad.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Picture_of_Joseph_Conrad.jpg/330px-Picture_of_Joseph_Conrad.jpg"
       },
       {
         name: "Robert Louis Stevenson",
         year: "1850 — 1894",
         description: "Author of Treasure Island.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg/330px-Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg"
       }
     ],
     scientists: [
@@ -495,7 +495,7 @@ export const December3Data: DayData = {
         name: "Ellen Swallow Richards",
         year: "1842 — 1911",
         description: "Pioneer environmental chemist.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ellen_Swallow_Richards_1904.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Ellen_Swallow_Richards_1904.jpg/330px-Ellen_Swallow_Richards_1904.jpg"
       },
       {
         name: "Manne Siegbahn",
@@ -511,7 +511,7 @@ export const December3Data: DayData = {
         name: "Carl Zeiss",
         year: "1816 — 1888",
         description: "Optical instrument pioneer.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/6/63/Carl_Zeiss_(6909161791).jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Carl_Zeiss_%286909161791%29.jpg/330px-Carl_Zeiss_%286909161791%29.jpg"
       }
     ]
   },
@@ -558,19 +558,19 @@ export const December3Data: DayData = {
         year: "1755 — 1828",
         name: "Gilbert Stuart",
         description: "American portrait painter",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/a8/John_Neagle_Gilbert_Stuart.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/John_Neagle_Gilbert_Stuart.jpg/330px-John_Neagle_Gilbert_Stuart.jpg"
       },
       {
         year: "1842 — 1911",
         name: "Ellen Swallow Richards",
         description: "Environmental chemist",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ellen_Swallow_Richards_1904.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Ellen_Swallow_Richards_1904.jpg/330px-Ellen_Swallow_Richards_1904.jpg"
       },
       {
         year: "1857 — 1924",
         name: "Joseph Conrad",
         description: "Novelist & writer",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/92/Picture_of_Joseph_Conrad.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Picture_of_Joseph_Conrad.jpg/330px-Picture_of_Joseph_Conrad.jpg"
       },
       {
         year: "1886 — 1978",
@@ -582,13 +582,13 @@ export const December3Data: DayData = {
         year: "1895 — 1982",
         name: "Anna Freud",
         description: "Child psychoanalyst",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Anna_Freud_1957.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Anna_Freud_1957.jpg/330px-Anna_Freud_1957.jpg"
       },
       {
         year: "1911 — 1979",
         name: "Nino Rota",
         description: "Oscar-winning film composer",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/02/Nino_Rota.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nino_Rota.jpg/330px-Nino_Rota.jpg"
       }
     ],
     historicalFact: {
@@ -600,37 +600,37 @@ export const December3Data: DayData = {
         year: "1960",
         name: "Julianne Moore",
         description: "Oscar-winning actress",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472.jpg/330px-Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472.jpg"
       },
       {
         year: "1960",
         name: "Daryl Hannah",
         description: "Actress & activist",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Daryl_Hannah%2C_2013_(cropped).jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Daryl_Hannah%2C_2013_%28cropped%29.jpg/330px-Daryl_Hannah%2C_2013_%28cropped%29.jpg"
       },
       {
         year: "1968",
         name: "Brendan Fraser",
         description: "Oscar-winning actor",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Brendan_Fraser_MFF_2025.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Brendan_Fraser_MFF_2025.jpg/330px-Brendan_Fraser_MFF_2025.jpg"
       },
       {
         year: "1979",
         name: "Tiffany Haddish",
         description: "Comedian & actress",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Tiffany_Haddish_at_Incirlik_(cropped).jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Tiffany_Haddish_at_Incirlik_%28cropped%29.jpg/330px-Tiffany_Haddish_at_Incirlik_%28cropped%29.jpg"
       },
       {
         year: "1980",
         name: "Jenna Dewan",
         description: "Actress & dancer",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/49/Jenna_Dewan_at_San_Diego_Comic_Con_2026-2.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Jenna_Dewan_at_San_Diego_Comic_Con_2026-2.jpg/330px-Jenna_Dewan_at_San_Diego_Comic_Con_2026-2.jpg"
       },
       {
         year: "1985",
         name: "Amanda Seyfried",
         description: "Award-winning actress",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/07/Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._02_(cropped).jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg/330px-Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg"
       }
     ],
     inventionArchive: [

@@ -9,13 +9,13 @@ export const December5Data: DayData = {
       year: "1955",
       title: "Thousands Launch the Montgomery Bus Boycott in Alabama",
       imageLabel: "Montgomery Bus Boycott Mass Meeting",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Holt_Street_Baptist_Church%2C_Montgomery%2C_Alabama.jpg/1280px-Holt_Street_Baptist_Church%2C_Montgomery%2C_Alabama.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Holt_Street_Baptist_Church%2C_Montgomery%2C_Alabama.jpg/500px-Holt_Street_Baptist_Church%2C_Montgomery%2C_Alabama.jpg",
       featuredImage: {
         title: "Montgomery Bus Boycott Mass Meeting",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Holt_Street_Baptist_Church%2C_Montgomery%2C_Alabama.jpg/1280px-Holt_Street_Baptist_Church%2C_Montgomery%2C_Alabama.jpg",
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Holt_Street_Baptist_Church%2C_Montgomery%2C_Alabama.jpg/500px-Holt_Street_Baptist_Church%2C_Montgomery%2C_Alabama.jpg",
         wikipediaPage: "https://en.wikipedia.org/wiki/Montgomery_bus_boycott"
       },
-      text: "Thousands of Black citizens launch the Montgomery Bus Boycott in Alabama after Rosa Parks is fined and elect Martin Luther King Jr. to lead the mass protest.\n[FEATURED_IMAGE]\nTitle: Montgomery Bus Boycott Mass Meeting\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Holt_Street_Baptist_Church%2C_Montgomery%2C_Alabama.jpg/1280px-Holt_Street_Baptist_Church%2C_Montgomery%2C_Alabama.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Montgomery_bus_boycott\n[/FEATURED_IMAGE]"
+      text: "Thousands of Black citizens launch the Montgomery Bus Boycott in Alabama after Rosa Parks is fined and elect Martin Luther King Jr. to lead the mass protest.\n[FEATURED_IMAGE]\nTitle: Montgomery Bus Boycott Mass Meeting\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Holt_Street_Baptist_Church%2C_Montgomery%2C_Alabama.jpg/500px-Holt_Street_Baptist_Church%2C_Montgomery%2C_Alabama.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Montgomery_bus_boycott\n[/FEATURED_IMAGE]"
     },
     {
       id: "dec5_2",
@@ -257,37 +257,37 @@ export const December5Data: DayData = {
       year: "1782 — 1862",
       name: "Martin Van Buren",
       description: "Eighth President of the United States and the first president born an American citizen (1782 — 1862).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Martin_Van_Buren.jpg/500px-Martin_Van_Buren.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Martin_Van_Buren.jpg/330px-Martin_Van_Buren.jpg"
     },
     {
       year: "1830 — 1894",
       name: "Christina Rossetti",
       description: "English Victorian poet acclaimed for Goblin Market and In the Bleak Midwinter (1830 — 1894).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Christina_Rossetti_2.jpg/500px-Christina_Rossetti_2.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Christina_Rossetti_2.jpg/330px-Christina_Rossetti_2.jpg"
     },
     {
       year: "1890 — 1976",
       name: "Fritz Lang",
       description: "Austrian-German film director renowned for Metropolis and M (1890 — 1976).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fritz_Lang_(1929).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fritz_Lang_%281929%29.jpg"
     },
     {
       year: "1901 — 1966",
       name: "Walt Disney",
       description: "American animator, film producer, and co-founder of The Walt Disney Company (1901 — 1966).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/df/Walt_Disney_1946.JPG"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Walt_Disney_1946.JPG/330px-Walt_Disney_1946.JPG"
     },
     {
       year: "1901 — 1976",
       name: "Werner Heisenberg",
       description: "German theoretical physicist awarded the Nobel Prize for pioneering quantum mechanics (1901 — 1976).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg/500px-Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg/330px-Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg"
     },
     {
       year: "1932 — 2020",
       name: "Little Richard",
       description: "American singer, pianist, and songwriter who helped shape early rock and roll music (1932 — 2020).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Little_Richard.jpg/500px-Little_Richard.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Little_Richard.jpg/330px-Little_Richard.jpg"
     }
   ],
   celebrities: [
@@ -301,31 +301,31 @@ export const December5Data: DayData = {
       year: "1965",
       name: "John Rzeznik",
       description: "American guitarist, singer, and founding frontman of rock band Goo Goo Dolls.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/John_Rzeznik_of_The_Goo_Goo_Dolls_performing_in_Syracuse%2C_New_York_in_2023.jpg/500px-John_Rzeznik_of_The_Goo_Goo_Dolls_performing_in_Syracuse%2C_New_York_in_2023.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/John_Rzeznik_of_The_Goo_Goo_Dolls_performing_in_Syracuse%2C_New_York_in_2023.jpg/330px-John_Rzeznik_of_The_Goo_Goo_Dolls_performing_in_Syracuse%2C_New_York_in_2023.jpg"
     },
     {
       year: "1975",
       name: "Paula Patton",
       description: "American actress known for Mission: Impossible – Ghost Protocol and Precious.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Paula_Patton_2011.jpg/500px-Paula_Patton_2011.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Paula_Patton_2011.jpg/330px-Paula_Patton_2011.jpg"
     },
     {
       year: "1975",
       name: "Ronnie O'Sullivan",
       description: "English professional snooker player and seven-time World Snooker Champion.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Ronnie_O%27Sullivan_in_action.jpg/500px-Ronnie_O%27Sullivan_in_action.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Ronnie_O%27Sullivan_in_action.jpg/330px-Ronnie_O%27Sullivan_in_action.jpg"
     },
     {
       year: "1976",
       name: "Amy Acker",
       description: "American television actress known for Angel, Person of Interest, and The Gifted.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Amy_Acker_at_Fan_Expo_2015_%2826841033473%29_%28cropped%29.jpg/500px-Amy_Acker_at_Fan_Expo_2015_%2826841033473%29_%28cropped%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Amy_Acker_at_Fan_Expo_2015_%2826841033473%29_%28cropped%29.jpg/330px-Amy_Acker_at_Fan_Expo_2015_%2826841033473%29_%28cropped%29.jpg"
     },
     {
       year: "1985",
       name: "Frankie Muniz",
       description: "American actor and race car driver famed for starring in Malcolm in the Middle.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Frankie_Muniz%2C_2025_Phoenix_Fall.jpg/500px-Frankie_Muniz%2C_2025_Phoenix_Fall.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Frankie_Muniz%2C_2025_Phoenix_Fall.jpg/330px-Frankie_Muniz%2C_2025_Phoenix_Fall.jpg"
     }
   ],
   deaths: [
@@ -333,37 +333,37 @@ export const December5Data: DayData = {
       year: "1753 — 1784",
       name: "Phillis Wheatley",
       description: "First African-American author of a published book of poetry (1753 — 1784).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Phillis_Wheatley_frontispiece.jpg/500px-Phillis_Wheatley_frontispiece.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Phillis_Wheatley_frontispiece.jpg/330px-Phillis_Wheatley_frontispiece.jpg"
     },
     {
       year: "1756 — 1791",
       name: "Wolfgang Amadeus Mozart",
       description: "Prolific Austrian composer of the Classical period (1756 — 1791).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Wolfgang-amadeus-mozart_1.jpg/500px-Wolfgang-amadeus-mozart_1.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Wolfgang-amadeus-mozart_1.jpg/330px-Wolfgang-amadeus-mozart_1.jpg"
     },
     {
       year: "1840 — 1926",
       name: "Claude Monet",
       description: "French painter and founder of Impressionist painting (1840 — 1926).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Claude_Monet_1899_Nadar_crop.jpg/500px-Claude_Monet_1899_Nadar_crop.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Claude_Monet_1899_Nadar_crop.jpg/330px-Claude_Monet_1899_Nadar_crop.jpg"
     },
     {
       year: "1920 — 2012",
       name: "Dave Brubeck",
       description: "American jazz pianist and composer famous for Take Five (1920 — 2012).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Dave_Brubeck_%281964%29.jpg/500px-Dave_Brubeck_%281964%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Dave_Brubeck_%281964%29.jpg/330px-Dave_Brubeck_%281964%29.jpg"
     },
     {
       year: "1907 — 2012",
       name: "Oscar Niemeyer",
       description: "Brazilian architect who designed civic landmarks for Brasilia (1907 — 2012).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Oscar_Niemeyer_1968.jpg/500px-Oscar_Niemeyer_1968.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Oscar_Niemeyer_1968.jpg/330px-Oscar_Niemeyer_1968.jpg"
     },
     {
       year: "1918 — 2013",
       name: "Nelson Mandela",
       description: "South African anti-apartheid revolutionary and Nobel Peace laureate (1918 — 2013).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/500px-Nelson_Mandela_1994.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/330px-Nelson_Mandela_1994.jpg"
     }
   ],
   famousDeathsInHistory: [
@@ -371,37 +371,37 @@ export const December5Data: DayData = {
       year: "1753 — 1784",
       name: "Phillis Wheatley",
       description: "First African-American author of a published book of poetry (1753 — 1784).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Phillis_Wheatley_frontispiece.jpg/500px-Phillis_Wheatley_frontispiece.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Phillis_Wheatley_frontispiece.jpg/330px-Phillis_Wheatley_frontispiece.jpg"
     },
     {
       year: "1756 — 1791",
       name: "Wolfgang Amadeus Mozart",
       description: "Prolific Austrian composer of the Classical period (1756 — 1791).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Wolfgang-amadeus-mozart_1.jpg/500px-Wolfgang-amadeus-mozart_1.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Wolfgang-amadeus-mozart_1.jpg/330px-Wolfgang-amadeus-mozart_1.jpg"
     },
     {
       year: "1840 — 1926",
       name: "Claude Monet",
       description: "French painter and founder of Impressionist painting (1840 — 1926).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Claude_Monet_1899_Nadar_crop.jpg/500px-Claude_Monet_1899_Nadar_crop.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Claude_Monet_1899_Nadar_crop.jpg/330px-Claude_Monet_1899_Nadar_crop.jpg"
     },
     {
       year: "1920 — 2012",
       name: "Dave Brubeck",
       description: "American jazz pianist and composer famous for Take Five (1920 — 2012).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Dave_Brubeck_%281964%29.jpg/500px-Dave_Brubeck_%281964%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Dave_Brubeck_%281964%29.jpg/330px-Dave_Brubeck_%281964%29.jpg"
     },
     {
       year: "1907 — 2012",
       name: "Oscar Niemeyer",
       description: "Brazilian architect who designed civic landmarks for Brasilia (1907 — 2012).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Oscar_Niemeyer_1968.jpg/500px-Oscar_Niemeyer_1968.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Oscar_Niemeyer_1968.jpg/330px-Oscar_Niemeyer_1968.jpg"
     },
     {
       year: "1918 — 2013",
       name: "Nelson Mandela",
       description: "South African anti-apartheid revolutionary and Nobel Peace laureate (1918 — 2013).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/500px-Nelson_Mandela_1994.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/330px-Nelson_Mandela_1994.jpg"
     }
   ],
   recordsBroken: [
@@ -481,13 +481,13 @@ export const December5Data: DayData = {
         name: "Christina Rossetti",
         year: "1830 — 1894",
         description: "Author of Goblin Market.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Christina_Rossetti_2.jpg/500px-Christina_Rossetti_2.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Christina_Rossetti_2.jpg/330px-Christina_Rossetti_2.jpg"
       },
       {
         name: "Phillis Wheatley",
         year: "1753 — 1784",
         description: "Pioneering American poet.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Phillis_Wheatley_frontispiece.jpg/500px-Phillis_Wheatley_frontispiece.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Phillis_Wheatley_frontispiece.jpg/330px-Phillis_Wheatley_frontispiece.jpg"
       }
     ],
     scientists: [
@@ -495,7 +495,7 @@ export const December5Data: DayData = {
         name: "Werner Heisenberg",
         year: "1901 — 1976",
         description: "Nobel-winning quantum physicist.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg/500px-Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg/330px-Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg"
       }
     ],
     revolutionaries: [
@@ -503,7 +503,7 @@ export const December5Data: DayData = {
         name: "Nelson Mandela",
         year: "1918 — 2013",
         description: "Anti-apartheid leader & president.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/500px-Nelson_Mandela_1994.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/330px-Nelson_Mandela_1994.jpg"
       }
     ],
     kings: [],
@@ -552,37 +552,37 @@ export const December5Data: DayData = {
         year: "1782 — 1862",
         name: "Martin Van Buren",
         description: "Eighth U.S. President",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Martin_Van_Buren.jpg/500px-Martin_Van_Buren.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Martin_Van_Buren.jpg/330px-Martin_Van_Buren.jpg"
       },
       {
         year: "1830 — 1894",
         name: "Christina Rossetti",
         description: "English Victorian poet",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Christina_Rossetti_2.jpg/500px-Christina_Rossetti_2.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Christina_Rossetti_2.jpg/330px-Christina_Rossetti_2.jpg"
       },
       {
         year: "1890 — 1976",
         name: "Fritz Lang",
         description: "Metropolis film director",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fritz_Lang_(1929).jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fritz_Lang_%281929%29.jpg"
       },
       {
         year: "1901 — 1966",
         name: "Walt Disney",
         description: "Animation & studio pioneer",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/df/Walt_Disney_1946.JPG"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Walt_Disney_1946.JPG/330px-Walt_Disney_1946.JPG"
       },
       {
         year: "1901 — 1976",
         name: "Werner Heisenberg",
         description: "Nobel quantum physicist",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg/500px-Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg/330px-Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg"
       },
       {
         year: "1932 — 2020",
         name: "Little Richard",
         description: "Rock and roll pioneer",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Little_Richard.jpg/500px-Little_Richard.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Little_Richard.jpg/330px-Little_Richard.jpg"
       }
     ],
     historicalFact: {
@@ -600,31 +600,31 @@ export const December5Data: DayData = {
         year: "1965",
         name: "John Rzeznik",
         description: "Goo Goo Dolls frontman",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/John_Rzeznik_of_The_Goo_Goo_Dolls_performing_in_Syracuse%2C_New_York_in_2023.jpg/500px-John_Rzeznik_of_The_Goo_Goo_Dolls_performing_in_Syracuse%2C_New_York_in_2023.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/John_Rzeznik_of_The_Goo_Goo_Dolls_performing_in_Syracuse%2C_New_York_in_2023.jpg/330px-John_Rzeznik_of_The_Goo_Goo_Dolls_performing_in_Syracuse%2C_New_York_in_2023.jpg"
       },
       {
         year: "1975",
         name: "Paula Patton",
         description: "American film actress",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Paula_Patton_2011.jpg/500px-Paula_Patton_2011.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Paula_Patton_2011.jpg/330px-Paula_Patton_2011.jpg"
       },
       {
         year: "1975",
         name: "Ronnie O'Sullivan",
         description: "World snooker champion",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Ronnie_O%27Sullivan_in_action.jpg/500px-Ronnie_O%27Sullivan_in_action.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Ronnie_O%27Sullivan_in_action.jpg/330px-Ronnie_O%27Sullivan_in_action.jpg"
       },
       {
         year: "1976",
         name: "Amy Acker",
         description: "American TV actress",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Amy_Acker_at_Fan_Expo_2015_%2826841033473%29_%28cropped%29.jpg/500px-Amy_Acker_at_Fan_Expo_2015_%2826841033473%29_%28cropped%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Amy_Acker_at_Fan_Expo_2015_%2826841033473%29_%28cropped%29.jpg/330px-Amy_Acker_at_Fan_Expo_2015_%2826841033473%29_%28cropped%29.jpg"
       },
       {
         year: "1985",
         name: "Frankie Muniz",
         description: "Actor & race car driver",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Frankie_Muniz%2C_2025_Phoenix_Fall.jpg/500px-Frankie_Muniz%2C_2025_Phoenix_Fall.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Frankie_Muniz%2C_2025_Phoenix_Fall.jpg/330px-Frankie_Muniz%2C_2025_Phoenix_Fall.jpg"
       }
     ],
     inventionArchive: [

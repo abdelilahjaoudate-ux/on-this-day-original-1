@@ -1082,7 +1082,7 @@ export const January24Data: DayData = {
       year: "1987",
       name: "Luis Suarez",
       description: "1987",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Luis_Su%C3%A1rez_2026_%28cropped%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Luis_Su%C3%A1rez_2026_%28cropped%29.jpg/330px-Luis_Su%C3%A1rez_2026_%28cropped%29.jpg"
     }
   ],
   deaths: [
@@ -1115,7 +1115,7 @@ export const January24Data: DayData = {
       year: "1993",
       name: "Thurgood Marshall",
       description: "First African-American U.S. Supreme Court Justice (1908 — 1993).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Thurgood-marshall-2.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Thurgood-marshall-2.jpg/330px-Thurgood-marshall-2.jpg"
     }
   ],
   famousDeathsInHistory: [
@@ -1148,7 +1148,7 @@ export const January24Data: DayData = {
       year: "1993",
       name: "Thurgood Marshall",
       description: "First African-American U.S. Supreme Court Justice (1908 — 1993).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Thurgood-marshall-2.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Thurgood-marshall-2.jpg/330px-Thurgood-marshall-2.jpg"
     }
   ],
   weddings: [
@@ -1261,7 +1261,7 @@ export const January24Data: DayData = {
       { year: "1961", name: "Nastassja Kinski", description: "1961" },
       { year: "1974", name: "Ed Helms", description: "1974" },
       { year: "1986", name: "Mischa Barton", description: "1986" },
-      { year: "1987", name: "Luis Suarez", description: "1987", imageUrl: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Luis_Su%C3%A1rez_2026_%28cropped%29.jpg" }
+      { year: "1987", name: "Luis Suarez", description: "1987", imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Luis_Su%C3%A1rez_2026_%28cropped%29.jpg/330px-Luis_Su%C3%A1rez_2026_%28cropped%29.jpg" }
     ],
     inventionArchive: [
       {

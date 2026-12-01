@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { MONTHS } from '../constants';
+import { MONTHS } from '../services/sharedConstants';
 
 interface DateNavigationProps {
   day: string;

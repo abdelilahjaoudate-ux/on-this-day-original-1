@@ -1,4 +1,4 @@
-import { MONTHS } from '../constants';
+import { MONTHS } from './sharedConstants';
 
 export type LegalPageSlug = 'about' | 'contact' | 'privacy-policy' | 'terms-of-use' | 'disclaimer';
 

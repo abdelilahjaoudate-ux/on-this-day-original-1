@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { HistoricalEvent } from '../types';
 import { extractFeaturedImageFromEvent } from '../services/reportParser';
+import { FEATURED_THUMB_WIDTH, normalizeFeaturedEventUrl } from '../services/imageUtils';
 
 interface FeaturedEventImageProps {
   event: HistoricalEvent;
@@ -10,11 +11,11 @@ interface FeaturedEventImageProps {
 const resolveWikimediaFilePath = (url: string): string | null => {
   const match = url.match(/upload\.wikimedia\.org\/wikipedia\/(?:commons|en)\/(?:thumb\/)?[a-f0-9]\/[a-f0-9]{2}\/([^/?#]+)/i);
   if (match && match[1]) {
-    return `https://commons.wikimedia.org/wiki/Special:FilePath/${match[1]}?width=1280`;
+    return `https://commons.wikimedia.org/wiki/Special:FilePath/${match[1]}?width=500`;
   }
   const specialMatch = url.match(/commons\.wikimedia\.org\/wiki\/Special:FilePath\/([^/?#]+)$/i);
   if (specialMatch && specialMatch[1]) {
-    return `https://commons.wikimedia.org/wiki/Special:FilePath/${specialMatch[1]}?width=1280`;
+    return `https://commons.wikimedia.org/wiki/Special:FilePath/${specialMatch[1]}?width=500`;
   }
   return null;
 };
@@ -27,7 +28,9 @@ const extractWikipediaTitle = (wikiUrl: string | null): string | null => {
 
 const FeaturedEventImage: React.FC<FeaturedEventImageProps> = ({ event, onClick }) => {
   const parsed = extractFeaturedImageFromEvent(event);
-  const [currentSrc, setCurrentSrc] = useState<string | null>(parsed.imageUrl);
+  const optimizedUrl = normalizeFeaturedEventUrl(parsed.imageUrl, FEATURED_THUMB_WIDTH);
+  const [currentSrc, setCurrentSrc] = useState<string | null>(optimizedUrl);
+  const [triedRawFallback, setTriedRawFallback] = useState<boolean>(false);
   const [triedFilePath, setTriedFilePath] = useState<boolean>(false);
   const [triedWikiPage, setTriedWikiPage] = useState<boolean>(false);
   const [imgError, setImgError] = useState<boolean>(false);
@@ -58,7 +61,8 @@ const FeaturedEventImage: React.FC<FeaturedEventImageProps> = ({ event, onClick 
   }, []);
 
   useEffect(() => {
-    setCurrentSrc(parsed.imageUrl);
+    setCurrentSrc(normalizeFeaturedEventUrl(parsed.imageUrl, FEATURED_THUMB_WIDTH));
+    setTriedRawFallback(false);
     setTriedFilePath(false);
     setTriedWikiPage(false);
     setImgError(false);
@@ -106,6 +110,12 @@ const FeaturedEventImage: React.FC<FeaturedEventImageProps> = ({ event, onClick 
   }
 
   const handleImageError = async () => {
+    if (!triedRawFallback && parsed.imageUrl && parsed.imageUrl !== currentSrc) {
+      setTriedRawFallback(true);
+      setCurrentSrc(parsed.imageUrl);
+      return;
+    }
+
     if (!triedFilePath && currentSrc) {
       const filePathUrl = resolveWikimediaFilePath(currentSrc);
       if (filePathUrl && filePathUrl !== currentSrc) {

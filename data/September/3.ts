@@ -8,12 +8,12 @@ export const September3Data: DayData = {
       id: "sep3_1",
       year: "1783",
       title: "Great Britain and the United States Sign the Treaty of Paris",
-      text: "Great Britain and the United States sign the Treaty of Paris in France to formally end the American Revolutionary War and recognize full American independence.\n[FEATURED_IMAGE]\nTitle: Signing of the Treaty of Paris\nImage URL: https://upload.wikimedia.org/wikipedia/commons/f/fe/Treaty_of_Paris_by_Benjamin_West_1783.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Treaty_of_Paris_by_Benjamin_West_1783.jpg",
+      text: "Great Britain and the United States sign the Treaty of Paris in France to formally end the American Revolutionary War and recognize full American independence.\n[FEATURED_IMAGE]\nTitle: Signing of the Treaty of Paris\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Treaty_of_Paris_by_Benjamin_West_1783.jpg/500px-Treaty_of_Paris_by_Benjamin_West_1783.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Treaty_of_Paris_by_Benjamin_West_1783.jpg/500px-Treaty_of_Paris_by_Benjamin_West_1783.jpg",
       imageLabel: "Signing of the Treaty of Paris",
       featuredImage: {
         title: "Signing of the Treaty of Paris",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Treaty_of_Paris_by_Benjamin_West_1783.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Treaty_of_Paris_by_Benjamin_West_1783.jpg/500px-Treaty_of_Paris_by_Benjamin_West_1783.jpg"
       },
       article: {
         title: "The Treaty of Paris Secures American Independence and Reshapes North America",

@@ -8,12 +8,12 @@ export const January21Data: DayData = {
       id: "jan21_1",
       year: "1793",
       title: "French Revolutionaries Execute King Louis XVI by Guillotine",
-      text: "French revolutionaries execute former King Louis XVI by guillotine at the Place de la Revolution in Paris after finding him guilty of high treason.\n[FEATURED_IMAGE]\nTitle: Louis XVI Execution\nImage URL: https://upload.wikimedia.org/wikipedia/commons/d/d4/Execution_of_Louis_XVI.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Execution_of_Louis_XVI.jpg",
+      text: "French revolutionaries execute former King Louis XVI by guillotine at the Place de la Revolution in Paris after finding him guilty of high treason.\n[FEATURED_IMAGE]\nTitle: Louis XVI Execution\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Execution_of_Louis_XVI.jpg/500px-Execution_of_Louis_XVI.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Execution_of_Louis_XVI.jpg/500px-Execution_of_Louis_XVI.jpg",
       imageLabel: "Louis XVI Execution",
       featuredImage: {
         title: "Louis XVI Execution",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Execution_of_Louis_XVI.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Execution_of_Louis_XVI.jpg/500px-Execution_of_Louis_XVI.jpg"
       },
       article: {
         title: "King Louis XVI Executed by Guillotine in Paris as French Revolution Radicalizes",

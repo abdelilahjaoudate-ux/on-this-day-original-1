@@ -8,12 +8,12 @@ export const January19Data: DayData = {
       id: "jan19_1",
       year: "1966",
       title: "Indira Gandhi Wins Election as Prime Minister of India",
-      text: "Indira Gandhi wins election as Prime Minister of India following the death of Lal Bahadur Shastri, becoming the world's second female head of government.\n[FEATURED_IMAGE]\nTitle: Indira Gandhi Addressing Crowds\nImage URL: https://upload.wikimedia.org/wikipedia/commons/e/ea/Indira_Gandhi_1966.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Indira_Gandhi_1966.jpg",
+      text: "Indira Gandhi wins election as Prime Minister of India following the death of Lal Bahadur Shastri, becoming the world's second female head of government.\n[FEATURED_IMAGE]\nTitle: Indira Gandhi Addressing Crowds\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Indira_Gandhi_1966.jpg/500px-Indira_Gandhi_1966.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Indira_Gandhi_1966.jpg/500px-Indira_Gandhi_1966.jpg",
       imageLabel: "Indira Gandhi Addressing Crowds",
       featuredImage: {
         title: "Indira Gandhi Addressing Crowds",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Indira_Gandhi_1966.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Indira_Gandhi_1966.jpg/500px-Indira_Gandhi_1966.jpg"
       },
       article: {
         title: "Indira Gandhi Elected Prime Minister of India Following Lal Bahadur Shastri",

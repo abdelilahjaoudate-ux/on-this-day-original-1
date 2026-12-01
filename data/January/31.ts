@@ -8,12 +8,12 @@ export const January31Data: DayData = {
       id: "jan31_1",
       year: "1865",
       title: "United States House Passes the Thirteenth Amendment Abolishing Slavery",
-      text: "United States House of Representatives passes the Thirteenth Amendment in Washington and sends the constitutional ban on slavery to states for ratification.\n[FEATURED_IMAGE]\nTitle: Passage of Thirteenth Amendment in U.S. House\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Scene_in_the_House_on_the_passage_of_the_proposition_to_amend_the_Constitution%2C_January_31%2C_1865_LCCN00652833.jpg/1280px-Scene_in_the_House_on_the_passage_of_the_proposition_to_amend_the_Constitution%2C_January_31%2C_1865_LCCN00652833.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Scene_in_the_House_on_the_passage_of_the_proposition_to_amend_the_Constitution%2C_January_31%2C_1865_LCCN00652833.jpg/1280px-Scene_in_the_House_on_the_passage_of_the_proposition_to_amend_the_Constitution%2C_January_31%2C_1865_LCCN00652833.jpg",
+      text: "United States House of Representatives passes the Thirteenth Amendment in Washington and sends the constitutional ban on slavery to states for ratification.\n[FEATURED_IMAGE]\nTitle: Passage of Thirteenth Amendment in U.S. House\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Scene_in_the_House_on_the_passage_of_the_proposition_to_amend_the_Constitution%2C_January_31%2C_1865_LCCN00652833.jpg/500px-Scene_in_the_House_on_the_passage_of_the_proposition_to_amend_the_Constitution%2C_January_31%2C_1865_LCCN00652833.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Scene_in_the_House_on_the_passage_of_the_proposition_to_amend_the_Constitution%2C_January_31%2C_1865_LCCN00652833.jpg/500px-Scene_in_the_House_on_the_passage_of_the_proposition_to_amend_the_Constitution%2C_January_31%2C_1865_LCCN00652833.jpg",
       imageLabel: "Passage of Thirteenth Amendment in U.S. House",
       featuredImage: {
         title: "Passage of Thirteenth Amendment in U.S. House",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Scene_in_the_House_on_the_passage_of_the_proposition_to_amend_the_Constitution%2C_January_31%2C_1865_LCCN00652833.jpg/1280px-Scene_in_the_House_on_the_passage_of_the_proposition_to_amend_the_Constitution%2C_January_31%2C_1865_LCCN00652833.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Scene_in_the_House_on_the_passage_of_the_proposition_to_amend_the_Constitution%2C_January_31%2C_1865_LCCN00652833.jpg/500px-Scene_in_the_House_on_the_passage_of_the_proposition_to_amend_the_Constitution%2C_January_31%2C_1865_LCCN00652833.jpg"
       },
       article: {
         title: "House of Representatives Approves Thirteenth Amendment to Abolish Slavery",

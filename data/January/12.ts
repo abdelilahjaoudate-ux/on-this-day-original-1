@@ -8,12 +8,12 @@ export const January12Data: DayData = {
       id: "jan12_1",
       year: "2010",
       title: "Catastrophic 7.0 Magnitude Earthquake Devastates Port-au-Prince, Haiti",
-      text: "A catastrophic 7.0 magnitude earthquake strikes near Port-au-Prince in Haiti, collapsing the National Palace and unleashing one of the deadliest urban disasters ever.\n[FEATURED_IMAGE]\nTitle: Port-au-Prince Earthquake Ruins\nImage URL: https://upload.wikimedia.org/wikipedia/commons/7/7c/2010_Haiti_earthquake_damage2.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/7c/2010_Haiti_earthquake_damage2.jpg",
+      text: "A catastrophic 7.0 magnitude earthquake strikes near Port-au-Prince in Haiti, collapsing the National Palace and unleashing one of the deadliest urban disasters ever.\n[FEATURED_IMAGE]\nTitle: Port-au-Prince Earthquake Ruins\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/2010_Haiti_earthquake_damage2.jpg/500px-2010_Haiti_earthquake_damage2.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/2010_Haiti_earthquake_damage2.jpg/500px-2010_Haiti_earthquake_damage2.jpg",
       imageLabel: "Port-au-Prince Earthquake Ruins",
       featuredImage: {
         title: "Port-au-Prince Earthquake Ruins",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/7c/2010_Haiti_earthquake_damage2.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/2010_Haiti_earthquake_damage2.jpg/500px-2010_Haiti_earthquake_damage2.jpg"
       },
       article: {
         title: "The 2010 Haiti Earthquake Shatters Port-au-Prince and Sparks Global Relief",

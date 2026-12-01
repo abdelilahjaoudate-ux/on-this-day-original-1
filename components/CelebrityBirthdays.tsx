@@ -1,7 +1,8 @@
 
 import React, { useState, useEffect } from 'react';
 import { HistoricalPerson } from '../types';
-import { FAMOUS_FIGURES_IMAGES, GLOBAL_IMAGE_CACHE } from '../constants';
+import { FAMOUS_FIGURES_IMAGES, GLOBAL_IMAGE_CACHE } from '../services/sharedConstants';
+import { getPersonImageSources } from '../services/imageUtils';
 import { PersonPlaceholder } from './PersonPlaceholder';
 
 interface CelebrityBirthdaysProps {
@@ -12,9 +13,9 @@ interface CelebrityBirthdaysProps {
 }
 
 const CelebrityCard: React.FC<{ person: HistoricalPerson; onClick?: () => void }> = ({ person, onClick }) => {
-  const cleanName = person.name.split('(')[0].trim();
-  const getInitialSrc = () => person.imageUrl || GLOBAL_IMAGE_CACHE[person.name] || FAMOUS_FIGURES_IMAGES[person.name] || GLOBAL_IMAGE_CACHE[cleanName] || FAMOUS_FIGURES_IMAGES[cleanName] || null;
-  const [imgSrc, setImgSrc] = useState<string | null>(getInitialSrc());
+  const { rawSrc, optimizedSrc } = getPersonImageSources(person, GLOBAL_IMAGE_CACHE, FAMOUS_FIGURES_IMAGES);
+  const [imgSrc, setImgSrc] = useState<string | null>(optimizedSrc);
+  const [triedRawFallback, setTriedRawFallback] = useState(false);
   const [imgError, setImgError] = useState(false);
   const currentYear = new Date().getFullYear();
 
@@ -46,22 +47,30 @@ const CelebrityCard: React.FC<{ person: HistoricalPerson; onClick?: () => void }
   };
 
   useEffect(() => {
+    const { optimizedSrc: nextSrc } = getPersonImageSources(person, GLOBAL_IMAGE_CACHE, FAMOUS_FIGURES_IMAGES);
     setImgError(false);
-    setImgSrc(getInitialSrc());
+    setTriedRawFallback(false);
+    setImgSrc(nextSrc);
   }, [person.name, person.imageUrl]);
 
   return (
       <div onClick={onClick} className="flex flex-col group cursor-pointer w-full hover:scale-[1.01] transition-transform">
-        <div className="w-full aspect-[3/4] overflow-hidden relative bg-gray-100 mb-3 border border-gray-150 shadow-sm rounded-sm">
+        <div className="w-full aspect-[3/4] overflow-hidden relative bg-gray-100 dark:bg-gray-800 mb-3 border border-gray-150 dark:border-gray-700 shadow-sm rounded-sm">
             {imgSrc && !imgError ? (
                 <img 
                     src={imgSrc} 
                     alt={person.name}
-                    loading="lazy"
+                    loading="eager"
+                    decoding="async"
                     referrerPolicy="no-referrer"
-                    className="w-full h-full object-cover transition-all duration-500 group-hover:scale-105"
-                    onError={() => { 
-                       setImgError(true);
+                    className="w-full h-full object-cover object-top transition-all duration-500 group-hover:scale-105"
+                    onError={() => {
+                       if (!triedRawFallback && rawSrc && rawSrc !== imgSrc) {
+                         setTriedRawFallback(true);
+                         setImgSrc(rawSrc);
+                       } else {
+                         setImgError(true);
+                       }
                     }}
                 />
             ) : (

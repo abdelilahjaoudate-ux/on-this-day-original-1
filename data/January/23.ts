@@ -9,7 +9,7 @@ export const January23Data: DayData = {
       year: "1849",
       title: "Elizabeth Blackwell Becomes First Woman to Earn Medical Degree in U.S.",
       text: "English-born physician Elizabeth Blackwell receives her medical degree from Geneva Medical College in New York, becoming the first woman to earn an M.D. in America.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Geneva_medical_college_lg.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Geneva_medical_college_lg.jpg/500px-Geneva_medical_college_lg.jpg",
       imageLabel: "Geneva Medical College Building Exterior",
       article: {
         title: "Elizabeth Blackwell Graduates From Geneva Medical College as First Female M.D. in America",

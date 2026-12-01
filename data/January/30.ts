@@ -8,12 +8,12 @@ export const January30Data: DayData = {
       id: "jan30_1",
       year: "1649",
       title: "Parliamentary Executioners Behead King Charles I Outside Banqueting House",
-      text: "Parliamentary executioners behead King Charles I outside Banqueting House in London, ending his reign after England's brutal civil wars over royal authority.\n[FEATURED_IMAGE]\nTitle: Execution of King Charles I\nImage URL: https://upload.wikimedia.org/wikipedia/commons/b/bd/The_Execution_of_Charles_I.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/bd/The_Execution_of_Charles_I.jpg",
+      text: "Parliamentary executioners behead King Charles I outside Banqueting House in London, ending his reign after England's brutal civil wars over royal authority.\n[FEATURED_IMAGE]\nTitle: Execution of King Charles I\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/The_Execution_of_Charles_I.jpg/500px-The_Execution_of_Charles_I.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/The_Execution_of_Charles_I.jpg/500px-The_Execution_of_Charles_I.jpg",
       imageLabel: "Execution of King Charles I",
       featuredImage: {
         title: "Execution of King Charles I",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/bd/The_Execution_of_Charles_I.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/The_Execution_of_Charles_I.jpg/500px-The_Execution_of_Charles_I.jpg"
       },
       article: {
         title: "King Charles I Executed in Whitehall Following High Court Treason Conviction",

@@ -8,12 +8,12 @@ export const February1Data: DayData = {
       id: "feb1_1",
       year: "1884",
       title: "Oxford University Press Publishes Inaugural Volume of Oxford English Dictionary",
-      text: "Oxford University Press publishes the inaugural fascicle of the Oxford English Dictionary in London, launching the most comprehensive historical lexicon of the English language.\n[FEATURED_IMAGE]\nTitle: Oxford English Dictionary Scriptorium\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/James_Murray_in_a_scriptorium.jpg/1280px-James_Murray_in_a_scriptorium.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/James_Murray_in_a_scriptorium.jpg/1280px-James_Murray_in_a_scriptorium.jpg",
+      text: "Oxford University Press publishes the inaugural fascicle of the Oxford English Dictionary in London, launching the most comprehensive historical lexicon of the English language.\n[FEATURED_IMAGE]\nTitle: Oxford English Dictionary Scriptorium\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/James_Murray_in_a_scriptorium.jpg/500px-James_Murray_in_a_scriptorium.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/James_Murray_in_a_scriptorium.jpg/500px-James_Murray_in_a_scriptorium.jpg",
       imageLabel: "Oxford English Dictionary Scriptorium",
       featuredImage: {
         title: "Oxford English Dictionary Scriptorium",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/James_Murray_in_a_scriptorium.jpg/1280px-James_Murray_in_a_scriptorium.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/James_Murray_in_a_scriptorium.jpg/500px-James_Murray_in_a_scriptorium.jpg"
       },
       article: {
         title: "The First Fascicle of the Oxford English Dictionary Debuts After Decades of Research",

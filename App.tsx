@@ -11,22 +11,13 @@ import FamousDeaths from './components/FamousDeaths';
 import QuotesFromTheGreats from './components/QuotesFromTheGreats';
 import { DayData, HistoricalEvent, ArticleContent } from './types';
 import { fetchHistoryData, fetchFullArticle, fetchMoreEvents, saveToPersistentCache, getFromPersistentCache } from './services/geminiService';
-import { DEFAULT_HISTORY_DATA, JANUARY_DATA, FEBRUARY_DATA, AUGUST_DATA, SEPTEMBER_DATA, OCTOBER_DATA, DECEMBER_DATA, MONTHS } from "./constants";
+import { DEFAULT_HISTORY_DATA, MONTHS } from "./services/sharedConstants";
+import { getInitialWindowDayData, loadDayDataAsync } from "./services/dayDataLoader";
 import { parseRoute, buildDayPath, buildArchivePath, buildLegalPath, getTodayRouteDate, LegalPageSlug } from './services/router';
 import { buildDaySeoPayload, buildArticleSeoPayload, extractDayFeaturedImage } from './services/seo';
 import { generateHighQualityFallbackArticle, ensureArticleWordCount, getWordCount } from './services/articleGenerator';
 import { SmartEventRowWithReadMore, SmartArticleParagraph, SmartArticleHeading } from './services/textFit';
 import { extractFeaturedImageFromEvent } from './services/reportParser';
-
-const getLocalDayData = (month: string, day: string): DayData | null => {
-  if (month === "January" && JANUARY_DATA[day]) return JANUARY_DATA[day];
-  if (month === "February" && FEBRUARY_DATA[day]) return FEBRUARY_DATA[day];
-  if (month === "August" && AUGUST_DATA[day]) return AUGUST_DATA[day];
-  if (month === "September" && SEPTEMBER_DATA[day]) return SEPTEMBER_DATA[day];
-  if (month === "October" && OCTOBER_DATA[day]) return OCTOBER_DATA[day];
-  if (month === "December" && DECEMBER_DATA[day]) return DECEMBER_DATA[day];
-  return null;
-};
 
 const App: React.FC = () => {
   const todayDefault = getTodayRouteDate();
@@ -36,11 +27,14 @@ const App: React.FC = () => {
 
   const [currentDay, setCurrentDay] = useState<string>(initialDay);
   const [currentMonth, setCurrentMonth] = useState<string>(initialMonth);
-  const [data, setData] = useState<DayData>(getLocalDayData(initialMonth, initialDay) || DECEMBER_DATA[todayDefault.day] || DECEMBER_DATA["1"] || DEFAULT_HISTORY_DATA);
+  const [data, setData] = useState<DayData>(() => getInitialWindowDayData(initialMonth, initialDay) || DEFAULT_HISTORY_DATA);
   const [moreEvents, setMoreEvents] = useState<HistoricalEvent[]>([]);
   const [activeCategory, setActiveCategory] = useState<string>(initialRoute.type === 'archive' ? initialRoute.category : "General");
   const [isLoading, setIsLoading] = useState<boolean>(false);
   const [isLoadingMore, setIsLoadingMore] = useState<boolean>(false);
+  const [isDesktop, setIsDesktop] = useState<boolean>(() =>
+    typeof window !== 'undefined' ? window.matchMedia('(min-width: 1024px)').matches : true
+  );
   const [activeArticle, setActiveArticle] = useState<ArticleContent | null>(null);
   const [activeLegalPage, setActiveLegalPage] = useState<LegalPageSlug | null>(initialRoute.type === 'legal' ? initialRoute.page : null);
   const [isShowingMore, setIsShowingMore] = useState<boolean>(initialRoute.type === 'archive');
@@ -69,6 +63,15 @@ const App: React.FC = () => {
     } catch (e) {
       console.warn("Storage access not available:", e);
     }
+  }, []);
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || !window.matchMedia) return;
+    const mq = window.matchMedia('(min-width: 1024px)');
+    const onChange = (e: MediaQueryListEvent) => setIsDesktop(e.matches);
+    setIsDesktop(mq.matches);
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
   }, []);
 
   const debounceTimerRef = useRef<number | null>(null);
@@ -449,7 +452,19 @@ const App: React.FC = () => {
     };
 
     const loadData = async () => {
-      const localData = getLocalDayData(currentMonth, currentDay);
+      const ssrData = getInitialWindowDayData(currentMonth, currentDay);
+      if (ssrData) {
+        setData(ssrData);
+        applyArchiveIfPending(ssrData);
+        setIsLoading(false);
+        prefetchMoreEventsDelayed(currentDay, currentMonth);
+        const cacheKey = `day_${currentMonth}_${currentDay}`.toLowerCase();
+        saveToPersistentCache(cacheKey, ssrData).catch(() => {});
+        return;
+      }
+
+      const localData = await loadDayDataAsync(currentMonth, currentDay);
+      if (isCancelled) return;
       if (localData) {
         setData(localData);
         applyArchiveIfPending(localData);
@@ -480,10 +495,12 @@ const App: React.FC = () => {
             setIsLoading(false);
             if (!data || !data.events || data.events.length === 0) {
               const today = getTodayRouteDate();
-              const fallback = getLocalDayData(today.month, today.day) || DECEMBER_DATA["1"];
-              setData(fallback);
-              setCurrentDay(today.day);
-              setCurrentMonth(today.month);
+              const fallback = (await loadDayDataAsync(today.month, today.day)) || (await loadDayDataAsync("December", "1")) || DEFAULT_HISTORY_DATA;
+              if (!isCancelled) {
+                setData(fallback);
+                setCurrentDay(today.day);
+                setCurrentMonth(today.month);
+              }
             }
           }
         }
@@ -1046,14 +1063,18 @@ const App: React.FC = () => {
             </div>
 
             {data.didYouKnow?.text && <FunFactBanner text={data.didYouKnow.text} date={`${currentMonth} ${currentDay}`} year={data.didYouKnow.year || ""} variant="did-you-know" />}
-            <div className="block lg:hidden mt-8"><Sidebar {...data} {...data.sidebar} day={currentDay} month={currentMonth} hideDidYouKnow={true} militaryHistory={data.war} onEventClick={handleReadMore} /></div>
+            {!isDesktop && (
+              <div className="block lg:hidden mt-8"><Sidebar {...data} {...data.sidebar} day={currentDay} month={currentMonth} hideDidYouKnow={true} militaryHistory={data.war} onEventClick={handleReadMore} /></div>
+            )}
             {data.funFact?.text && <FunFactBanner text={data.funFact.text} date={`${currentMonth} ${currentDay}`} year={data.funFact.year} variant="fun-fact" />}
             {true && <QuotesFromTheGreats month={currentMonth} day={currentDay} dayQuote={data?.quote} dayQuotes={data?.quotes} />}
             <WeddingsAndDivorces weddings={data.weddings || []} divorces={data.divorces || []} />
           </div>
-          <aside className="hidden lg:block pt-0 pl-4 border-l border-gray-100 dark:border-gray-800">
-            <Sidebar {...data} {...data.sidebar} day={currentDay} month={currentMonth} militaryHistory={data.war} onEventClick={handleReadMore} />
-          </aside>
+          {isDesktop && (
+            <aside className="hidden lg:block pt-0 pl-4 border-l border-gray-100 dark:border-gray-800">
+              <Sidebar {...data} {...data.sidebar} day={currentDay} month={currentMonth} militaryHistory={data.war} onEventClick={handleReadMore} />
+            </aside>
+          )}
         </div>
       </main>
       <Footer onNavigateLegal={handleNavigateLegal} />

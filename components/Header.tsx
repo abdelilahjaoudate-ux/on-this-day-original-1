@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { DAYS } from '../constants';
+import { DAYS } from '../services/sharedConstants';
 
 const AVAILABLE_MONTHS = ['December'];
 
@@ -63,6 +63,8 @@ const Header: React.FC<HeaderProps> = ({
                           <img
                             src="/assets/aistudio/__________________________________1__f14abef1.png"
                             alt="On This Day World"
+                            loading="eager"
+                            decoding="async"
                             className="w-full h-full object-cover scale-[1.1]"
                           />
                       </div>
@@ -194,7 +196,7 @@ const Header: React.FC<HeaderProps> = ({
 
       {/* SECTION 2: HERO SECTION WITH SEARCH BAR */}
       <div 
-        className="relative py-4 md:pt-16 md:pb-10 flex flex-col justify-center items-center bg-cover bg-center px-3 md:px-6" 
+        className="relative py-4 md:pt-16 md:pb-10 flex flex-col justify-center items-center bg-[#191e23] bg-cover bg-center px-3 md:px-6" 
         style={{ 
             backgroundImage: 'url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=75&w=1200&auto=format&fit=crop")',
             backgroundPosition: 'center 40%'

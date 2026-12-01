@@ -8,12 +8,12 @@ export const January25Data: DayData = {
       id: "jan25_1",
       year: "1924",
       title: "Inaugural Winter Olympic Games Open in Chamonix, France",
-      text: "Athletes from sixteen nations march into Chamonix as the inaugural Winter Olympic Games officially open at the base of Mont Blanc in the French Alps.\n[FEATURED_IMAGE]\nTitle: Inaugural Winter Olympic Games Opening\nImage URL: https://upload.wikimedia.org/wikipedia/commons/5/5c/1924WOlympicPoster.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/5c/1924WOlympicPoster.jpg",
+      text: "Athletes from sixteen nations march into Chamonix as the inaugural Winter Olympic Games officially open at the base of Mont Blanc in the French Alps.\n[FEATURED_IMAGE]\nTitle: Inaugural Winter Olympic Games Opening\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/1924WOlympicPoster.jpg/500px-1924WOlympicPoster.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/1924WOlympicPoster.jpg/500px-1924WOlympicPoster.jpg",
       imageLabel: "Inaugural Winter Olympic Games Opening",
       featuredImage: {
         title: "Inaugural Winter Olympic Games Opening",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/5c/1924WOlympicPoster.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/1924WOlympicPoster.jpg/500px-1924WOlympicPoster.jpg"
       },
       article: {
         title: "Athletes From Sixteen Nations Inaugurate First Winter Olympic Games in Chamonix",

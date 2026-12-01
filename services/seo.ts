@@ -1,5 +1,6 @@
 import { DayData, ArticleContent } from '../types';
 import { buildDayPath, buildArchivePath } from './router';
+import { normalizeFeaturedEventUrl } from './imageUtils';
 
 export interface SeoPayload {
   title: string;
@@ -9,7 +10,7 @@ export interface SeoPayload {
 }
 
 const DEFAULT_FALLBACK_IMAGE =
-  'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/1280px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg';
+  'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg';
 
 export function cleanPlainText(raw: string): string {
   return (raw || '')
@@ -21,10 +22,14 @@ export function cleanPlainText(raw: string): string {
 export function extractDayFeaturedImage(dayData?: DayData | null): string | undefined {
   if (!dayData || !dayData.events || dayData.events.length === 0) return undefined;
   const lead = dayData.events[0];
-  if (lead.featuredImage?.imageUrl) return lead.featuredImage.imageUrl;
-  if (lead.imageUrl) return lead.imageUrl;
-  const match = lead.text?.match(/Image URL:\s*(https?:\/\/[^\s\n]+)/i);
-  return match ? match[1].trim() : undefined;
+  let raw: string | undefined;
+  if (lead.featuredImage?.imageUrl) raw = lead.featuredImage.imageUrl;
+  else if (lead.imageUrl) raw = lead.imageUrl;
+  else {
+    const match = lead.text?.match(/Image URL:\s*(https?:\/\/[^\s\n]+)/i);
+    if (match) raw = match[1].trim();
+  }
+  return raw ? normalizeFeaturedEventUrl(raw) || raw : undefined;
 }
 
 function clampLength(text: string, maxLen: number): string {

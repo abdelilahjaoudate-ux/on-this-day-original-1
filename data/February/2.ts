@@ -8,12 +8,12 @@ export const February2Data: DayData = {
       id: "feb2_1",
       year: "1943",
       title: "German Sixth Army Surrenders at Stalingrad to Soviet Forces",
-      text: "Remaining German Sixth Army troops under General Karl Strecker surrender in Stalingrad to Soviet Red Army forces, ending one of World War II's bloodiest battles.\n[FEATURED_IMAGE]\nTitle: Battle of Stalingrad Ruins\nImage URL: https://upload.wikimedia.org/wikipedia/commons/9/96/StalingradRus.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/96/StalingradRus.jpg",
+      text: "Remaining German Sixth Army troops under General Karl Strecker surrender in Stalingrad to Soviet Red Army forces, ending one of World War II's bloodiest battles.\n[FEATURED_IMAGE]\nTitle: Battle of Stalingrad Ruins\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/StalingradRus.jpg/500px-StalingradRus.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/StalingradRus.jpg/500px-StalingradRus.jpg",
       imageLabel: "Battle of Stalingrad Ruins",
       featuredImage: {
         title: "Battle of Stalingrad Ruins",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/96/StalingradRus.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/StalingradRus.jpg/500px-StalingradRus.jpg"
       },
       article: {
         title: "The Surrender at Stalingrad Marks the Decisive Turning Point of World War II",

@@ -8,12 +8,12 @@ export const January7Data: DayData = {
       id: "jan7_1",
       year: "1785",
       title: "First Aerial Crossing of the English Channel",
-      text: "Aeronauts Jean-Pierre Blanchard and John Jeffries pilot a hydrogen balloon across the English Channel from Dover to Calais in the first aerial sea crossing.\n[FEATURED_IMAGE]\nTitle: Hydrogen Balloon Crosses English Channel\nImage URL: https://upload.wikimedia.org/wikipedia/commons/5/56/BlanchardChannelFlight.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/56/BlanchardChannelFlight.jpg",
+      text: "Aeronauts Jean-Pierre Blanchard and John Jeffries pilot a hydrogen balloon across the English Channel from Dover to Calais in the first aerial sea crossing.\n[FEATURED_IMAGE]\nTitle: Hydrogen Balloon Crosses English Channel\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/BlanchardChannelFlight.jpg/500px-BlanchardChannelFlight.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/BlanchardChannelFlight.jpg/500px-BlanchardChannelFlight.jpg",
       imageLabel: "Hydrogen Balloon Crosses English Channel",
       featuredImage: {
         title: "Hydrogen Balloon Crosses English Channel",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/56/BlanchardChannelFlight.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/BlanchardChannelFlight.jpg/500px-BlanchardChannelFlight.jpg"
       },
       article: {
         title: "Blanchard and Jeffries Pilot a Hydrogen Balloon Across the English Channel",

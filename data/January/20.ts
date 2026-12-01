@@ -8,12 +8,12 @@ export const January20Data: DayData = {
       id: "jan20_1",
       year: "2009",
       title: "Barack Obama Sworn In as First African American U.S. President",
-      text: "Barack Obama takes the oath of office before nearly two million people on the National Mall, becoming the first African American President of the United States.\n[FEATURED_IMAGE]\nTitle: Barack Obama Presidential Inauguration 2009\nImage URL: https://upload.wikimedia.org/wikipedia/commons/8/8d/President_Barack_Obama.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/8/8d/President_Barack_Obama.jpg",
+      text: "Barack Obama takes the oath of office before nearly two million people on the National Mall, becoming the first African American President of the United States.\n[FEATURED_IMAGE]\nTitle: Barack Obama Presidential Inauguration 2009\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/500px-President_Barack_Obama.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/500px-President_Barack_Obama.jpg",
       imageLabel: "Barack Obama Presidential Inauguration 2009",
       featuredImage: {
         title: "Barack Obama Presidential Inauguration 2009",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/8/8d/President_Barack_Obama.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/500px-President_Barack_Obama.jpg"
       },
       article: {
         title: "Historic Crowd Gathers on National Mall as Barack Obama Takes Presidential Oath",

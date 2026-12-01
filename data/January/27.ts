@@ -8,12 +8,12 @@ export const January27Data: DayData = {
       id: "jan27_1",
       year: "1302",
       title: "Florence Magistrates Pass Decree of Perpetual Exile Against Dante Alighieri",
-      text: "Florence magistrates pass a decree of perpetual exile against poet Dante Alighieri after Black Guelph political rivals seize control of the Tuscan republic.\n[FEATURED_IMAGE]\nTitle: Dante Outside Walls of Florence\nImage URL: https://upload.wikimedia.org/wikipedia/commons/7/7b/Dante_Domenico_di_Michelino.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Dante_Domenico_di_Michelino.jpg",
+      text: "Florence magistrates pass a decree of perpetual exile against poet Dante Alighieri after Black Guelph political rivals seize control of the Tuscan republic.\n[FEATURED_IMAGE]\nTitle: Dante Outside Walls of Florence\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Dante_Domenico_di_Michelino.jpg/500px-Dante_Domenico_di_Michelino.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Dante_Domenico_di_Michelino.jpg/500px-Dante_Domenico_di_Michelino.jpg",
       imageLabel: "Dante Outside Walls of Florence",
       featuredImage: {
         title: "Dante Outside Walls of Florence",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Dante_Domenico_di_Michelino.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Dante_Domenico_di_Michelino.jpg/500px-Dante_Domenico_di_Michelino.jpg"
       },
       article: {
         title: "Political Upheaval in Florence Forces Poet Dante Alighieri Into Lifelong Exile",

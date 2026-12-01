@@ -8,12 +8,12 @@ export const January22Data: DayData = {
       id: "jan22_1",
       year: "1905",
       title: "Imperial Russian Soldiers Open Fire on Peaceful Marchers in St. Petersburg",
-      text: "Imperial Russian soldiers open fire on peaceful marchers led by Father Georgy Gapon outside the Winter Palace in St. Petersburg during Bloody Sunday.\n[FEATURED_IMAGE]\nTitle: Russian Troops Fire On Winter Palace Marchers\nImage URL: https://upload.wikimedia.org/wikipedia/commons/c/cc/Bloody_Sunday_in_1905_by_Wojciech_Kossak.png\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Bloody_Sunday_in_1905_by_Wojciech_Kossak.png",
+      text: "Imperial Russian soldiers open fire on peaceful marchers led by Father Georgy Gapon outside the Winter Palace in St. Petersburg during Bloody Sunday.\n[FEATURED_IMAGE]\nTitle: Russian Troops Fire On Winter Palace Marchers\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Bloody_Sunday_in_1905_by_Wojciech_Kossak.png/500px-Bloody_Sunday_in_1905_by_Wojciech_Kossak.png\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Bloody_Sunday_in_1905_by_Wojciech_Kossak.png/500px-Bloody_Sunday_in_1905_by_Wojciech_Kossak.png",
       imageLabel: "Russian Troops Fire On Winter Palace Marchers",
       featuredImage: {
         title: "Russian Troops Fire On Winter Palace Marchers",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Bloody_Sunday_in_1905_by_Wojciech_Kossak.png"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Bloody_Sunday_in_1905_by_Wojciech_Kossak.png/500px-Bloody_Sunday_in_1905_by_Wojciech_Kossak.png"
       },
       article: {
         title: "Imperial Guards Fire on Winter Palace Petitioners in St. Petersburg Bloody Sunday",

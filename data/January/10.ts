@@ -8,12 +8,12 @@ export const January10Data: DayData = {
       id: "jan10_1",
       year: "1776",
       title: "Thomas Paine Publishes Common Sense",
-      text: "Pamphleteer Thomas Paine publishes Common Sense in Philadelphia and urges American colonists to break permanently from British royal rule and build a republic.\n[FEATURED_IMAGE]\nTitle: Thomas Paine Common Sense Pamphlet\nImage URL: https://upload.wikimedia.org/wikipedia/commons/6/64/%22Common_Sense%22_by_Thomas_Paine_-_Museum_of_the_American_Revolution_by_Joy_of_Museums.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/6/64/%22Common_Sense%22_by_Thomas_Paine_-_Museum_of_the_American_Revolution_by_Joy_of_Museums.jpg",
+      text: "Pamphleteer Thomas Paine publishes Common Sense in Philadelphia and urges American colonists to break permanently from British royal rule and build a republic.\n[FEATURED_IMAGE]\nTitle: Thomas Paine Common Sense Pamphlet\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/%22Common_Sense%22_by_Thomas_Paine_-_Museum_of_the_American_Revolution_by_Joy_of_Museums.jpg/500px-%22Common_Sense%22_by_Thomas_Paine_-_Museum_of_the_American_Revolution_by_Joy_of_Museums.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/%22Common_Sense%22_by_Thomas_Paine_-_Museum_of_the_American_Revolution_by_Joy_of_Museums.jpg/500px-%22Common_Sense%22_by_Thomas_Paine_-_Museum_of_the_American_Revolution_by_Joy_of_Museums.jpg",
       imageLabel: "Thomas Paine Common Sense Pamphlet",
       featuredImage: {
         title: "Thomas Paine Common Sense Pamphlet",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/6/64/%22Common_Sense%22_by_Thomas_Paine_-_Museum_of_the_American_Revolution_by_Joy_of_Museums.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/%22Common_Sense%22_by_Thomas_Paine_-_Museum_of_the_American_Revolution_by_Joy_of_Museums.jpg/500px-%22Common_Sense%22_by_Thomas_Paine_-_Museum_of_the_American_Revolution_by_Joy_of_Museums.jpg"
       },
       article: {
         title: "How Thomas Paine's Common Sense Ignited the American Independence Movement",

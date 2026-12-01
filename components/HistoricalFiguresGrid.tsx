@@ -1,7 +1,8 @@
 
 import React, { useState, useEffect } from 'react';
 import { HistoricalPerson } from '../types';
-import { FAMOUS_FIGURES_IMAGES, GLOBAL_IMAGE_CACHE } from '../constants';
+import { FAMOUS_FIGURES_IMAGES, GLOBAL_IMAGE_CACHE } from '../services/sharedConstants';
+import { getPersonImageSources } from '../services/imageUtils';
 import { PersonPlaceholder } from './PersonPlaceholder';
 
 interface FigureProps {
@@ -11,14 +12,16 @@ interface FigureProps {
 
 const FigureCard: React.FC<FigureProps> = ({ person, onClick }) => {
   if (!person) return null;
-  const cleanName = person.name.split('(')[0].trim();
-  const getInitialSrc = () => person.imageUrl || GLOBAL_IMAGE_CACHE[person.name] || FAMOUS_FIGURES_IMAGES[person.name] || GLOBAL_IMAGE_CACHE[cleanName] || FAMOUS_FIGURES_IMAGES[cleanName] || null;
-  const [imgSrc, setImgSrc] = useState<string | null>(getInitialSrc());
+  const { rawSrc, optimizedSrc } = getPersonImageSources(person, GLOBAL_IMAGE_CACHE, FAMOUS_FIGURES_IMAGES);
+  const [imgSrc, setImgSrc] = useState<string | null>(optimizedSrc);
+  const [triedRawFallback, setTriedRawFallback] = useState(false);
   const [imgError, setImgError] = useState(false);
 
   useEffect(() => {
+    const { optimizedSrc: nextSrc } = getPersonImageSources(person, GLOBAL_IMAGE_CACHE, FAMOUS_FIGURES_IMAGES);
     setImgError(false);
-    setImgSrc(getInitialSrc());
+    setTriedRawFallback(false);
+    setImgSrc(nextSrc);
   }, [person.name, person.imageUrl]);
 
   return (
@@ -28,11 +31,17 @@ const FigureCard: React.FC<FigureProps> = ({ person, onClick }) => {
           <img 
             src={imgSrc} 
             alt={person.name}
-            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale-[20%] group-hover:grayscale-0"
-            loading="lazy"
+            className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-110 grayscale-[20%] group-hover:grayscale-0"
+            loading="eager"
+            decoding="async"
             referrerPolicy="no-referrer"
-            onError={() => { 
-               setImgError(true);
+            onError={() => {
+               if (!triedRawFallback && rawSrc && rawSrc !== imgSrc) {
+                 setTriedRawFallback(true);
+                 setImgSrc(rawSrc);
+               } else {
+                 setImgError(true);
+               }
             }}
           />
         ) : (

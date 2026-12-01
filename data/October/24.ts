@@ -7430,7 +7430,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg/500px-Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg/330px-Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg"
     },
     {
       "year": "1788 — 1879",
@@ -7467,7 +7467,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Sarah_Hale_portrait.jpg/500px-Sarah_Hale_portrait.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Sarah_Hale_portrait.jpg/330px-Sarah_Hale_portrait.jpg"
     },
     {
       "year": "1830 — 1917",
@@ -7504,7 +7504,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Belva_Ann_Lockwood_between_1865_and_1880_-_%284%29_%28cropped%29.jpg/500px-Belva_Ann_Lockwood_between_1865_and_1880_-_%284%29_%28cropped%29.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Belva_Ann_Lockwood_between_1865_and_1880_-_%284%29_%28cropped%29.jpg/330px-Belva_Ann_Lockwood_between_1865_and_1880_-_%284%29_%28cropped%29.jpg"
     },
     {
       "year": "1915 — 1998",
@@ -7541,7 +7541,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Bob_Kane_1966_photo.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Bob_Kane_1966_photo.jpg/330px-Bob_Kane_1966_photo.jpg"
     },
     {
       "year": "1926 — 2017",
@@ -7578,7 +7578,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Tittle_1961_Topps_%28cropped%29.jpg/500px-Tittle_1961_Topps_%28cropped%29.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Tittle_1961_Topps_%28cropped%29.jpg/330px-Tittle_1961_Topps_%28cropped%29.jpg"
     },
     {
       "year": "1930 — 1959",
@@ -7615,7 +7615,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/The_Big_Bopper.jpg/500px-The_Big_Bopper.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/The_Big_Bopper.jpg/330px-The_Big_Bopper.jpg"
     }
   ],
   "celebrities": [
@@ -7654,7 +7654,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/DisclaimerBFILFF101024_%2838_of_113%29_%2854062484655%29_%28cropped%29.jpg/500px-DisclaimerBFILFF101024_%2838_of_113%29_%2854062484655%29_%28cropped%29.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/DisclaimerBFILFF101024_%2838_of_113%29_%2854062484655%29_%28cropped%29.jpg/330px-DisclaimerBFILFF101024_%2838_of_113%29_%2854062484655%29_%28cropped%29.jpg"
     },
     {
       "year": "1936",
@@ -7691,7 +7691,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/MickFltwoodPall250220-62_%28cropped%29.jpg/500px-MickFltwoodPall250220-62_%28cropped%29.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/MickFltwoodPall250220-62_%28cropped%29.jpg/330px-MickFltwoodPall250220-62_%28cropped%29.jpg"
     },
     {
       "year": "1939",
@@ -7728,7 +7728,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FMurrayAbraham-byPhilipRomano2.jpg/500px-FMurrayAbraham-byPhilipRomano2.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FMurrayAbraham-byPhilipRomano2.jpg/330px-FMurrayAbraham-byPhilipRomano2.jpg"
     },
     {
       "year": "1986",
@@ -7765,7 +7765,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg/500px-Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg/330px-Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg"
     },
     {
       "year": "1980",
@@ -7802,7 +7802,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Monica_Sep_2019_%282%29.png/500px-Monica_Sep_2019_%282%29.png"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Monica_Sep_2019_%282%29.png/330px-Monica_Sep_2019_%282%29.png"
     },
     {
       "year": "1996",
@@ -7839,7 +7839,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Celtics_at_Wizards_2024-12-015_%28cropped%29_%28cropped%29.jpg/500px-Celtics_at_Wizards_2024-12-015_%28cropped%29_%28cropped%29.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Celtics_at_Wizards_2024-12-015_%28cropped%29_%28cropped%29.jpg/330px-Celtics_at_Wizards_2024-12-015_%28cropped%29_%28cropped%29.jpg"
     }
   ],
   "deaths": [
@@ -7878,7 +7878,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Rosa_Parks%2C_November_1956_%28cropped%29.jpg/500px-Rosa_Parks%2C_November_1956_%28cropped%29.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Rosa_Parks%2C_November_1956_%28cropped%29.jpg/330px-Rosa_Parks%2C_November_1956_%28cropped%29.jpg"
     },
     {
       "year": "1919 — 1972",
@@ -7915,7 +7915,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Jackie_Robinson%2C_NPG_97_135.jpg/500px-Jackie_Robinson%2C_NPG_97_135.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Jackie_Robinson%2C_NPG_97_135.jpg/330px-Jackie_Robinson%2C_NPG_97_135.jpg"
     },
     {
       "year": "1905 — 1957",
@@ -7952,7 +7952,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Dior_r%C3%A9volutionne_la_haute-couture._Paris_Mus%C3%A9es_20230526160357.jpg/500px-Dior_r%C3%A9volutionne_la_haute-couture._Paris_Mus%C3%A9es_20230526160357.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Dior_r%C3%A9volutionne_la_haute-couture._Paris_Mus%C3%A9es_20230526160357.jpg/330px-Dior_r%C3%A9volutionne_la_haute-couture._Paris_Mus%C3%A9es_20230526160357.jpg"
     },
     {
       "year": "1546 — 1601",
@@ -7989,7 +7989,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif/lossy-page1-500px-Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif/lossy-page1-330px-Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif.jpg"
     },
     {
       "year": "1928 — 2017",
@@ -8026,7 +8026,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Fats_Domino_in_Amsterdam_1962_%28crop%29.jpg/500px-Fats_Domino_in_Amsterdam_1962_%28crop%29.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Fats_Domino_in_Amsterdam_1962_%28crop%29.jpg/330px-Fats_Domino_in_Amsterdam_1962_%28crop%29.jpg"
     },
     {
       "year": "1940 — 1994",
@@ -8063,7 +8063,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Raul_Julia_-_Dracula.jpg/500px-Raul_Julia_-_Dracula.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Raul_Julia_-_Dracula.jpg/330px-Raul_Julia_-_Dracula.jpg"
     }
   ],
   "famousDeathsInHistory": [
@@ -8102,7 +8102,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Rosa_Parks%2C_November_1956_%28cropped%29.jpg/500px-Rosa_Parks%2C_November_1956_%28cropped%29.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Rosa_Parks%2C_November_1956_%28cropped%29.jpg/330px-Rosa_Parks%2C_November_1956_%28cropped%29.jpg"
     },
     {
       "year": "1919 — 1972",
@@ -8139,7 +8139,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Jackie_Robinson%2C_NPG_97_135.jpg/500px-Jackie_Robinson%2C_NPG_97_135.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Jackie_Robinson%2C_NPG_97_135.jpg/330px-Jackie_Robinson%2C_NPG_97_135.jpg"
     },
     {
       "year": "1905 — 1957",
@@ -8176,7 +8176,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Dior_r%C3%A9volutionne_la_haute-couture._Paris_Mus%C3%A9es_20230526160357.jpg/500px-Dior_r%C3%A9volutionne_la_haute-couture._Paris_Mus%C3%A9es_20230526160357.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Dior_r%C3%A9volutionne_la_haute-couture._Paris_Mus%C3%A9es_20230526160357.jpg/330px-Dior_r%C3%A9volutionne_la_haute-couture._Paris_Mus%C3%A9es_20230526160357.jpg"
     },
     {
       "year": "1546 — 1601",
@@ -8213,7 +8213,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif/lossy-page1-500px-Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif/lossy-page1-330px-Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif.jpg"
     },
     {
       "year": "1928 — 2017",
@@ -8250,7 +8250,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Fats_Domino_in_Amsterdam_1962_%28crop%29.jpg/500px-Fats_Domino_in_Amsterdam_1962_%28crop%29.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Fats_Domino_in_Amsterdam_1962_%28crop%29.jpg/330px-Fats_Domino_in_Amsterdam_1962_%28crop%29.jpg"
     },
     {
       "year": "1940 — 1994",
@@ -8287,7 +8287,7 @@ export const October24Data: DayData = {
           }
         ]
       },
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Raul_Julia_-_Dracula.jpg/500px-Raul_Julia_-_Dracula.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Raul_Julia_-_Dracula.jpg/330px-Raul_Julia_-_Dracula.jpg"
     }
   ],
   "weddings": [
@@ -8701,7 +8701,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Sarah_Hale_portrait.jpg/500px-Sarah_Hale_portrait.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Sarah_Hale_portrait.jpg/330px-Sarah_Hale_portrait.jpg"
       },
       {
         "year": "1915 — 1998",
@@ -8738,7 +8738,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Bob_Kane_1966_photo.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Bob_Kane_1966_photo.jpg/330px-Bob_Kane_1966_photo.jpg"
       }
     ],
     "scientists": [
@@ -8777,7 +8777,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg/500px-Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg/330px-Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg"
       },
       {
         "year": "1546 — 1601",
@@ -8814,7 +8814,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif/lossy-page1-500px-Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif/lossy-page1-330px-Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif.jpg"
       }
     ],
     "revolutionaries": [
@@ -8853,7 +8853,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Belva_Ann_Lockwood_between_1865_and_1880_-_%284%29_%28cropped%29.jpg/500px-Belva_Ann_Lockwood_between_1865_and_1880_-_%284%29_%28cropped%29.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Belva_Ann_Lockwood_between_1865_and_1880_-_%284%29_%28cropped%29.jpg/330px-Belva_Ann_Lockwood_between_1865_and_1880_-_%284%29_%28cropped%29.jpg"
       },
       {
         "year": "1913 — 2005",
@@ -8890,7 +8890,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Rosa_Parks%2C_November_1956_%28cropped%29.jpg/500px-Rosa_Parks%2C_November_1956_%28cropped%29.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Rosa_Parks%2C_November_1956_%28cropped%29.jpg/330px-Rosa_Parks%2C_November_1956_%28cropped%29.jpg"
       }
     ],
     "kings": [],
@@ -9161,7 +9161,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg/500px-Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg/330px-Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg"
       },
       {
         "year": "1788 — 1879",
@@ -9198,7 +9198,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Sarah_Hale_portrait.jpg/500px-Sarah_Hale_portrait.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Sarah_Hale_portrait.jpg/330px-Sarah_Hale_portrait.jpg"
       },
       {
         "year": "1830 — 1917",
@@ -9235,7 +9235,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Belva_Ann_Lockwood_between_1865_and_1880_-_%284%29_%28cropped%29.jpg/500px-Belva_Ann_Lockwood_between_1865_and_1880_-_%284%29_%28cropped%29.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Belva_Ann_Lockwood_between_1865_and_1880_-_%284%29_%28cropped%29.jpg/330px-Belva_Ann_Lockwood_between_1865_and_1880_-_%284%29_%28cropped%29.jpg"
       },
       {
         "year": "1915 — 1998",
@@ -9272,7 +9272,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Bob_Kane_1966_photo.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Bob_Kane_1966_photo.jpg/330px-Bob_Kane_1966_photo.jpg"
       },
       {
         "year": "1926 — 2017",
@@ -9309,7 +9309,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Tittle_1961_Topps_%28cropped%29.jpg/500px-Tittle_1961_Topps_%28cropped%29.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Tittle_1961_Topps_%28cropped%29.jpg/330px-Tittle_1961_Topps_%28cropped%29.jpg"
       },
       {
         "year": "1930 — 1959",
@@ -9346,7 +9346,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/The_Big_Bopper.jpg/500px-The_Big_Bopper.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/The_Big_Bopper.jpg/330px-The_Big_Bopper.jpg"
       }
     ],
     "historicalFact": {
@@ -9393,7 +9393,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/DisclaimerBFILFF101024_%2838_of_113%29_%2854062484655%29_%28cropped%29.jpg/500px-DisclaimerBFILFF101024_%2838_of_113%29_%2854062484655%29_%28cropped%29.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/DisclaimerBFILFF101024_%2838_of_113%29_%2854062484655%29_%28cropped%29.jpg/330px-DisclaimerBFILFF101024_%2838_of_113%29_%2854062484655%29_%28cropped%29.jpg"
       },
       {
         "year": "1936",
@@ -9430,7 +9430,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/MickFltwoodPall250220-62_%28cropped%29.jpg/500px-MickFltwoodPall250220-62_%28cropped%29.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/MickFltwoodPall250220-62_%28cropped%29.jpg/330px-MickFltwoodPall250220-62_%28cropped%29.jpg"
       },
       {
         "year": "1939",
@@ -9467,7 +9467,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FMurrayAbraham-byPhilipRomano2.jpg/500px-FMurrayAbraham-byPhilipRomano2.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FMurrayAbraham-byPhilipRomano2.jpg/330px-FMurrayAbraham-byPhilipRomano2.jpg"
       },
       {
         "year": "1986",
@@ -9504,7 +9504,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg/500px-Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg/330px-Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg"
       },
       {
         "year": "1980",
@@ -9541,7 +9541,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Monica_Sep_2019_%282%29.png/500px-Monica_Sep_2019_%282%29.png"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Monica_Sep_2019_%282%29.png/330px-Monica_Sep_2019_%282%29.png"
       },
       {
         "year": "1996",
@@ -9578,7 +9578,7 @@ export const October24Data: DayData = {
             }
           ]
         },
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Celtics_at_Wizards_2024-12-015_%28cropped%29_%28cropped%29.jpg/500px-Celtics_at_Wizards_2024-12-015_%28cropped%29_%28cropped%29.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Celtics_at_Wizards_2024-12-015_%28cropped%29_%28cropped%29.jpg/330px-Celtics_at_Wizards_2024-12-015_%28cropped%29_%28cropped%29.jpg"
       }
     ],
     "inventionArchive": [

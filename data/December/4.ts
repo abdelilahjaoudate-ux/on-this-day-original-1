@@ -9,13 +9,13 @@ export const December4Data: DayData = {
       year: "1563",
       title: "Bishops and Theologians Conclude Final Session of Council of Trent",
       imageLabel: "Council of Trent Final Session",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Council_of_Trent_by_Pasquale_Cati.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Council_of_Trent_by_Pasquale_Cati.jpg/500px-Council_of_Trent_by_Pasquale_Cati.jpg",
       featuredImage: {
         title: "Council of Trent Final Session",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Council_of_Trent_by_Pasquale_Cati.jpg",
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Council_of_Trent_by_Pasquale_Cati.jpg/500px-Council_of_Trent_by_Pasquale_Cati.jpg",
         wikipediaPage: "https://en.wikipedia.org/wiki/Council_of_Trent"
       },
-      text: "Bishops and theologians conclude the final session of the Council of Trent in northern Italy to define Catholic doctrine and Counter-Reformation reforms today.\n[FEATURED_IMAGE]\nTitle: Council of Trent Final Session\nImage URL: https://upload.wikimedia.org/wikipedia/commons/e/e6/Council_of_Trent_by_Pasquale_Cati.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Council_of_Trent\n[/FEATURED_IMAGE]"
+      text: "Bishops and theologians conclude the final session of the Council of Trent in northern Italy to define Catholic doctrine and Counter-Reformation reforms today.\n[FEATURED_IMAGE]\nTitle: Council of Trent Final Session\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Council_of_Trent_by_Pasquale_Cati.jpg/500px-Council_of_Trent_by_Pasquale_Cati.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Council_of_Trent\n[/FEATURED_IMAGE]"
     },
     {
       id: "dec4_2",
@@ -257,7 +257,7 @@ export const December4Data: DayData = {
       year: "1795 — 1881",
       name: "Thomas Carlyle",
       description: "Scottish essayist, historian, and philosopher acclaimed for The French Revolution: A History (1795 — 1881).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Portrait_of_Thomas_Carlyle.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Portrait_of_Thomas_Carlyle.jpg/330px-Portrait_of_Thomas_Carlyle.jpg"
     },
     {
       year: "1835 — 1902",
@@ -269,25 +269,25 @@ export const December4Data: DayData = {
       year: "1865 — 1915",
       name: "Edith Cavell",
       description: "British nurse celebrated for saving the lives of soldiers from both sides during World War I (1865 — 1915).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/72/Edith_Cavell.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Edith_Cavell.jpg/330px-Edith_Cavell.jpg"
     },
     {
       year: "1866 — 1944",
       name: "Wassily Kandinsky",
       description: "Russian painter and art theorist credited with painting one of the first purely abstract works (1866 — 1944).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Wassily_kandinsky.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Wassily_kandinsky.jpg/330px-Wassily_kandinsky.jpg"
     },
     {
       year: "1875 — 1926",
       name: "Rainer Maria Rilke",
       description: "Bohemian-Austrian poet renowned for Duino Elegies and Letters to a Young Poet (1875 — 1926).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rainer_Maria_Rilke_1900.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Rainer_Maria_Rilke_1900.jpg/330px-Rainer_Maria_Rilke_1900.jpg"
     },
     {
       year: "1892 — 1975",
       name: "Francisco Franco",
       description: "Spanish general who ruled over Spain as dictator from 1939 until his death in 1975 (1892 — 1975).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/92/Francisco_Franco_1930_Portrait.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Francisco_Franco_1930_Portrait.jpg/330px-Francisco_Franco_1930_Portrait.jpg"
     }
   ],
   celebrities: [
@@ -301,31 +301,31 @@ export const December4Data: DayData = {
       year: "1963",
       name: "Sergey Bubka",
       description: "Olympic gold medalist pole vaulter who broke the men's world record thirty-five times.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Sergey_Bubka_2013.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Sergey_Bubka_2013.jpg/330px-Sergey_Bubka_2013.jpg"
     },
     {
       year: "1964",
       name: "Marisa Tomei",
       description: "Academy Award-winning American actress known for My Cousin Vinny and The Wrestler.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Marisa_Tomei_by_David_Shankbone.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Marisa_Tomei_by_David_Shankbone.jpg/330px-Marisa_Tomei_by_David_Shankbone.jpg"
     },
     {
       year: "1969",
       name: "Jay-Z",
       description: "Grammy-winning American rapper, songwriter, and entrepreneur behind Roc-A-Fella Records.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/04/Jay-Z_2011.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Jay-Z_2011.jpg/330px-Jay-Z_2011.jpg"
     },
     {
       year: "1973",
       name: "Tyra Banks",
       description: "American supermodel, television personality, and creator of America's Next Top Model.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/77/Tyra_Banks_(9414292524).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Tyra_Banks_%289414292524%29.jpg/330px-Tyra_Banks_%289414292524%29.jpg"
     },
     {
       year: "2003",
       name: "Jackson Holliday",
       description: "American professional baseball infielder for the Baltimore Orioles and 2022 first overall draft pick.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Jackson_Holliday_2022.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Jackson_Holliday_2022.jpg/330px-Jackson_Holliday_2022.jpg"
     }
   ],
   deaths: [
@@ -333,31 +333,31 @@ export const December4Data: DayData = {
       year: "1048 — 1131",
       name: "Omar Khayyam",
       description: "Persian polymath, mathematician, astronomer, and poet famed for the Rubaiyat (1048 — 1131).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/da/Omar_Khayyam2.JPG"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Omar_Khayyam2.JPG/330px-Omar_Khayyam2.JPG"
     },
     {
       year: "1588 — 1679",
       name: "Thomas Hobbes",
       description: "English philosopher best known for his 1651 political treatise Leviathan (1588 — 1679).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Thomas_Hobbes_(portrait).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Thomas_Hobbes_%28portrait%29.jpg/330px-Thomas_Hobbes_%28portrait%29.jpg"
     },
     {
       year: "1685 — 1732",
       name: "John Gay",
       description: "English poet and dramatist famous for writing The Beggar's Opera (1685 — 1732).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/2/28/Portrait_of_John_Gay_-_Jonathan_Richardson_(formerly_attributed_artist)_-_46_1925_7.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Portrait_of_John_Gay_-_Jonathan_Richardson_%28formerly_attributed_artist%29_-_46_1925_7.jpg/330px-Portrait_of_John_Gay_-_Jonathan_Richardson_%28formerly_attributed_artist%29_-_46_1925_7.jpg"
     },
     {
       year: "1737 — 1798",
       name: "Luigi Galvani",
       description: "Italian physician and physicist who discovered animal bioelectricity (1737 — 1798).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/39/Luigi_galvani.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Luigi_galvani.jpg/330px-Luigi_galvani.jpg"
     },
     {
       year: "1820 — 1893",
       name: "John Tyndall",
       description: "Irish physicist who explained atmospheric heat absorption and why the sky is blue (1820 — 1893).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/46/John_Tyndall_(scientist).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/John_Tyndall_%28scientist%29.jpg/330px-John_Tyndall_%28scientist%29.jpg"
     },
     {
       year: "1906 — 1975",
@@ -371,31 +371,31 @@ export const December4Data: DayData = {
       year: "1048 — 1131",
       name: "Omar Khayyam",
       description: "Persian polymath, mathematician, astronomer, and poet famed for the Rubaiyat (1048 — 1131).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/da/Omar_Khayyam2.JPG"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Omar_Khayyam2.JPG/330px-Omar_Khayyam2.JPG"
     },
     {
       year: "1588 — 1679",
       name: "Thomas Hobbes",
       description: "English philosopher best known for his 1651 political treatise Leviathan (1588 — 1679).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Thomas_Hobbes_(portrait).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Thomas_Hobbes_%28portrait%29.jpg/330px-Thomas_Hobbes_%28portrait%29.jpg"
     },
     {
       year: "1685 — 1732",
       name: "John Gay",
       description: "English poet and dramatist famous for writing The Beggar's Opera (1685 — 1732).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/2/28/Portrait_of_John_Gay_-_Jonathan_Richardson_(formerly_attributed_artist)_-_46_1925_7.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Portrait_of_John_Gay_-_Jonathan_Richardson_%28formerly_attributed_artist%29_-_46_1925_7.jpg/330px-Portrait_of_John_Gay_-_Jonathan_Richardson_%28formerly_attributed_artist%29_-_46_1925_7.jpg"
     },
     {
       year: "1737 — 1798",
       name: "Luigi Galvani",
       description: "Italian physician and physicist who discovered animal bioelectricity (1737 — 1798).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/39/Luigi_galvani.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Luigi_galvani.jpg/330px-Luigi_galvani.jpg"
     },
     {
       year: "1820 — 1893",
       name: "John Tyndall",
       description: "Irish physicist who explained atmospheric heat absorption and why the sky is blue (1820 — 1893).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/46/John_Tyndall_(scientist).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/John_Tyndall_%28scientist%29.jpg/330px-John_Tyndall_%28scientist%29.jpg"
     },
     {
       year: "1906 — 1975",
@@ -481,13 +481,13 @@ export const December4Data: DayData = {
         name: "Thomas Carlyle",
         year: "1795 — 1881",
         description: "Scottish historian and essayist.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Portrait_of_Thomas_Carlyle.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Portrait_of_Thomas_Carlyle.jpg/330px-Portrait_of_Thomas_Carlyle.jpg"
       },
       {
         name: "Rainer Maria Rilke",
         year: "1875 — 1926",
         description: "Author of Duino Elegies.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rainer_Maria_Rilke_1900.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Rainer_Maria_Rilke_1900.jpg/330px-Rainer_Maria_Rilke_1900.jpg"
       }
     ],
     scientists: [
@@ -495,13 +495,13 @@ export const December4Data: DayData = {
         name: "Luigi Galvani",
         year: "1737 — 1798",
         description: "Pioneer of bioelectricity.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/39/Luigi_galvani.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Luigi_galvani.jpg/330px-Luigi_galvani.jpg"
       },
       {
         name: "John Tyndall",
         year: "1820 — 1893",
         description: "Atmospheric physicist.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/46/John_Tyndall_(scientist).jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/John_Tyndall_%28scientist%29.jpg/330px-John_Tyndall_%28scientist%29.jpg"
       }
     ],
     revolutionaries: [],
@@ -551,7 +551,7 @@ export const December4Data: DayData = {
         year: "1795 — 1881",
         name: "Thomas Carlyle",
         description: "Scottish historian & essayist",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Portrait_of_Thomas_Carlyle.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Portrait_of_Thomas_Carlyle.jpg/330px-Portrait_of_Thomas_Carlyle.jpg"
       },
       {
         year: "1835 — 1902",
@@ -563,25 +563,25 @@ export const December4Data: DayData = {
         year: "1865 — 1915",
         name: "Edith Cavell",
         description: "British WWI nurse",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/72/Edith_Cavell.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Edith_Cavell.jpg/330px-Edith_Cavell.jpg"
       },
       {
         year: "1866 — 1944",
         name: "Wassily Kandinsky",
         description: "Abstract art pioneer",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Wassily_kandinsky.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Wassily_kandinsky.jpg/330px-Wassily_kandinsky.jpg"
       },
       {
         year: "1875 — 1926",
         name: "Rainer Maria Rilke",
         description: "Austrian poet",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rainer_Maria_Rilke_1900.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Rainer_Maria_Rilke_1900.jpg/330px-Rainer_Maria_Rilke_1900.jpg"
       },
       {
         year: "1892 — 1975",
         name: "Francisco Franco",
         description: "Spanish ruler",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/92/Francisco_Franco_1930_Portrait.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Francisco_Franco_1930_Portrait.jpg/330px-Francisco_Franco_1930_Portrait.jpg"
       }
     ],
     historicalFact: {
@@ -599,31 +599,31 @@ export const December4Data: DayData = {
         year: "1963",
         name: "Sergey Bubka",
         description: "Olympic pole vaulter",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Sergey_Bubka_2013.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Sergey_Bubka_2013.jpg/330px-Sergey_Bubka_2013.jpg"
       },
       {
         year: "1964",
         name: "Marisa Tomei",
         description: "Oscar-winning actress",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Marisa_Tomei_by_David_Shankbone.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Marisa_Tomei_by_David_Shankbone.jpg/330px-Marisa_Tomei_by_David_Shankbone.jpg"
       },
       {
         year: "1969",
         name: "Jay-Z",
         description: "Rapper & entrepreneur",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/04/Jay-Z_2011.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Jay-Z_2011.jpg/330px-Jay-Z_2011.jpg"
       },
       {
         year: "1973",
         name: "Tyra Banks",
         description: "Supermodel & TV host",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/77/Tyra_Banks_(9414292524).jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Tyra_Banks_%289414292524%29.jpg/330px-Tyra_Banks_%289414292524%29.jpg"
       },
       {
         year: "2003",
         name: "Jackson Holliday",
         description: "MLB infielder",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Jackson_Holliday_2022.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Jackson_Holliday_2022.jpg/330px-Jackson_Holliday_2022.jpg"
       }
     ],
     inventionArchive: [

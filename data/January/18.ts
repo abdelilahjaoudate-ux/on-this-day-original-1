@@ -8,12 +8,12 @@ export const January18Data: DayData = {
       id: "jan18_1",
       year: "1919",
       title: "Allied Leaders Open Paris Peace Conference",
-      text: "Allied leaders open the Paris Peace Conference at the French Foreign Ministry to redraw global borders and draft the Treaty of Versailles after World War I.\n[FEATURED_IMAGE]\nTitle: Opening of Paris Peace Conference\nImage URL: https://upload.wikimedia.org/wikipedia/commons/3/3e/Council_of_Four_Versailles.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Council_of_Four_Versailles.jpg",
+      text: "Allied leaders open the Paris Peace Conference at the French Foreign Ministry to redraw global borders and draft the Treaty of Versailles after World War I.\n[FEATURED_IMAGE]\nTitle: Opening of Paris Peace Conference\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Big_four.jpg/500px-Big_four.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Big_four.jpg/500px-Big_four.jpg",
       imageLabel: "Opening of Paris Peace Conference",
       featuredImage: {
         title: "Opening of Paris Peace Conference",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Council_of_Four_Versailles.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Big_four.jpg/500px-Big_four.jpg"
       },
       article: {
         title: "The Paris Peace Conference Opens to Shape Post-World War I Diplomacy",

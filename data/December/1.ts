@@ -9,13 +9,13 @@ export const December1Data: DayData = {
       year: "1955",
       title: "Rosa Parks Refuses to Yield Bus Seat",
       imageLabel: "Rosa Parks Montgomery Bus Boycott",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/1280px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg",
       featuredImage: {
         title: "Rosa Parks Montgomery Bus Boycott",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/1280px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg",
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg",
         wikipediaPage: "https://en.wikipedia.org/wiki/Rosa_Parks"
       },
-      text: "Seamstress Rosa Parks refuses to yield her segregated bus seat in Montgomery, Alabama, and sparks a mass boycott that reshapes American civil rights forever.\n[FEATURED_IMAGE]\nTitle: Rosa Parks Montgomery Bus Boycott\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/1280px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Rosa_Parks\n[/FEATURED_IMAGE]"
+      text: "Seamstress Rosa Parks refuses to yield her segregated bus seat in Montgomery, Alabama, and sparks a mass boycott that reshapes American civil rights forever.\n[FEATURED_IMAGE]\nTitle: Rosa Parks Montgomery Bus Boycott\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Rosa_Parks\n[/FEATURED_IMAGE]"
     },
     {
       id: "dec1_2",
@@ -257,7 +257,7 @@ export const December1Data: DayData = {
       year: "1743 — 1817",
       name: "Martin Heinrich Klaproth",
       description: "German chemist who discovered the elements uranium, zirconium, and cerium (1743 — 1817).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Martin_Heinrich_Klaproth.jpg/500px-Martin_Heinrich_Klaproth.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Martin_Heinrich_Klaproth.jpg/330px-Martin_Heinrich_Klaproth.jpg"
     },
     {
       year: "1761 — 1850",
@@ -269,19 +269,19 @@ export const December1Data: DayData = {
       year: "1792 — 1856",
       name: "Nikolai Lobachevsky",
       description: "Russian mathematician celebrated for pioneering hyperbolic non-Euclidean geometry (1792 — 1856).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Nikolai_Lobachevsky.jpg/500px-Nikolai_Lobachevsky.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Nikolai_Lobachevsky.jpg/330px-Nikolai_Lobachevsky.jpg"
     },
     {
       year: "1933 — 2006",
       name: "Lou Rawls",
       description: "Three-time Grammy-winning American soul, jazz, and rhythm-and-blues singer (1933 — 2006).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Lou_Rawls.jpg/500px-Lou_Rawls.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Lou_Rawls.jpg/330px-Lou_Rawls.jpg"
     },
     {
       year: "1949 — 1993",
       name: "Pablo Escobar",
       description: "Colombian cartel leader who headed the Medellin drug trafficking organization (1949 — 1993).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Pablo_Escobar_Mug.jpg/500px-Pablo_Escobar_Mug.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Pablo_Escobar_Mug.jpg/330px-Pablo_Escobar_Mug.jpg"
     },
     {
       year: "1964 — 2024",
@@ -295,37 +295,37 @@ export const December1Data: DayData = {
       year: "1939",
       name: "Lee Trevino",
       description: "Six-time major championship-winning Mexican-American professional golfer.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Lee_Trevino.jpg/500px-Lee_Trevino.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Lee_Trevino.jpg/330px-Lee_Trevino.jpg"
     },
     {
       year: "1970",
       name: "Sarah Silverman",
       description: "Primetime Emmy-winning American stand-up comedian, actress, and writer.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Sarah_Silverman_by_Gage_Skidmore.jpg/500px-Sarah_Silverman_by_Gage_Skidmore.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Sarah_Silverman_by_Gage_Skidmore.jpg/330px-Sarah_Silverman_by_Gage_Skidmore.jpg"
     },
     {
       year: "1971",
       name: "Emily Mortimer",
       description: "British actress known for Hugo, Mary Poppins Returns, and The Newsroom.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Emily_Mortimer.jpg/500px-Emily_Mortimer.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Emily_Mortimer.jpg/330px-Emily_Mortimer.jpg"
     },
     {
       year: "1982",
       name: "Riz Ahmed",
       description: "Academy Award and Primetime Emmy-winning British actor and musician.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Riz_Ahmed_by_Gage_Skidmore.jpg/500px-Riz_Ahmed_by_Gage_Skidmore.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Riz_Ahmed_by_Gage_Skidmore.jpg/330px-Riz_Ahmed_by_Gage_Skidmore.jpg"
     },
     {
       year: "1986",
       name: "DeSean Jackson",
       description: "Three-time Pro Bowl American football wide receiver in the NFL.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Desean_Jackson_%28cropped%29.jpg/500px-Desean_Jackson_%28cropped%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Desean_Jackson_%28cropped%29.jpg/330px-Desean_Jackson_%28cropped%29.jpg"
     },
     {
       year: "1988",
       name: "Zoe Kravitz",
       description: "American actress, singer, and director known for Big Little Lies and The Batman.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg/500px-Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg/330px-Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg"
     }
   ],
   deaths: [
@@ -333,19 +333,19 @@ export const December1Data: DayData = {
       year: "1068 — 1135",
       name: "Henry I of England",
       description: "King of England from 1100 until his death in Normandy in 1135 (1068 — 1135).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Henry_I_of_England.jpg/500px-Henry_I_of_England.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Henry_I_of_England.jpg/330px-Henry_I_of_England.jpg"
     },
     {
       year: "1378 — 1455",
       name: "Lorenzo Ghiberti",
       description: "Florentine Renaissance sculptor famous for the bronze doors of the Florence Baptistery (1378 — 1455).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Lorenzo_Ghiberti.jpg/500px-Lorenzo_Ghiberti.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Lorenzo_Ghiberti.jpg/330px-Lorenzo_Ghiberti.jpg"
     },
     {
       year: "1777 — 1825",
       name: "Alexander I of Russia",
       description: "Emperor of Russia who led his empire during the Napoleonic Wars (1777 — 1825).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alexander_I_of_Russia.jpg/500px-Alexander_I_of_Russia.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alexander_I_of_Russia.jpg/330px-Alexander_I_of_Russia.jpg"
     },
     {
       year: "1858 — 1916",
@@ -363,7 +363,7 @@ export const December1Data: DayData = {
       year: "1886 — 1973",
       name: "David Ben-Gurion",
       description: "Primary national founder and first Prime Minister of Israel (1886 — 1973).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/David_Ben-Gurion_%28D597-087%29.jpg/500px-David_Ben-Gurion_%28D597-087%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/David_Ben-Gurion_%28D597-087%29.jpg/330px-David_Ben-Gurion_%28D597-087%29.jpg"
     }
   ],
   famousDeathsInHistory: [
@@ -371,19 +371,19 @@ export const December1Data: DayData = {
       year: "1068 — 1135",
       name: "Henry I of England",
       description: "King of England from 1100 until his death in Normandy in 1135 (1068 — 1135).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Henry_I_of_England.jpg/500px-Henry_I_of_England.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Henry_I_of_England.jpg/330px-Henry_I_of_England.jpg"
     },
     {
       year: "1378 — 1455",
       name: "Lorenzo Ghiberti",
       description: "Florentine Renaissance sculptor famous for the bronze doors of the Florence Baptistery (1378 — 1455).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Lorenzo_Ghiberti.jpg/500px-Lorenzo_Ghiberti.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Lorenzo_Ghiberti.jpg/330px-Lorenzo_Ghiberti.jpg"
     },
     {
       year: "1777 — 1825",
       name: "Alexander I of Russia",
       description: "Emperor of Russia who led his empire during the Napoleonic Wars (1777 — 1825).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alexander_I_of_Russia.jpg/500px-Alexander_I_of_Russia.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alexander_I_of_Russia.jpg/330px-Alexander_I_of_Russia.jpg"
     },
     {
       year: "1858 — 1916",
@@ -401,7 +401,7 @@ export const December1Data: DayData = {
       year: "1886 — 1973",
       name: "David Ben-Gurion",
       description: "Primary national founder and first Prime Minister of Israel (1886 — 1973).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/David_Ben-Gurion_%28D597-087%29.jpg/500px-David_Ben-Gurion_%28D597-087%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/David_Ben-Gurion_%28D597-087%29.jpg/330px-David_Ben-Gurion_%28D597-087%29.jpg"
     }
   ],
   recordsBroken: [
@@ -482,13 +482,13 @@ export const December1Data: DayData = {
         name: "Martin Heinrich Klaproth",
         year: "1743 — 1817",
         description: "Discoverer of uranium and zirconium.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Martin_Heinrich_Klaproth.jpg/500px-Martin_Heinrich_Klaproth.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Martin_Heinrich_Klaproth.jpg/330px-Martin_Heinrich_Klaproth.jpg"
       },
       {
         name: "Nikolai Lobachevsky",
         year: "1792 — 1856",
         description: "Pioneer of non-Euclidean geometry.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Nikolai_Lobachevsky.jpg/500px-Nikolai_Lobachevsky.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Nikolai_Lobachevsky.jpg/330px-Nikolai_Lobachevsky.jpg"
       },
       {
         name: "G. H. Hardy",
@@ -503,13 +503,13 @@ export const December1Data: DayData = {
         name: "Henry I of England",
         year: "1068 — 1135",
         description: "King of England.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Henry_I_of_England.jpg/500px-Henry_I_of_England.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Henry_I_of_England.jpg/330px-Henry_I_of_England.jpg"
       },
       {
         name: "Alexander I of Russia",
         year: "1777 — 1825",
         description: "Emperor of Russia.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alexander_I_of_Russia.jpg/500px-Alexander_I_of_Russia.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alexander_I_of_Russia.jpg/330px-Alexander_I_of_Russia.jpg"
       }
     ],
     inventors: []
@@ -557,7 +557,7 @@ export const December1Data: DayData = {
         year: "1743 — 1817",
         name: "Martin Heinrich Klaproth",
         description: "German chemist",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Martin_Heinrich_Klaproth.jpg/500px-Martin_Heinrich_Klaproth.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Martin_Heinrich_Klaproth.jpg/330px-Martin_Heinrich_Klaproth.jpg"
       },
       {
         year: "1761 — 1850",
@@ -569,19 +569,19 @@ export const December1Data: DayData = {
         year: "1792 — 1856",
         name: "Nikolai Lobachevsky",
         description: "Russian mathematician",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Nikolai_Lobachevsky.jpg/500px-Nikolai_Lobachevsky.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Nikolai_Lobachevsky.jpg/330px-Nikolai_Lobachevsky.jpg"
       },
       {
         year: "1933 — 2006",
         name: "Lou Rawls",
         description: "Grammy soul singer",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Lou_Rawls.jpg/500px-Lou_Rawls.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Lou_Rawls.jpg/330px-Lou_Rawls.jpg"
       },
       {
         year: "1949 — 1993",
         name: "Pablo Escobar",
         description: "Colombian cartel leader",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Pablo_Escobar_Mug.jpg/500px-Pablo_Escobar_Mug.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Pablo_Escobar_Mug.jpg/330px-Pablo_Escobar_Mug.jpg"
       },
       {
         year: "1964 — 2024",
@@ -599,37 +599,37 @@ export const December1Data: DayData = {
         year: "1939",
         name: "Lee Trevino",
         description: "Champion golfer",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Lee_Trevino.jpg/500px-Lee_Trevino.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Lee_Trevino.jpg/330px-Lee_Trevino.jpg"
       },
       {
         year: "1970",
         name: "Sarah Silverman",
         description: "Comedian & actress",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Sarah_Silverman_by_Gage_Skidmore.jpg/500px-Sarah_Silverman_by_Gage_Skidmore.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Sarah_Silverman_by_Gage_Skidmore.jpg/330px-Sarah_Silverman_by_Gage_Skidmore.jpg"
       },
       {
         year: "1971",
         name: "Emily Mortimer",
         description: "British actress",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Emily_Mortimer.jpg/500px-Emily_Mortimer.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Emily_Mortimer.jpg/330px-Emily_Mortimer.jpg"
       },
       {
         year: "1982",
         name: "Riz Ahmed",
         description: "Oscar-winning actor",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Riz_Ahmed_by_Gage_Skidmore.jpg/500px-Riz_Ahmed_by_Gage_Skidmore.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Riz_Ahmed_by_Gage_Skidmore.jpg/330px-Riz_Ahmed_by_Gage_Skidmore.jpg"
       },
       {
         year: "1986",
         name: "DeSean Jackson",
         description: "NFL wide receiver",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Desean_Jackson_%28cropped%29.jpg/500px-Desean_Jackson_%28cropped%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Desean_Jackson_%28cropped%29.jpg/330px-Desean_Jackson_%28cropped%29.jpg"
       },
       {
         year: "1988",
         name: "Zoe Kravitz",
         description: "Actress & singer",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg/500px-Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg/330px-Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg"
       }
     ],
     inventionArchive: [

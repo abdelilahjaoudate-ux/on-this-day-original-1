@@ -1,0 +1,76 @@
+/// <reference types="vite/client" />
+import { DayData } from "../types";
+
+declare global {
+  interface Window {
+    __INITIAL_DAY_DATA__?: {
+      month: string;
+      day: string;
+      data: DayData;
+    };
+  }
+}
+
+const dayModuleLoaders = import.meta.glob<Record<string, DayData>>("../data/*/*.ts");
+const memoryDayCache: Record<string, DayData> = {};
+
+function makeKey(month: string, day: string): string {
+  return `${month.trim().toLowerCase()}_${day.trim()}`;
+}
+
+export function getInitialWindowDayData(month: string, day: string): DayData | null {
+  if (typeof window === "undefined") return null;
+  const ssr = window.__INITIAL_DAY_DATA__;
+  if (
+    ssr &&
+    ssr.data &&
+    ssr.month?.toLowerCase() === month.toLowerCase() &&
+    String(ssr.day) === String(day)
+  ) {
+    memoryDayCache[makeKey(month, day)] = ssr.data;
+    return ssr.data;
+  }
+  return memoryDayCache[makeKey(month, day)] || null;
+}
+
+export async function loadDayDataAsync(month: string, day: string): Promise<DayData | null> {
+  const key = makeKey(month, day);
+  if (memoryDayCache[key]) {
+    return memoryDayCache[key];
+  }
+
+  const ssrMatch = getInitialWindowDayData(month, day);
+  if (ssrMatch) {
+    return ssrMatch;
+  }
+
+  const normalizedMonth =
+    month.charAt(0).toUpperCase() + month.slice(1).toLowerCase();
+  const targetSuffix = `/${normalizedMonth}/${day}.ts`;
+  const matchingPath = Object.keys(dayModuleLoaders).find((p) =>
+    p.endsWith(targetSuffix)
+  );
+
+  if (!matchingPath) {
+    return null;
+  }
+
+  try {
+    const mod = await dayModuleLoaders[matchingPath]();
+    const expectedExportName = `${normalizedMonth}${day}Data`;
+    const resolved =
+      mod[expectedExportName] ||
+      (Object.values(mod).find(
+        (v): v is DayData => Boolean(v && typeof v === "object" && "events" in v)
+      ) ?? null);
+
+    if (resolved) {
+      memoryDayCache[key] = resolved;
+      return resolved;
+    }
+  } catch (err) {
+    console.warn(`Failed dynamic import for ${normalizedMonth} ${day}:`, err);
+  }
+
+  return null;
+}

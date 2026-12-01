@@ -9,12 +9,12 @@ export const January1Data: DayData = {
       year: "1863",
       title: "Signing the Emancipation Proclamation",
       imageLabel: "Signing the Emancipation Proclamation",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/32/Emancipation_proclamation.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Emancipation_proclamation.jpg/500px-Emancipation_proclamation.jpg",
       featuredImage: {
         title: "Signing the Emancipation Proclamation",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/32/Emancipation_proclamation.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Emancipation_proclamation.jpg/500px-Emancipation_proclamation.jpg"
       },
-      text: "President Abraham Lincoln signs the Emancipation Proclamation in Washington, D.C., declaring enslaved people in Confederate-held territories forever free and authorizing the enlistment of Black soldiers into the Union Army.\n[FEATURED_IMAGE]\nTitle: Signing the Emancipation Proclamation\nImage URL: https://upload.wikimedia.org/wikipedia/commons/3/32/Emancipation_proclamation.jpg\n[/FEATURED_IMAGE]",
+      text: "President Abraham Lincoln signs the Emancipation Proclamation in Washington, D.C., declaring enslaved people in Confederate-held territories forever free and authorizing the enlistment of Black soldiers into the Union Army.\n[FEATURED_IMAGE]\nTitle: Signing the Emancipation Proclamation\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Emancipation_proclamation.jpg/500px-Emancipation_proclamation.jpg\n[/FEATURED_IMAGE]",
       article: {
         seoTitle: "Emancipation Proclamation Signed on January 1, 1863 in Washington",
         title: "Executive War Decree That Declared Confederate Enslaved People Free",
@@ -2578,7 +2578,7 @@ export const January1Data: DayData = {
       year: "1735 — 1818",
       name: "Paul Revere",
       description: "American silversmith and Revolutionary War patriot (1735 — 1818).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/J_S_Copley_-_Paul_Revere_%28cropped%29.jpg/500px-J_S_Copley_-_Paul_Revere_%28cropped%29.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/J_S_Copley_-_Paul_Revere_%28cropped%29.jpg/330px-J_S_Copley_-_Paul_Revere_%28cropped%29.jpg",
       article: {
         seoTitle: "Paul Revere Birth and Revolutionary Legacy on January 1, 1735",
         title: "Boston Silversmith and Patriot Courier Whose Midnight Ride Alerted Colonial Militias",
@@ -2624,7 +2624,7 @@ export const January1Data: DayData = {
       year: "1752 — 1836",
       name: "Betsy Ross",
       description: "American upholsterer credited with sewing the first United States flag (1752 — 1836).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Betsy_Ross_1893.png/500px-Betsy_Ross_1893.png",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Betsy_Ross_1893.png/330px-Betsy_Ross_1893.png",
       article: {
         seoTitle: "Betsy Ross Birth and American Flag History on January 1, 1752",
         title: "Philadelphia Upholsterer Whose Business Survival Outlasted Three Wartime Marriages",
@@ -2668,7 +2668,7 @@ export const January1Data: DayData = {
       year: "1895 — 1972",
       name: "J. Edgar Hoover",
       description: "First Director of the Federal Bureau of Investigation (1895 — 1972).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Hoover-JEdgar-LOC.jpg/500px-Hoover-JEdgar-LOC.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Hoover-JEdgar-LOC.jpg/330px-Hoover-JEdgar-LOC.jpg",
       article: {
         seoTitle: "J. Edgar Hoover Birth and FBI Leadership on January 1, 1895",
         title: "Longtime Washington Bureaucrat Who Built and Controlled the Federal Bureau of Investigation",
@@ -2712,7 +2712,7 @@ export const January1Data: DayData = {
       year: "1919 — 2010",
       name: "J. D. Salinger",
       description: "American author of The Catcher in the Rye (1919 — 2010).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/J._D._Salinger_%28Catcher_in_the_Rye_portrait%29.jpg/500px-J._D._Salinger_%28Catcher_in_the_Rye_portrait%29.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/J._D._Salinger_%28Catcher_in_the_Rye_portrait%29.jpg/330px-J._D._Salinger_%28Catcher_in_the_Rye_portrait%29.jpg",
       article: {
         seoTitle: "J. D. Salinger Birth and Literary Legacy on January 1, 1919",
         title: "Reclusive American Novelist Whose Wartime Journey Shaped The Catcher in the Rye",
@@ -2756,7 +2756,7 @@ export const January1Data: DayData = {
       year: "1911 — 1986",
       name: "Hank Greenberg",
       description: "Hall of Fame baseball slugger for the Detroit Tigers (1911 — 1986).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Hank_Greenberg_1946.jpg/500px-Hank_Greenberg_1946.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Hank_Greenberg_1946.jpg/330px-Hank_Greenberg_1946.jpg",
       article: {
         seoTitle: "Hank Greenberg Birth and Baseball Career on January 1, 1911",
         title: "Detroit Tigers Slugger Whose Bat and Wartime Service Defined Baseball Integrity",
@@ -2846,7 +2846,7 @@ export const January1Data: DayData = {
       year: "1938",
       name: "Frank Langella",
       description: "88th Birthday",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Frank_Langella_Deauville_2012.jpg/500px-Frank_Langella_Deauville_2012.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Frank_Langella_Deauville_2012.jpg/330px-Frank_Langella_Deauville_2012.jpg",
       article: {
         seoTitle: "Frank Langella Birth and Stage Career on January 1, 1938",
         title: "Four-Time Tony Winner Whose Commanding Stage Career Bridged Classical Drama and Modern Film",
@@ -2890,7 +2890,7 @@ export const January1Data: DayData = {
       year: "1958",
       name: "Grandmaster Flash",
       description: "68th Birthday",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Grandmaster_Flash_-_James_Lavelle%27s_Meltdown_Festival_2014_%28cropped%29.jpg/500px-Grandmaster_Flash_-_James_Lavelle%27s_Meltdown_Festival_2014_%28cropped%29.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Grandmaster_Flash_-_James_Lavelle%27s_Meltdown_Festival_2014_%28cropped%29.jpg/330px-Grandmaster_Flash_-_James_Lavelle%27s_Meltdown_Festival_2014_%28cropped%29.jpg",
       article: {
         seoTitle: "Grandmaster Flash Birth and Hip-Hop Roots January 1, 1958",
         title: "Bronx Electronics Student Who Transformed Dual Vinyl Turntables Into a Musical Instrument",
@@ -2934,7 +2934,7 @@ export const January1Data: DayData = {
       year: "1969",
       name: "Morris Chestnut",
       description: "57th Birthday",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Morris_Chestnut_in_2010_by_Gage_Skidmore.jpg/500px-Morris_Chestnut_in_2010_by_Gage_Skidmore.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Morris_Chestnut_in_2010_by_Gage_Skidmore.jpg/330px-Morris_Chestnut_in_2010_by_Gage_Skidmore.jpg",
       article: {
         seoTitle: "Morris Chestnut Birth and Acting Career on January 1, 1969",
         title: "California Drama Graduate Who Carried Breakout Cinema Success Into Leading Network Television",
@@ -2978,7 +2978,7 @@ export const January1Data: DayData = {
       year: "1980",
       name: "Elin Nordegren",
       description: "46th Birthday",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/46/Elin_Nordegren.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Elin_Nordegren.jpg/330px-Elin_Nordegren.jpg",
       article: {
         seoTitle: "Elin Nordegren Birth and Biography Profile on January 1, 1980",
         title: "Stockholm Twins Upbringing and Quiet Academic Reset After Global Media Scrutiny",
@@ -3022,7 +3022,7 @@ export const January1Data: DayData = {
       year: "1986",
       name: "Colin Morgan",
       description: "40th Birthday",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Colin_Morgan_%28Benjamin%29.jpg/500px-Colin_Morgan_%28Benjamin%29.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Colin_Morgan_%28Benjamin%29.jpg/330px-Colin_Morgan_%28Benjamin%29.jpg",
       article: {
         seoTitle: "Colin Morgan Birth and British Acting Life on January 1, 1986",
         title: "Armagh Drama Student Who Headlined BBC Fantasy Television and London Stage Revivals",
@@ -3066,7 +3066,7 @@ export const January1Data: DayData = {
       year: "1981",
       name: "Eden Riegel",
       description: "45th Birthday",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Eden_Riegel_Animate%21_Philadelphia%2C_October%2C_2%2C_2026_1405.JPG/500px-Eden_Riegel_Animate%21_Philadelphia%2C_October%2C_2%2C_2026_1405.JPG",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Eden_Riegel_Animate%21_Philadelphia%2C_October%2C_2%2C_2026_1405.JPG/330px-Eden_Riegel_Animate%21_Philadelphia%2C_October%2C_2%2C_2026_1405.JPG",
       article: {
         seoTitle: "Eden Riegel Birth and Television Career on January 1, 1981",
         title: "Broadway Child Performer Who Won Daytime Emmy Gold and Directed Animated Television",
@@ -3112,7 +3112,7 @@ export const January1Data: DayData = {
       year: "1462 — 1515",
       name: "Louis XII of France",
       description: "King of France from the House of Valois-Orléans (1462 — 1515).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ludwig_XII._von_Frankreich.jpg/500px-Ludwig_XII._von_Frankreich.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ludwig_XII._von_Frankreich.jpg/330px-Ludwig_XII._von_Frankreich.jpg",
       article: {
         seoTitle: "Louis XII of France Death and French Reign January 1, 1515",
         title: "French Monarch Who Joined Brittany to the Crown and Campaigned Across Northern Italy",
@@ -3156,7 +3156,7 @@ export const January1Data: DayData = {
       year: "1735 — 1782",
       name: "Johann Christian Bach",
       description: "German Classical composer known as the London Bach (1735 — 1782).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Johann_Christian_Bach_by_Thomas_Gainsborough.jpg/500px-Johann_Christian_Bach_by_Thomas_Gainsborough.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Johann_Christian_Bach_by_Thomas_Gainsborough.jpg/330px-Johann_Christian_Bach_by_Thomas_Gainsborough.jpg",
       article: {
         seoTitle: "Johann Christian Bach Death and London Years January 1, 1782",
         title: "Youngest Son of Sebastian Bach Who Shaped Classical Symphonies in Georgian London",
@@ -3200,7 +3200,7 @@ export const January1Data: DayData = {
       year: "1857 — 1894",
       name: "Heinrich Hertz",
       description: "German physicist who proved the existence of electromagnetic waves (1857 — 1894).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/HEINRICH_HERTZ.JPG/500px-HEINRICH_HERTZ.JPG",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/HEINRICH_HERTZ.JPG/330px-HEINRICH_HERTZ.JPG",
       article: {
         seoTitle: "Heinrich Hertz Death and Radio Wave Proof on January 1, 1894",
         title: "German Experimental Physicist Whose Laboratory Sparks Proved Electromagnetic Wave Theory",
@@ -3244,7 +3244,7 @@ export const January1Data: DayData = {
       year: "1923 — 1953",
       name: "Hank Williams",
       description: "Pioneering American country music singer-songwriter (1923 — 1953).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Hank_Williams_Promotional_Photo.jpg/500px-Hank_Williams_Promotional_Photo.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Hank_Williams_Promotional_Photo.jpg/330px-Hank_Williams_Promotional_Photo.jpg",
       article: {
         seoTitle: "Hank Williams Death and Country Music Life on January 1, 1953",
         title: "Alabama Blues Student Who Turned Rural Honky-Tonk Ballads Into Foundational Country Music",
@@ -3288,7 +3288,7 @@ export const January1Data: DayData = {
       year: "1888 — 1972",
       name: "Maurice Chevalier",
       description: "French actor, cabaret singer, and musical film star (1888 — 1972).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Maurice_Chevalier-publicity.jpg/500px-Maurice_Chevalier-publicity.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Maurice_Chevalier-publicity.jpg/330px-Maurice_Chevalier-publicity.jpg",
       article: {
         seoTitle: "Maurice Chevalier Death and Stage Life on January 1, 1972",
         title: "Parisian Music-Hall Singer Whose Straw Boater and Charm Defined Two Hollywood Eras",
@@ -3332,7 +3332,7 @@ export const January1Data: DayData = {
       year: "1932 — 2015",
       name: "Mario Cuomo",
       description: "Fifty-second Governor of New York (1932 — 2015).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Mario_Cuomo_1987_%28cropped%29.jpg/500px-Mario_Cuomo_1987_%28cropped%29.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Mario_Cuomo_1987_%28cropped%29.jpg/330px-Mario_Cuomo_1987_%28cropped%29.jpg",
       article: {
         seoTitle: "Mario Cuomo Death and New York Legacy on January 1, 2015",
         title: "Three-Term New York Governor Whose Keynote Rhetoric Defined Modern American Liberalism",
@@ -3378,7 +3378,7 @@ export const January1Data: DayData = {
       year: "1462 — 1515",
       name: "Louis XII of France",
       description: "King of France from the House of Valois-Orléans (1462 — 1515).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ludwig_XII._von_Frankreich.jpg/500px-Ludwig_XII._von_Frankreich.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ludwig_XII._von_Frankreich.jpg/330px-Ludwig_XII._von_Frankreich.jpg",
       article: {
         seoTitle: "Louis XII of France Death and French Reign January 1, 1515",
         title: "French Monarch Who Joined Brittany to the Crown and Campaigned Across Northern Italy",
@@ -3422,7 +3422,7 @@ export const January1Data: DayData = {
       year: "1735 — 1782",
       name: "Johann Christian Bach",
       description: "German Classical composer known as the London Bach (1735 — 1782).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Johann_Christian_Bach_by_Thomas_Gainsborough.jpg/500px-Johann_Christian_Bach_by_Thomas_Gainsborough.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Johann_Christian_Bach_by_Thomas_Gainsborough.jpg/330px-Johann_Christian_Bach_by_Thomas_Gainsborough.jpg",
       article: {
         seoTitle: "Johann Christian Bach Death and London Years January 1, 1782",
         title: "Youngest Son of Sebastian Bach Who Shaped Classical Symphonies in Georgian London",
@@ -3466,7 +3466,7 @@ export const January1Data: DayData = {
       year: "1857 — 1894",
       name: "Heinrich Hertz",
       description: "German physicist who proved the existence of electromagnetic waves (1857 — 1894).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/HEINRICH_HERTZ.JPG/500px-HEINRICH_HERTZ.JPG",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/HEINRICH_HERTZ.JPG/330px-HEINRICH_HERTZ.JPG",
       article: {
         seoTitle: "Heinrich Hertz Death and Radio Wave Proof on January 1, 1894",
         title: "German Experimental Physicist Whose Laboratory Sparks Proved Electromagnetic Wave Theory",
@@ -3510,7 +3510,7 @@ export const January1Data: DayData = {
       year: "1923 — 1953",
       name: "Hank Williams",
       description: "Pioneering American country music singer-songwriter (1923 — 1953).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Hank_Williams_Promotional_Photo.jpg/500px-Hank_Williams_Promotional_Photo.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Hank_Williams_Promotional_Photo.jpg/330px-Hank_Williams_Promotional_Photo.jpg",
       article: {
         seoTitle: "Hank Williams Death and Country Music Life on January 1, 1953",
         title: "Alabama Blues Student Who Turned Rural Honky-Tonk Ballads Into Foundational Country Music",
@@ -3554,7 +3554,7 @@ export const January1Data: DayData = {
       year: "1888 — 1972",
       name: "Maurice Chevalier",
       description: "French actor, cabaret singer, and musical film star (1888 — 1972).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Maurice_Chevalier-publicity.jpg/500px-Maurice_Chevalier-publicity.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Maurice_Chevalier-publicity.jpg/330px-Maurice_Chevalier-publicity.jpg",
       article: {
         seoTitle: "Maurice Chevalier Death and Stage Life on January 1, 1972",
         title: "Parisian Music-Hall Singer Whose Straw Boater and Charm Defined Two Hollywood Eras",
@@ -3598,7 +3598,7 @@ export const January1Data: DayData = {
       year: "1932 — 2015",
       name: "Mario Cuomo",
       description: "Fifty-second Governor of New York (1932 — 2015).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Mario_Cuomo_1987_%28cropped%29.jpg/500px-Mario_Cuomo_1987_%28cropped%29.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Mario_Cuomo_1987_%28cropped%29.jpg/330px-Mario_Cuomo_1987_%28cropped%29.jpg",
       article: {
         seoTitle: "Mario Cuomo Death and New York Legacy on January 1, 2015",
         title: "Three-Term New York Governor Whose Keynote Rhetoric Defined Modern American Liberalism",
@@ -3712,16 +3712,16 @@ export const January1Data: DayData = {
   ],
   historicalFigures: {
     authors: [
-      { year: "1919 — 2010", name: "J. D. Salinger", description: "Author of The Catcher in the Rye.", imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/J._D._Salinger_%28Catcher_in_the_Rye_portrait%29.jpg/500px-J._D._Salinger_%28Catcher_in_the_Rye_portrait%29.jpg" }
+      { year: "1919 — 2010", name: "J. D. Salinger", description: "Author of The Catcher in the Rye.", imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/J._D._Salinger_%28Catcher_in_the_Rye_portrait%29.jpg/330px-J._D._Salinger_%28Catcher_in_the_Rye_portrait%29.jpg" }
     ],
     scientists: [
-      { year: "1857 — 1894", name: "Heinrich Hertz", description: "Electromagnetic wave pioneer.", imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/HEINRICH_HERTZ.JPG/500px-HEINRICH_HERTZ.JPG" }
+      { year: "1857 — 1894", name: "Heinrich Hertz", description: "Electromagnetic wave pioneer.", imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/HEINRICH_HERTZ.JPG/330px-HEINRICH_HERTZ.JPG" }
     ],
     revolutionaries: [
-      { year: "1735 — 1818", name: "Paul Revere", description: "American Revolutionary patriot.", imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/J_S_Copley_-_Paul_Revere_%28cropped%29.jpg/500px-J_S_Copley_-_Paul_Revere_%28cropped%29.jpg" }
+      { year: "1735 — 1818", name: "Paul Revere", description: "American Revolutionary patriot.", imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/J_S_Copley_-_Paul_Revere_%28cropped%29.jpg/330px-J_S_Copley_-_Paul_Revere_%28cropped%29.jpg" }
     ],
     kings: [
-      { year: "1462 — 1515", name: "Louis XII of France", description: "King of France.", imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ludwig_XII._von_Frankreich.jpg/500px-Ludwig_XII._von_Frankreich.jpg" }
+      { year: "1462 — 1515", name: "Louis XII of France", description: "King of France.", imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ludwig_XII._von_Frankreich.jpg/330px-Ludwig_XII._von_Frankreich.jpg" }
     ],
     inventors: []
   },
@@ -3762,31 +3762,31 @@ export const January1Data: DayData = {
         year: "1735 — 1818",
         name: "Paul Revere",
         description: "American patriot",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/J_S_Copley_-_Paul_Revere_%28cropped%29.jpg/500px-J_S_Copley_-_Paul_Revere_%28cropped%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/J_S_Copley_-_Paul_Revere_%28cropped%29.jpg/330px-J_S_Copley_-_Paul_Revere_%28cropped%29.jpg"
       },
       {
         year: "1752 — 1836",
         name: "Betsy Ross",
         description: "Flag maker",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Betsy_Ross_1893.png/500px-Betsy_Ross_1893.png"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Betsy_Ross_1893.png/330px-Betsy_Ross_1893.png"
       },
       {
         year: "1895 — 1972",
         name: "J. Edgar Hoover",
         description: "FBI Director",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Hoover-JEdgar-LOC.jpg/500px-Hoover-JEdgar-LOC.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Hoover-JEdgar-LOC.jpg/330px-Hoover-JEdgar-LOC.jpg"
       },
       {
         year: "1919 — 2010",
         name: "J. D. Salinger",
         description: "Author",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/J._D._Salinger_%28Catcher_in_the_Rye_portrait%29.jpg/500px-J._D._Salinger_%28Catcher_in_the_Rye_portrait%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/J._D._Salinger_%28Catcher_in_the_Rye_portrait%29.jpg/330px-J._D._Salinger_%28Catcher_in_the_Rye_portrait%29.jpg"
       },
       {
         year: "1911 — 1986",
         name: "Hank Greenberg",
         description: "Baseball legend",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Hank_Greenberg_1946.jpg/500px-Hank_Greenberg_1946.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Hank_Greenberg_1946.jpg/330px-Hank_Greenberg_1946.jpg"
       },
       {
         year: "1919 — 1990",
@@ -3804,37 +3804,37 @@ export const January1Data: DayData = {
         year: "1938",
         name: "Frank Langella",
         description: "88th Birthday",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Frank_Langella_Deauville_2012.jpg/500px-Frank_Langella_Deauville_2012.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Frank_Langella_Deauville_2012.jpg/330px-Frank_Langella_Deauville_2012.jpg"
       },
       {
         year: "1958",
         name: "Grandmaster Flash",
         description: "68th Birthday",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Grandmaster_Flash_-_James_Lavelle%27s_Meltdown_Festival_2014_%28cropped%29.jpg/500px-Grandmaster_Flash_-_James_Lavelle%27s_Meltdown_Festival_2014_%28cropped%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Grandmaster_Flash_-_James_Lavelle%27s_Meltdown_Festival_2014_%28cropped%29.jpg/330px-Grandmaster_Flash_-_James_Lavelle%27s_Meltdown_Festival_2014_%28cropped%29.jpg"
       },
       {
         year: "1969",
         name: "Morris Chestnut",
         description: "57th Birthday",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Morris_Chestnut_in_2010_by_Gage_Skidmore.jpg/500px-Morris_Chestnut_in_2010_by_Gage_Skidmore.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Morris_Chestnut_in_2010_by_Gage_Skidmore.jpg/330px-Morris_Chestnut_in_2010_by_Gage_Skidmore.jpg"
       },
       {
         year: "1980",
         name: "Elin Nordegren",
         description: "46th Birthday",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/46/Elin_Nordegren.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Elin_Nordegren.jpg/330px-Elin_Nordegren.jpg"
       },
       {
         year: "1986",
         name: "Colin Morgan",
         description: "40th Birthday",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Colin_Morgan_%28Benjamin%29.jpg/500px-Colin_Morgan_%28Benjamin%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Colin_Morgan_%28Benjamin%29.jpg/330px-Colin_Morgan_%28Benjamin%29.jpg"
       },
       {
         year: "1981",
         name: "Eden Riegel",
         description: "45th Birthday",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Eden_Riegel_Animate%21_Philadelphia%2C_October%2C_2%2C_2026_1405.JPG/500px-Eden_Riegel_Animate%21_Philadelphia%2C_October%2C_2%2C_2026_1405.JPG"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Eden_Riegel_Animate%21_Philadelphia%2C_October%2C_2%2C_2026_1405.JPG/330px-Eden_Riegel_Animate%21_Philadelphia%2C_October%2C_2%2C_2026_1405.JPG"
       }
     ],
     inventionArchive: [

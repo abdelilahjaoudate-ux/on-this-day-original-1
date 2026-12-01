@@ -8,12 +8,12 @@ export const September2Data: DayData = {
       id: "sep2_1",
       year: "1945",
       title: "Japanese Delegates Sign Instrument of Surrender Aboard USS Missouri",
-      text: "Japanese delegates sign the Instrument of Surrender aboard the battleship USS Missouri in Tokyo Bay and formally end World War II after six devastating years.\n[FEATURED_IMAGE]\nTitle: Surrender Aboard USS Missouri\nImage URL: https://upload.wikimedia.org/wikipedia/commons/a/a7/Japanese_envoys_leave_the_USS_Missouri_%28BB-63%29_in_Tokyo_Bay%2C_Japan%2C_after_signing_surrender_papers._-_NARA_-_520922.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Japanese_envoys_leave_the_USS_Missouri_%28BB-63%29_in_Tokyo_Bay%2C_Japan%2C_after_signing_surrender_papers._-_NARA_-_520922.jpg",
+      text: "Japanese delegates sign the Instrument of Surrender aboard the battleship USS Missouri in Tokyo Bay and formally end World War II after six devastating years.\n[FEATURED_IMAGE]\nTitle: Surrender Aboard USS Missouri\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Japanese_envoys_leave_the_USS_Missouri_%28BB-63%29_in_Tokyo_Bay%2C_Japan%2C_after_signing_surrender_papers._-_NARA_-_520922.jpg/500px-Japanese_envoys_leave_the_USS_Missouri_%28BB-63%29_in_Tokyo_Bay%2C_Japan%2C_after_signing_surrender_papers._-_NARA_-_520922.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Japanese_envoys_leave_the_USS_Missouri_%28BB-63%29_in_Tokyo_Bay%2C_Japan%2C_after_signing_surrender_papers._-_NARA_-_520922.jpg/500px-Japanese_envoys_leave_the_USS_Missouri_%28BB-63%29_in_Tokyo_Bay%2C_Japan%2C_after_signing_surrender_papers._-_NARA_-_520922.jpg",
       imageLabel: "Surrender Aboard USS Missouri",
       featuredImage: {
         title: "Surrender Aboard USS Missouri",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Japanese_envoys_leave_the_USS_Missouri_%28BB-63%29_in_Tokyo_Bay%2C_Japan%2C_after_signing_surrender_papers._-_NARA_-_520922.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Japanese_envoys_leave_the_USS_Missouri_%28BB-63%29_in_Tokyo_Bay%2C_Japan%2C_after_signing_surrender_papers._-_NARA_-_520922.jpg/500px-Japanese_envoys_leave_the_USS_Missouri_%28BB-63%29_in_Tokyo_Bay%2C_Japan%2C_after_signing_surrender_papers._-_NARA_-_520922.jpg"
       },
       article: {
         title: "Formal Surrender in Tokyo Bay Brings World War II to an End",

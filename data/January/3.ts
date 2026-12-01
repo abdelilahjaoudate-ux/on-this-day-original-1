@@ -8,12 +8,12 @@ export const January3Data: DayData = {
       "id": "jan3_1",
       "year": "1870",
       "title": "Brooklyn Bridge Over East River",
-      "text": "Engineers and laborers begin building the Brooklyn Bridge across New York's East River and launch a daring steel suspension span to link Manhattan and Brooklyn.\n[FEATURED_IMAGE]\nTitle: Brooklyn Bridge Over East River\nImage URL: https://upload.wikimedia.org/wikipedia/commons/f/f0/Brooklyn_Bridge_Postdlf.jpg\n[/FEATURED_IMAGE]",
+      "text": "Engineers and laborers begin building the Brooklyn Bridge across New York's East River and launch a daring steel suspension span to link Manhattan and Brooklyn.\n[FEATURED_IMAGE]\nTitle: Brooklyn Bridge Over East River\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_Postdlf.jpg/500px-Brooklyn_Bridge_Postdlf.jpg\n[/FEATURED_IMAGE]",
       "imageLabel": "Brooklyn Bridge Over East River",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Brooklyn_Bridge_Postdlf.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_Postdlf.jpg/330px-Brooklyn_Bridge_Postdlf.jpg",
       "featuredImage": {
         "title": "Brooklyn Bridge Over East River",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Brooklyn_Bridge_Postdlf.jpg"
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_Postdlf.jpg/330px-Brooklyn_Bridge_Postdlf.jpg"
       }
     },
     {

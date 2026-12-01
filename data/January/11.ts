@@ -8,12 +8,12 @@ export const January11Data: DayData = {
       id: "jan11_1",
       year: "1879",
       title: "British Columns Cross Into Zululand to Open the Anglo-Zulu War",
-      text: "Imperial columns under Lord Chelmsford ford the Buffalo River into Zululand to open the Anglo-Zulu War against King Cetshwayo's disciplined southern African army.\n[FEATURED_IMAGE]\nTitle: Battle of Ulundi Anglo-Zulu War\nImage URL: https://upload.wikimedia.org/wikipedia/commons/1/1b/Battle_of_Ulundi%2C_part_of_the_Zulu_War%2C_South_Africa%3B_with_a_Wellcome_V0015328.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Battle_of_Ulundi%2C_part_of_the_Zulu_War%2C_South_Africa%3B_with_a_Wellcome_V0015328.jpg",
+      text: "Imperial columns under Lord Chelmsford ford the Buffalo River into Zululand to open the Anglo-Zulu War against King Cetshwayo's disciplined southern African army.\n[FEATURED_IMAGE]\nTitle: Battle of Ulundi Anglo-Zulu War\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Battle_of_Ulundi%2C_part_of_the_Zulu_War%2C_South_Africa%3B_with_a_Wellcome_V0015328.jpg/500px-Battle_of_Ulundi%2C_part_of_the_Zulu_War%2C_South_Africa%3B_with_a_Wellcome_V0015328.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Battle_of_Ulundi%2C_part_of_the_Zulu_War%2C_South_Africa%3B_with_a_Wellcome_V0015328.jpg/500px-Battle_of_Ulundi%2C_part_of_the_Zulu_War%2C_South_Africa%3B_with_a_Wellcome_V0015328.jpg",
       imageLabel: "Battle of Ulundi Anglo-Zulu War",
       featuredImage: {
         title: "Battle of Ulundi Anglo-Zulu War",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Battle_of_Ulundi%2C_part_of_the_Zulu_War%2C_South_Africa%3B_with_a_Wellcome_V0015328.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Battle_of_Ulundi%2C_part_of_the_Zulu_War%2C_South_Africa%3B_with_a_Wellcome_V0015328.jpg/500px-Battle_of_Ulundi%2C_part_of_the_Zulu_War%2C_South_Africa%3B_with_a_Wellcome_V0015328.jpg"
       },
       article: {
         title: "The Crossing of the Buffalo River Launches the 1879 Anglo-Zulu War",

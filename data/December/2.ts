@@ -9,13 +9,13 @@ export const December2Data: DayData = {
       year: "1805",
       title: "Napoleon Crushes Allied Forces at Battle of Austerlitz",
       imageLabel: "Battle of Austerlitz Victory",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/ab/La_bataille_d%27Austerlitz._2_decembre_1805_(Fran%C3%A7ois_G%C3%A9rard)_(cropped%2C_1to1_portrait).jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29_%28cropped%2C_1to1_portrait%29.jpg/500px-La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29_%28cropped%2C_1to1_portrait%29.jpg",
       featuredImage: {
         title: "Battle of Austerlitz Victory",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/ab/La_bataille_d%27Austerlitz._2_decembre_1805_(Fran%C3%A7ois_G%C3%A9rard)_(cropped%2C_1to1_portrait).jpg",
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29_%28cropped%2C_1to1_portrait%29.jpg/500px-La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29_%28cropped%2C_1to1_portrait%29.jpg",
         wikipediaPage: "https://en.wikipedia.org/wiki/Battle_of_Austerlitz"
       },
-      text: "French Emperor Napoleon Bonaparte crushes a combined Russian and Austrian army at the Battle of Austerlitz in Moravia to shatter the allied Third Coalition.\n[FEATURED_IMAGE]\nTitle: Battle of Austerlitz Victory\nImage URL: https://upload.wikimedia.org/wikipedia/commons/a/ab/La_bataille_d%27Austerlitz._2_decembre_1805_(Fran%C3%A7ois_G%C3%A9rard)_(cropped%2C_1to1_portrait).jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Battle_of_Austerlitz\n[/FEATURED_IMAGE]"
+      text: "French Emperor Napoleon Bonaparte crushes a combined Russian and Austrian army at the Battle of Austerlitz in Moravia to shatter the allied Third Coalition.\n[FEATURED_IMAGE]\nTitle: Battle of Austerlitz Victory\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29_%28cropped%2C_1to1_portrait%29.jpg/500px-La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29_%28cropped%2C_1to1_portrait%29.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Battle_of_Austerlitz\n[/FEATURED_IMAGE]"
     },
     {
       id: "dec2_2",
@@ -257,37 +257,37 @@ export const December2Data: DayData = {
       year: "1825 — 1891",
       name: "Pedro II of Brazil",
       description: "Second and last Emperor of Brazil whose 58-year reign oversaw major modernization (1825 — 1891).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/b5/DomPedro_II.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/DomPedro_II.jpg/330px-DomPedro_II.jpg"
     },
     {
       year: "1859 — 1891",
       name: "Georges Seurat",
       description: "French post-Impressionist painter who pioneered Neo-Impressionism and Pointillism (1859 — 1891).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/1/14/Georges_Seurat_1888_(cropped).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Georges_Seurat_1888_%28cropped%29.jpg/330px-Georges_Seurat_1888_%28cropped%29.jpg"
     },
     {
       year: "1891 — 1969",
       name: "Otto Dix",
       description: "German painter and printmaker famed for stark depictions of Weimar society and war (1891 — 1969).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/2/20/Otto_Dix_by_Hugo_Erfurth%2C_c._1929.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Otto_Dix_by_Hugo_Erfurth%2C_c._1929.jpg/330px-Otto_Dix_by_Hugo_Erfurth%2C_c._1929.jpg"
     },
     {
       year: "1923 — 1977",
       name: "Maria Callas",
       description: "American-born Greek soprano celebrated as one of opera's greatest dramatic singers (1923 — 1977).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/be/Maria_Callas_1958_(cropped).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/be/Maria_Callas_1958_%28cropped%29.jpg"
     },
     {
       year: "1924 — 2010",
       name: "Alexander Haig",
       description: "United States Army general, White House Chief of Staff, and Secretary of State (1924 — 2010).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Alexander_Haig_Official_Portrait.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Alexander_Haig_Official_Portrait.jpg/330px-Alexander_Haig_Official_Portrait.jpg"
     },
     {
       year: "1939 — 2021",
       name: "Harry Reid",
       description: "American attorney and politician who served as United States Senate Majority Leader (1939 — 2021).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Harry_Reid_official_portrait.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Harry_Reid_official_portrait.jpg/330px-Harry_Reid_official_portrait.jpg"
     }
   ],
   celebrities: [
@@ -295,37 +295,37 @@ export const December2Data: DayData = {
       year: "1968",
       name: "Lucy Liu",
       description: "Emmy-nominated American actress known for Charlie's Angels, Kill Bill, and Elementary.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Lucy_Liu_2011.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Lucy_Liu_2011.jpg/330px-Lucy_Liu_2011.jpg"
     },
     {
       year: "1973",
       name: "Monica Seles",
       description: "Nine-time Grand Slam singles champion and former world number one tennis star.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/32/Monica_Seles.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Monica_Seles.jpg/330px-Monica_Seles.jpg"
     },
     {
       year: "1978",
       name: "Nelly Furtado",
       description: "Grammy-winning Canadian singer-songwriter known for I'm Like a Bird and Promiscuous.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Nelly_Furtado_at_Radio_Regenbogen_Award_2017_(6).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Nelly_Furtado_at_Radio_Regenbogen_Award_2017_%286%29.jpg/330px-Nelly_Furtado_at_Radio_Regenbogen_Award_2017_%286%29.jpg"
     },
     {
       year: "1981",
       name: "Britney Spears",
       description: "Grammy-winning American pop singer and best-selling recording artist.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Britney_Spears_GM_FFT_Los_Angeles.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Britney_Spears_GM_FFT_Los_Angeles.jpg/330px-Britney_Spears_GM_FFT_Los_Angeles.jpg"
     },
     {
       year: "1983",
       name: "Aaron Rodgers",
       description: "Super Bowl champion and four-time NFL Most Valuable Player quarterback.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/2/26/Aaron_Rodgers_Packers_OCT2021.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Aaron_Rodgers_Packers_OCT2021.jpg/330px-Aaron_Rodgers_Packers_OCT2021.jpg"
     },
     {
       year: "1991",
       name: "Charlie Puth",
       description: "Grammy-nominated American singer, songwriter, and record producer.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/8/86/Charlie_Puth_2017_(cropped).jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Charlie_Puth_2017_%28cropped%29.jpg/330px-Charlie_Puth_2017_%28cropped%29.jpg"
     }
   ],
   deaths: [
@@ -333,37 +333,37 @@ export const December2Data: DayData = {
       year: "1485 — 1547",
       name: "Hernán Cortés",
       description: "Spanish conquistador who led the expedition that toppled the Aztec Empire in Mexico (1485 — 1547).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/06/Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg/330px-Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg"
     },
     {
       year: "1814 — 1881",
       name: "Jenny von Westphalen",
       description: "German theater critic, political activist, and wife of philosopher Karl Marx (1814 — 1881).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/77/Jenny-von-Westphalen.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Jenny-von-Westphalen.jpg/330px-Jenny-von-Westphalen.jpg"
     },
     {
       year: "1868 — 1918",
       name: "Edmond Rostand",
       description: "French poet and dramatist best known for the classic verse play Cyrano de Bergerac (1868 — 1918).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Edmond_Rostand.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Edmond_Rostand.jpg/330px-Edmond_Rostand.jpg"
     },
     {
       year: "1922 — 1985",
       name: "Philip Larkin",
       description: "English poet, novelist, and librarian celebrated for The Whitsun Weddings (1922 — 1985).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/33/Philip_Larkin_by_Humphrey_Ocean.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Philip_Larkin_by_Humphrey_Ocean.jpg/330px-Philip_Larkin_by_Humphrey_Ocean.jpg"
     },
     {
       year: "1900 — 1990",
       name: "Aaron Copland",
       description: "Pulitzer and Oscar-winning American composer of Appalachian Spring and Fanfare for the Common Man (1900 — 1990).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Aaron_Copland_in_1962.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Aaron_Copland_in_1962.jpg/330px-Aaron_Copland_in_1962.jpg"
     },
     {
       year: "1926 — 2020",
       name: "Valéry Giscard d'Estaing",
       description: "President of France from 1974 to 1981 and key architect of European integration (1926 — 2020).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Val%C3%A9ry_Giscard_d%27Estaing_1940s.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Val%C3%A9ry_Giscard_d%27Estaing_1940s.jpg/330px-Val%C3%A9ry_Giscard_d%27Estaing_1940s.jpg"
     }
   ],
   famousDeathsInHistory: [
@@ -371,37 +371,37 @@ export const December2Data: DayData = {
       year: "1485 — 1547",
       name: "Hernán Cortés",
       description: "Spanish conquistador who led the expedition that toppled the Aztec Empire in Mexico (1485 — 1547).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/06/Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg/330px-Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg"
     },
     {
       year: "1814 — 1881",
       name: "Jenny von Westphalen",
       description: "German theater critic, political activist, and wife of philosopher Karl Marx (1814 — 1881).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/77/Jenny-von-Westphalen.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Jenny-von-Westphalen.jpg/330px-Jenny-von-Westphalen.jpg"
     },
     {
       year: "1868 — 1918",
       name: "Edmond Rostand",
       description: "French poet and dramatist best known for the classic verse play Cyrano de Bergerac (1868 — 1918).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Edmond_Rostand.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Edmond_Rostand.jpg/330px-Edmond_Rostand.jpg"
     },
     {
       year: "1922 — 1985",
       name: "Philip Larkin",
       description: "English poet, novelist, and librarian celebrated for The Whitsun Weddings (1922 — 1985).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/33/Philip_Larkin_by_Humphrey_Ocean.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Philip_Larkin_by_Humphrey_Ocean.jpg/330px-Philip_Larkin_by_Humphrey_Ocean.jpg"
     },
     {
       year: "1900 — 1990",
       name: "Aaron Copland",
       description: "Pulitzer and Oscar-winning American composer of Appalachian Spring and Fanfare for the Common Man (1900 — 1990).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Aaron_Copland_in_1962.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Aaron_Copland_in_1962.jpg/330px-Aaron_Copland_in_1962.jpg"
     },
     {
       year: "1926 — 2020",
       name: "Valéry Giscard d'Estaing",
       description: "President of France from 1974 to 1981 and key architect of European integration (1926 — 2020).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Val%C3%A9ry_Giscard_d%27Estaing_1940s.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Val%C3%A9ry_Giscard_d%27Estaing_1940s.jpg/330px-Val%C3%A9ry_Giscard_d%27Estaing_1940s.jpg"
     }
   ],
   recordsBroken: [
@@ -481,13 +481,13 @@ export const December2Data: DayData = {
         name: "Edmond Rostand",
         year: "1868 — 1918",
         description: "Author of Cyrano de Bergerac.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Edmond_Rostand.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Edmond_Rostand.jpg/330px-Edmond_Rostand.jpg"
       },
       {
         name: "Philip Larkin",
         year: "1922 — 1985",
         description: "Renowned English poet and librarian.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/33/Philip_Larkin_by_Humphrey_Ocean.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Philip_Larkin_by_Humphrey_Ocean.jpg/330px-Philip_Larkin_by_Humphrey_Ocean.jpg"
       }
     ],
     scientists: [],
@@ -497,7 +497,7 @@ export const December2Data: DayData = {
         name: "Pedro II of Brazil",
         year: "1825 — 1891",
         description: "Emperor of Brazil.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/b5/DomPedro_II.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/DomPedro_II.jpg/330px-DomPedro_II.jpg"
       }
     ],
     inventors: []
@@ -545,37 +545,37 @@ export const December2Data: DayData = {
         year: "1825 — 1891",
         name: "Pedro II of Brazil",
         description: "Emperor of Brazil",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/b5/DomPedro_II.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/DomPedro_II.jpg/330px-DomPedro_II.jpg"
       },
       {
         year: "1859 — 1891",
         name: "Georges Seurat",
         description: "Pointillist painter",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/1/14/Georges_Seurat_1888_(cropped).jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Georges_Seurat_1888_%28cropped%29.jpg/330px-Georges_Seurat_1888_%28cropped%29.jpg"
       },
       {
         year: "1891 — 1969",
         name: "Otto Dix",
         description: "German painter",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/2/20/Otto_Dix_by_Hugo_Erfurth%2C_c._1929.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Otto_Dix_by_Hugo_Erfurth%2C_c._1929.jpg/330px-Otto_Dix_by_Hugo_Erfurth%2C_c._1929.jpg"
       },
       {
         year: "1923 — 1977",
         name: "Maria Callas",
         description: "Operatic soprano",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/be/Maria_Callas_1958_(cropped).jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/be/Maria_Callas_1958_%28cropped%29.jpg"
       },
       {
         year: "1924 — 2010",
         name: "Alexander Haig",
         description: "U.S. Secretary of State",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Alexander_Haig_Official_Portrait.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Alexander_Haig_Official_Portrait.jpg/330px-Alexander_Haig_Official_Portrait.jpg"
       },
       {
         year: "1939 — 2021",
         name: "Harry Reid",
         description: "U.S. Senate Majority Leader",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Harry_Reid_official_portrait.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Harry_Reid_official_portrait.jpg/330px-Harry_Reid_official_portrait.jpg"
       }
     ],
     historicalFact: {
@@ -587,37 +587,37 @@ export const December2Data: DayData = {
         year: "1968",
         name: "Lucy Liu",
         description: "Actress & producer",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Lucy_Liu_2011.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Lucy_Liu_2011.jpg/330px-Lucy_Liu_2011.jpg"
       },
       {
         year: "1973",
         name: "Monica Seles",
         description: "Grand Slam tennis champion",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/32/Monica_Seles.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Monica_Seles.jpg/330px-Monica_Seles.jpg"
       },
       {
         year: "1978",
         name: "Nelly Furtado",
         description: "Singer-songwriter",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Nelly_Furtado_at_Radio_Regenbogen_Award_2017_(6).jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Nelly_Furtado_at_Radio_Regenbogen_Award_2017_%286%29.jpg/330px-Nelly_Furtado_at_Radio_Regenbogen_Award_2017_%286%29.jpg"
       },
       {
         year: "1981",
         name: "Britney Spears",
         description: "Pop singer",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Britney_Spears_GM_FFT_Los_Angeles.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Britney_Spears_GM_FFT_Los_Angeles.jpg/330px-Britney_Spears_GM_FFT_Los_Angeles.jpg"
       },
       {
         year: "1983",
         name: "Aaron Rodgers",
         description: "NFL quarterback",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/2/26/Aaron_Rodgers_Packers_OCT2021.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Aaron_Rodgers_Packers_OCT2021.jpg/330px-Aaron_Rodgers_Packers_OCT2021.jpg"
       },
       {
         year: "1991",
         name: "Charlie Puth",
         description: "Singer & producer",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/8/86/Charlie_Puth_2017_(cropped).jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Charlie_Puth_2017_%28cropped%29.jpg/330px-Charlie_Puth_2017_%28cropped%29.jpg"
       }
     ],
     inventionArchive: [

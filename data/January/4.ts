@@ -8,12 +8,12 @@ export const January4Data: DayData = {
       id: "jan4_1",
       year: "2010",
       title: "Burj Khalifa Opens in Dubai",
-      text: "Crowds in Dubai watch bright evening fireworks illuminate the 828-meter Burj Khalifa as Emirati leaders formally inaugurate the tallest skyscraper ever built.\n[FEATURED_IMAGE]\nTitle: Burj Khalifa Opening in Dubai\nImage URL: https://upload.wikimedia.org/wikipedia/commons/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+      text: "Crowds in Dubai watch bright evening fireworks illuminate the 828-meter Burj Khalifa as Emirati leaders formally inaugurate the tallest skyscraper ever built.\n[FEATURED_IMAGE]\nTitle: Burj Khalifa Opening in Dubai\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/500px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/500px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
       imageLabel: "Burj Khalifa Opening in Dubai",
       featuredImage: {
         title: "Burj Khalifa Opening in Dubai",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/500px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg"
       },
       article: {
         title: "Inauguration of the Burj Khalifa: Reaching 828 Meters in Dubai",

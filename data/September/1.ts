@@ -9,13 +9,13 @@ export const September1Data: DayData = {
       year: "1939",
       title: "Outbreak of World War Two",
       imageLabel: "Outbreak of World War Two",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/99/German_troops_parade_through_Warsaw%2C_Poland%2C_09-1939_-_NARA_-_559369.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/German_troops_parade_through_Warsaw%2C_Poland%2C_09-1939_-_NARA_-_559369.jpg/500px-German_troops_parade_through_Warsaw%2C_Poland%2C_09-1939_-_NARA_-_559369.jpg",
       featuredImage: {
         title: "Outbreak of World War Two",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/99/German_troops_parade_through_Warsaw%2C_Poland%2C_09-1939_-_NARA_-_559369.jpg",
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/German_troops_parade_through_Warsaw%2C_Poland%2C_09-1939_-_NARA_-_559369.jpg/500px-German_troops_parade_through_Warsaw%2C_Poland%2C_09-1939_-_NARA_-_559369.jpg",
         wikipediaPage: "https://en.wikipedia.org/wiki/Invasion_of_Poland"
       },
-      text: "Armored columns from Nazi Germany cross the Polish border at dawn to launch World War II across Europe and push Britain and France toward full mobilization.\n[FEATURED_IMAGE]\nTitle: Outbreak of World War Two\nImage URL: https://upload.wikimedia.org/wikipedia/commons/9/99/German_troops_parade_through_Warsaw%2C_Poland%2C_09-1939_-_NARA_-_559369.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Invasion_of_Poland\n[/FEATURED_IMAGE]"
+      text: "Armored columns from Nazi Germany cross the Polish border at dawn to launch World War II across Europe and push Britain and France toward full mobilization.\n[FEATURED_IMAGE]\nTitle: Outbreak of World War Two\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/German_troops_parade_through_Warsaw%2C_Poland%2C_09-1939_-_NARA_-_559369.jpg/500px-German_troops_parade_through_Warsaw%2C_Poland%2C_09-1939_-_NARA_-_559369.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Invasion_of_Poland\n[/FEATURED_IMAGE]"
     },
     {
       id: "sep1_2",
@@ -257,13 +257,13 @@ export const September1Data: DayData = {
       year: "1854 — 1921",
       name: "Engelbert Humperdinck",
       description: "German late-Romantic composer celebrated for the fairy-tale opera Hansel and Gretel (1854 — 1921).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Humperdinck_Postcard-1910.jpg/500px-Humperdinck_Postcard-1910.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Humperdinck_Postcard-1910.jpg/330px-Humperdinck_Postcard-1910.jpg"
     },
     {
       year: "1875 — 1950",
       name: "Edgar Rice Burroughs",
       description: "American adventure novelist who created Tarzan and John Carter of Mars (1875 — 1950).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BurroughsEdgarRice.jpg/500px-BurroughsEdgarRice.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/BurroughsEdgarRice.jpg/330px-BurroughsEdgarRice.jpg"
     },
     {
       year: "1877 — 1945",
@@ -275,19 +275,19 @@ export const September1Data: DayData = {
       year: "1922 — 2007",
       name: "Yvonne De Carlo",
       description: "Canadian-American screen star of The Ten Commandments and The Munsters (1922 — 2007).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Yvonne_De_Carlo_1940s_photograph_%28cropped%29.jpg/500px-Yvonne_De_Carlo_1940s_photograph_%28cropped%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Yvonne_De_Carlo_1940s_photograph_%28cropped%29.jpg/330px-Yvonne_De_Carlo_1940s_photograph_%28cropped%29.jpg"
     },
     {
       year: "1923 — 1969",
       name: "Rocky Marciano",
       description: "Undefeated world heavyweight boxing champion who retired with a 49-0 record (1923 — 1969).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Rocky_Marciano_%28cropped%29.jpg/500px-Rocky_Marciano_%28cropped%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Rocky_Marciano_%28cropped%29.jpg/330px-Rocky_Marciano_%28cropped%29.jpg"
     },
     {
       year: "1933 — 2006",
       name: "Ann Richards",
       description: "Trailblazing 45th Governor of Texas noted for sharp wit and public service (1933 — 2006).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ann_Richards%2C_Governor_of_Texas_02.jpg/500px-Ann_Richards%2C_Governor_of_Texas_02.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Ann_Richards%2C_Governor_of_Texas_02.jpg/330px-Ann_Richards%2C_Governor_of_Texas_02.jpg"
     }
   ],
   celebrities: [
@@ -295,37 +295,37 @@ export const September1Data: DayData = {
       year: "1939",
       name: "Lily Tomlin",
       description: "Emmy, Tony, and Grammy-winning American actress and comedian.",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Lily_Tomlin_in_2014.jpg/500px-Lily_Tomlin_in_2014.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Lily_Tomlin_in_2014.jpg/330px-Lily_Tomlin_in_2014.jpg"
     },
     {
       year: "1946",
       name: "Barry Gibb",
       description: "British-Australian singer-songwriter and co-founder of the Bee Gees.",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Barry_Gibb-Glasto17-198_%2835455982371%29_%28cropped%29.jpg/500px-Barry_Gibb-Glasto17-198_%2835455982371%29_%28cropped%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Barry_Gibb-Glasto17-198_%2835455982371%29_%28cropped%29.jpg/330px-Barry_Gibb-Glasto17-198_%2835455982371%29_%28cropped%29.jpg"
     },
     {
       year: "1957",
       name: "Gloria Estefan",
       description: "Cuban-American singer, songwriter, and Presidential Medal of Freedom recipient.",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gloria_Estefan_in_2017.jpg/500px-Gloria_Estefan_in_2017.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Gloria_Estefan_in_2017.jpg/330px-Gloria_Estefan_in_2017.jpg"
     },
     {
       year: "1970",
       name: "Padma Lakshmi",
       description: "Indian-American author, activist, and longtime culinary television host.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Padma_Lakshmi_2022_03.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Padma_Lakshmi_2022_03.jpg/330px-Padma_Lakshmi_2022_03.jpg"
     },
     {
       year: "1994",
       name: "Carlos Sainz Jr.",
       description: "Spanish Formula One racing driver and multiple Grand Prix winner.",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Carlos_Sainz_at_the_83rd_Venice_FILM_festival-9_%28cropped%29.jpg/500px-Carlos_Sainz_at_the_83rd_Venice_FILM_festival-9_%28cropped%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Carlos_Sainz_at_the_83rd_Venice_FILM_festival-9_%28cropped%29.jpg/330px-Carlos_Sainz_at_the_83rd_Venice_FILM_festival-9_%28cropped%29.jpg"
     },
     {
       year: "1996",
       name: "Zendaya",
       description: "American actress and two-time Primetime Emmy Award winner.",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Zendaya-byPhilipRomano.jpg/500px-Zendaya-byPhilipRomano.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Zendaya-byPhilipRomano.jpg/330px-Zendaya-byPhilipRomano.jpg"
     }
   ],
   deaths: [
@@ -333,37 +333,37 @@ export const September1Data: DayData = {
       year: "1491 — 1557",
       name: "Jacques Cartier",
       description: "French navigator who claimed Canada for France and charted the St. Lawrence River (1491 — 1557).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Jacques_Cartier_1851-1852.jpg/500px-Jacques_Cartier_1851-1852.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Jacques_Cartier_1851-1852.jpg/330px-Jacques_Cartier_1851-1852.jpg"
     },
     {
       year: "1638 — 1715",
       name: "Louis XIV",
       description: "France's Sun King whose 72-year reign defined European royal absolutism and Versailles (1638 — 1715).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Louis_XIV_of_France.jpg/500px-Louis_XIV_of_France.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Louis_XIV_of_France.jpg/330px-Louis_XIV_of_France.jpg"
     },
     {
       year: "1770 — 1838",
       name: "William Clark",
       description: "American explorer who co-commanded the Lewis and Clark Expedition across North America (1770 — 1838).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Portrait_of_William_Clark_%28cropped%29.jpg/500px-Portrait_of_William_Clark_%28cropped%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Portrait_of_William_Clark_%28cropped%29.jpg/330px-Portrait_of_William_Clark_%28cropped%29.jpg"
     },
     {
       year: "1886 — 1967",
       name: "Siegfried Sassoon",
       description: "English poet and decorated World War I officer famed for anti-war verse (1886 — 1967).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Siegfried_Sassoon_by_George_Charles_Beresford_%281915%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Siegfried_Sassoon_by_George_Charles_Beresford_%281915%29.jpg/330px-Siegfried_Sassoon_by_George_Charles_Beresford_%281915%29.jpg"
     },
     {
       year: "1896 — 1977",
       name: "Ethel Waters",
       description: "Pioneering African-American blues vocalist and Oscar-nominated dramatic actress (1896 — 1977).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ethel_Waters_Warnecke.jpg/500px-Ethel_Waters_Warnecke.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Ethel_Waters_Warnecke.jpg/330px-Ethel_Waters_Warnecke.jpg"
     },
     {
       year: "1946 — 2023",
       name: "Jimmy Buffett",
       description: "American singer-songwriter and author beloved for 'Margaritaville' (1946 — 2023).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Jimmy_Buffett_%281980_Promo_Photo%29.jpg/500px-Jimmy_Buffett_%281980_Promo_Photo%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Jimmy_Buffett_%281980_Promo_Photo%29.jpg/330px-Jimmy_Buffett_%281980_Promo_Photo%29.jpg"
     }
   ],
   famousDeathsInHistory: [
@@ -371,37 +371,37 @@ export const September1Data: DayData = {
       year: "1491 — 1557",
       name: "Jacques Cartier",
       description: "French navigator who claimed Canada for France and charted the St. Lawrence River (1491 — 1557).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Jacques_Cartier_1851-1852.jpg/500px-Jacques_Cartier_1851-1852.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Jacques_Cartier_1851-1852.jpg/330px-Jacques_Cartier_1851-1852.jpg"
     },
     {
       year: "1638 — 1715",
       name: "Louis XIV",
       description: "France's Sun King whose 72-year reign defined European royal absolutism and Versailles (1638 — 1715).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Louis_XIV_of_France.jpg/500px-Louis_XIV_of_France.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Louis_XIV_of_France.jpg/330px-Louis_XIV_of_France.jpg"
     },
     {
       year: "1770 — 1838",
       name: "William Clark",
       description: "American explorer who co-commanded the Lewis and Clark Expedition across North America (1770 — 1838).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Portrait_of_William_Clark_%28cropped%29.jpg/500px-Portrait_of_William_Clark_%28cropped%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Portrait_of_William_Clark_%28cropped%29.jpg/330px-Portrait_of_William_Clark_%28cropped%29.jpg"
     },
     {
       year: "1886 — 1967",
       name: "Siegfried Sassoon",
       description: "English poet and decorated World War I officer famed for anti-war verse (1886 — 1967).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Siegfried_Sassoon_by_George_Charles_Beresford_%281915%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Siegfried_Sassoon_by_George_Charles_Beresford_%281915%29.jpg/330px-Siegfried_Sassoon_by_George_Charles_Beresford_%281915%29.jpg"
     },
     {
       year: "1896 — 1977",
       name: "Ethel Waters",
       description: "Pioneering African-American blues vocalist and Oscar-nominated dramatic actress (1896 — 1977).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ethel_Waters_Warnecke.jpg/500px-Ethel_Waters_Warnecke.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Ethel_Waters_Warnecke.jpg/330px-Ethel_Waters_Warnecke.jpg"
     },
     {
       year: "1946 — 2023",
       name: "Jimmy Buffett",
       description: "American singer-songwriter and author beloved for 'Margaritaville' (1946 — 2023).",
-      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Jimmy_Buffett_%281980_Promo_Photo%29.jpg/500px-Jimmy_Buffett_%281980_Promo_Photo%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Jimmy_Buffett_%281980_Promo_Photo%29.jpg/330px-Jimmy_Buffett_%281980_Promo_Photo%29.jpg"
     }
   ],
   recordsBroken: [
@@ -481,7 +481,7 @@ export const September1Data: DayData = {
         name: "Edgar Rice Burroughs",
         year: "1875 — 1950",
         description: "Creator of Tarzan and John Carter of Mars.",
-        imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BurroughsEdgarRice.jpg/500px-BurroughsEdgarRice.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/BurroughsEdgarRice.jpg/330px-BurroughsEdgarRice.jpg"
       }
     ],
     scientists: [
@@ -498,7 +498,7 @@ export const September1Data: DayData = {
         name: "Louis XIV",
         year: "1638 — 1715",
         description: "Sun King of France.",
-        imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Louis_XIV_of_France.jpg/500px-Louis_XIV_of_France.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Louis_XIV_of_France.jpg/330px-Louis_XIV_of_France.jpg"
       }
     ],
     inventors: []
@@ -546,13 +546,13 @@ export const September1Data: DayData = {
         year: "1854 — 1921",
         name: "Engelbert Humperdinck",
         description: "German composer",
-        imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Humperdinck_Postcard-1910.jpg/500px-Humperdinck_Postcard-1910.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Humperdinck_Postcard-1910.jpg/330px-Humperdinck_Postcard-1910.jpg"
       },
       {
         year: "1875 — 1950",
         name: "Edgar Rice Burroughs",
         description: "Tarzan creator",
-        imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BurroughsEdgarRice.jpg/500px-BurroughsEdgarRice.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/BurroughsEdgarRice.jpg/330px-BurroughsEdgarRice.jpg"
       },
       {
         year: "1877 — 1945",
@@ -564,19 +564,19 @@ export const September1Data: DayData = {
         year: "1922 — 2007",
         name: "Yvonne De Carlo",
         description: "Screen actress",
-        imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Yvonne_De_Carlo_1940s_photograph_%28cropped%29.jpg/500px-Yvonne_De_Carlo_1940s_photograph_%28cropped%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Yvonne_De_Carlo_1940s_photograph_%28cropped%29.jpg/330px-Yvonne_De_Carlo_1940s_photograph_%28cropped%29.jpg"
       },
       {
         year: "1923 — 1969",
         name: "Rocky Marciano",
         description: "Undefeated champion",
-        imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Rocky_Marciano_%28cropped%29.jpg/500px-Rocky_Marciano_%28cropped%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Rocky_Marciano_%28cropped%29.jpg/330px-Rocky_Marciano_%28cropped%29.jpg"
       },
       {
         year: "1933 — 2006",
         name: "Ann Richards",
         description: "Texas governor",
-        imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ann_Richards%2C_Governor_of_Texas_02.jpg/500px-Ann_Richards%2C_Governor_of_Texas_02.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Ann_Richards%2C_Governor_of_Texas_02.jpg/330px-Ann_Richards%2C_Governor_of_Texas_02.jpg"
       }
     ],
     historicalFact: {
@@ -588,37 +588,37 @@ export const September1Data: DayData = {
         year: "1939",
         name: "Lily Tomlin",
         description: "Actress & comedian",
-        imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Lily_Tomlin_in_2014.jpg/500px-Lily_Tomlin_in_2014.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Lily_Tomlin_in_2014.jpg/330px-Lily_Tomlin_in_2014.jpg"
       },
       {
         year: "1946",
         name: "Barry Gibb",
         description: "Bee Gees co-founder",
-        imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Barry_Gibb-Glasto17-198_%2835455982371%29_%28cropped%29.jpg/500px-Barry_Gibb-Glasto17-198_%2835455982371%29_%28cropped%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Barry_Gibb-Glasto17-198_%2835455982371%29_%28cropped%29.jpg/330px-Barry_Gibb-Glasto17-198_%2835455982371%29_%28cropped%29.jpg"
       },
       {
         year: "1957",
         name: "Gloria Estefan",
         description: "Singer & songwriter",
-        imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gloria_Estefan_in_2017.jpg/500px-Gloria_Estefan_in_2017.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Gloria_Estefan_in_2017.jpg/330px-Gloria_Estefan_in_2017.jpg"
       },
       {
         year: "1970",
         name: "Padma Lakshmi",
         description: "Author & TV host",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Padma_Lakshmi_2022_03.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Padma_Lakshmi_2022_03.jpg/330px-Padma_Lakshmi_2022_03.jpg"
       },
       {
         year: "1994",
         name: "Carlos Sainz Jr.",
         description: "Formula One driver",
-        imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Carlos_Sainz_at_the_83rd_Venice_FILM_festival-9_%28cropped%29.jpg/500px-Carlos_Sainz_at_the_83rd_Venice_FILM_festival-9_%28cropped%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Carlos_Sainz_at_the_83rd_Venice_FILM_festival-9_%28cropped%29.jpg/330px-Carlos_Sainz_at_the_83rd_Venice_FILM_festival-9_%28cropped%29.jpg"
       },
       {
         year: "1996",
         name: "Zendaya",
         description: "Emmy-winning actress",
-        imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Zendaya-byPhilipRomano.jpg/500px-Zendaya-byPhilipRomano.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Zendaya-byPhilipRomano.jpg/330px-Zendaya-byPhilipRomano.jpg"
       }
     ],
     inventionArchive: [

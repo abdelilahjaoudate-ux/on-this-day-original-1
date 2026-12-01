@@ -1,5 +1,6 @@
 import { DayData, ArticleContent, HistoricalEvent } from "../types";
-import { JANUARY_DATA, FEBRUARY_DATA, AUGUST_DATA, SEPTEMBER_DATA, OCTOBER_DATA, DECEMBER_DATA, DEFAULT_HISTORY_DATA } from "../constants";
+import { DEFAULT_HISTORY_DATA } from "./sharedConstants";
+import { loadDayDataAsync } from "./dayDataLoader";
 import { generateHighQualityFallbackArticle, ensureArticleWordCount, getWordCount } from "./articleGenerator";
 
 const dataCache: Record<string, DayData> = {};
@@ -148,31 +149,14 @@ export const getFromPersistentCache = async (key: string): Promise<any | null> =
 export const fetchHistoryData = async (day: string, month: string): Promise<DayData> => {
   const cacheKey = `day_${month}_${day}`.toLowerCase();
 
-  if (month === "January" && JANUARY_DATA[day]) {
-    await saveToPersistentCache(cacheKey, JANUARY_DATA[day]).catch(() => {});
-    return JANUARY_DATA[day];
-  }
-  if (month === "February" && FEBRUARY_DATA[day]) {
-    await saveToPersistentCache(cacheKey, FEBRUARY_DATA[day]).catch(() => {});
-    return FEBRUARY_DATA[day];
-  }
-  if (month === "August" && AUGUST_DATA[day]) {
-    await saveToPersistentCache(cacheKey, AUGUST_DATA[day]).catch(() => {});
-    return AUGUST_DATA[day];
-  }
-  if (month === "September" && SEPTEMBER_DATA[day]) {
-    await saveToPersistentCache(cacheKey, SEPTEMBER_DATA[day]).catch(() => {});
-    return SEPTEMBER_DATA[day];
-  }
-  if (month === "October" && OCTOBER_DATA[day]) {
-    await saveToPersistentCache(cacheKey, OCTOBER_DATA[day]).catch(() => {});
-    return OCTOBER_DATA[day];
-  }
-  if (month === "December" && DECEMBER_DATA[day]) {
-    await saveToPersistentCache(cacheKey, DECEMBER_DATA[day]).catch(() => {});
-    return DECEMBER_DATA[day];
-  }
   if (dataCache[cacheKey]) return dataCache[cacheKey];
+
+  const dynamicDayData = await loadDayDataAsync(month, day);
+  if (dynamicDayData) {
+    dataCache[cacheKey] = dynamicDayData;
+    await saveToPersistentCache(cacheKey, dynamicDayData).catch(() => {});
+    return dynamicDayData;
+  }
 
   const persistent = await getFromPersistentCache(cacheKey);
   if (persistent) {

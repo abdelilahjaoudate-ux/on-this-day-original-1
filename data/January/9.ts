@@ -8,12 +8,12 @@ export const January9Data: DayData = {
       id: "jan9_1",
       year: "1951",
       title: "United Nations Headquarters Opens in New York",
-      text: "Diplomats officially open the tall glass United Nations Headquarters along Manhattan's East River as the permanent global home for international peacekeeping.\n[FEATURED_IMAGE]\nTitle: United Nations Headquarters in New York\nImage URL: https://upload.wikimedia.org/wikipedia/commons/7/73/United_Nations_HQ.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/73/United_Nations_HQ.jpg",
+      text: "Diplomats officially open the tall glass United Nations Headquarters along Manhattan's East River as the permanent global home for international peacekeeping.\n[FEATURED_IMAGE]\nTitle: United Nations Headquarters in New York\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/United_Nations_HQ.jpg/500px-United_Nations_HQ.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/United_Nations_HQ.jpg/500px-United_Nations_HQ.jpg",
       imageLabel: "United Nations Headquarters in New York",
       featuredImage: {
         title: "United Nations Headquarters in New York",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/7/73/United_Nations_HQ.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/United_Nations_HQ.jpg/500px-United_Nations_HQ.jpg"
       },
       article: {
         title: "The Opening of United Nations Headquarters on Manhattan's East River",

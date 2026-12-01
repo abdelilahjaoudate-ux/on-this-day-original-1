@@ -63,8 +63,10 @@ function injectRouteMetadata(html: string, reqPath: string, origin: string): str
     "Discover what happened today or any day in history on On This Day World. Explore verified events, film, music, sport, inventions, birthdays, deaths & facts.";
   let canonicalPath = reqPath === "/" ? "/" : reqPath.replace(/\/+$/, "") || "/";
   let imageUrl =
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/1280px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg";
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg";
   let dayDataForNoscript: DayData | null = null;
+  let initialMonth = "December";
+  let initialDay = "1";
   let jsonLdObj: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -110,6 +112,8 @@ function injectRouteMetadata(html: string, reqPath: string, origin: string): str
       url: `${origin}${canonicalPath}`,
     };
   } else {
+    initialMonth = parsed.month;
+    initialDay = parsed.day;
     const dayData = getServerDayData(parsed.month, parsed.day);
     dayDataForNoscript = dayData;
     const seo = buildDaySeoPayload(dayData, parsed.month, parsed.day, origin, {
@@ -143,6 +147,20 @@ function injectRouteMetadata(html: string, reqPath: string, origin: string): str
       ? `<link rel="preload" as="image" href="${safeImg}" fetchpriority="high" referrerpolicy="no-referrer" />`
       : "";
 
+  const initialDataScript =
+    dayDataForNoscript && parsed.type !== "legal"
+      ? `<script>window.__INITIAL_DAY_DATA__=${JSON.stringify({
+          month: initialMonth,
+          day: initialDay,
+          data: dayDataForNoscript,
+        })
+          .replace(/</g, "\\u003c")
+          .replace(/>/g, "\\u003e")
+          .replace(/&/g, "\\u0026")
+          .replace(/\u2028/g, "\\u2028")
+          .replace(/\u2029/g, "\\u2029")};</script>`
+      : "";
+
   return html
     .replace(/<title>.*?<\/title>/is, `<title>${safeTitle}</title>`)
     .replace(/<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i, `<meta name="description" content="${safeDesc}" />`)
@@ -159,7 +177,8 @@ function injectRouteMetadata(html: string, reqPath: string, origin: string): str
       `<script id="dynamic-ld-json" type="application/ld+json">${safeJsonLd}</script>`
     )
     .replace("<!--SSR_PRELOAD_IMAGE-->", preloadTag)
-    .replace("<!--SSR_NOSCRIPT_PLACEHOLDER-->", noscriptBlock);
+    .replace("<!--SSR_NOSCRIPT_PLACEHOLDER-->", noscriptBlock)
+    .replace("<!--SSR_INITIAL_DATA-->", initialDataScript);
 }
 
 const app = express();

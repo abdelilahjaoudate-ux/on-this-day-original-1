@@ -8,12 +8,12 @@ export const January28Data: DayData = {
       id: "jan28_1",
       year: "1887",
       title: "Workers Break Ground in Paris to Begin Building the Eiffel Tower",
-      text: "Workers break ground on the Champ de Mars in Paris to begin assembling Gustave Eiffel's wrought-iron tower for the upcoming 1889 World's Fair exhibition.\n[FEATURED_IMAGE]\nTitle: Eiffel Tower Rising Over Paris\nImage URL: https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg",
+      text: "Workers break ground on the Champ de Mars in Paris to begin assembling Gustave Eiffel's wrought-iron tower for the upcoming 1889 World's Fair exhibition.\n[FEATURED_IMAGE]\nTitle: Eiffel Tower Rising Over Paris\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/500px-Tour_Eiffel_Wikimedia_Commons.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/500px-Tour_Eiffel_Wikimedia_Commons.jpg",
       imageLabel: "Eiffel Tower Rising Over Paris",
       featuredImage: {
         title: "Eiffel Tower Rising Over Paris",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/500px-Tour_Eiffel_Wikimedia_Commons.jpg"
       },
       article: {
         title: "Excavation Begins on the Champ de Mars for Gustave Eiffel's Iron Tower",

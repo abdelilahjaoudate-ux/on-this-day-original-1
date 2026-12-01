@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { HistoricalPerson, FunFact, HistoricalEvent } from '../types';
-import { FAMOUS_FIGURES_IMAGES, GLOBAL_IMAGE_CACHE } from '../constants';
+import { FAMOUS_FIGURES_IMAGES, GLOBAL_IMAGE_CACHE } from '../services/sharedConstants';
+import { getPersonImageSources, normalizePortraitUrl, PORTRAIT_THUMB_WIDTH } from '../services/imageUtils';
 import { PersonPlaceholder } from './PersonPlaceholder';
 import { SmartSidebarParagraph } from '../services/textFit';
 
@@ -57,11 +58,13 @@ const SidebarPersonItem: React.FC<{
     person: HistoricalPerson; 
     isCelebrity?: boolean;
     isDeath?: boolean;
+    isPriority?: boolean;
     onClick?: () => void;
-}> = ({ person, isCelebrity, isDeath, onClick }) => {
+}> = ({ person, isCelebrity, isDeath, isPriority, onClick }) => {
   if (!person) return null;
-  const getInitialSrc = () => person.imageUrl || GLOBAL_IMAGE_CACHE[person.name] || FAMOUS_FIGURES_IMAGES[person.name] || null;
-  const [imgSrc, setImgSrc] = useState<string | null>(getInitialSrc());
+  const { rawSrc, optimizedSrc } = getPersonImageSources(person, GLOBAL_IMAGE_CACHE, FAMOUS_FIGURES_IMAGES);
+  const [imgSrc, setImgSrc] = useState<string | null>(optimizedSrc);
+  const [triedRawFallback, setTriedRawFallback] = useState(false);
   const [imgError, setImgError] = useState(false);
   const [lifeSpan, setLifeSpan] = useState<string | null>(() => {
     if (person.year && String(person.year).match(/\d{3,4}\s*[-–—]\s*\d{3,4}/)) {
@@ -76,24 +79,30 @@ const SidebarPersonItem: React.FC<{
   });
 
   useEffect(() => {
-    const currentSrc = getInitialSrc();
-    const hasLifespan = !!lifeSpan;
-    if (currentSrc && (!isDeath || hasLifespan)) {
-        setImgSrc(currentSrc);
-        return;
+    const { optimizedSrc: currentOptimized } = getPersonImageSources(person, GLOBAL_IMAGE_CACHE, FAMOUS_FIGURES_IMAGES);
+    setImgError(false);
+    setTriedRawFallback(false);
+    setImgSrc(currentOptimized);
+
+    const hasLifespan = !!(
+      (person.year && String(person.year).match(/\d{3,4}\s*[-–—]\s*\d{3,4}/)) ||
+      (person.description && person.description.match(/(\d{3,4})\s*[-–—]\s*(\d{3,4})/))
+    );
+    if (currentOptimized && (!isDeath || hasLifespan)) {
+      return;
     }
 
     let isMounted = true;
     const fetchWiki = async () => {
       try {
         const cleanName = person.name.split('(')[0].trim();
-        const res = await fetch(`https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|extracts&exintro=true&explaintext=true&titles=${encodeURIComponent(cleanName)}&pithumbsize=300&redirects=1&origin=*`);
+        const res = await fetch(`https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|extracts&exintro=true&explaintext=true&titles=${encodeURIComponent(cleanName)}&pithumbsize=${PORTRAIT_THUMB_WIDTH}&redirects=1&origin=*`);
         const data = await res.json();
         if (data.query?.pages && isMounted) {
           const pageData: any = Object.values(data.query.pages)[0];
           if (pageData?.pageid) {
-            if (!currentSrc && pageData?.thumbnail?.source) {
-              const url = pageData.thumbnail.source;
+            if (!currentOptimized && pageData?.thumbnail?.source) {
+              const url = normalizePortraitUrl(pageData.thumbnail.source, PORTRAIT_THUMB_WIDTH) || pageData.thumbnail.source;
               GLOBAL_IMAGE_CACHE[person.name] = url;
               setImgSrc(url);
             }
@@ -107,7 +116,7 @@ const SidebarPersonItem: React.FC<{
     };
     fetchWiki();
     return () => { isMounted = false; };
-  }, [person.name, person.imageUrl, isDeath, person.year]);
+  }, [person.name, person.imageUrl, isDeath, person.year, person.description]);
 
   const getSubtitle = () => {
     if (isDeath) {
@@ -154,11 +163,18 @@ const SidebarPersonItem: React.FC<{
           <img 
             src={imgSrc} 
             alt={person.name}
-            loading="lazy"
+            loading="eager"
+            decoding="async"
+            fetchPriority={isPriority ? 'high' : 'auto'}
             referrerPolicy="no-referrer"
-            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
             onError={() => { 
-               setImgError(true);
+               if (!triedRawFallback && rawSrc && rawSrc !== imgSrc) {
+                 setTriedRawFallback(true);
+                 setImgSrc(rawSrc);
+               } else {
+                 setImgError(true);
+               }
             }}
           />
         ) : (
@@ -298,6 +314,7 @@ const Sidebar: React.FC<SidebarProps> = ({ birthdays, celebrities, deaths, milit
               <SidebarPersonItem 
                 key={`birth-${p.name}-${i}`} 
                 person={p} 
+                isPriority={true}
                 onClick={onEventClick ? () => onEventClick({
                   year: p.year,
                   title: `${p.name} - Biography and Achievements`,

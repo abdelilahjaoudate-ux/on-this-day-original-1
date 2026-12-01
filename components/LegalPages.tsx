@@ -102,10 +102,10 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, onBack, onNavigateLegal }
             <p>
               You can reach us directly at{' '}
               <a
-                href="mailto:editorial@onthisdayworld.com"
+                href="mailto:contact@onthisdayarchive.com"
                 className="text-[#0099ff] font-bold hover:underline"
               >
-                editorial@onthisdayworld.com
+                contact@onthisdayarchive.com
               </a>
               .
             </p>
@@ -236,9 +236,12 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, onBack, onNavigateLegal }
                 Contact Us
               </a>{' '}
               page or email{' '}
-              <span className="font-semibold text-gray-900 dark:text-white">
-                editorial@onthisdayworld.com
-              </span>
+              <a
+                href="mailto:contact@onthisdayarchive.com"
+                className="text-[#0099ff] font-bold hover:underline"
+              >
+                contact@onthisdayarchive.com
+              </a>
               , and our editorial desk will address the request promptly.
             </p>
           </>

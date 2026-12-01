@@ -9,13 +9,13 @@ export const January2Data: DayData = {
       year: "1492",
       title: "Surrender of Granada",
       imageLabel: "The End of the Reconquista",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg/1280px-La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg/500px-La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg",
       featuredImage: {
         title: "The End of the Reconquista",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg/1280px-La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg",
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg/500px-La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg",
         wikipediaPage: "https://en.wikipedia.org/wiki/Surrender_of_Granada"
       },
-      text: "Emir Muhammad XII surrenders Granada to King Ferdinand II of Aragon and Queen Isabella I of Castile, bringing nearly eight centuries of Muslim political rule in Iberia to a close.\n[FEATURED_IMAGE]\nTitle: The End of the Reconquista\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg/1280px-La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Surrender_of_Granada\n[/FEATURED_IMAGE]",
+      text: "Emir Muhammad XII surrenders Granada to King Ferdinand II of Aragon and Queen Isabella I of Castile, bringing nearly eight centuries of Muslim political rule in Iberia to a close.\n[FEATURED_IMAGE]\nTitle: The End of the Reconquista\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg/500px-La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Surrender_of_Granada\n[/FEATURED_IMAGE]",
       article: {
         seoTitle: "Granada Surrenders on January 2, 1492 Ending Muslim Spain",
         title: "The Winter Handover of Granada That Ended Muslim Rule in Spain",
@@ -2226,7 +2226,7 @@ export const January2Data: DayData = {
       year: "1727 — 1759",
       name: "James Wolfe",
       description: "British Army commander at the Battle of the Plains of Abraham (1727 — 1759).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/James_Wolfe.jpeg/500px-James_Wolfe.jpeg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/James_Wolfe.jpeg/330px-James_Wolfe.jpeg",
       article: {
         seoTitle: "British General James Wolfe Born on January 2, 1727",
         title: "The Life and Military Career of General James Wolfe",
@@ -2272,7 +2272,7 @@ export const January2Data: DayData = {
       year: "1873 — 1897",
       name: "Therese of Lisieux",
       description: "French Catholic Carmelite nun and Doctor of the Church (1873 — 1897).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Teresa-de-Lisieux.jpg/500px-Teresa-de-Lisieux.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Teresa-de-Lisieux.jpg/330px-Teresa-de-Lisieux.jpg",
       article: {
         seoTitle: "Saint Thérèse of Lisieux Born in Alençon on January 2, 1873",
         title: "The Life and Spiritual Legacy of Saint Thérèse of Lisieux",
@@ -2357,7 +2357,7 @@ export const January2Data: DayData = {
       year: "1920 — 1992",
       name: "Isaac Asimov",
       description: "Visionary science fiction author and biochemist (1920 — 1992).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Isaac.Asimov01.jpg/500px-Isaac.Asimov01.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Isaac.Asimov01.jpg/330px-Isaac.Asimov01.jpg",
       article: {
         seoTitle: "Isaac Asimov Born in Russia on January 2, 1920: Life and Works",
         title: "The Life and Literary Legacy of Isaac Asimov",
@@ -2404,7 +2404,7 @@ export const January2Data: DayData = {
       year: "1936 — 1992",
       name: "Roger Miller",
       description: "Grammy-winning country singer-songwriter of 'King of the Road' (1936 — 1992).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Roger_Miller_1975.jpg/500px-Roger_Miller_1975.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Roger_Miller_1975.jpg/330px-Roger_Miller_1975.jpg",
       article: {
         seoTitle: "Country Singer Roger Miller Born on January 2, 1936: Life and Hits",
         title: "The Life and Musical Legacy of Roger Miller",
@@ -2449,7 +2449,7 @@ export const January2Data: DayData = {
       year: "1909 — 1998",
       name: "Barry Goldwater",
       description: "Five-term United States Senator from Arizona and 1964 presidential nominee (1909 — 1998).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Senator_Goldwater_1960.jpg/500px-Senator_Goldwater_1960.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Senator_Goldwater_1960.jpg/330px-Senator_Goldwater_1960.jpg",
       article: {
         seoTitle: "Senator Barry Goldwater Born in Phoenix on January 2, 1909",
         title: "The Life and Political Legacy of Senator Barry Goldwater",
@@ -2498,7 +2498,7 @@ export const January2Data: DayData = {
       year: "1968",
       name: "Cuba Gooding Jr.",
       description: "58th Birthday",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/96/Cuba_Gooding_Jr_2022_%28cropped%29.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Cuba_Gooding_Jr_2022_%28cropped%29.jpg/330px-Cuba_Gooding_Jr_2022_%28cropped%29.jpg",
       article: {
         seoTitle: "Actor Cuba Gooding Jr. Born on January 2, 1968: Life and Career",
         title: "The Life and Hollywood Career of Cuba Gooding Jr.",
@@ -2542,7 +2542,7 @@ export const January2Data: DayData = {
       year: "1971",
       name: "Taye Diggs",
       description: "55th Birthday",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Taye_Diggs_at_the_Alza_Film_Festival.jpg/500px-Taye_Diggs_at_the_Alza_Film_Festival.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Taye_Diggs_at_the_Alza_Film_Festival.jpg/330px-Taye_Diggs_at_the_Alza_Film_Festival.jpg",
       article: {
         seoTitle: "Actor Taye Diggs Born on January 2, 1971: Broadway and Film Career",
         title: "The Life and Career of Stage and Screen Actor Taye Diggs",
@@ -2585,7 +2585,7 @@ export const January2Data: DayData = {
       year: "1975",
       name: "Dax Shepard",
       description: "51st Birthday",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Dax_Shepard_2014.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Dax_Shepard_2014.jpg/330px-Dax_Shepard_2014.jpg",
       article: {
         seoTitle: "Actor and Podcaster Dax Shepard Born on January 2, 1975",
         title: "The Life and Career of Actor and Podcaster Dax Shepard",
@@ -2622,7 +2622,7 @@ export const January2Data: DayData = {
       year: "1976",
       name: "Paz Vega",
       description: "50th Birthday",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Premios_Goya_2020_-_Paz_Vega_%28cropped%29.jpg/500px-Premios_Goya_2020_-_Paz_Vega_%28cropped%29.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Premios_Goya_2020_-_Paz_Vega_%28cropped%29.jpg/330px-Premios_Goya_2020_-_Paz_Vega_%28cropped%29.jpg",
       article: {
         seoTitle: "Spanish Actress Paz Vega Born in Seville on January 2, 1976",
         title: "The Life and International Film Career of Paz Vega",
@@ -2666,7 +2666,7 @@ export const January2Data: DayData = {
       year: "1983",
       name: "Kate Bosworth",
       description: "43rd Birthday",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Kate_Bosworth_Deauville_2011.jpg/500px-Kate_Bosworth_Deauville_2011.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Kate_Bosworth_Deauville_2011.jpg/330px-Kate_Bosworth_Deauville_2011.jpg",
       article: {
         seoTitle: "Actress Kate Bosworth Born on January 2, 1983: Life and Film Roles",
         title: "The Life and Screen Career of Actress Kate Bosworth",
@@ -2704,7 +2704,7 @@ export const January2Data: DayData = {
       year: "1987",
       name: "Shelley Hennig",
       description: "39th Birthday",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/RosterCon.png/500px-RosterCon.png",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/RosterCon.png/330px-RosterCon.png",
       article: {
         seoTitle: "Actress Shelley Hennig Born on January 2, 1987: Pageants to Teen Wolf",
         title: "The Life and Career of Actress Shelley Hennig",
@@ -2744,31 +2744,31 @@ export const January2Data: DayData = {
       year: "1821 — 1904",
       name: "James Longstreet",
       description: "Confederate general and later U.S. diplomat (1821 — 1904).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/c/cf/James_Longstreet.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/James_Longstreet.jpg/330px-James_Longstreet.jpg"
     },
     {
       year: "1870 — 1929",
       name: "Tex Rickard",
       description: "Championship boxing promoter and builder of Madison Square Garden (1870 — 1929).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Tex_Rickard.jpg/500px-Tex_Rickard.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Tex_Rickard.jpg/330px-Tex_Rickard.jpg"
     },
     {
       year: "1904 — 1963",
       name: "Dick Powell",
       description: "American actor, singer, producer, and studio boss (1904 — 1963).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Dick_Powell_%22The_Dick_Powell_Show%22_%281961_NBC_press_photo%29.jpg/500px-Dick_Powell_%22The_Dick_Powell_Show%22_%281961_NBC_press_photo%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Dick_Powell_%22The_Dick_Powell_Show%22_%281961_NBC_press_photo%29.jpg/330px-Dick_Powell_%22The_Dick_Powell_Show%22_%281961_NBC_press_photo%29.jpg"
     },
     {
       year: "1905 — 1974",
       name: "Tex Ritter",
       description: "Pioneering Singing Cowboy and Country Music Hall of Fame icon (1905 — 1974).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tex_Ritter_1966.JPG/500px-Tex_Ritter_1966.JPG"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tex_Ritter_1966.JPG/330px-Tex_Ritter_1966.JPG"
     },
     {
       year: "1921 — 1977",
       name: "Erroll Garner",
       description: "Virtuoso jazz pianist and composer of the standard 'Misty' (1921 — 1977).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Erroll_Garner_1947.jpg/500px-Erroll_Garner_1947.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Erroll_Garner_1947.jpg/330px-Erroll_Garner_1947.jpg"
     },
     {
       year: "1967 — 2023",
@@ -2782,31 +2782,31 @@ export const January2Data: DayData = {
       year: "1821 — 1904",
       name: "James Longstreet",
       description: "Confederate general and later U.S. diplomat (1821 — 1904).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/c/cf/James_Longstreet.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/James_Longstreet.jpg/330px-James_Longstreet.jpg"
     },
     {
       year: "1870 — 1929",
       name: "Tex Rickard",
       description: "Championship boxing promoter and builder of Madison Square Garden (1870 — 1929).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Tex_Rickard.jpg/500px-Tex_Rickard.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Tex_Rickard.jpg/330px-Tex_Rickard.jpg"
     },
     {
       year: "1904 — 1963",
       name: "Dick Powell",
       description: "American actor, singer, producer, and studio boss (1904 — 1963).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Dick_Powell_%22The_Dick_Powell_Show%22_%281961_NBC_press_photo%29.jpg/500px-Dick_Powell_%22The_Dick_Powell_Show%22_%281961_NBC_press_photo%29.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Dick_Powell_%22The_Dick_Powell_Show%22_%281961_NBC_press_photo%29.jpg/330px-Dick_Powell_%22The_Dick_Powell_Show%22_%281961_NBC_press_photo%29.jpg"
     },
     {
       year: "1905 — 1974",
       name: "Tex Ritter",
       description: "Pioneering Singing Cowboy and Country Music Hall of Fame icon (1905 — 1974).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tex_Ritter_1966.JPG/500px-Tex_Ritter_1966.JPG"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tex_Ritter_1966.JPG/330px-Tex_Ritter_1966.JPG"
     },
     {
       year: "1921 — 1977",
       name: "Erroll Garner",
       description: "Virtuoso jazz pianist and composer of the standard 'Misty' (1921 — 1977).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Erroll_Garner_1947.jpg/500px-Erroll_Garner_1947.jpg"
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Erroll_Garner_1947.jpg/330px-Erroll_Garner_1947.jpg"
     },
     {
       year: "1967 — 2023",
@@ -2887,7 +2887,7 @@ export const January2Data: DayData = {
     }
   ],
   historicalFigures: {
-    authors: [{ name: "Isaac Asimov", year: "1920 — 1992", description: "Master of Science Fiction.", imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Isaac.Asimov01.jpg/500px-Isaac.Asimov01.jpg" }],
+    authors: [{ name: "Isaac Asimov", year: "1920 — 1992", description: "Master of Science Fiction.", imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Isaac.Asimov01.jpg/330px-Isaac.Asimov01.jpg" }],
     scientists: [],
     revolutionaries: [],
     kings: [{ name: "Muhammad XII", year: "1460 — 1533", description: "Last Emir of Granada." }],
@@ -2930,13 +2930,13 @@ export const January2Data: DayData = {
         year: "1727 — 1759",
         name: "James Wolfe",
         description: "British Army commander",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/James_Wolfe.jpeg/500px-James_Wolfe.jpeg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/James_Wolfe.jpeg/330px-James_Wolfe.jpeg"
       },
       {
         year: "1873 — 1897",
         name: "Therese of Lisieux",
         description: "Carmelite saint",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Teresa-de-Lisieux.jpg/500px-Teresa-de-Lisieux.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Teresa-de-Lisieux.jpg/330px-Teresa-de-Lisieux.jpg"
       },
       {
         year: "1895 — 1948",
@@ -2948,19 +2948,19 @@ export const January2Data: DayData = {
         year: "1920 — 1992",
         name: "Isaac Asimov",
         description: "Sci-Fi legend",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Isaac.Asimov01.jpg/500px-Isaac.Asimov01.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Isaac.Asimov01.jpg/330px-Isaac.Asimov01.jpg"
       },
       {
         year: "1936 — 1992",
         name: "Roger Miller",
         description: "Country music icon",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Roger_Miller_1975.jpg/500px-Roger_Miller_1975.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Roger_Miller_1975.jpg/330px-Roger_Miller_1975.jpg"
       },
       {
         year: "1909 — 1998",
         name: "Barry Goldwater",
         description: "U.S. Senator",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Senator_Goldwater_1960.jpg/500px-Senator_Goldwater_1960.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Senator_Goldwater_1960.jpg/330px-Senator_Goldwater_1960.jpg"
       }
     ],
     historicalFact: {
@@ -2972,37 +2972,37 @@ export const January2Data: DayData = {
         year: "1968",
         name: "Cuba Gooding Jr.",
         description: "58th Birthday",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/96/Cuba_Gooding_Jr_2022_%28cropped%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Cuba_Gooding_Jr_2022_%28cropped%29.jpg/330px-Cuba_Gooding_Jr_2022_%28cropped%29.jpg"
       },
       {
         year: "1971",
         name: "Taye Diggs",
         description: "55th Birthday",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Taye_Diggs_at_the_Alza_Film_Festival.jpg/500px-Taye_Diggs_at_the_Alza_Film_Festival.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Taye_Diggs_at_the_Alza_Film_Festival.jpg/330px-Taye_Diggs_at_the_Alza_Film_Festival.jpg"
       },
       {
         year: "1975",
         name: "Dax Shepard",
         description: "51st Birthday",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Dax_Shepard_2014.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Dax_Shepard_2014.jpg/330px-Dax_Shepard_2014.jpg"
       },
       {
         year: "1976",
         name: "Paz Vega",
         description: "50th Birthday",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Premios_Goya_2020_-_Paz_Vega_%28cropped%29.jpg/500px-Premios_Goya_2020_-_Paz_Vega_%28cropped%29.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Premios_Goya_2020_-_Paz_Vega_%28cropped%29.jpg/330px-Premios_Goya_2020_-_Paz_Vega_%28cropped%29.jpg"
       },
       {
         year: "1983",
         name: "Kate Bosworth",
         description: "43rd Birthday",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Kate_Bosworth_Deauville_2011.jpg/500px-Kate_Bosworth_Deauville_2011.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Kate_Bosworth_Deauville_2011.jpg/330px-Kate_Bosworth_Deauville_2011.jpg"
       },
       {
         year: "1987",
         name: "Shelley Hennig",
         description: "39th Birthday",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/RosterCon.png/500px-RosterCon.png"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/RosterCon.png/330px-RosterCon.png"
       }
     ],
     inventionArchive: [

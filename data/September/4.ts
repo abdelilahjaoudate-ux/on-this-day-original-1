@@ -8,12 +8,12 @@ export const September4Data: DayData = {
       id: "sep4_1",
       year: "476",
       title: "Germanic Commander Odoacer Deposes Emperor Romulus Augustulus",
-      text: "Germanic commander Odoacer deposes teenage Emperor Romulus Augustulus in Ravenna to end the Western Roman Empire and reshape medieval European politics forever.\n[FEATURED_IMAGE]\nTitle: Fall of the Western Roman Empire\nImage URL: https://upload.wikimedia.org/wikipedia/commons/3/3f/Romulus_Augustulus_and_Odoacer.jpg\n[/FEATURED_IMAGE]",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Romulus_Augustulus_and_Odoacer.jpg",
+      text: "Germanic commander Odoacer deposes teenage Emperor Romulus Augustulus in Ravenna to end the Western Roman Empire and reshape medieval European politics forever.\n[FEATURED_IMAGE]\nTitle: Fall of the Western Roman Empire\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Romulus_Augustulus_and_Odoacer.jpg/500px-Romulus_Augustulus_and_Odoacer.jpg\n[/FEATURED_IMAGE]",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Romulus_Augustulus_and_Odoacer.jpg/500px-Romulus_Augustulus_and_Odoacer.jpg",
       imageLabel: "Fall of the Western Roman Empire",
       featuredImage: {
         title: "Fall of the Western Roman Empire",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Romulus_Augustulus_and_Odoacer.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Romulus_Augustulus_and_Odoacer.jpg/500px-Romulus_Augustulus_and_Odoacer.jpg"
       },
       article: {
         title: "The Deposition of Romulus Augustulus Marks the End of the Western Roman Empire",
