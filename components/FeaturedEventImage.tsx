@@ -31,8 +31,10 @@ const FeaturedEventImage: React.FC<FeaturedEventImageProps> = ({ event, onClick 
   const [triedFilePath, setTriedFilePath] = useState<boolean>(false);
   const [triedWikiPage, setTriedWikiPage] = useState<boolean>(false);
   const [imgError, setImgError] = useState<boolean>(false);
+  const [isLoaded, setIsLoaded] = useState<boolean>(false);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const badgeRef = useRef<HTMLDivElement | null>(null);
+  const imgRef = useRef<HTMLImageElement | null>(null);
 
   const fitCaptionToSingleLine = useCallback(() => {
     const container = containerRef.current;
@@ -60,7 +62,15 @@ const FeaturedEventImage: React.FC<FeaturedEventImageProps> = ({ event, onClick 
     setTriedFilePath(false);
     setTriedWikiPage(false);
     setImgError(false);
+    setIsLoaded(false);
   }, [parsed.imageUrl, parsed.wikipediaPage]);
+
+  useEffect(() => {
+    if (imgRef.current && imgRef.current.complete && imgRef.current.naturalWidth > 0) {
+      setIsLoaded(true);
+      fitCaptionToSingleLine();
+    }
+  }, [currentSrc, fitCaptionToSingleLine]);
 
   useEffect(() => {
     fitCaptionToSingleLine();
@@ -141,16 +151,24 @@ const FeaturedEventImage: React.FC<FeaturedEventImageProps> = ({ event, onClick 
           borderRadius: '4px',
           overflow: 'hidden',
         }}
-        className={`border border-gray-200 dark:border-gray-800 shadow-sm group/featured ${
+        className={`border border-gray-200 dark:border-gray-800 shadow-sm group/featured transition-colors ${
+          !isLoaded ? 'min-w-[260px] sm:min-w-[380px] min-h-[200px] sm:min-h-[260px] bg-gray-100 dark:bg-[#1f242c]' : ''
+        } ${
           onClick ? 'cursor-pointer' : ''
         }`}
       >
         <img
+          ref={imgRef}
           src={currentSrc}
           alt={parsed.captionTitle}
           loading="eager"
+          decoding="async"
+          fetchPriority="high"
           referrerPolicy="no-referrer"
-          onLoad={fitCaptionToSingleLine}
+          onLoad={() => {
+            setIsLoaded(true);
+            fitCaptionToSingleLine();
+          }}
           onError={handleImageError}
           style={{
             display: 'block',

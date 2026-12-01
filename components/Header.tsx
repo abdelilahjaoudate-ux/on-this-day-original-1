@@ -196,7 +196,7 @@ const Header: React.FC<HeaderProps> = ({
       <div 
         className="relative py-4 md:pt-16 md:pb-10 flex flex-col justify-center items-center bg-cover bg-center px-3 md:px-6" 
         style={{ 
-            backgroundImage: 'url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop")',
+            backgroundImage: 'url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=75&w=1200&auto=format&fit=crop")',
             backgroundPosition: 'center 40%'
         }}
       >

@@ -138,6 +138,11 @@ function injectRouteMetadata(html: string, reqPath: string, origin: string): str
   const safeJsonLd = JSON.stringify(jsonLdObj).replace(/<\/script/gi, "<\\/script");
   const noscriptBlock = buildNoscriptHtml(dayDataForNoscript, title, description);
 
+  const preloadTag =
+    dayDataForNoscript && imageUrl
+      ? `<link rel="preload" as="image" href="${safeImg}" fetchpriority="high" referrerpolicy="no-referrer" />`
+      : "";
+
   return html
     .replace(/<title>.*?<\/title>/is, `<title>${safeTitle}</title>`)
     .replace(/<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i, `<meta name="description" content="${safeDesc}" />`)
@@ -153,6 +158,7 @@ function injectRouteMetadata(html: string, reqPath: string, origin: string): str
       /<script\s+id="dynamic-ld-json"\s+type="application\/ld\+json">[\s\S]*?<\/script>/i,
       `<script id="dynamic-ld-json" type="application/ld+json">${safeJsonLd}</script>`
     )
+    .replace("<!--SSR_PRELOAD_IMAGE-->", preloadTag)
     .replace("<!--SSR_NOSCRIPT_PLACEHOLDER-->", noscriptBlock);
 }
 
