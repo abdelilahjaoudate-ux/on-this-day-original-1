@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/__________________________________1__f14abef1.png" />
+    <title>On This Day World – Today in History, Events &amp; Birthdays</title>
+    <meta name="description" content="Discover what happened today or any day in history on On This Day World. Explore verified events, film, music, sport, inventions, birthdays, deaths &amp; facts." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="On This Day World" />
+    <meta property="og:url" content="/" />
+    <meta property="og:title" content="On This Day World – Today in History, Events &amp; Birthdays" />
+    <meta property="og:description" content="Discover what happened today or any day in history on On This Day World. Explore verified events, film, music, sport, inventions, birthdays, deaths &amp; facts." />
+    <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/1280px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="On This Day World – Today in History, Events &amp; Birthdays" />
+    <meta name="twitter:description" content="Discover what happened today or any day in history on On This Day World. Explore verified events, film, music, sport, inventions, birthdays, deaths &amp; facts." />
+    <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/1280px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg" />
+    <script id="dynamic-ld-json" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "On This Day World",
+        "description": "Discover what happened today or any day in history on On This Day World. Explore verified events, film, music, sport, inventions, birthdays, deaths & facts."
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script>
+      // Prevent browser extensions from crashing when attempting to overwrite read-only window.fetch
+      try {
+        window.addEventListener('error', function (event) {
+          if (
+            (event.filename && event.filename.indexOf('chrome-extension://') === 0) ||
+            (event.message && event.message.indexOf('Cannot set property fetch') !== -1)
+          ) {
+            event.stopImmediatePropagation();
+            event.preventDefault();
+          }
+        }, true);
+
+        var fetchDesc = Object.getOwnPropertyDescriptor(window, 'fetch') || Object.getOwnPropertyDescriptor(Window.prototype, 'fetch');
+        if (fetchDesc && fetchDesc.configurable && fetchDesc.get && !fetchDesc.set) {
+          var currentFetch = window.fetch.bind(window);
+          Object.defineProperty(window, 'fetch', {
+            configurable: true,
+            enumerable: true,
+            get: function () { return currentFetch; },
+            set: function () { /* Ignore external extension overrides */ }
+          });
+        }
+      } catch (err) {
+        // Ignore if environment locks descriptor
+      }
+
+      // Flicker prevention for dark mode
+      try {
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+      } catch (e) {
+        console.warn('Storage or media query is not available:', e);
+      }
+    </script>
+</head>
+  <body>
+    <div id="root"></div>
+    <!--SSR_NOSCRIPT_PLACEHOLDER-->
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
