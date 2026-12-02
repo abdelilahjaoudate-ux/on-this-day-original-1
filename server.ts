@@ -2,16 +2,13 @@ import express from "express";
 import path from "path";
 import { createServer as createViteServer } from "vite";
 import { DayData, ArticleContent, SavedArticle } from "./types";
-import { JANUARY_DATA, FEBRUARY_DATA, AUGUST_DATA, SEPTEMBER_DATA, OCTOBER_DATA, DECEMBER_DATA, DEFAULT_HISTORY_DATA } from "./constants";
+import { DECEMBER_DATA, DEFAULT_HISTORY_DATA } from "./constants";
 import { parseRoute, buildDayPath, buildArchivePath } from "./services/router";
 import { buildDaySeoPayload, cleanPlainText } from "./services/seo";
 import { normalizeDayDataImages } from "./services/imageUtils";
 import { ensureArticleWordCount, generateHighQualityFallbackArticle } from "./services/articleGenerator";
 import fs from "fs/promises";
 import { existsSync } from "fs";
-import { initializeJanuary16OfflineDb, getJanuary16OfflineArticle } from "./services/january16OfflineDb";
-import { initializeJanuary13OfflineDb, getJanuary13OfflineArticle } from "./services/january13OfflineDb";
-import { initializeAugust26OfflineDb, getAugust26OfflineArticle } from "./services/august26OfflineDb";
 
 function escapeHtmlAttr(value: string): string {
   return value
@@ -23,12 +20,7 @@ function escapeHtmlAttr(value: string): string {
 
 function getServerDayData(month: string, day: string): DayData | null {
   let raw: DayData | null = null;
-  if (month === "January" && JANUARY_DATA[day]) raw = JANUARY_DATA[day];
-  else if (month === "February" && FEBRUARY_DATA[day]) raw = FEBRUARY_DATA[day];
-  else if (month === "August" && AUGUST_DATA[day]) raw = AUGUST_DATA[day];
-  else if (month === "September" && SEPTEMBER_DATA[day]) raw = SEPTEMBER_DATA[day];
-  else if (month === "October" && OCTOBER_DATA[day]) raw = OCTOBER_DATA[day];
-  else if (month === "December" && DECEMBER_DATA[day]) raw = DECEMBER_DATA[day];
+  if (month === "December" && DECEMBER_DATA[day]) raw = DECEMBER_DATA[day];
   return raw ? normalizeDayDataImages(raw) : null;
 }
 
@@ -51,11 +43,16 @@ function buildNoscriptHtml(dayData: DayData | null, title: string, description: 
     .map((b) => `<li>${escapeHtmlAttr(b.name)}${b.year ? ` (${escapeHtmlAttr(b.year)})` : ""}</li>`)
     .join("");
 
+  const availableNavLinks = Object.keys(DECEMBER_DATA)
+    .sort((a, b) => Number(a) - Number(b))
+    .map((d) => `<a href="/december/${d}">December ${d}</a>`)
+    .join(" | ");
+
   return `<noscript><main><h1>${safeHeading}</h1><p>${safeDesc}</p>${
     eventsHtml ? `<section><h2>Major Historical Events</h2><ul>${eventsHtml}</ul></section>` : ""
   }${
     birthsHtml ? `<section><h2>Famous Birthdays</h2><ul>${birthsHtml}</ul></section>` : ""
-  }<nav><a href="/">Today in History</a> | <a href="/december/1">December 1</a> | <a href="/december/2">December 2</a> | <a href="/december/3">December 3</a> | <a href="/december/4">December 4</a> | <a href="/december/5">December 5</a> | <a href="/about">About Us</a> | <a href="/contact">Contact Us</a> | <a href="/privacy-policy">Privacy Policy</a></nav></main></noscript>`;
+  }<nav><a href="/">Today in History</a> | ${availableNavLinks} | <a href="/about">About Us</a> | <a href="/contact">Contact Us</a> | <a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-use">Terms of Use</a> | <a href="/disclaimer">Disclaimer</a></nav></main></noscript>`;
 }
 
 function injectRouteMetadata(html: string, reqPath: string, origin: string): string {
@@ -192,6 +189,10 @@ app.get("/api/health", (req, res) => {
   res.json({ status: "ok" });
 });
 
+app.get("/googleaea12a3029a49fff.html", (req, res) => {
+  res.type("text/html").send("google-site-verification: googleaea12a3029a49fff.html");
+});
+
 app.get("/robots.txt", (req, res) => {
   const origin = getRequestOrigin(req);
   res.type("text/plain").send(
@@ -211,11 +212,6 @@ app.get("/sitemap.xml", (req, res) => {
   ];
 
   const monthDatasets: Array<{ month: string; map: Record<string, DayData> }> = [
-    { month: "January", map: JANUARY_DATA },
-    { month: "February", map: FEBRUARY_DATA },
-    { month: "August", map: AUGUST_DATA },
-    { month: "September", map: SEPTEMBER_DATA },
-    { month: "October", map: OCTOBER_DATA },
     { month: "December", map: DECEMBER_DATA },
   ];
 
@@ -369,37 +365,12 @@ app.get("/api/history", (req, res) => {
   const monthStr = month as string;
   const dayStr = day as string;
 
-  if (monthStr === "January" && JANUARY_DATA[dayStr]) {
-    res.json(JANUARY_DATA[dayStr]);
-    return;
-  }
-
-  if (monthStr === "February" && FEBRUARY_DATA[dayStr]) {
-    res.json(FEBRUARY_DATA[dayStr]);
-    return;
-  }
-
-  if (monthStr === "August" && AUGUST_DATA[dayStr]) {
-    res.json(AUGUST_DATA[dayStr]);
-    return;
-  }
-
-  if (monthStr === "September" && SEPTEMBER_DATA[dayStr]) {
-    res.json(SEPTEMBER_DATA[dayStr]);
-    return;
-  }
-
-  if (monthStr === "October" && OCTOBER_DATA[dayStr]) {
-    res.json(OCTOBER_DATA[dayStr]);
-    return;
-  }
-
   if (monthStr === "December" && DECEMBER_DATA[dayStr]) {
     res.json(DECEMBER_DATA[dayStr]);
     return;
   }
 
-  res.json({
+  res.status(404).json({
     ...DEFAULT_HISTORY_DATA,
     date: `${monthStr} ${dayStr}`,
     headline: `${monthStr} ${dayStr} Historical Archive`,
@@ -423,30 +394,6 @@ app.post("/api/full-article", (req, res) => {
       return;
     }
 
-    if (month.toLowerCase() === "january" && day.toString() === "16") {
-      const offlineArticle = getJanuary16OfflineArticle(eventText, year);
-      if (offlineArticle) {
-        res.json(offlineArticle);
-        return;
-      }
-    }
-
-    if (month.toLowerCase() === "january" && day.toString() === "13") {
-      const offlineArticle = getJanuary13OfflineArticle(eventText, year);
-      if (offlineArticle) {
-        res.json(offlineArticle);
-        return;
-      }
-    }
-
-    if (month.toLowerCase() === "august" && day.toString() === "26") {
-      const offlineArticle = getAugust26OfflineArticle(eventText, year);
-      if (offlineArticle) {
-        res.json(offlineArticle);
-        return;
-      }
-    }
-
     const fallback = generateHighQualityFallbackArticle({ text: eventText, year }, month, day);
     res.json(ensureArticleWordCount(fallback, { text: eventText, year }, month, day));
   } catch (err) {
@@ -457,9 +404,6 @@ app.post("/api/full-article", (req, res) => {
 
 // Setup dev vs production build paths and Vite middlewares
 async function startServer() {
-  await initializeJanuary16OfflineDb().catch(err => console.error("Error in startServer initializing January 16 db:", err));
-  await initializeJanuary13OfflineDb().catch(err => console.error("Error in startServer initializing January 13 db:", err));
-  await initializeAugust26OfflineDb().catch(err => console.error("Error in startServer initializing August 26 db:", err));
 
   if (process.env.NODE_ENV !== "production") {
     const vite = await createViteServer({

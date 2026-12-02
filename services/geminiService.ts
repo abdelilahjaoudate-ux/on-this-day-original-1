@@ -209,27 +209,6 @@ export const fetchFullArticle = async (
     return existingArticle;
   }
 
-  const hasLocalOfflineDb =
-    (month.toLowerCase() === "january" && (day.toString() === "16" || day.toString() === "13")) ||
-    (month.toLowerCase() === "august" && day.toString() === "26");
-
-  if (hasLocalOfflineDb) {
-    try {
-      const response = await fetch(`/api/full-article`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ eventText, year, month, day, existingArticle })
-      });
-      if (response.ok) {
-        const article = await response.json();
-        await saveToPersistentCache(cacheKey, article).catch(() => {});
-        return article;
-      }
-    } catch {
-      // Fallback gracefully below if offline DB request is unavailable
-    }
-  }
-
   if (existingArticle) {
     const curated = ensureArticleWordCount(existingArticle, { text: eventText, year }, month, day);
     await saveToPersistentCache(cacheKey, curated).catch(() => {});

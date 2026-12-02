@@ -1,7 +1,5 @@
 import React, { useState } from 'react';
-import { DAYS } from '../services/sharedConstants';
-
-const AVAILABLE_MONTHS = ['December'];
+import { AVAILABLE_MONTHS, getAvailableDaysForMonth } from '../services/sharedConstants';
 
 interface HeaderProps {
   onSearch: (day: string, month: string, query?: string) => void;
@@ -18,19 +16,35 @@ const Header: React.FC<HeaderProps> = ({
   isLoading,
   onCategoryClick,
   onHomeClick,
-  day = String(new Date().getDate()),
-  month = 'December',
+  day = '1',
+  month = AVAILABLE_MONTHS[0] || 'December',
 }) => {
-  const normalizedMonth = AVAILABLE_MONTHS.includes(month) ? month : 'December';
-  const [selectedDay, setSelectedDay] = useState<string>(day);
+  const normalizedMonth = AVAILABLE_MONTHS.includes(month) ? month : (AVAILABLE_MONTHS[0] || 'December');
+  const availableDays = getAvailableDaysForMonth(normalizedMonth);
+  const normalizedDay = availableDays.includes(day) ? day : (availableDays[0] || '1');
+
+  const [selectedDay, setSelectedDay] = useState<string>(normalizedDay);
   const [selectedMonth, setSelectedMonth] = useState<string>(normalizedMonth);
   const [selectedYear, setSelectedYear] = useState<string>('All Years');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   React.useEffect(() => {
-    if (day) setSelectedDay(day);
-    setSelectedMonth(AVAILABLE_MONTHS.includes(month) ? month : 'December');
+    const nextMonth = AVAILABLE_MONTHS.includes(month) ? month : (AVAILABLE_MONTHS[0] || 'December');
+    const daysForMonth = getAvailableDaysForMonth(nextMonth);
+    const nextDay = daysForMonth.includes(day) ? day : (daysForMonth[0] || '1');
+    setSelectedMonth(nextMonth);
+    setSelectedDay(nextDay);
   }, [day, month]);
+
+  const currentMonthDays = getAvailableDaysForMonth(selectedMonth);
+
+  const handleMonthChange = (nextMonth: string) => {
+    setSelectedMonth(nextMonth);
+    const daysForMonth = getAvailableDaysForMonth(nextMonth);
+    if (!daysForMonth.includes(selectedDay)) {
+      setSelectedDay(daysForMonth[0] || '1');
+    }
+  };
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
@@ -216,18 +230,18 @@ const Header: React.FC<HeaderProps> = ({
                           onChange={(e) => setSelectedDay(e.target.value)}
                           className="w-full h-full bg-transparent text-[13.5px] md:text-[15px] text-white/90 appearance-none cursor-pointer focus:outline-none pl-3 pr-6 md:px-4 font-black uppercase tracking-tight"
                       >
-                          {DAYS.map(d => <option key={d} value={d} className="bg-[#23292f] text-white">{d}</option>)}
+                          {currentMonthDays.map(d => <option key={d} value={d} className="bg-[#23292f] text-white">{d}</option>)}
                       </select>
                       <div className="absolute right-2.5 md:right-3 pointer-events-none text-white/70">
                           <svg className="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7"></path></svg>
                       </div>
                   </div>
 
-                  {/* Month Select (December only) */}
+                  {/* Month Select */}
                   <div className="md:flex-[1.5] h-[46px] md:h-full flex items-center justify-center border-r border-white/15 hover:bg-[#2b3239] cursor-pointer transition-colors relative">
                       <select 
                           value={selectedMonth}
-                          onChange={(e) => setSelectedMonth(e.target.value)}
+                          onChange={(e) => handleMonthChange(e.target.value)}
                           className="w-full h-full bg-transparent text-[13.5px] md:text-[15px] text-white/90 appearance-none cursor-pointer focus:outline-none pl-3 pr-6 md:px-4 font-black uppercase tracking-tight truncate"
                       >
                           {AVAILABLE_MONTHS.map(m => <option key={m} value={m} className="bg-[#23292f] text-white">{m}</option>)}

@@ -11,7 +11,7 @@ import FamousDeaths from './components/FamousDeaths';
 import QuotesFromTheGreats from './components/QuotesFromTheGreats';
 import { DayData, HistoricalEvent, ArticleContent } from './types';
 import { fetchHistoryData, fetchFullArticle, fetchMoreEvents, saveToPersistentCache, getFromPersistentCache } from './services/geminiService';
-import { DEFAULT_HISTORY_DATA, MONTHS } from "./services/sharedConstants";
+import { DEFAULT_HISTORY_DATA, getOrderedAvailableDates } from "./services/sharedConstants";
 import { getInitialWindowDayData, loadDayDataAsync } from "./services/dayDataLoader";
 import { parseRoute, buildDayPath, buildArchivePath, buildLegalPath, getTodayRouteDate, LegalPageSlug } from './services/router';
 import { buildDaySeoPayload, buildArticleSeoPayload, extractDayFeaturedImage } from './services/seo';
@@ -754,19 +754,27 @@ const App: React.FC = () => {
     }, 100);
   };
 
-  const monthIndex = MONTHS.indexOf(currentMonth);
-  const currentDateObj = new Date(2026, monthIndex !== -1 ? monthIndex : 0, parseInt(currentDay) || 1);
-  const prevDateObj = new Date(currentDateObj);
-  prevDateObj.setDate(currentDateObj.getDate() - 1);
-  const nextDateObj = new Date(currentDateObj);
-  nextDateObj.setDate(currentDateObj.getDate() + 1);
+  const orderedDates = getOrderedAvailableDates();
+  const currentDateIdx = orderedDates.findIndex(
+    (d) => d.month === currentMonth && d.day === String(currentDay)
+  );
+  const prevTarget = currentDateIdx > 0 ? orderedDates[currentDateIdx - 1] : null;
+  const nextTarget =
+    currentDateIdx !== -1 && currentDateIdx < orderedDates.length - 1
+      ? orderedDates[currentDateIdx + 1]
+      : null;
 
-  const prevLabel = `${MONTHS[prevDateObj.getMonth()].substring(0, 3).toUpperCase()} ${prevDateObj.getDate()}`;
-  const nextLabel = `${MONTHS[nextDateObj.getMonth()].substring(0, 3).toUpperCase()} ${nextDateObj.getDate()}`;
+  const prevLabel = prevTarget
+    ? `${prevTarget.month.substring(0, 3).toUpperCase()} ${prevTarget.day}`
+    : '';
+  const nextLabel = nextTarget
+    ? `${nextTarget.month.substring(0, 3).toUpperCase()} ${nextTarget.day}`
+    : '';
 
   const navigateDay = (direction: 'next' | 'prev') => {
-    const targetDate = direction === 'next' ? nextDateObj : prevDateObj;
-    handleSearch(targetDate.getDate().toString(), MONTHS[targetDate.getMonth()]);
+    const target = direction === 'next' ? nextTarget : prevTarget;
+    if (!target) return;
+    handleSearch(target.day, target.month);
   };
 
   const shortMonth = currentMonth.substring(0, 3);
@@ -955,42 +963,45 @@ const App: React.FC = () => {
     );
   }
 
-  const prevMonthName = MONTHS[prevDateObj.getMonth()];
-  const prevDayStr = prevDateObj.getDate().toString();
-  const nextMonthName = MONTHS[nextDateObj.getMonth()];
-  const nextDayStr = nextDateObj.getDate().toString();
-
   return (
     <div className="min-h-screen bg-white dark:bg-[#0d1117] font-sans text-gray-800 dark:text-gray-200 transition-colors duration-300">
       <Header onSearch={handleSearch} isLoading={isLoading} headline={data.headline} onCategoryClick={handleCategoryClick} onHomeClick={handleHomeClick} day={currentDay} month={currentMonth} />
       
       <div className="w-full bg-[#23292f] dark:bg-[#23292f] shadow-md h-[48px] md:h-[54px] flex items-center border-b border-black/40 sticky top-[68px] z-40">
         <div className="max-w-[1400px] mx-auto w-full px-3 sm:px-4 flex justify-between sm:justify-center items-center gap-2 sm:gap-5 md:gap-8">
-          <a
-            href={buildDayPath(prevMonthName, prevDayStr)}
-            onClick={(e) => {
-              e.preventDefault();
-              navigateDay('prev');
-            }}
-            className="flex items-center justify-center gap-1.5 md:gap-2 h-[32px] md:h-[34px] min-w-[82px] sm:min-w-[94px] px-2.5 md:px-4 bg-[#191e23] hover:bg-[#2b323b] border border-white/30 hover:border-white/75 text-white rounded-[4px] transition-all font-black text-[12px] sm:text-[13.5px] md:text-[15px] leading-none uppercase tracking-wider whitespace-nowrap shrink-0 active:scale-95 shadow-sm decoration-none"
-          >
-            <span className="text-[#38b6ff] text-[10.5px] md:text-[12px] font-extrabold leading-none">❮</span>
-            <span className="text-white font-black leading-none whitespace-nowrap">{prevLabel}</span>
-          </a>
+          {prevTarget ? (
+            <a
+              href={buildDayPath(prevTarget.month, prevTarget.day)}
+              onClick={(e) => {
+                e.preventDefault();
+                navigateDay('prev');
+              }}
+              className="flex items-center justify-center gap-1.5 md:gap-2 h-[32px] md:h-[34px] min-w-[82px] sm:min-w-[94px] px-2.5 md:px-4 bg-[#191e23] hover:bg-[#2b323b] border border-white/30 hover:border-white/75 text-white rounded-[4px] transition-all font-black text-[12px] sm:text-[13.5px] md:text-[15px] leading-none uppercase tracking-wider whitespace-nowrap shrink-0 active:scale-95 shadow-sm decoration-none"
+            >
+              <span className="text-[#38b6ff] text-[10.5px] md:text-[12px] font-extrabold leading-none">❮</span>
+              <span className="text-white font-black leading-none whitespace-nowrap">{prevLabel}</span>
+            </a>
+          ) : (
+            <div aria-hidden="true" className="min-w-[82px] sm:min-w-[94px] h-[32px] md:h-[34px] shrink-0" />
+          )}
           <div className="text-white font-black text-[15.5px] sm:text-[17.5px] md:text-[19.5px] leading-none uppercase tracking-wider md:tracking-widest px-1.5 md:px-2 whitespace-nowrap text-center truncate">
             {currentMonth} {currentDay}
           </div>
-          <a
-            href={buildDayPath(nextMonthName, nextDayStr)}
-            onClick={(e) => {
-              e.preventDefault();
-              navigateDay('next');
-            }}
-            className="flex items-center justify-center gap-1.5 md:gap-2 h-[32px] md:h-[34px] min-w-[82px] sm:min-w-[94px] px-2.5 md:px-4 bg-[#191e23] hover:bg-[#2b323b] border border-white/30 hover:border-white/75 text-white rounded-[4px] transition-all font-black text-[12px] sm:text-[13.5px] md:text-[15px] leading-none uppercase tracking-wider whitespace-nowrap shrink-0 active:scale-95 shadow-sm decoration-none"
-          >
-            <span className="text-white font-black leading-none whitespace-nowrap">{nextLabel}</span>
-            <span className="text-[#38b6ff] text-[10.5px] md:text-[12px] font-extrabold leading-none">❯</span>
-          </a>
+          {nextTarget ? (
+            <a
+              href={buildDayPath(nextTarget.month, nextTarget.day)}
+              onClick={(e) => {
+                e.preventDefault();
+                navigateDay('next');
+              }}
+              className="flex items-center justify-center gap-1.5 md:gap-2 h-[32px] md:h-[34px] min-w-[82px] sm:min-w-[94px] px-2.5 md:px-4 bg-[#191e23] hover:bg-[#2b323b] border border-white/30 hover:border-white/75 text-white rounded-[4px] transition-all font-black text-[12px] sm:text-[13.5px] md:text-[15px] leading-none uppercase tracking-wider whitespace-nowrap shrink-0 active:scale-95 shadow-sm decoration-none"
+            >
+              <span className="text-white font-black leading-none whitespace-nowrap">{nextLabel}</span>
+              <span className="text-[#38b6ff] text-[10.5px] md:text-[12px] font-extrabold leading-none">❯</span>
+            </a>
+          ) : (
+            <div aria-hidden="true" className="min-w-[82px] sm:min-w-[94px] h-[32px] md:h-[34px] shrink-0" />
+          )}
         </div>
       </div>
 

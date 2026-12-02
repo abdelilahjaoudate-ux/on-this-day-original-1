@@ -9,6 +9,29 @@ export const MONTHS = [
 
 export const DAYS = Array.from({ length: 31 }, (_, i) => (i + 1).toString());
 
+export const AVAILABLE_ARCHIVE_DAYS: Record<string, string[]> = {
+  December: ['1', '2', '3', '4'],
+};
+
+export const AVAILABLE_MONTHS: string[] = Object.keys(AVAILABLE_ARCHIVE_DAYS);
+
+export function getAvailableDaysForMonth(month: string): string[] {
+  return AVAILABLE_ARCHIVE_DAYS[month] || [];
+}
+
+export function getOrderedAvailableDates(): Array<{ month: string; day: string }> {
+  const ordered: Array<{ month: string; day: string }> = [];
+  for (const month of MONTHS) {
+    const days = AVAILABLE_ARCHIVE_DAYS[month];
+    if (days && days.length > 0) {
+      for (const day of days) {
+        ordered.push({ month, day });
+      }
+    }
+  }
+  return ordered;
+}
+
 export const YEARS_EXPLORER = Array.from({ length: 12 }, (_, i) => (2025 - i).toString());
 
 export const FAMOUS_FIGURES_IMAGES: Record<string, string> = normalizePortraitRecord({

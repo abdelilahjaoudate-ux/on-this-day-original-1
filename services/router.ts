@@ -1,4 +1,9 @@
-import { MONTHS } from './sharedConstants';
+import {
+  MONTHS,
+  AVAILABLE_MONTHS,
+  AVAILABLE_ARCHIVE_DAYS,
+  getOrderedAvailableDates,
+} from './sharedConstants';
 
 export type LegalPageSlug = 'about' | 'contact' | 'privacy-policy' | 'terms-of-use' | 'disclaimer';
 
@@ -30,33 +35,19 @@ const LEGAL_SLUGS: Set<string> = new Set([
   'disclaimer',
 ]);
 
-const MAX_DAYS_BY_MONTH: Record<string, number> = {
-  January: 31,
-  February: 29,
-  March: 31,
-  April: 30,
-  May: 31,
-  June: 30,
-  July: 31,
-  August: 31,
-  September: 30,
-  October: 31,
-  November: 30,
-  December: 31,
-};
-
 export function normalizeMonth(rawMonth: string): string | null {
   const cleaned = (rawMonth || '').trim().toLowerCase();
-  const match = MONTHS.find((m) => m.toLowerCase() === cleaned);
+  const match = AVAILABLE_MONTHS.find((m) => m.toLowerCase() === cleaned);
   return match || null;
 }
 
 export function normalizeDay(rawDay: string, month: string): string | null {
-  const num = Number.parseInt((rawDay || '').trim(), 10);
-  if (!Number.isFinite(num) || String(num) !== (rawDay || '').trim()) return null;
-  const maxDays = MAX_DAYS_BY_MONTH[month] || 31;
-  if (num < 1 || num > maxDays) return null;
-  return String(num);
+  const trimmed = (rawDay || '').trim();
+  const num = Number.parseInt(trimmed, 10);
+  if (!Number.isFinite(num) || String(num) !== trimmed) return null;
+  const availableDays = AVAILABLE_ARCHIVE_DAYS[month] || [];
+  const candidate = String(num);
+  return availableDays.includes(candidate) ? candidate : null;
 }
 
 export function getCategorySlug(category: string): string {
@@ -65,9 +56,13 @@ export function getCategorySlug(category: string): string {
 
 export function getTodayRouteDate(): { month: string; day: string } {
   const now = new Date();
-  const month = MONTHS[now.getMonth()] || 'December';
-  const day = String(now.getDate());
-  return { month, day };
+  const sysMonth = MONTHS[now.getMonth()];
+  const sysDay = String(now.getDate());
+  if (sysMonth && AVAILABLE_ARCHIVE_DAYS[sysMonth]?.includes(sysDay)) {
+    return { month: sysMonth, day: sysDay };
+  }
+  const ordered = getOrderedAvailableDates();
+  return ordered[ordered.length - 1] || { month: 'December', day: '1' };
 }
 
 export function parseRoute(pathname: string): ParsedRoute {
