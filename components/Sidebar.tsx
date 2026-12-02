@@ -350,9 +350,16 @@ const Sidebar: React.FC<SidebarProps> = ({ birthdays, celebrities, deaths, milit
             />
           </div>
           
-          <div className="border-t border-gray-800/80 mt-3 pt-2.5 w-full">
-            <span className="text-[14px] md:text-[15.5px] font-black text-[#0099ff] dark:text-[#38bcf8] uppercase tracking-[0.05em] block">
-              {month.toUpperCase()} {day}{activeFact.year ? `, ${activeFact.year}` : ''}
+          <div className="border-t border-gray-800/80 mt-3 pt-2.5 w-full" dir="auto">
+            <span className="inline-flex flex-wrap items-center gap-x-1.5 text-[14px] md:text-[15.5px] font-black text-[#0099ff] dark:text-[#38bcf8] uppercase tracking-[0.05em]">
+              <span>{month}</span>
+              <span dir="ltr" translate="no" className="notranslate">{day}</span>
+              {activeFact.year && (
+                <>
+                  <span aria-hidden="true" translate="no" className="notranslate opacity-70">•</span>
+                  <span dir="ltr" translate="no" className="notranslate">{activeFact.year}</span>
+                </>
+              )}
             </span>
           </div>
         </div>

@@ -11,6 +11,10 @@ interface FunFactBannerProps {
 const FunFactBanner: React.FC<FunFactBannerProps> = ({ text, date, year, variant = 'did-you-know' }) => {
   const isDidYouKnow = variant === 'did-you-know';
   
+  const dateMatch = (date || '').trim().match(/^(.+?)\s+(\d{1,2})$/);
+  const monthLabel = dateMatch ? dateMatch[1] : date;
+  const dayLabel = dateMatch ? dateMatch[2] : '';
+
   return (
     <div className="flex flex-col items-center w-full mt-6 mb-6 md:mt-8 md:mb-8 px-0">
       <div className="w-full bg-[#1a1d21] dark:bg-[#161b22] rounded-[10px] p-4 md:p-6 flex flex-col shadow-2xl border border-black/30 relative overflow-hidden group transition-all hover:bg-[#1f2329]">
@@ -52,8 +56,17 @@ const FunFactBanner: React.FC<FunFactBannerProps> = ({ text, date, year, variant
         </div>
         
         <div className="pt-3 border-t border-white/10 mt-3.5 w-full text-start" dir="auto">
-          <span className="text-[#0099ff] font-black text-[14.5px] md:text-[19.5px] uppercase tracking-[0.05em] leading-none block">
-            {date}{year ? `, ${year}` : ''}
+          <span className="inline-flex flex-wrap items-center gap-x-2 text-[#0099ff] font-black text-[14.5px] md:text-[19.5px] uppercase tracking-[0.05em] leading-none">
+            <span>{monthLabel}</span>
+            {dayLabel && (
+              <span dir="ltr" translate="no" className="notranslate">{dayLabel}</span>
+            )}
+            {year && (
+              <>
+                <span aria-hidden="true" translate="no" className="notranslate opacity-70">•</span>
+                <span dir="ltr" translate="no" className="notranslate">{year}</span>
+              </>
+            )}
           </span>
         </div>
       </div>
