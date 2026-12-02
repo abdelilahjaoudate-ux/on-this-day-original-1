@@ -11,7 +11,9 @@ export type ParsedRoute =
   | { type: 'home'; month: string; day: string }
   | { type: 'day'; month: string; day: string }
   | { type: 'archive'; month: string; day: string; category: string }
-  | { type: 'legal'; page: LegalPageSlug };
+  | { type: 'article'; month: string; day: string; slug: string }
+  | { type: 'legal'; page: LegalPageSlug }
+  | { type: 'not-found'; path: string };
 
 const CATEGORY_TO_SLUG: Record<string, string> = {
   General: 'general',
@@ -82,17 +84,20 @@ export function parseRoute(pathname: string): ParsedRoute {
     if (month) {
       const day = normalizeDay(segments[1], month);
       if (day) {
+        if (segments.length === 2) {
+          return { type: 'day', month, day };
+        }
         if (segments.length === 3 && SLUG_TO_CATEGORY[segments[2]]) {
           return { type: 'archive', month, day, category: SLUG_TO_CATEGORY[segments[2]] };
         }
-        if (segments.length === 2) {
-          return { type: 'day', month, day };
+        if (segments.length === 4 && segments[2] === 'article' && segments[3]) {
+          return { type: 'article', month, day, slug: segments[3] };
         }
       }
     }
   }
 
-  return { type: 'home', ...getTodayRouteDate() };
+  return { type: 'not-found', path: cleanPath };
 }
 
 export function buildDayPath(month: string, day: string): string {
@@ -101,6 +106,10 @@ export function buildDayPath(month: string, day: string): string {
 
 export function buildArchivePath(month: string, day: string, category: string): string {
   return `/${month.toLowerCase()}/${day}/${getCategorySlug(category)}`;
+}
+
+export function buildArticlePath(month: string, day: string, slug: string): string {
+  return `/${month.toLowerCase()}/${day}/article/${encodeURIComponent(slug.trim().toLowerCase())}`;
 }
 
 export function buildLegalPath(page: LegalPageSlug): string {

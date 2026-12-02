@@ -3,12 +3,21 @@ import path from "path";
 import { createServer as createViteServer } from "vite";
 import { DayData, ArticleContent, SavedArticle } from "./types";
 import { DECEMBER_DATA, DEFAULT_HISTORY_DATA } from "./constants";
-import { parseRoute, buildDayPath, buildArchivePath } from "./services/router";
-import { buildDaySeoPayload, cleanPlainText } from "./services/seo";
+import { parseRoute, buildDayPath, buildArchivePath, buildArticlePath } from "./services/router";
+import { buildDaySeoPayload, buildArticleSeoPayload, extractDayFeaturedImage, cleanPlainText } from "./services/seo";
 import { normalizeDayDataImages } from "./services/imageUtils";
 import { ensureArticleWordCount, generateHighQualityFallbackArticle } from "./services/articleGenerator";
+import { findArticleEntryBySlug } from "./services/articleLookup";
+import {
+  buildRobotsTxt,
+  buildSitemapIndexXml,
+  buildCoreSitemapXml,
+  buildDaysSitemapXml,
+  buildArticlesSitemapXml,
+  SitemapMonthDataset,
+} from "./services/sitemapBuilder";
 import fs from "fs/promises";
-import { existsSync } from "fs";
+import { existsSync, statSync } from "fs";
 
 function escapeHtmlAttr(value: string): string {
   return value
@@ -25,10 +34,18 @@ function getServerDayData(month: string, day: string): DayData | null {
 }
 
 function getRequestOrigin(req: express.Request): string {
-  if (process.env.APP_URL) return process.env.APP_URL.replace(/\/+$/, "");
+  if (process.env.PUBLIC_SITE_URL) return process.env.PUBLIC_SITE_URL.replace(/\/+$/, "");
   const proto = req.headers["x-forwarded-proto"]?.toString().split(",")[0] || req.protocol || "https";
-  const host = req.get("host") || `localhost:${PORT}`;
-  return `${proto}://${host}`;
+  const rawHost = req.headers["x-forwarded-host"]?.toString().split(",")[0]?.trim() || req.get("host") || "";
+  if (
+    rawHost &&
+    !/^(localhost|127\.0\.0\.1|0\.0\.0\.0)(:\d+)?$/i.test(rawHost) &&
+    !/\.run\.app$/i.test(rawHost)
+  ) {
+    return `${proto}://${rawHost}`;
+  }
+  if (process.env.APP_URL) return process.env.APP_URL.replace(/\/+$/, "");
+  return `${proto}://${rawHost || `localhost:${PORT}`}`;
 }
 
 function buildNoscriptHtml(dayData: DayData | null, title: string, description: string): string {
@@ -55,8 +72,50 @@ function buildNoscriptHtml(dayData: DayData | null, title: string, description: 
   }<nav><a href="/">Today in History</a> | ${availableNavLinks} | <a href="/about">About Us</a> | <a href="/contact">Contact Us</a> | <a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-use">Terms of Use</a> | <a href="/disclaimer">Disclaimer</a></nav></main></noscript>`;
 }
 
-function injectRouteMetadata(html: string, reqPath: string, origin: string): string {
+function buildArticleNoscriptHtml(
+  article: ArticleContent,
+  month: string,
+  day: string
+): string {
+  const safeTitle = escapeHtmlAttr(article.title);
+  const introParagraphs = (article.introduction || "")
+    .split(/\n\s*\n/)
+    .filter(Boolean)
+    .map((p) => `<p>${escapeHtmlAttr(p)}</p>`)
+    .join("");
+  const sectionsHtml = (article.sections || [])
+    .map(
+      (s) =>
+        `<section><h2>${escapeHtmlAttr(s.heading)}</h2>${(s.content || [])
+          .map((p) => `<p>${escapeHtmlAttr(p)}</p>`)
+          .join("")}</section>`
+    )
+    .join("");
+  const conclusionHtml = article.conclusion
+    ? `<p>${escapeHtmlAttr(article.conclusion)}</p>`
+    : "";
+  const faqsHtml = (article.faqs || []).length
+    ? `<section><h2>Frequently Asked Questions</h2>${(article.faqs || [])
+        .map(
+          (f) =>
+            `<div><h3>${escapeHtmlAttr(f.question)}</h3><p>${escapeHtmlAttr(f.answer)}</p></div>`
+        )
+        .join("")}</section>`
+    : "";
+
+  return `<noscript><main><article><h1>${safeTitle}</h1>${introParagraphs}${sectionsHtml}${conclusionHtml}${faqsHtml}</article><nav><a href="/">Today in History</a> | <a href="${buildDayPath(month, day)}">${escapeHtmlAttr(month)} ${escapeHtmlAttr(day)} in History</a> | <a href="/about">About Us</a> | <a href="/contact">Contact Us</a></nav></main></noscript>`;
+}
+
+function injectRouteMetadata(
+  html: string,
+  reqPath: string,
+  origin: string
+): { html: string; statusCode: number } {
   const parsed = parseRoute(reqPath);
+  let statusCode = 200;
+  let robotsDirective =
+    "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
+  let ogType = "website";
   let title = "On This Day World – Today in History, Events & Birthdays";
   let description =
     "Discover what happened today or any day in history on On This Day World. Explore verified events, film, music, sport, inventions, birthdays, deaths & facts.";
@@ -64,6 +123,7 @@ function injectRouteMetadata(html: string, reqPath: string, origin: string): str
   let imageUrl =
     "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg";
   let dayDataForNoscript: DayData | null = null;
+  let customNoscriptBlock: string | null = null;
   let initialMonth = "December";
   let initialDay = "1";
   let jsonLdObj: Record<string, unknown> = {
@@ -74,7 +134,22 @@ function injectRouteMetadata(html: string, reqPath: string, origin: string): str
     description,
   };
 
-  if (parsed.type === "legal") {
+  if (parsed.type === "not-found") {
+    statusCode = 404;
+    robotsDirective = "noindex, follow";
+    title = "Page Not Found (404) | On This Day World";
+    description =
+      "The requested page could not be found. Explore verified daily historical timelines, biographies, and cultural milestones on On This Day World.";
+    canonicalPath = parsed.path;
+    customNoscriptBlock = `<noscript><main><h1>Page Not Found</h1><p>${escapeHtmlAttr(description)}</p><nav><a href="/">Today in History</a> | <a href="/december/1">December 1</a> | <a href="/december/2">December 2</a> | <a href="/december/3">December 3</a></nav></main></noscript>`;
+    jsonLdObj = {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      name: title,
+      description,
+      url: `${origin}${canonicalPath}`,
+    };
+  } else if (parsed.type === "legal") {
     const legalMeta: Record<string, { title: string; desc: string }> = {
       about: {
         title: "About Us | On This Day World",
@@ -110,6 +185,40 @@ function injectRouteMetadata(html: string, reqPath: string, origin: string): str
       description,
       url: `${origin}${canonicalPath}`,
     };
+  } else if (parsed.type === "article") {
+    initialMonth = parsed.month;
+    initialDay = parsed.day;
+    const dayData = getServerDayData(parsed.month, parsed.day);
+    dayDataForNoscript = dayData;
+    const entry = findArticleEntryBySlug(dayData, parsed.slug);
+
+    if (entry) {
+      ogType = "article";
+      canonicalPath = buildArticlePath(parsed.month, parsed.day, entry.slug);
+      const canonicalUrl = `${origin}${canonicalPath}`;
+      const bestImage = entry.imageUrl || extractDayFeaturedImage(dayData) || imageUrl;
+      imageUrl = bestImage;
+      const seo = buildArticleSeoPayload(
+        entry.article,
+        parsed.month,
+        parsed.day,
+        origin,
+        canonicalUrl,
+        bestImage
+      );
+      title = seo.title;
+      description = seo.description;
+      jsonLdObj = seo.jsonLd;
+      customNoscriptBlock = buildArticleNoscriptHtml(entry.article, parsed.month, parsed.day);
+    } else {
+      statusCode = 404;
+      robotsDirective = "noindex, follow";
+      title = "Article Not Found (404) | On This Day World";
+      description =
+        "The requested historical article could not be found. Browse verified daily history events on On This Day World.";
+      canonicalPath = reqPath;
+      customNoscriptBlock = `<noscript><main><h1>Article Not Found</h1><p>${escapeHtmlAttr(description)}</p><nav><a href="/">Today in History</a> | <a href="${buildDayPath(parsed.month, parsed.day)}">${escapeHtmlAttr(parsed.month)} ${escapeHtmlAttr(parsed.day)}</a></nav></main></noscript>`;
+    }
   } else {
     initialMonth = parsed.month;
     initialDay = parsed.day;
@@ -136,18 +245,21 @@ function injectRouteMetadata(html: string, reqPath: string, origin: string): str
   const canonicalUrl = `${origin}${canonicalPath}`;
   const safeTitle = escapeHtmlAttr(title);
   const safeDesc = escapeHtmlAttr(description);
+  const safeRobots = escapeHtmlAttr(robotsDirective);
+  const safeOgType = escapeHtmlAttr(ogType);
   const safeUrl = escapeHtmlAttr(canonicalUrl);
   const safeImg = escapeHtmlAttr(imageUrl);
   const safeJsonLd = JSON.stringify(jsonLdObj).replace(/<\/script/gi, "<\\/script");
-  const noscriptBlock = buildNoscriptHtml(dayDataForNoscript, title, description);
+  const noscriptBlock =
+    customNoscriptBlock || buildNoscriptHtml(dayDataForNoscript, title, description);
 
   const preloadTag =
-    dayDataForNoscript && imageUrl
+    dayDataForNoscript && imageUrl && statusCode === 200
       ? `<link rel="preload" as="image" href="${safeImg}" fetchpriority="high" referrerpolicy="no-referrer" />`
       : "";
 
   const initialDataScript =
-    dayDataForNoscript && parsed.type !== "legal"
+    dayDataForNoscript && parsed.type !== "legal" && parsed.type !== "not-found"
       ? `<script>window.__INITIAL_DAY_DATA__=${JSON.stringify({
           month: initialMonth,
           day: initialDay,
@@ -160,10 +272,12 @@ function injectRouteMetadata(html: string, reqPath: string, origin: string): str
           .replace(/\u2029/g, "\\u2029")};</script>`
       : "";
 
-  return html
+  const injectedHtml = html
     .replace(/<title>.*?<\/title>/is, `<title>${safeTitle}</title>`)
     .replace(/<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i, `<meta name="description" content="${safeDesc}" />`)
+    .replace(/<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i, `<meta name="robots" content="${safeRobots}" />`)
     .replace(/<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/i, `<link rel="canonical" href="${safeUrl}" />`)
+    .replace(/<meta\s+property="og:type"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:type" content="${safeOgType}" />`)
     .replace(/<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:url" content="${safeUrl}" />`)
     .replace(/<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:title" content="${safeTitle}" />`)
     .replace(/<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:description" content="${safeDesc}" />`)
@@ -178,6 +292,8 @@ function injectRouteMetadata(html: string, reqPath: string, origin: string): str
     .replace("<!--SSR_PRELOAD_IMAGE-->", preloadTag)
     .replace("<!--SSR_NOSCRIPT_PLACEHOLDER-->", noscriptBlock)
     .replace("<!--SSR_INITIAL_DATA-->", initialDataScript);
+
+  return { html: injectedHtml, statusCode };
 }
 
 const app = express();
@@ -193,69 +309,72 @@ app.get("/googleaea12a3029a49fff.html", (req, res) => {
   res.type("text/html").send("google-site-verification: googleaea12a3029a49fff.html");
 });
 
+function getDayLastmodMap(month: string, map: Record<string, DayData>, fallback: string): Record<string, string> {
+  const result: Record<string, string> = {};
+  for (const day of Object.keys(map)) {
+    try {
+      const stat = statSync(path.join(process.cwd(), "data", month, `${day}.ts`));
+      result[day] = stat.mtime.toISOString().slice(0, 10);
+    } catch {
+      result[day] = fallback;
+    }
+  }
+  return result;
+}
+
+function getNormalizedSitemapDatasets(): { datasets: SitemapMonthDataset[]; latestLastmod: string } {
+  const todayIso = new Date().toISOString().slice(0, 10);
+  const normalizedDec: Record<string, DayData> = {};
+  for (const [day, raw] of Object.entries(DECEMBER_DATA)) {
+    normalizedDec[day] = normalizeDayDataImages(raw);
+  }
+  const decLastmods = getDayLastmodMap("December", normalizedDec, todayIso);
+  const latestLastmod = Object.values(decLastmods).sort().pop() || todayIso;
+  return {
+    datasets: [{ month: "December", map: normalizedDec, lastmodByDay: decLastmods }],
+    latestLastmod,
+  };
+}
+
 app.get("/robots.txt", (req, res) => {
   const origin = getRequestOrigin(req);
-  res.type("text/plain").send(
-    `User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`
-  );
+  res.set("Content-Type", "text/plain; charset=utf-8").send(buildRobotsTxt(origin));
 });
 
 app.get("/sitemap.xml", (req, res) => {
   const origin = getRequestOrigin(req);
-  const urlEntries: Array<{ loc: string; changefreq: string; priority: string }> = [
-    { loc: `${origin}/`, changefreq: "daily", priority: "1.0" },
-    { loc: `${origin}/about`, changefreq: "monthly", priority: "0.5" },
-    { loc: `${origin}/contact`, changefreq: "monthly", priority: "0.5" },
-    { loc: `${origin}/privacy-policy`, changefreq: "monthly", priority: "0.4" },
-    { loc: `${origin}/terms-of-use`, changefreq: "monthly", priority: "0.4" },
-    { loc: `${origin}/disclaimer`, changefreq: "monthly", priority: "0.4" },
-  ];
+  const { latestLastmod } = getNormalizedSitemapDatasets();
+  res
+    .set("Content-Type", "application/xml; charset=utf-8")
+    .set("Cache-Control", "public, max-age=3600")
+    .send(buildSitemapIndexXml(origin, latestLastmod));
+});
 
-  const monthDatasets: Array<{ month: string; map: Record<string, DayData> }> = [
-    { month: "December", map: DECEMBER_DATA },
-  ];
+app.get("/sitemap-core.xml", (req, res) => {
+  const origin = getRequestOrigin(req);
+  const { latestLastmod } = getNormalizedSitemapDatasets();
+  res
+    .set("Content-Type", "application/xml; charset=utf-8")
+    .set("Cache-Control", "public, max-age=3600")
+    .send(buildCoreSitemapXml(origin, latestLastmod));
+});
 
-  for (const { month, map } of monthDatasets) {
-    for (const [day, dayData] of Object.entries(map)) {
-      if (dayData && dayData.events && dayData.events.length > 0) {
-        urlEntries.push({
-          loc: `${origin}${buildDayPath(month, day)}`,
-          changefreq: "weekly",
-          priority: "0.9",
-        });
-        if (dayData.moreEvents && dayData.moreEvents.length > 0) {
-          urlEntries.push({ loc: `${origin}${buildArchivePath(month, day, "General")}`, changefreq: "weekly", priority: "0.7" });
-        }
-        if (dayData.moreFirstTimeEver && dayData.moreFirstTimeEver.length > 0) {
-          urlEntries.push({ loc: `${origin}${buildArchivePath(month, day, "First Time Ever")}`, changefreq: "weekly", priority: "0.7" });
-        }
-        if (dayData.moreWar && dayData.moreWar.length > 0) {
-          urlEntries.push({ loc: `${origin}${buildArchivePath(month, day, "War")}`, changefreq: "weekly", priority: "0.7" });
-        }
-        if (dayData.moreFilm && dayData.moreFilm.length > 0) {
-          urlEntries.push({ loc: `${origin}${buildArchivePath(month, day, "Film & TV")}`, changefreq: "weekly", priority: "0.7" });
-        }
-        if (dayData.moreCrimes && dayData.moreCrimes.length > 0) {
-          urlEntries.push({ loc: `${origin}${buildArchivePath(month, day, "Crimes")}`, changefreq: "weekly", priority: "0.7" });
-        }
-        if (dayData.moreMusic && dayData.moreMusic.length > 0) {
-          urlEntries.push({ loc: `${origin}${buildArchivePath(month, day, "Music")}`, changefreq: "weekly", priority: "0.7" });
-        }
-        if (dayData.moreSport && dayData.moreSport.length > 0) {
-          urlEntries.push({ loc: `${origin}${buildArchivePath(month, day, "Sport")}`, changefreq: "weekly", priority: "0.7" });
-        }
-      }
-    }
-  }
+app.get("/sitemap-days.xml", (req, res) => {
+  const origin = getRequestOrigin(req);
+  const { datasets, latestLastmod } = getNormalizedSitemapDatasets();
+  res
+    .set("Content-Type", "application/xml; charset=utf-8")
+    .set("Cache-Control", "public, max-age=3600")
+    .send(buildDaysSitemapXml(origin, datasets, latestLastmod));
+});
 
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urlEntries
-    .map(
-      (entry) =>
-        `  <url><loc>${escapeHtmlAttr(entry.loc)}</loc><changefreq>${entry.changefreq}</changefreq><priority>${entry.priority}</priority></url>`
-    )
-    .join("\n")}\n</urlset>`;
-
-  res.type("application/xml").send(xml);
+app.get("/sitemap-articles.xml", (req, res) => {
+  const origin = getRequestOrigin(req);
+  const { datasets, latestLastmod } = getNormalizedSitemapDatasets();
+  res
+    .set("Content-Type", "application/xml; charset=utf-8")
+    .set("Cache-Control", "public, max-age=3600")
+    .send(buildArticlesSitemapXml(origin, datasets, latestLastmod));
 });
 
 const SAVED_ARTICLES_FILE = path.join(process.cwd(), "data", "saved_articles.json");
@@ -427,8 +546,12 @@ async function startServer() {
       try {
         const rawTemplate = await fs.readFile(path.join(process.cwd(), "index.html"), "utf-8");
         const transformed = await vite.transformIndexHtml(req.originalUrl, rawTemplate);
-        const withMeta = injectRouteMetadata(transformed, req.path, getRequestOrigin(req));
-        res.status(200).set({ "Content-Type": "text/html" }).end(withMeta);
+        const { html: withMeta, statusCode } = injectRouteMetadata(
+          transformed,
+          req.path,
+          getRequestOrigin(req)
+        );
+        res.status(statusCode).set({ "Content-Type": "text/html; charset=utf-8" }).end(withMeta);
       } catch (err) {
         vite.ssrFixStacktrace(err as Error);
         next(err);
@@ -439,13 +562,17 @@ async function startServer() {
   } else {
     const distPath = path.join(process.cwd(), "dist");
     app.use(express.static(distPath));
-    app.get('*all', async (req, res) => {
+    app.get("*all", async (req, res) => {
       try {
-        const html = await fs.readFile(path.join(distPath, 'index.html'), 'utf-8');
-        const withMeta = injectRouteMetadata(html, req.path, getRequestOrigin(req));
-        res.status(200).set({ "Content-Type": "text/html" }).send(withMeta);
+        const html = await fs.readFile(path.join(distPath, "index.html"), "utf-8");
+        const { html: withMeta, statusCode } = injectRouteMetadata(
+          html,
+          req.path,
+          getRequestOrigin(req)
+        );
+        res.status(statusCode).set({ "Content-Type": "text/html; charset=utf-8" }).send(withMeta);
       } catch {
-        res.sendFile(path.join(distPath, 'index.html'));
+        res.sendFile(path.join(distPath, "index.html"));
       }
     });
   }

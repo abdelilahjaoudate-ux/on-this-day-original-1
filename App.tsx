@@ -13,8 +13,9 @@ import { DayData, HistoricalEvent, ArticleContent } from './types';
 import { fetchHistoryData, fetchFullArticle, fetchMoreEvents, saveToPersistentCache, getFromPersistentCache } from './services/geminiService';
 import { DEFAULT_HISTORY_DATA, getOrderedAvailableDates } from "./services/sharedConstants";
 import { getInitialWindowDayData, loadDayDataAsync } from "./services/dayDataLoader";
-import { parseRoute, buildDayPath, buildArchivePath, buildLegalPath, getTodayRouteDate, LegalPageSlug } from './services/router';
+import { parseRoute, buildDayPath, buildArchivePath, buildArticlePath, buildLegalPath, getTodayRouteDate, LegalPageSlug } from './services/router';
 import { buildDaySeoPayload, buildArticleSeoPayload, extractDayFeaturedImage } from './services/seo';
+import { findArticleEntryBySlug } from './services/articleLookup';
 import { generateHighQualityFallbackArticle, ensureArticleWordCount, getWordCount } from './services/articleGenerator';
 import { SmartEventRowWithReadMore, SmartArticleParagraph, SmartArticleHeading } from './services/textFit';
 import { extractFeaturedImageFromEvent } from './services/reportParser';
@@ -22,12 +23,20 @@ import { extractFeaturedImageFromEvent } from './services/reportParser';
 const App: React.FC = () => {
   const todayDefault = getTodayRouteDate();
   const initialRoute = typeof window !== 'undefined' ? parseRoute(window.location.pathname) : { type: 'home' as const, ...todayDefault };
-  const initialMonth = initialRoute.type === 'legal' ? todayDefault.month : initialRoute.month;
-  const initialDay = initialRoute.type === 'legal' ? todayDefault.day : initialRoute.day;
+  const initialMonth = (initialRoute.type === 'legal' || initialRoute.type === 'not-found') ? todayDefault.month : initialRoute.month;
+  const initialDay = (initialRoute.type === 'legal' || initialRoute.type === 'not-found') ? todayDefault.day : initialRoute.day;
+  const initialLoadedDay = getInitialWindowDayData(initialMonth, initialDay);
+  const initialArticleMatch =
+    initialRoute.type === 'article' && initialLoadedDay
+      ? findArticleEntryBySlug(initialLoadedDay, initialRoute.slug)
+      : null;
+  const initialNotFound =
+    initialRoute.type === 'not-found' ||
+    Boolean(initialRoute.type === 'article' && initialLoadedDay && !initialArticleMatch);
 
   const [currentDay, setCurrentDay] = useState<string>(initialDay);
   const [currentMonth, setCurrentMonth] = useState<string>(initialMonth);
-  const [data, setData] = useState<DayData>(() => getInitialWindowDayData(initialMonth, initialDay) || DEFAULT_HISTORY_DATA);
+  const [data, setData] = useState<DayData>(() => initialLoadedDay || DEFAULT_HISTORY_DATA);
   const [moreEvents, setMoreEvents] = useState<HistoricalEvent[]>([]);
   const [activeCategory, setActiveCategory] = useState<string>(initialRoute.type === 'archive' ? initialRoute.category : "General");
   const [isLoading, setIsLoading] = useState<boolean>(false);
@@ -35,10 +44,16 @@ const App: React.FC = () => {
   const [isDesktop, setIsDesktop] = useState<boolean>(() =>
     typeof window !== 'undefined' ? window.matchMedia('(min-width: 1024px)').matches : true
   );
-  const [activeArticle, setActiveArticle] = useState<ArticleContent | null>(null);
+  const [activeArticle, setActiveArticle] = useState<ArticleContent | null>(
+    initialArticleMatch ? initialArticleMatch.article : null
+  );
   const [activeLegalPage, setActiveLegalPage] = useState<LegalPageSlug | null>(initialRoute.type === 'legal' ? initialRoute.page : null);
   const [isShowingMore, setIsShowingMore] = useState<boolean>(initialRoute.type === 'archive');
+  const [isNotFound, setIsNotFound] = useState<boolean>(initialNotFound);
   const pendingArchiveCategoryRef = useRef<string | null>(initialRoute.type === 'archive' ? initialRoute.category : null);
+  const pendingArticleSlugRef = useRef<string | null>(
+    initialRoute.type === 'article' && !initialLoadedDay ? initialRoute.slug : null
+  );
   
   // Ref to store scroll position and previous view state
   const scrollPositionRef = useRef<number>(0);
@@ -113,12 +128,17 @@ const App: React.FC = () => {
     title: string,
     description: string,
     imageUrl?: string,
-    jsonLd?: Record<string, unknown>
+    jsonLd?: Record<string, unknown>,
+    options?: { robots?: string; ogType?: string }
   ) => {
     const canonicalUrl = typeof window !== 'undefined' ? window.location.origin + window.location.pathname : '/';
+    const robotsValue = options?.robots || 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+    const ogTypeValue = options?.ogType || 'website';
 
     document.title = title;
     setMetaTag('meta[name="description"]', 'name', 'description', description);
+    setMetaTag('meta[name="robots"]', 'name', 'robots', robotsValue);
+    setMetaTag('meta[property="og:type"]', 'property', 'og:type', ogTypeValue);
     setMetaTag('meta[property="og:title"]', 'property', 'og:title', title);
     setMetaTag('meta[property="og:description"]', 'property', 'og:description', description);
     setMetaTag('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
@@ -139,7 +159,23 @@ const App: React.FC = () => {
     const canonicalUrl = typeof window !== 'undefined' ? window.location.origin + window.location.pathname : '/';
     const dayImage = extractDayFeaturedImage(data);
 
-    if (activeLegalPage) {
+    if (isNotFound) {
+      const notFoundTitle = 'Page Not Found (404) | On This Day World';
+      const notFoundDesc = 'The requested page could not be found. Browse verified daily historical timelines on On This Day World.';
+      updateMetaTags(
+        notFoundTitle,
+        notFoundDesc,
+        dayImage,
+        {
+          '@context': 'https://schema.org',
+          '@type': 'WebPage',
+          name: notFoundTitle,
+          description: notFoundDesc,
+          url: canonicalUrl,
+        },
+        { robots: 'noindex, follow', ogType: 'website' }
+      );
+    } else if (activeLegalPage) {
       const legalTitles: Record<LegalPageSlug, { title: string; desc: string }> = {
         about: {
           title: 'About Us | On This Day World',
@@ -171,8 +207,10 @@ const App: React.FC = () => {
         url: canonicalUrl,
       });
     } else if (activeArticle) {
-      const seo = buildArticleSeoPayload(activeArticle, currentMonth, currentDay, origin, canonicalUrl, dayImage);
-      updateMetaTags(seo.title, seo.description, dayImage, seo.jsonLd);
+      const matchedEntry = activeArticle.urlSlug ? findArticleEntryBySlug(data, activeArticle.urlSlug) : null;
+      const articleImg = matchedEntry?.imageUrl || dayImage;
+      const seo = buildArticleSeoPayload(activeArticle, currentMonth, currentDay, origin, canonicalUrl, articleImg);
+      updateMetaTags(seo.title, seo.description, articleImg, seo.jsonLd, { ogType: 'article' });
     } else if (isShowingMore) {
       const seo = buildDaySeoPayload(data, currentMonth, currentDay, origin, {
         archiveCategory: activeCategory,
@@ -183,7 +221,7 @@ const App: React.FC = () => {
       const seo = buildDaySeoPayload(data, currentMonth, currentDay, origin, { isHome });
       updateMetaTags(seo.title, seo.description, seo.imageUrl, seo.jsonLd);
     }
-  }, [activeLegalPage, activeArticle, isShowingMore, activeCategory, currentMonth, currentDay, data]);
+  }, [isNotFound, activeLegalPage, activeArticle, isShowingMore, activeCategory, currentMonth, currentDay, data]);
 
   // Helper to get category metadata for consistent branding
   const getCategoryMeta = (cat: string) => {
@@ -405,19 +443,44 @@ const App: React.FC = () => {
       const parsed = parseRoute(window.location.pathname);
       setActiveArticle(null);
       savedViewStateRef.current = null;
-      if (parsed.type === 'legal') {
+      if (parsed.type === 'not-found') {
+        setIsNotFound(true);
+        setActiveLegalPage(null);
+        setIsShowingMore(false);
+        pendingArchiveCategoryRef.current = null;
+        pendingArticleSlugRef.current = null;
+      } else if (parsed.type === 'legal') {
+        setIsNotFound(false);
         setActiveLegalPage(parsed.page);
         setIsShowingMore(false);
         pendingArchiveCategoryRef.current = null;
+        pendingArticleSlugRef.current = null;
       } else {
+        setIsNotFound(false);
         setActiveLegalPage(null);
         setCurrentMonth(parsed.month);
         setCurrentDay(parsed.day);
-        if (parsed.type === 'archive') {
+        if (parsed.type === 'article') {
+          pendingArchiveCategoryRef.current = null;
+          setIsShowingMore(false);
+          if (parsed.month === currentMonth && parsed.day === currentDay && data?.events) {
+            const match = findArticleEntryBySlug(data, parsed.slug);
+            if (match) {
+              setActiveArticle(match.article);
+            } else {
+              setIsNotFound(true);
+            }
+            pendingArticleSlugRef.current = null;
+          } else {
+            pendingArticleSlugRef.current = parsed.slug;
+          }
+        } else if (parsed.type === 'archive') {
+          pendingArticleSlugRef.current = null;
           pendingArchiveCategoryRef.current = parsed.category;
           setActiveCategory(parsed.category);
           setIsShowingMore(true);
         } else {
+          pendingArticleSlugRef.current = null;
           pendingArchiveCategoryRef.current = null;
           setIsShowingMore(false);
         }
@@ -425,7 +488,7 @@ const App: React.FC = () => {
     };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
-  }, []);
+  }, [currentMonth, currentDay, data]);
 
   useEffect(() => {
     let isCancelled = false;
@@ -451,11 +514,26 @@ const App: React.FC = () => {
       setIsShowingMore(true);
     };
 
+    const applyArticleIfPending = (dayObj: DayData) => {
+      const pendingSlug = pendingArticleSlugRef.current;
+      if (!pendingSlug) return;
+      pendingArticleSlugRef.current = null;
+      const entry = findArticleEntryBySlug(dayObj, pendingSlug);
+      if (entry) {
+        setActiveArticle(entry.article);
+        setIsNotFound(false);
+      } else {
+        setActiveArticle(null);
+        setIsNotFound(true);
+      }
+    };
+
     const loadData = async () => {
       const ssrData = getInitialWindowDayData(currentMonth, currentDay);
       if (ssrData) {
         setData(ssrData);
         applyArchiveIfPending(ssrData);
+        applyArticleIfPending(ssrData);
         setIsLoading(false);
         prefetchMoreEventsDelayed(currentDay, currentMonth);
         const cacheKey = `day_${currentMonth}_${currentDay}`.toLowerCase();
@@ -468,6 +546,7 @@ const App: React.FC = () => {
       if (localData) {
         setData(localData);
         applyArchiveIfPending(localData);
+        applyArticleIfPending(localData);
         setIsLoading(false);
         prefetchMoreEventsDelayed(currentDay, currentMonth);
         
@@ -487,6 +566,7 @@ const App: React.FC = () => {
             const finalData = { ...DEFAULT_HISTORY_DATA, ...historyData };
             setData(finalData);
             applyArchiveIfPending(finalData);
+            applyArticleIfPending(finalData);
             setIsLoading(false);
             prefetchMoreEventsDelayed(currentDay, currentMonth);
           }
@@ -517,8 +597,10 @@ const App: React.FC = () => {
     setCurrentMonth(nextMonth);
     setActiveArticle(null);
     setActiveLegalPage(null);
+    setIsNotFound(false);
     setIsShowingMore(false);
     pendingArchiveCategoryRef.current = null;
+    pendingArticleSlugRef.current = null;
     syncUrl(buildDayPath(nextMonth, nextDay));
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
@@ -527,8 +609,10 @@ const App: React.FC = () => {
     const today = getTodayRouteDate();
     setActiveArticle(null);
     setActiveLegalPage(null);
+    setIsNotFound(false);
     setIsShowingMore(false);
     pendingArchiveCategoryRef.current = null;
+    pendingArticleSlugRef.current = null;
     setCurrentMonth(today.month);
     setCurrentDay(today.day);
     syncUrl('/');
@@ -537,8 +621,10 @@ const App: React.FC = () => {
 
   const handleNavigateLegal = (page: LegalPageSlug) => {
     setActiveArticle(null);
+    setIsNotFound(false);
     setIsShowingMore(false);
     pendingArchiveCategoryRef.current = null;
+    pendingArticleSlugRef.current = null;
     setActiveLegalPage(page);
     syncUrl(buildLegalPath(page));
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -553,6 +639,7 @@ const App: React.FC = () => {
       scrollY: window.scrollY
     };
     scrollPositionRef.current = window.scrollY;
+    setIsNotFound(false);
 
     const event = resolveEventAndArticle(rawEvent);
 
@@ -562,6 +649,12 @@ const App: React.FC = () => {
     // Fast path: if the event already has a complete multi-section curated article, display it immediately
     if (event.article && event.article.sections && event.article.sections.length >= 2) {
       setActiveArticle(event.article);
+      if (event.article.urlSlug) {
+        const matched = findArticleEntryBySlug(data, event.article.urlSlug);
+        if (matched) {
+          syncUrl(buildArticlePath(currentMonth, currentDay, matched.slug));
+        }
+      }
       window.scrollTo(0, 0);
       saveToPersistentCache(cacheKey, event.article).catch(() => {});
       return;
@@ -696,6 +789,7 @@ const App: React.FC = () => {
   // Helper function to return to previous view (Archive or Homepage) and restore scroll position
   const handleBackToMain = () => {
     const savedState = savedViewStateRef.current;
+    setIsNotFound(false);
     
     if (savedState && savedState.isShowingMore) {
       // Return to Archive view!
@@ -729,6 +823,7 @@ const App: React.FC = () => {
     savedViewStateRef.current = null;
     setActiveArticle(null);
     setActiveLegalPage(null);
+    setIsNotFound(false);
     setIsShowingMore(false);
     syncUrl(buildDayPath(currentMonth, currentDay));
     setTimeout(() => {
@@ -739,6 +834,7 @@ const App: React.FC = () => {
   const handleCategoryClick = (categoryCode: string) => {
     setActiveArticle(null);
     setActiveLegalPage(null);
+    setIsNotFound(false);
     setIsShowingMore(false);
     syncUrl(buildDayPath(currentMonth, currentDay));
     setTimeout(() => {
@@ -794,6 +890,47 @@ const App: React.FC = () => {
       </div>
     );
   };
+
+  if (isNotFound) {
+    return (
+      <div className="min-h-screen bg-white dark:bg-[#0d1117] font-sans text-gray-900 dark:text-gray-100 transition-colors duration-300 flex flex-col">
+        <Header onSearch={handleSearch} isLoading={isLoading} onCategoryClick={handleCategoryClick} onHomeClick={handleHomeClick} day={currentDay} month={currentMonth} />
+        <main className="flex-grow max-w-[900px] mx-auto w-full px-4 md:px-6 py-14 md:py-20">
+          <div className="bg-white dark:bg-[#161b22] border border-gray-200 dark:border-gray-800 rounded-sm shadow-sm p-8 md:p-12 text-center space-y-6">
+            <div className="text-[52px] md:text-[68px] font-black tracking-tighter text-[#0099ff] leading-none">404</div>
+            <h1 className="text-2xl md:text-4xl font-black tracking-tight text-gray-900 dark:text-white">
+              Historical Page Not Found
+            </h1>
+            <p className="text-gray-600 dark:text-gray-300 max-w-xl mx-auto leading-relaxed">
+              The page or archive link you requested could not be found. Explore our verified daily timelines below or return to the homepage.
+            </p>
+            <div className="flex flex-wrap justify-center gap-3 pt-2">
+              <button
+                onClick={handleHomeClick}
+                className="bg-[#0099ff] hover:bg-[#007acc] text-white font-black uppercase tracking-wider text-[13px] px-6 py-3 rounded-sm transition-colors"
+              >
+                Go to Today in History
+              </button>
+              {orderedDates.map((d) => (
+                <a
+                  key={`${d.month}-${d.day}`}
+                  href={buildDayPath(d.month, d.day)}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleSearch(d.day, d.month);
+                  }}
+                  className="bg-gray-100 dark:bg-[#21262d] hover:border-[#0099ff] border border-gray-200 dark:border-gray-700 text-gray-800 dark:text-gray-200 font-bold text-[13px] px-4 py-3 rounded-sm transition-colors"
+                >
+                  {d.month} {d.day}
+                </a>
+              ))}
+            </div>
+          </div>
+        </main>
+        <Footer onNavigateLegal={handleNavigateLegal} />
+      </div>
+    );
+  }
 
   if (activeLegalPage) {
     return (
