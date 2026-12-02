@@ -5,6 +5,7 @@ import { DayData, ArticleContent, SavedArticle } from "./types";
 import { JANUARY_DATA, FEBRUARY_DATA, AUGUST_DATA, SEPTEMBER_DATA, OCTOBER_DATA, DECEMBER_DATA, DEFAULT_HISTORY_DATA } from "./constants";
 import { parseRoute, buildDayPath, buildArchivePath } from "./services/router";
 import { buildDaySeoPayload, cleanPlainText } from "./services/seo";
+import { normalizeDayDataImages } from "./services/imageUtils";
 import { ensureArticleWordCount, generateHighQualityFallbackArticle } from "./services/articleGenerator";
 import fs from "fs/promises";
 import { existsSync } from "fs";
@@ -21,13 +22,14 @@ function escapeHtmlAttr(value: string): string {
 }
 
 function getServerDayData(month: string, day: string): DayData | null {
-  if (month === "January" && JANUARY_DATA[day]) return JANUARY_DATA[day];
-  if (month === "February" && FEBRUARY_DATA[day]) return FEBRUARY_DATA[day];
-  if (month === "August" && AUGUST_DATA[day]) return AUGUST_DATA[day];
-  if (month === "September" && SEPTEMBER_DATA[day]) return SEPTEMBER_DATA[day];
-  if (month === "October" && OCTOBER_DATA[day]) return OCTOBER_DATA[day];
-  if (month === "December" && DECEMBER_DATA[day]) return DECEMBER_DATA[day];
-  return null;
+  let raw: DayData | null = null;
+  if (month === "January" && JANUARY_DATA[day]) raw = JANUARY_DATA[day];
+  else if (month === "February" && FEBRUARY_DATA[day]) raw = FEBRUARY_DATA[day];
+  else if (month === "August" && AUGUST_DATA[day]) raw = AUGUST_DATA[day];
+  else if (month === "September" && SEPTEMBER_DATA[day]) raw = SEPTEMBER_DATA[day];
+  else if (month === "October" && OCTOBER_DATA[day]) raw = OCTOBER_DATA[day];
+  else if (month === "December" && DECEMBER_DATA[day]) raw = DECEMBER_DATA[day];
+  return raw ? normalizeDayDataImages(raw) : null;
 }
 
 function getRequestOrigin(req: express.Request): string {

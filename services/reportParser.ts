@@ -1,4 +1,5 @@
 import { HistoricalEvent, FeaturedImageMeta } from '../types';
+import { FEATURED_THUMB_WIDTH, normalizeFeaturedEventUrl } from './imageUtils';
 
 export interface ParsedEventWithImage {
   cleanText: string;
@@ -91,11 +92,15 @@ export const extractFeaturedImageFromEvent = (event: HistoricalEvent): ParsedEve
     cleanText = cleanText.replace(inlineMatch[0], '').trim();
   }
 
-  const finalImageUrl =
+  const rawImageUrl =
     parsedUrl ||
     event.featuredImage?.imageUrl ||
     event.imageUrl ||
     null;
+
+  const finalImageUrl = rawImageUrl
+    ? normalizeFeaturedEventUrl(rawImageUrl, FEATURED_THUMB_WIDTH) || rawImageUrl
+    : null;
 
   const finalWikiPage =
     parsedWikiPage ||
@@ -132,14 +137,17 @@ export const parseReportEventsWithFeaturedImage = (rawReport: string): Historica
 
   const flushFeaturedImage = () => {
     if (currentEvent && (pendingImageUrl || pendingImageTitle || pendingWikiPage)) {
+      const normalizedUrl = pendingImageUrl
+        ? normalizeFeaturedEventUrl(pendingImageUrl, FEATURED_THUMB_WIDTH) || pendingImageUrl
+        : '';
       const meta: FeaturedImageMeta = {
         title: pendingImageTitle || currentEvent.title || currentEvent.imageLabel || `Milestone (${currentEvent.year})`,
-        imageUrl: pendingImageUrl,
+        imageUrl: normalizedUrl,
         ...(pendingWikiPage ? { wikipediaPage: pendingWikiPage } : {}),
         credit: 'Wikimedia Commons',
       };
       currentEvent.featuredImage = meta;
-      if (pendingImageUrl) currentEvent.imageUrl = pendingImageUrl;
+      if (normalizedUrl) currentEvent.imageUrl = normalizedUrl;
       if (pendingImageTitle) {
         currentEvent.imageLabel = pendingImageTitle;
         if (!currentEvent.title) currentEvent.title = pendingImageTitle;

@@ -2,6 +2,7 @@ import { DayData, ArticleContent, HistoricalEvent } from "../types";
 import { DEFAULT_HISTORY_DATA } from "./sharedConstants";
 import { loadDayDataAsync } from "./dayDataLoader";
 import { generateHighQualityFallbackArticle, ensureArticleWordCount, getWordCount } from "./articleGenerator";
+import { normalizeDayDataImages, normalizeEventsListImages } from "./imageUtils";
 
 const dataCache: Record<string, DayData> = {};
 
@@ -153,15 +154,17 @@ export const fetchHistoryData = async (day: string, month: string): Promise<DayD
 
   const dynamicDayData = await loadDayDataAsync(month, day);
   if (dynamicDayData) {
-    dataCache[cacheKey] = dynamicDayData;
-    await saveToPersistentCache(cacheKey, dynamicDayData).catch(() => {});
-    return dynamicDayData;
+    const normalized = normalizeDayDataImages(dynamicDayData);
+    dataCache[cacheKey] = normalized;
+    await saveToPersistentCache(cacheKey, normalized).catch(() => {});
+    return normalized;
   }
 
   const persistent = await getFromPersistentCache(cacheKey);
   if (persistent) {
-    dataCache[cacheKey] = persistent;
-    return persistent;
+    const normalized = normalizeDayDataImages(persistent);
+    dataCache[cacheKey] = normalized;
+    return normalized;
   }
 
   return {
@@ -176,7 +179,7 @@ export const fetchMoreEvents = async (day: string, month: string, category: stri
   const cacheKey = `more_events_${normalizedCategory}_${month}_${day}`.toLowerCase();
 
   const persistent = await getFromPersistentCache(cacheKey);
-  if (persistent) return persistent;
+  if (persistent) return normalizeEventsListImages(persistent) || [];
 
   return [];
 };

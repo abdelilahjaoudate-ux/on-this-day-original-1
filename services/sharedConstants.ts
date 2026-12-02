@@ -1,5 +1,6 @@
 import { DayData } from "../types";
 import { STATIC_FIGURES_IMAGES } from "./staticFiguresImages";
+import { normalizePortraitRecord } from "./imageUtils";
 
 export const MONTHS = [
   'January', 'February', 'March', 'April', 'May', 'June',
@@ -10,7 +11,7 @@ export const DAYS = Array.from({ length: 31 }, (_, i) => (i + 1).toString());
 
 export const YEARS_EXPLORER = Array.from({ length: 12 }, (_, i) => (2025 - i).toString());
 
-export const FAMOUS_FIGURES_IMAGES: Record<string, string> = {
+export const FAMOUS_FIGURES_IMAGES: Record<string, string> = normalizePortraitRecord({
   "Historical_Fallback": "https://images.unsplash.com/photo-1585642922950-747f528641a1?q=80&w=400&auto=format&fit=crop",
   ...STATIC_FIGURES_IMAGES,
   "Morris Chestnut": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Morris_Chestnut_in_2010_by_Gage_Skidmore.jpg/330px-Morris_Chestnut_in_2010_by_Gage_Skidmore.jpg",
@@ -50,7 +51,7 @@ export const FAMOUS_FIGURES_IMAGES: Record<string, string> = {
   "Siegfried Sassoon": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Siegfried_Sassoon_by_George_Charles_Beresford_%281915%29.jpg/330px-Siegfried_Sassoon_by_George_Charles_Beresford_%281915%29.jpg",
   "Ethel Waters": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Ethel_Waters_Warnecke.jpg/330px-Ethel_Waters_Warnecke.jpg",
   "Jimmy Buffett": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Jimmy_Buffett_%281980_Promo_Photo%29.jpg/330px-Jimmy_Buffett_%281980_Promo_Photo%29.jpg"
-};
+});
 
 export const GLOBAL_IMAGE_CACHE: Record<string, string> = {
   ...FAMOUS_FIGURES_IMAGES

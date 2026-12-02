@@ -1,5 +1,6 @@
 /// <reference types="vite/client" />
 import { DayData } from "../types";
+import { normalizeDayDataImages } from "./imageUtils";
 
 declare global {
   interface Window {
@@ -27,8 +28,9 @@ export function getInitialWindowDayData(month: string, day: string): DayData | n
     ssr.month?.toLowerCase() === month.toLowerCase() &&
     String(ssr.day) === String(day)
   ) {
-    memoryDayCache[makeKey(month, day)] = ssr.data;
-    return ssr.data;
+    const normalized = normalizeDayDataImages(ssr.data);
+    memoryDayCache[makeKey(month, day)] = normalized;
+    return normalized;
   }
   return memoryDayCache[makeKey(month, day)] || null;
 }
@@ -65,8 +67,9 @@ export async function loadDayDataAsync(month: string, day: string): Promise<DayD
       ) ?? null);
 
     if (resolved) {
-      memoryDayCache[key] = resolved;
-      return resolved;
+      const normalized = normalizeDayDataImages(resolved);
+      memoryDayCache[key] = normalized;
+      return normalized;
     }
   } catch (err) {
     console.warn(`Failed dynamic import for ${normalizedMonth} ${day}:`, err);

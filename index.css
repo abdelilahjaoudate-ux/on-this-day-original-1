@@ -33,3 +33,44 @@ html {
     scrollbar-width: none;
 }
 
+/* Google Translate & RTL (Arabic / Persian / Urdu / Hebrew) compatibility */
+html.translated-rtl,
+html[dir="rtl"],
+html[lang^="ar"],
+html[lang^="fa"],
+html[lang^="ur"],
+html[lang^="he"] {
+  direction: rtl;
+}
+
+html.translated-rtl body,
+html[dir="rtl"] body,
+html[lang^="ar"] body,
+html[lang^="fa"] body,
+html[lang^="ur"] body,
+html[lang^="he"] body {
+  font-family: "Segoe UI", Tahoma, Arial, "Roboto", sans-serif;
+}
+
+html.translated-rtl *,
+html[dir="rtl"] *,
+html[lang^="ar"] *,
+html[lang^="fa"] *,
+html[lang^="ur"] *,
+html[lang^="he"] * {
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+  text-justify: auto !important;
+}
+
+html.translated-rtl .text-left,
+html[dir="rtl"] .text-left,
+html[lang^="ar"] .text-left {
+  text-align: start;
+}
+
+font[style*="vertical-align"] {
+  unicode-bidi: isolate;
+}
+
+

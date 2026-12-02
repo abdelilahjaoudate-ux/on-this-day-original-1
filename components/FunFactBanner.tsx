@@ -47,11 +47,11 @@ const FunFactBanner: React.FC<FunFactBannerProps> = ({ text, date, year, variant
         <div className="w-full">
           <SmartSidebarParagraph
             text={text}
-            className="w-full max-w-none text-[#cbd5e1] text-[15px] md:text-[21.5px] leading-[1.5] md:leading-[1.55] font-sans font-bold text-justify [text-align-last:left] [text-justify:inter-character] [letter-spacing:-0.25px] [word-spacing:-0.5px] hyphens-none"
+            className="w-full max-w-none text-[#cbd5e1] text-[15px] md:text-[21.5px] leading-[1.55] md:leading-[1.6] font-sans font-bold text-start [text-wrap:pretty] hyphens-none"
           />
         </div>
         
-        <div className="pt-3 border-t border-white/10 mt-3.5 w-full text-left">
+        <div className="pt-3 border-t border-white/10 mt-3.5 w-full text-start" dir="auto">
           <span className="text-[#0099ff] font-black text-[14.5px] md:text-[19.5px] uppercase tracking-[0.05em] leading-none block">
             {date}{year ? `, ${year}` : ''}
           </span>

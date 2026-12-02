@@ -346,7 +346,7 @@ const Sidebar: React.FC<SidebarProps> = ({ birthdays, celebrities, deaths, milit
           <div className="w-full">
             <SmartSidebarParagraph
               text={activeFact.text}
-              className="w-full max-w-none text-[14.5px] md:text-[15px] text-gray-200 font-bold leading-normal antialiased select-text text-justify [text-align-last:left] [text-justify:inter-character] [letter-spacing:-0.25px] [word-spacing:-0.5px] hyphens-none"
+              className="w-full max-w-none text-[14.5px] md:text-[15px] text-gray-200 font-bold leading-normal antialiased select-text text-start [text-wrap:pretty] hyphens-none"
             />
           </div>
           
@@ -402,9 +402,9 @@ const Sidebar: React.FC<SidebarProps> = ({ birthdays, celebrities, deaths, milit
                   <div className="w-full pl-1 text-left">
                     <SmartSidebarParagraph
                       yearPrefix={`${record.year}:`}
-                      prefixClassName="text-sky-600 dark:text-[#38bcf8] mr-0.5 font-black"
+                      prefixClassName="text-sky-600 dark:text-[#38bcf8] me-1 font-black"
                       text={record.text}
-                      className="w-full max-w-none text-[14px] text-gray-800 dark:text-[#f8fafc] font-bold leading-[1.4] antialiased text-justify [text-align-last:left] [text-justify:inter-character] [letter-spacing:-0.25px] [word-spacing:-0.5px] hyphens-none"
+                      className="w-full max-w-none text-[14px] text-gray-800 dark:text-[#f8fafc] font-bold leading-[1.45] antialiased text-start [text-wrap:pretty] hyphens-none"
                     />
                   </div>
                </div>
@@ -454,9 +454,9 @@ const Sidebar: React.FC<SidebarProps> = ({ birthdays, celebrities, deaths, milit
                >
                   <SmartSidebarParagraph
                     yearPrefix={`${inv.year}:`}
-                    prefixClassName="text-sky-600 dark:text-[#38bcf8] font-black mr-0.5"
+                    prefixClassName="text-sky-600 dark:text-[#38bcf8] font-black me-1"
                     text={inv.text}
-                    className="w-full max-w-none text-[14px] text-gray-800 dark:text-white font-bold leading-[1.4] antialiased text-justify [text-align-last:left] [text-justify:inter-character] [letter-spacing:-0.25px] [word-spacing:-0.5px] hyphens-none"
+                    className="w-full max-w-none text-[14px] text-gray-800 dark:text-white font-bold leading-[1.45] antialiased text-start [text-wrap:pretty] hyphens-none"
                   />
                </div>
              ))}
