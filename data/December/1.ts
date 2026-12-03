@@ -2519,7 +2519,7 @@ export const December1Data: DayData = {
       year: "1949 — 1993",
       name: "Pablo Escobar",
       description: "Colombian cartel leader who headed the Medellin drug trafficking organization (1949 — 1993).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Pablo_Escobar_Mug.jpg/330px-Pablo_Escobar_Mug.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/P%C3%B3rtico_Hacienda_N%C3%A1poles.JPG/330px-P%C3%B3rtico_Hacienda_N%C3%A1poles.JPG",
       article: {
         title: "Pablo Escobar Colombian Cartel Leader Born in Antioquia Mountain Town",
         seoTitle: "Pablo Escobar Born on December 1, 1949 Historical Profile",
@@ -3879,7 +3879,7 @@ export const December1Data: DayData = {
         year: "1949 — 1993",
         name: "Pablo Escobar",
         description: "Colombian cartel leader",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Pablo_Escobar_Mug.jpg/330px-Pablo_Escobar_Mug.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/P%C3%B3rtico_Hacienda_N%C3%A1poles.JPG/330px-P%C3%B3rtico_Hacienda_N%C3%A1poles.JPG"
       },
       {
         year: "1964 — 2024",

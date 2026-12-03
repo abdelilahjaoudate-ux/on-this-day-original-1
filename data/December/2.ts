@@ -27,35 +27,35 @@ export const December2Data: DayData = {
           {
             heading: "Vienna Falls and Armies Converge East of Brno",
             content: [
-              "Britain joined Austria alongside Russia and Sweden earlier in 1805 to assemble the Third Coalition and drive French armies back out of Germany and northern Italy. Rather than waiting defensively along the Rhine, Napoleon marched the Grande ArmÃ©e rapidly eastward across Bavaria in autumn, trapping Austrian General Karl Mack's forces around Ulm on October 20 and entering Vienna unopposed on November 13.",
-              "Russian General Mikhail Kutuzov escaped immediate encirclement by marching his weary army northeastward out of Lower Austria into Moravia, linking with Austrian survivors and fresh Russian divisions near OlmÃ¼tz (modern Olomouc). Roughly eighty-five thousand allied soldiers faced Napoleon's smaller field force east of Brno by late November, while Marshal Louis-Nicolas Davout's III Corps remained stationed days away near Vienna. Austrian cavalry patrols probed French pickets across the rolling plain without detecting Napoleon's true reserve strength.",
-              "Time worked against Paris. Prussian envoys hovered near Berlin weighing military intervention from the north if Napoleon stalled across Moravia. The French emperor fixed his headquarters near Brno, dispatched aide Anne Jean Marie RenÃ© Savary to Tsar Alexander's camp under flags of truce to project diplomatic hesitation, and ordered French forward troops off the central Pratzen plateau."
+              "Britain joined Austria alongside Russia and Sweden earlier in 1805 to assemble the Third Coalition and drive French armies back out of Germany and northern Italy. Rather than waiting defensively along the Rhine, Napoleon marched the Grande Armée rapidly eastward across Bavaria in autumn, trapping Austrian General Karl Mack's forces around Ulm on October 20 and entering Vienna unopposed on November 13.",
+              "Russian General Mikhail Kutuzov escaped immediate encirclement by marching his weary army northeastward out of Lower Austria into Moravia, linking with Austrian survivors and fresh Russian divisions near Olmütz (modern Olomouc). Roughly eighty-five thousand allied soldiers faced Napoleon's smaller field force east of Brno by late November, while Marshal Louis-Nicolas Davout's III Corps remained stationed days away near Vienna. Austrian cavalry patrols probed French pickets across the rolling plain without detecting Napoleon's true reserve strength.",
+              "Time worked against Paris. Prussian envoys hovered near Berlin weighing military intervention from the north if Napoleon stalled across Moravia. The French emperor fixed his headquarters near Brno, dispatched aide Anne Jean Marie René Savary to Tsar Alexander's camp under flags of truce to project diplomatic hesitation, and ordered French forward troops off the central Pratzen plateau."
             ]
           },
           {
             heading: "Weyrother Drafts a Flank March Along the Goldbach",
             content: [
               "Young aristocratic advisers around Tsar Alexander mistook French restraint for fatigue and pressed for an immediate blow against Napoleon's seemingly exposed southern flank. Austrian Chief of Staff Franz von Weyrother drafted complex offensive orders late on December 1 while Kutuzov, skeptical of the plan yet overruled at imperial headquarters, kept silent or dozed during the nighttime briefing.",
-              "Weyrother directed four heavy columns numbering nearly forty thousand men to march off the southern half of the Pratzen Heights at dawn on December 2, cross the Goldbach stream (called the Å˜Ã­Äka locally), and overrun the villages of Telnitz and Sokolnitz. Coalition planners expected that southern breakthrough to wheel northward and sever Napoleon's supply road toward Vienna.",
-              "Russian General Pyotr Bagration anchored the northern sector opposite the fortified Santon hill along the Brno-OlmÃ¼tz highway. Coalition intelligence missed Marshal Davout's remarkable forced march, as III Corps covered roughly seventy miles out of Vienna within forty-eight hours to shore up the French southern line right before dawn."
+              "Weyrother directed four heavy columns numbering nearly forty thousand men to march off the southern half of the Pratzen Heights at dawn on December 2, cross the Goldbach stream (called the Říčka locally), and overrun the villages of Telnitz and Sokolnitz. Coalition planners expected that southern breakthrough to wheel northward and sever Napoleon's supply road toward Vienna.",
+              "Russian General Pyotr Bagration anchored the northern sector opposite the fortified Santon hill along the Brno-Olmütz highway. Coalition intelligence missed Marshal Davout's remarkable forced march, as III Corps covered roughly seventy miles out of Vienna within forty-eight hours to shore up the French southern line right before dawn."
             ]
           },
           {
             heading: "Soult Storms the Emptied Pratzen Heights",
             content: [
               "Dense valley mist clung to the Goldbach lowlands after sunrise, screening French divisions massed quietly below the western edge of the plateau while hiding coalition movements down the eastern slopes. Combat opened along the southern marshes when Russian vanguard units drove French skirmishers out of Telnitz and Sokolnitz, before Marshal Davout threw General Louis Friant's newly arrived division into freezing orchards and walled gardens to win back those village strongpoints.",
-              "Around nine o'clock, winter sunlight burned brightly through the upper mist, remembered later in French military accounts as the Sun of Austerlitz, allowing Napoleon to watch Russian and Austrian battalions pouring off the heights toward the southern villages. From his command post atop Å½urÃ¡Åˆ hill, he turned to Marshal Nicolas Jean-de-Dieu Soult and asked how rapidly IV Corps could reach the crest. Soult answered under twenty minutes, and Napoleon gave the attack signal.",
-              "Divisions under Louis-Vincent-Joseph Le Blond de Saint-Hilaire and Dominique Vandamme climbed the western slopes directly into the hollowed central ridge, hitting Russian marching columns and Austrian reserve brigades on their exposed flank. Fierce close-quarters fighting erupted around Pratze village and the StarÃ© Vinohrady knoll as Kutuzov rushed Russian Imperial Guard cavalry and infantry backward to seal the breach.",
-              "Napoleon threw Marshal Jean-Baptiste BessiÃ¨res and the French Imperial Guard cavalry into the melee, breaking the Russian Guard in brutal saber combat and securing the crest batteries. By noon French artillery dominated the central heights, splitting Bagration's northern wing cleanly away from the columns jammed along the Goldbach."
+              "Around nine o'clock, winter sunlight burned brightly through the upper mist, remembered later in French military accounts as the Sun of Austerlitz, allowing Napoleon to watch Russian and Austrian battalions pouring off the heights toward the southern villages. From his command post atop Žuráň hill, he turned to Marshal Nicolas Jean-de-Dieu Soult and asked how rapidly IV Corps could reach the crest. Soult answered under twenty minutes, and Napoleon gave the attack signal.",
+              "Divisions under Louis-Vincent-Joseph Le Blond de Saint-Hilaire and Dominique Vandamme climbed the western slopes directly into the hollowed central ridge, hitting Russian marching columns and Austrian reserve brigades on their exposed flank. Fierce close-quarters fighting erupted around Pratze village and the Staré Vinohrady knoll as Kutuzov rushed Russian Imperial Guard cavalry and infantry backward to seal the breach.",
+              "Napoleon threw Marshal Jean-Baptiste Bessières and the French Imperial Guard cavalry into the melee, breaking the Russian Guard in brutal saber combat and securing the crest batteries. By noon French artillery dominated the central heights, splitting Bagration's northern wing cleanly away from the columns jammed along the Goldbach."
             ]
           },
           {
             heading: "Rout Across Satschan and the Treaty of Pressburg",
             content: [
-              "Farther north, Marshal Jean Lannes and Marshal Joachim Murat engaged Bagration squarely along the Brno-OlmÃ¼tz road, blocking any northern relief attempt toward the center. Napoleon wheeled Soult's infantry and reserve cannon southward down the Pratzen slopes behind the southern coalition wing still locked against Davout around Sokolnitz and Telnitz.",
-              "French encirclement closed every eastern escape road, forcing battered Russian and Austrian battalions south across narrow causeways and frozen fishponds near Satschan (Å½atÄany). French artillery batteries pounded the crowded crossings and cracked sections of pond ice, tipping supply wagons and gun carriages into freezing shallows.",
+              "Farther north, Marshal Jean Lannes and Marshal Joachim Murat engaged Bagration squarely along the Brno-Olmütz road, blocking any northern relief attempt toward the center. Napoleon wheeled Soult's infantry and reserve cannon southward down the Pratzen slopes behind the southern coalition wing still locked against Davout around Sokolnitz and Telnitz.",
+              "French encirclement closed every eastern escape road, forcing battered Russian and Austrian battalions south across narrow causeways and frozen fishponds near Satschan (Žatčany). French artillery batteries pounded the crowded crossings and cracked sections of pond ice, tipping supply wagons and gun carriages into freezing shallows.",
               "Napoleon's 30th Imperial Bulletin boasted afterward that twenty thousand retreating soldiers had drowned beneath Lake Satschan's shattered ice. Careful nineteenth-century drainage of those shallow ponds demolished that wartime claim, yielding roughly one hundred fifty horses, dozens of abandoned cannon, and remarkably few human remains.",
-              "Even without exaggerated drownings, Third Coalition losses proved catastrophic. Coalition forces suffered approximately fifteen thousand to sixteen thousand killed or wounded alongside eleven thousand to twelve thousand prisoners, against roughly eight thousand to nine thousand French casualties including about thirteen hundred to fifteen hundred dead. Two days later Emperor Francis II met Napoleon near a roadside mill at SpÃ¡lenÃ½ MlÃ½n to arrange an immediate ceasefire, acknowledging that Habsburg armies could no longer hold the field."
+              "Even without exaggerated drownings, Third Coalition losses proved catastrophic. Coalition forces suffered approximately fifteen thousand to sixteen thousand killed or wounded alongside eleven thousand to twelve thousand prisoners, against roughly eight thousand to nine thousand French casualties including about thirteen hundred to fifteen hundred dead. Two days later Emperor Francis II met Napoleon near a roadside mill at Spálený Mlýn to arrange an immediate ceasefire, acknowledging that Habsburg armies could no longer hold the field."
             ]
           }
         ],
@@ -92,8 +92,8 @@ export const December2Data: DayData = {
           {
             heading: "Latin American Revolutions and Holy Alliance Intervention",
             content: [
-              "Over the fifteen years after Napoleon invaded Spain in 1808, independence armies under SimÃ³n BolÃ­var across northern South America and JosÃ© de San MartÃ­n in the Southern Cone dismantled Madrid's American empire. House Speaker Henry Clay and congressional advocates had urged support for those sister republics for years, and in 1822 Monroe's administration became the first outside government to recognize Mexico and Gran Colombia alongside Chile and the United Provinces of the RÃ­o de la Plata.",
-              "Conservative European courts watched those new republics with growing hostility. After the Congress of Verona in late 1822, the continental Holy Alliance of Russia alongside Prussia and Austria backed French military intervention in Spain, allowing French troops under the Duke of AngoulÃªme to topple Madrid's constitutional ministry and restore absolutist King Ferdinand VII in 1823.",
+              "Over the fifteen years after Napoleon invaded Spain in 1808, independence armies under Simón Bolívar across northern South America and José de San Martín in the Southern Cone dismantled Madrid's American empire. House Speaker Henry Clay and congressional advocates had urged support for those sister republics for years, and in 1822 Monroe's administration became the first outside government to recognize Mexico and Gran Colombia alongside Chile and the United Provinces of the Río de la Plata.",
+              "Conservative European courts watched those new republics with growing hostility. After the Congress of Verona in late 1822, the continental Holy Alliance of Russia alongside Prussia and Austria backed French military intervention in Spain, allowing French troops under the Duke of Angoulême to topple Madrid's constitutional ministry and restore absolutist King Ferdinand VII in 1823.",
               "Officials in Washington and London worried that French warships or combined European fleets might soon cross the Atlantic to restore Spanish colonial rule across the Americas. Tsar Alexander I heightened American alarm even further through an imperial ukase issued on September 4, 1821, claiming exclusive Russian authority down the North American Pacific coast to the fifty-first parallel and barring foreign ships within one hundred Italian miles of Russian-claimed shores under threat of confiscation."
             ]
           },
@@ -155,7 +155,7 @@ export const December2Data: DayData = {
           {
             heading: "Mexican Exile and Buying an Aging Cruiser",
             content: [
-              "Fidel Castro had spent twenty-two months inside the Presidio Modelo prison on the Isle of Pines after leading the failed July 26, 1953 assault on the Moncada Barracks in Santiago de Cuba. His courtroom defense manifesto, History Will Absolve Me, called for restoring constitutional rule and sweeping agrarian reform. When Fulgencio Batista granted a general political amnesty in May 1955, Castro left Cuba for Mexico City, assembling his brother RaÃºl Castro alongside veteran organizer Juan Manuel MÃ¡rquez as second-in-command and Argentine physician Ernesto Che Guevara inside the reorganized 26th of July Movement. Their goal was clear. They wanted to return by sea with an armed vanguard capable of igniting national rebellion.",
+              "Fidel Castro had spent twenty-two months inside the Presidio Modelo prison on the Isle of Pines after leading the failed July 26, 1953 assault on the Moncada Barracks in Santiago de Cuba. His courtroom defense manifesto, History Will Absolve Me, called for restoring constitutional rule and sweeping agrarian reform. When Fulgencio Batista granted a general political amnesty in May 1955, Castro left Cuba for Mexico City, assembling his brother Raúl Castro alongside veteran organizer Juan Manuel Márquez as second-in-command and Argentine physician Ernesto Che Guevara inside the reorganized 26th of July Movement. Their goal was clear. They wanted to return by sea with an armed vanguard capable of igniting national rebellion.",
               "Spanish Republican Army veteran Alberto Bayo drilled the volunteers on a rented ranch outside Mexico City in forced marches, map reading, and small-arms tactics despite brief police arrests in mid-1956. Money raised among Cuban expatriate clubs in Florida and New York financed arms purchases through Mexican dealer Antonio del Conde, who located an aging yacht along the Veracruz coast.",
               "Wheeler Shipbuilding in Brooklyn, New York, had built the diesel cruiser in 1943 for wartime coastal service before its civilian sale. American owner Robert Schuyler Erickson later named the vessel Granma after a family nickname for his wife Hazel. Built for fewer than twenty passengers, the hull underwent hurried engine repairs in Tuxpan while eighty-two men prepared to cross nearly twelve hundred miles of open sea."
             ]
@@ -164,24 +164,24 @@ export const December2Data: DayData = {
             heading: "Seven Stormy Days Across the Gulf of Mexico",
             content: [
               "Shortly after midnight on November 25, 1956, eighty-two rebels crammed onto Granma's narrow decks under former Cuban Navy sailor Norberto Collado as helmsman and slipped out of the Tuxpan River through driving rain despite a Mexican port closure order. Boxes of rifles, spare fuel drums, and rations weighted the wooden craft dangerously low, amplifying every swell as the cruiser entered open Gulf waters.",
-              "Almost every passenger suffered severe seasickness during the first two days while one diesel engine faltered and clogged bilge pumps forced volunteers to bail seawater continuously with buckets. Castro had promised Santiago underground leader Frank PaÃ­s an arrival on November 30 so urban street attacks would pin down Batista's regional garrison.",
-              "Heavy headwinds slowed the vessel sharply, and a fresh emergency hit on the night of December 1 when navigator Roberto Roque fell overboard in rough darkness before crewmen pulled him back on deck. In Santiago de Cuba, Frank PaÃ­s launched the planned urban uprising right on schedule on November 30, briefly seizing police stations before army reinforcements crushed the unsupported fighters and executed several young activists."
+              "Almost every passenger suffered severe seasickness during the first two days while one diesel engine faltered and clogged bilge pumps forced volunteers to bail seawater continuously with buckets. Castro had promised Santiago underground leader Frank País an arrival on November 30 so urban street attacks would pin down Batista's regional garrison.",
+              "Heavy headwinds slowed the vessel sharply, and a fresh emergency hit on the night of December 1 when navigator Roberto Roque fell overboard in rough darkness before crewmen pulled him back on deck. In Santiago de Cuba, Frank País launched the planned urban uprising right on schedule on November 30, briefly seizing police stations before army reinforcements crushed the unsupported fighters and executed several young activists."
             ]
           },
           {
             heading: "Aground in Mangroves at Playa Las Coloradas",
             content: [
-              "Once lookouts sighted Cape Cruz early on December 2, Collado steered toward Niquero to meet supply trucks organized by local organizer Celia SÃ¡nchez, only to strike a hidden mudbank near Los Cayuelos around 6:50 a.m. Castro ordered immediate disembarkation. Eighty-one weary fighters waded ashore through chest-deep mud and red mangrove roots while leaving spare ammunition crates and rations stuck behind. Because the cruiser had grounded miles north of the planned rendezvous point, Celia SÃ¡nchez's waiting trucks and guides never linked with the landing party.",
+              "Once lookouts sighted Cape Cruz early on December 2, Collado steered toward Niquero to meet supply trucks organized by local organizer Celia Sánchez, only to strike a hidden mudbank near Los Cayuelos around 6:50 a.m. Castro ordered immediate disembarkation. Eighty-one weary fighters waded ashore through chest-deep mud and red mangrove roots while leaving spare ammunition crates and rations stuck behind. Because the cruiser had grounded miles north of the planned rendezvous point, Celia Sánchez's waiting trucks and guides never linked with the landing party.",
               "Cuban naval gunboats and reconnaissance planes spotted the stranded cruiser within hours, forcing the soaked column to march eastward by night across unfamiliar cane fields without guides. Che Guevara noted later in his campaign memoir that rebels chewed raw sugar cane stalks for water while stumbling with blistered feet over limestone tracks.",
-              "Three days after landing, on December 5, the exhausted force stopped inside a cane clearing at AlegrÃ­a de PÃ­o to rest under cover of brush. Informants alerted nearby army patrols, bringing Batista's infantry and strafing aircraft down on the clearing in a sudden mid-afternoon ambush. During the gunfire, commander Juan Almeida famously shouted back to soldiers demanding surrender that nobody was surrendering there. Troops killed several rebels on the field and later captured and executed expedition deputy Juan Manuel MÃ¡rquez on December 15."
+              "Three days after landing, on December 5, the exhausted force stopped inside a cane clearing at Alegría de Pío to rest under cover of brush. Informants alerted nearby army patrols, bringing Batista's infantry and strafing aircraft down on the clearing in a sudden mid-afternoon ambush. During the gunfire, commander Juan Almeida famously shouted back to soldiers demanding surrender that nobody was surrendering there. Troops killed several rebels on the field and later captured and executed expedition deputy Juan Manuel Márquez on December 15."
             ]
           },
           {
             heading: "Reunion at Cinco Palmas and Survival in the Sierra",
             content: [
-              "Scattered pairs hid in thickets and dry cane rows for days until influential peasant leader Crescencio PÃ©rez mobilized his local rural network near Purial de Vicana to shelter starving fugitives and guide them toward his brother RamÃ³n PÃ©rez's farm at Cinco Palmas in the Sierra Maestra foothills. There, on December 18, Fidel Castro reunited with RaÃºl Castro's band.",
-              "Official Cuban histories later popularized a round count of twelve survivors entering the Sierra, echoing biblical tradition; participant records and independent historians show between seventeen and twenty-two of the eighty-two expeditionaries actually survived to regroup alongside future commanders Juan Almeida Bosque, Camilo Cienfuegos, Ramiro ValdÃ©s, and wounded doctor Che Guevara. Once they counted seven working rifles between their two bands, Fidel declared that the war was now winnable.",
-              "Steep mountain ridges shielded the tiny Rebel Army while Frank PaÃ­s in Santiago and Celia SÃ¡nchez near Manzanillo routed fresh recruits, field boots, and medicine up rural trails. Two years of expanding guerrilla campaigns across eastern and central Cuba broke Batista's army until the dictator fled Havana early on January 1, 1959."
+              "Scattered pairs hid in thickets and dry cane rows for days until influential peasant leader Crescencio Pérez mobilized his local rural network near Purial de Vicana to shelter starving fugitives and guide them toward his brother Ramón Pérez's farm at Cinco Palmas in the Sierra Maestra foothills. There, on December 18, Fidel Castro reunited with Raúl Castro's band.",
+              "Official Cuban histories later popularized a round count of twelve survivors entering the Sierra, echoing biblical tradition; participant records and independent historians show between seventeen and twenty-two of the eighty-two expeditionaries actually survived to regroup alongside future commanders Juan Almeida Bosque, Camilo Cienfuegos, Ramiro Valdés, and wounded doctor Che Guevara. Once they counted seven working rifles between their two bands, Fidel declared that the war was now winnable.",
+              "Steep mountain ridges shielded the tiny Rebel Army while Frank País in Santiago and Celia Sánchez near Manzanillo routed fresh recruits, field boots, and medicine up rural trails. Two years of expanding guerrilla campaigns across eastern and central Cuba broke Batista's army until the dictator fled Havana early on January 1, 1959."
             ]
           }
         ],
@@ -468,28 +468,28 @@ export const December2Data: DayData = {
         year: "1962",
         urlSlug: "mike-mansfield-questions-vietnam-escalation-1962",
         metaDescription: "During Saigon briefings on December 2, 1962, Senate Majority Leader Mike Mansfield rejected upbeat U.S. projections regarding South Vietnam's war effort.",
-        introduction: "High-level briefings inside Saigon's Gia Long Palace on December 2, 1962, exposed a widening rift inside American leadership over the trajectory of the Vietnam War. Visiting at President John F. Kennedy's direct request, Senate Majority Leader Mike Mansfield listened as South Vietnamese leaders and American officials presented confident projections on counterinsurgency, only to withhold the reassuring public endorsement visiting Washington delegations routinely supplied.\n\nMansfield carried rare personal credibility on Southeast Asia. A former professor of Far Eastern history at Montana State University, he had championed South Vietnamese President NgÃ´ ÄÃ¬nh Diá»‡m during the mid-1950s and backed initial American aid packages. Seeing Saigon firsthand seven years later convinced the Democratic floor leader that billions of dollars in American support had left South Vietnam weaker and more dangerously dependent on United States military backing than ever before.",
+        introduction: "High-level briefings inside Saigon's Gia Long Palace on December 2, 1962, exposed a widening rift inside American leadership over the trajectory of the Vietnam War. Visiting at President John F. Kennedy's direct request, Senate Majority Leader Mike Mansfield listened as South Vietnamese leaders and American officials presented confident projections on counterinsurgency, only to withhold the reassuring public endorsement visiting Washington delegations routinely supplied.\n\nMansfield carried rare personal credibility on Southeast Asia. A former professor of Far Eastern history at Montana State University, he had championed South Vietnamese President Ngô Đình Diệm during the mid-1950s and backed initial American aid packages. Seeing Saigon firsthand seven years later convinced the Democratic floor leader that billions of dollars in American support had left South Vietnam weaker and more dangerously dependent on United States military backing than ever before.",
         sections: [
           {
             heading: "Kennedy Dispatches a Bipartisan Senate Delegation",
             content: [
-              "President Kennedy asked Mansfield in autumn 1962 to lead a four-senator fact-finding mission across Europe and Asia with priority stops in Berlin and Saigon. Alongside Mansfield traveled Rhode Island Democrat Claiborne Pell, Delaware Republican J. Caleb Boggs, and Massachusetts Democrat Benjamin A. Smith II, a close Kennedy family confidant who held Kennedy's former Senate seat. Kennedy anticipated that a trusted Democratic ally with long ties to Diá»‡m would confirm administration claims that expanded American advisory support was turning the tide.",
+              "President Kennedy asked Mansfield in autumn 1962 to lead a four-senator fact-finding mission across Europe and Asia with priority stops in Berlin and Saigon. Alongside Mansfield traveled Rhode Island Democrat Claiborne Pell, Delaware Republican J. Caleb Boggs, and Massachusetts Democrat Benjamin A. Smith II, a close Kennedy family confidant who held Kennedy's former Senate seat. Kennedy anticipated that a trusted Democratic ally with long ties to Diệm would confirm administration claims that expanded American advisory support was turning the tide.",
               "American policy had escalated steadily following the 1961 mission led by General Maxwell Taylor and White House adviser Walt Rostow, which spurred larger helicopter shipments and expanded military advisory deployments. By late 1962, roughly eleven thousand American military personnel operated inside South Vietnam under Military Assistance Command, Vietnam, headed by General Paul Harkins. United States crews ferried South Vietnamese battalions into rural skirmishes while Washington officials briefed reporters on rising Viet Cong casualties and captured weapons.",
-              "Mansfield arrived in Southeast Asia determined to measure glowing embassy charts against concrete realities on the ground. Unlike colleagues who accepted military tours passively, the Montana senator carried vivid memories of his 1955 inspection visit when Diá»‡m had just consolidated authority after surviving armed sect rebellions. Years of quiet Senate Foreign Relations Committee work had also taught Mansfield how fragile postcolonial governments looked up close once foreign aid dried up."
+              "Mansfield arrived in Southeast Asia determined to measure glowing embassy charts against concrete realities on the ground. Unlike colleagues who accepted military tours passively, the Montana senator carried vivid memories of his 1955 inspection visit when Diệm had just consolidated authority after surviving armed sect rebellions. Years of quiet Senate Foreign Relations Committee work had also taught Mansfield how fragile postcolonial governments looked up close once foreign aid dried up."
             ]
           },
           {
             heading: "Briefings at Gia Long Palace and Embassy Disputes",
             content: [
-              "Across December 1 through December 3, Mansfield and his colleagues held intensive meetings in Saigon with President NgÃ´ ÄÃ¬nh Diá»‡m, his powerful brother NgÃ´ ÄÃ¬nh Nhu, Ambassador Frederick E. Nolting Jr., and General Harkins. Much of the discussion centered on the Strategic Hamlet Program, a vast counterinsurgency campaign relocating rural peasants into fortified villages intended to sever guerrilla supply lines. Nhu asserted during the meetings that the program would require three full years to complete nationwide.",
-              "Diá»‡m spoke in sweeping, rigid monologues that struck Mansfield as detached from rural grievances outside the capital. Outside formal palace rooms, Mansfield sought blunt assessments from lower-ranking diplomats and American correspondents stationed in Saigon, including reporters skeptical of official military body counts. Several journalists told the visiting senators that South Vietnamese units avoided aggressive night patrolling while rural villagers resented forced relocations into guarded hamlets built with unpaid peasant labor.",
+              "Across December 1 through December 3, Mansfield and his colleagues held intensive meetings in Saigon with President Ngô Đình Diệm, his powerful brother Ngô Đình Nhu, Ambassador Frederick E. Nolting Jr., and General Harkins. Much of the discussion centered on the Strategic Hamlet Program, a vast counterinsurgency campaign relocating rural peasants into fortified villages intended to sever guerrilla supply lines. Nhu asserted during the meetings that the program would require three full years to complete nationwide.",
+              "Diệm spoke in sweeping, rigid monologues that struck Mansfield as detached from rural grievances outside the capital. Outside formal palace rooms, Mansfield sought blunt assessments from lower-ranking diplomats and American correspondents stationed in Saigon, including reporters skeptical of official military body counts. Several journalists told the visiting senators that South Vietnamese units avoided aggressive night patrolling while rural villagers resented forced relocations into guarded hamlets built with unpaid peasant labor.",
               "Embassy leaders under Ambassador Nolting pressed the senators hard to accept upbeat statistical trends pointing toward steady pacification. Mansfield grew visibly disillusioned by the sharp contradiction between optimistic American charts and warnings that Viet Cong insurgents still governed vast stretches of countryside after dark. Every reassuring briefing only deepened his fear that Washington was deceiving itself."
             ]
           },
           {
             heading: "Rejecting Official Optimism Inside Saigon",
             content: [
-              "Breaking sharply with prior congressional visitors on December 2 and upon departing South Vietnam, Mansfield refused to echo optimistic statements predicting imminent victory against the insurgency. Correspondents covering the delegation noticed immediately that the Senate's top Democrat declined to endorse Ambassador Nolting's rosy narrative. His skepticism carried exceptional weight in Washington precisely because Mansfield was no anti-interventionist ideologue; during the 1954 Geneva crisis and 1955 Saigon power struggles, he had defended Diá»‡m fiercely on Capitol Hill.",
+              "Breaking sharply with prior congressional visitors on December 2 and upon departing South Vietnam, Mansfield refused to echo optimistic statements predicting imminent victory against the insurgency. Correspondents covering the delegation noticed immediately that the Senate's top Democrat declined to endorse Ambassador Nolting's rosy narrative. His skepticism carried exceptional weight in Washington precisely because Mansfield was no anti-interventionist ideologue; during the 1954 Geneva crisis and 1955 Saigon power struggles, he had defended Diệm fiercely on Capitol Hill.",
               "Before leaving Southeast Asia, Mansfield also reviewed conditions in Laos and neighboring capitals, reinforcing his conviction that American military advisers could not manufacture popular political support for fragile client regimes. Once back in Washington, he refused to bury his conclusions in polite diplomatic language or soften unpleasant truths for the White House.",
               "On December 18, 1962, Mansfield delivered a confidential memorandum directly to President Kennedy arguing that seven years and roughly two billion dollars in American aid had left South Vietnam once again at the beginning of the beginning. He warned that the United States risked sliding from an advisory role into direct combat responsibility for a government whose survival rested almost entirely on American money and weapons."
             ]
@@ -503,7 +503,7 @@ export const December2Data: DayData = {
             ]
           }
         ],
-        conclusion: "Mansfield's refusal in December 1962 to validate Saigon's official optimism opened the first major congressional breach inside American Vietnam policy. Although his warnings failed to stop Buddhist street protests, the November 1963 coup against Diá»‡m, or massive American ground deployments under Lyndon Johnson, the Senate Majority Leader maintained his anti-escalation position for thirteen consecutive years until Congress terminated Indochina war funding in the mid-1970s. In later decades, historians credited Mansfield's December 1962 Saigon visit as the opening warning bell inside the Democratic Party's leadership.",
+        conclusion: "Mansfield's refusal in December 1962 to validate Saigon's official optimism opened the first major congressional breach inside American Vietnam policy. Although his warnings failed to stop Buddhist street protests, the November 1963 coup against Diệm, or massive American ground deployments under Lyndon Johnson, the Senate Majority Leader maintained his anti-escalation position for thirteen consecutive years until Congress terminated Indochina war funding in the mid-1970s. In later decades, historians credited Mansfield's December 1962 Saigon visit as the opening warning bell inside the Democratic Party's leadership.",
         faqs: [
           {
             question: "Which senators accompanied Mike Mansfield on the December 1962 trip to Saigon?",
@@ -608,7 +608,7 @@ export const December2Data: DayData = {
             heading: "Warsaw Moves First Along an Eastern Border",
             content: [
               "Poland watched the Ukrainian vote with intense strategic urgency because its eastern frontier would now touch an independent state of more than fifty million residents rather than the Soviet Union. Foreign Minister Krzysztof Skubiszewski had spent months establishing quiet bilateral channels with Kyiv under what Warsaw termed a dual-track policy that engaged both Moscow and rising Soviet republics. Polish leaders understood that cordial relations with a free Ukraine offered durable security against renewed Russian domination.",
-              "President Lech WaÅ‚Ä™sa and Prime Minister Jan Krzysztof Bielecki's cabinet had prepared diplomatic cables well ahead of the Sunday vote, ready to move immediately if Ukrainian voters delivered a clear mandate. Early on December 2, once preliminary returns confirmed majorities in every region, Warsaw announced formal diplomatic recognition of Ukraine and elevated its Kyiv mission. Poland dispatched special envoy Jerzy Kozakiewicz to coordinate embassy preparations immediately, signaling post-Cold War independence across Central Europe.",
+              "President Lech Wałęsa and Prime Minister Jan Krzysztof Bielecki's cabinet had prepared diplomatic cables well ahead of the Sunday vote, ready to move immediately if Ukrainian voters delivered a clear mandate. Early on December 2, once preliminary returns confirmed majorities in every region, Warsaw announced formal diplomatic recognition of Ukraine and elevated its Kyiv mission. Poland dispatched special envoy Jerzy Kozakiewicz to coordinate embassy preparations immediately, signaling post-Cold War independence across Central Europe.",
               "Historical grievances between Poles and Ukrainians made Warsaw's prompt gesture doubly striking. Rather than letting twentieth-century border conflicts cloud diplomacy, Polish leaders backed Kyiv's sovereignty unconditionally as a cornerstone of European stability. Both capitals believed that mutual recognition could anchor democratic institutions along the entire Vistula and Dnieper corridor without territorial disputes."
             ]
           },
@@ -624,7 +624,7 @@ export const December2Data: DayData = {
             heading: "Moscow Follows and the Soviet Union Dissolves",
             content: [
               "Russian President Boris Yeltsin joined Poland and Canada in acknowledging Ukrainian independence later on December 2, signaling that Russia would not attempt to preserve the Soviet Union by force against Kyiv's mandate. Hungary followed with formal recognition on December 3, opening a broader wave across Central Europe as Baltic governments welcomed a decisive partner in dismantling Kremlin rule. Western European capitals held back briefly to coordinate European Community conditions regarding nuclear weapons stationed on Ukrainian soil.",
-              "Gorbachev protested from the Kremlin that separating Ukraine made any viable Soviet federation impossible, and his judgment proved accurate within days. On December 8, 1991, Kravchuk met Yeltsin and Belarusian leader Stanislav Shushkevich at Viskuli inside the BiaÅ‚owieÅ¼a Forest in Belarus to sign the Belovezha Accords declaring that the Soviet Union had ceased to exist as an international subject.",
+              "Gorbachev protested from the Kremlin that separating Ukraine made any viable Soviet federation impossible, and his judgment proved accurate within days. On December 8, 1991, Kravchuk met Yeltsin and Belarusian leader Stanislav Shushkevich at Viskuli inside the Białowieża Forest in Belarus to sign the Belovezha Accords declaring that the Soviet Union had ceased to exist as an international subject.",
               "Recognition by Poland and Canada also shaped Ukraine's earliest foreign policy priorities after independence. Warsaw signed a formal good-neighborliness treaty with Kyiv in May 1992, settling shared borders cleanly and supporting Ukraine's eventual entry into European diplomatic institutions. Ottawa became a vocal advocate for Kyiv inside Group of Seven economic summits while providing technical guidance for Ukraine's central bank and parliamentary staff. Both nations opened full embassies in Kyiv shortly afterward, helping Ukraine establish independent diplomatic standing across Europe and North America."
             ]
           }
@@ -725,7 +725,7 @@ export const December2Data: DayData = {
           {
             heading: "Tite Rotates Brazil While Cameroon Fights for Survival",
             content: [
-              "Brazil entered the final round of Group G already assured of advancement after opening Qatar 2022 with clean victories over Serbia and Switzerland. Hoping to keep key starters fresh for the knockout bracket beginning three days later, coach Tite made nine changes to his starting lineup. Manchester City goalkeeper Ederson replaced Alisson behind a back line pairing Ã‰der MilitÃ£o with Bremer alongside fullbacks Dani Alves and Alex Telles. Midfielders Fabinho and Fred anchored an attacking quartet featuring Rodrygo alongside Gabriel Jesus with Antony and Gabriel Martinelli on the flanks.",
+              "Brazil entered the final round of Group G already assured of advancement after opening Qatar 2022 with clean victories over Serbia and Switzerland. Hoping to keep key starters fresh for the knockout bracket beginning three days later, coach Tite made nine changes to his starting lineup. Manchester City goalkeeper Ederson replaced Alisson behind a back line pairing Éder Militão with Bremer alongside fullbacks Dani Alves and Alex Telles. Midfielders Fabinho and Fred anchored an attacking quartet featuring Rodrygo alongside Gabriel Jesus with Antony and Gabriel Martinelli on the flanks.",
               "At thirty-nine years old, Dani Alves wore the captain's armband to become the oldest Brazilian ever to play in a World Cup match. Cameroon carried far sharper stakes into kickoff. Rigobert Song, who had captained Cameroon at the 1994 and 2002 tournaments, watched his team collect one point after opening with a 1-0 defeat by Switzerland followed by a wild 3-3 draw against Serbia. Only a victory over Brazil could keep knockout hopes alive, and even that required a helpful result from the parallel fixture in Doha.",
               "Brazil still fielded a formidable lineup of Champions League and Premier League regulars capable of controlling possession for long stretches. Tite also knew that even a draw would guarantee top spot in Group G ahead of Switzerland."
             ]
@@ -733,15 +733,15 @@ export const December2Data: DayData = {
           {
             heading: "Devis Epassy Stands Firm Against Relentless Pressure",
             content: [
-              "Goalkeeping upheaval had unsettled Cameroon days earlier in Qatar after first-choice keeper AndrÃ© Onana left the squad following a tactical dispute with Song over distribution play. Backup goalkeeper Devis Epassy, playing club football in the Saudi Professional League for Abha Club, stepped into the spotlight against Brazil's attacking reserves and produced the finest night of his international career.",
-              "Gabriel Martinelli tested Epassy twice before halftime with a sharp close-range header and a fierce angled drive, forcing athletic diving saves onto the grass. After the interval, Brazil poured forward repeatedly as Antony probed the right wing and Bruno GuimarÃ£es supplied clever passes toward substitute Pedro. Brazil finished the night with twenty-one total shots and seven on target. Center backs Christopher Wooh and Enzo Ebosse cleared dozens of dangerous crosses while Epassy commanded his six-yard box cleanly to earn FIFA Player of the Match honors.",
+              "Goalkeeping upheaval had unsettled Cameroon days earlier in Qatar after first-choice keeper André Onana left the squad following a tactical dispute with Song over distribution play. Backup goalkeeper Devis Epassy, playing club football in the Saudi Professional League for Abha Club, stepped into the spotlight against Brazil's attacking reserves and produced the finest night of his international career.",
+              "Gabriel Martinelli tested Epassy twice before halftime with a sharp close-range header and a fierce angled drive, forcing athletic diving saves onto the grass. After the interval, Brazil poured forward repeatedly as Antony probed the right wing and Bruno Guimarães supplied clever passes toward substitute Pedro. Brazil finished the night with twenty-one total shots and seven on target. Center backs Christopher Wooh and Enzo Ebosse cleared dozens of dangerous crosses while Epassy commanded his six-yard box cleanly to earn FIFA Player of the Match honors.",
               "Every clean save kept Cameroon organized and patient despite long spells defending inside its own half. Epassy punched away corner kicks firmly while guiding his back four through late waves of Brazilian substitutions."
             ]
           },
           {
             heading: "Ninety Second Minute Strike and Red Card Celebration",
             content: [
-              "Cameroon threatened sporadically on counterattacks, forcing Ederson into a key reflex save from Bryan Mbeumo's downward header in added time before halftime. Still, the scoreboard stayed level as ninety minutes expired and Cameroon supporters tracked rapid scoring swings inside Stadium 974. Across town, Xherdan Shaqiri gave Switzerland an early lead before Aleksandar MitroviÄ‡ and DuÅ¡an VlahoviÄ‡ put Serbia ahead; Breel Embolo equalized just before halftime and Remo Freuler struck after the break for a 3-2 Swiss advantage. Two minutes into stoppage time at Lusail, substitute wingback JÃ©rÃ´me Ngom Mbekeli raced down the right touchline and whipped an inviting cross toward the penalty spot.",
+              "Cameroon threatened sporadically on counterattacks, forcing Ederson into a key reflex save from Bryan Mbeumo's downward header in added time before halftime. Still, the scoreboard stayed level as ninety minutes expired and Cameroon supporters tracked rapid scoring swings inside Stadium 974. Across town, Xherdan Shaqiri gave Switzerland an early lead before Aleksandar Mitrović and Dušan Vlahović put Serbia ahead; Breel Embolo equalized just before halftime and Remo Freuler struck after the break for a 3-2 Swiss advantage. Two minutes into stoppage time at Lusail, substitute wingback Jérôme Ngom Mbekeli raced down the right touchline and whipped an inviting cross toward the penalty spot.",
               "Aboubakar peeled away from defender Bremer and directed a firm downward header past Ederson's outstretched fingertips into the lower left corner. Joy over scoring against Brazil in added time drove the thirty-year-old striker to pull off his green jersey in celebration despite already holding an eighty-first-minute yellow card for a foul. American referee Ismail Elfath smiled briefly and shook Aboubakar's hand before issuing the mandatory second yellow card and red card under FIFA rules.",
               "The goal instantly stunned Brazilian supporters expecting a routine unbeaten finish to Group G. Even down to ten men for the remaining minutes of stoppage time, Cameroon defended compactly around its penalty area as Brazil threw desperate late passes forward."
             ]
@@ -751,7 +751,7 @@ export const December2Data: DayData = {
             content: [
               "Seven prior World Cup meetings between Brazil and African nations had all finished in Brazilian victories, beginning with Zaire in 1974 and including two previous wins over Cameroon itself in 1994 and 2014. Brazil had also gone undefeated across seventeen World Cup group fixtures since a 2-1 defeat to Norway in Marseille back in 1998. Breaking both streaks capped an extraordinary week for African teams in Qatar, coming two days after Tunisia beat defending champion France while Morocco topped Group F and Senegal reached the round of sixteen.",
               "Aboubakar walked off the Lusail pitch applauded by spectators from both nations before watching the final anxious minutes from the tunnel as Brazilian substitute Marquinhos fired narrowly wide. When Elfath blew the final whistle, Cameroon had secured its first World Cup match victory since beating Saudi Arabia in 2002, ending a twenty-year drought across multiple tournaments.",
-              "Coach Rigobert Song praised his players afterwards for showing discipline against one of the tournament favorites despite external turmoil surrounding Onana's departure. Although Cameroon boarded flights home with four points instead of advancing, their victory forced global commentators to recognize the rising tactical parity between African squads and traditional European or South American contenders. Supporters across YaoundÃ© and Douala celebrated long into the night despite elimination."
+              "Coach Rigobert Song praised his players afterwards for showing discipline against one of the tournament favorites despite external turmoil surrounding Onana's departure. Although Cameroon boarded flights home with four points instead of advancing, their victory forced global commentators to recognize the rising tactical parity between African squads and traditional European or South American contenders. Supporters across Yaoundé and Douala celebrated long into the night despite elimination."
             ]
           }
         ],
@@ -767,7 +767,7 @@ export const December2Data: DayData = {
           },
           {
             question: "Who played in goal for Cameroon against Brazil on December 2, 2022?",
-            answer: "Reserve goalkeeper Devis Epassy started in place of departed starter AndrÃ© Onana and earned Player of the Match honors after making seven saves for a clean sheet."
+            answer: "Reserve goalkeeper Devis Epassy started in place of departed starter André Onana and earned Player of the Match honors after making seven saves for a clean sheet."
           }
         ]
       }
@@ -785,22 +785,22 @@ export const December2Data: DayData = {
         year: "1851",
         urlSlug: "louis-napoleon-bonaparte-stages-coup-paris-1851",
         metaDescription: "On December 2, 1851, French President Louis-Napoleon Bonaparte dissolved the National Assembly and arrested opposition leaders to end the Second Republic.",
-        introduction: "Before sunrise on December 2, 1851, police commissioners and infantry detachments fanned out across Paris under secret orders issued from the Palais de l'Ã‰lysÃ©e. Within two hours, soldiers occupied the Palais Bourbon while military squads closed opposition newspaper presses and arrested dozens of prominent deputies in their homes. Residents waking along the boulevards found official white posters on public walls announcing that President Louis-Napoleon Bonaparte had dissolved the National Assembly and placed the capital under a state of siege.\n\nBonaparte chose December 2 deliberately because it marked both the forty-seventh anniversary of his uncle Napoleon I's imperial coronation and the forty-sixth anniversary of the Battle of Austerlitz. Because the 1848 constitution barred him from seeking a second consecutive four-year presidential term, he acted months before the scheduled 1852 election to dismantle parliamentary opposition and preserve executive power.",
+        introduction: "Before sunrise on December 2, 1851, police commissioners and infantry detachments fanned out across Paris under secret orders issued from the Palais de l'Élysée. Within two hours, soldiers occupied the Palais Bourbon while military squads closed opposition newspaper presses and arrested dozens of prominent deputies in their homes. Residents waking along the boulevards found official white posters on public walls announcing that President Louis-Napoleon Bonaparte had dissolved the National Assembly and placed the capital under a state of siege.\n\nBonaparte chose December 2 deliberately because it marked both the forty-seventh anniversary of his uncle Napoleon I's imperial coronation and the forty-sixth anniversary of the Battle of Austerlitz. Because the 1848 constitution barred him from seeking a second consecutive four-year presidential term, he acted months before the scheduled 1852 election to dismantle parliamentary opposition and preserve executive power.",
         sections: [
           {
             heading: "Constitutional Deadlock Between President and Assembly",
             content: [
-              "French voters had elected Louis-Napoleon Bonaparte president of the Second Republic by an overwhelming landslide in December 1848, rewarding a famous imperial name during deep post-revolutionary instability. Yet the National Assembly elected in May 1849 fell under conservative monarchist control, splitting legislative power between legitimist supporters of the Bourbon line and OrlÃ©anist moderates wary of Bonaparte's ambitions. Cooperation between the presidency and Parliament eroded steadily over cabinet appointments and military commands.",
+              "French voters had elected Louis-Napoleon Bonaparte president of the Second Republic by an overwhelming landslide in December 1848, rewarding a famous imperial name during deep post-revolutionary instability. Yet the National Assembly elected in May 1849 fell under conservative monarchist control, splitting legislative power between legitimist supporters of the Bourbon line and Orléanist moderates wary of Bonaparte's ambitions. Cooperation between the presidency and Parliament eroded steadily over cabinet appointments and military commands.",
               "Parliamentary hostility sharpened in May 1850 when conservative deputies passed a restrictive electoral law requiring three years of continuous local residence to cast a ballot. That measure disenfranchised roughly three million poorer working-class and migrant voters, eroding support for the Assembly among urban artisans and rural laborers. Bonaparte seized the political opening, publicly opposing the franchise cut even though his own ministers had helped steer it through debate.",
               "Constitutionally, Article 45 forbade an incumbent president from running again without a four-year interval out of office. In July 1851, Bonaparte's supporters introduced a constitutional revision bill to permit immediate reelection, winning 446 votes against 278 in the National Assembly. That tally fell short of the required three-quarters supermajority, blocking legal avenues for a second term while leaving Bonaparte convinced that parliamentarians intended to sideline him before May 1852."
             ]
           },
           {
-            heading: "Secrecy Inside the Ã‰lysÃ©e and Arrests at Dawn",
+            heading: "Secrecy Inside the Élysée and Arrests at Dawn",
             content: [
-              "Planning for an armed seizure of power proceeded inside a tight inner circle meeting privately at the Palais de l'Ã‰lysÃ©e. Bonaparte relied primarily on his half-brother Auguste de Morny for political execution alongside General Jacques Leroy de Saint-Arnaud as Minister of War, while Ã‰mile FÃ©lix Fleury recruited loyal field officers. To guarantee obedience inside the capital garrison, Saint-Arnaud placed General Bernard Pierre Magnan in command of the Paris army while replacing skeptical senior commanders with officers seasoned in Algerian campaigns.",
-              "Prefect of Police Charlemagne de Maupas coordinated civilian police squads during the night of December 1 while Bonaparte hosted a routine Monday evening reception at the Ã‰lysÃ©e to allay suspicion among diplomats and politicians. Later that night, after guests departed, state printers set the presidential decrees behind locked doors under armed guard. Code-named Operation Rubicon, the sweep began shortly before six in the morning.",
-              "Police arrested seventy-eight politicians and officers before breakfast, escorting major opponents first to Mazas prison and later to fortresses outside Paris. Among the detained were conservative statesman Adolphe Thiers alongside former executive chief General Louis-EugÃ¨ne Cavaignac, as well as Generals Nicolas Changarnier and Christophe de LamoriciÃ¨re. Seizing military leaders who held parliamentary prestige left Assembly members unable to rally friendly regiments in defense of the chamber."
+              "Planning for an armed seizure of power proceeded inside a tight inner circle meeting privately at the Palais de l'Élysée. Bonaparte relied primarily on his half-brother Auguste de Morny for political execution alongside General Jacques Leroy de Saint-Arnaud as Minister of War, while Émile Félix Fleury recruited loyal field officers. To guarantee obedience inside the capital garrison, Saint-Arnaud placed General Bernard Pierre Magnan in command of the Paris army while replacing skeptical senior commanders with officers seasoned in Algerian campaigns.",
+              "Prefect of Police Charlemagne de Maupas coordinated civilian police squads during the night of December 1 while Bonaparte hosted a routine Monday evening reception at the Élysée to allay suspicion among diplomats and politicians. Later that night, after guests departed, state printers set the presidential decrees behind locked doors under armed guard. Code-named Operation Rubicon, the sweep began shortly before six in the morning.",
+              "Police arrested seventy-eight politicians and officers before breakfast, escorting major opponents first to Mazas prison and later to fortresses outside Paris. Among the detained were conservative statesman Adolphe Thiers alongside former executive chief General Louis-Eugène Cavaignac, as well as Generals Nicolas Changarnier and Christophe de Lamoricière. Seizing military leaders who held parliamentary prestige left Assembly members unable to rally friendly regiments in defense of the chamber."
             ]
           },
           {
@@ -808,13 +808,13 @@ export const December2Data: DayData = {
             content: [
               "More than two hundred opposition deputies escaped arrest early on December 2 and gathered at the Tenth Arrondissement town hall on the Left Bank, where they voted unanimously to depose Bonaparte and called on citizens to resist. Soldiers surrounded the hall that afternoon and marched those lawmakers into temporary detention at the Orsay cavalry barracks before dispersing them. Prominent republican writers, including Victor Hugo, formed a resistance committee urging workers to rise against the coup.",
               "Initial street response across working-class neighborhoods remained cautious on December 2 because many Parisian artisans distrusted the conservative Assembly that had stripped their voting rights in 1850. Resistance hardened on December 3 in the Faubourg Saint-Antoine, where Deputy Jean-Baptiste Alphonse Baudin climbed a makeshift barricade along the Rue Sainte-Marguerite wearing his parliamentary sash. Soldiers fired into the small group of defenders, killing Baudin on the spot and giving republicans an immediate political martyr.",
-              "By December 4, dozens of barricades rose across central Paris between the Rue Saint-Denis and the Boulevards. Rather than scattering troops into narrow lanes as royal armies had done in 1830 and 1848, General Magnan massed artillery and infantry columns along broad avenues and ordered devastating volleys that cleared the streets by nightfall. During the afternoon crackdown along the Boulevard Montmartre and Boulevard PoissonniÃ¨re, nervous troops fired indiscriminately at bystanders on sidewalks and apartment balconies, killing well over two hundred civilians alongside roughly two dozen soldiers."
+              "By December 4, dozens of barricades rose across central Paris between the Rue Saint-Denis and the Boulevards. Rather than scattering troops into narrow lanes as royal armies had done in 1830 and 1848, General Magnan massed artillery and infantry columns along broad avenues and ordered devastating volleys that cleared the streets by nightfall. During the afternoon crackdown along the Boulevard Montmartre and Boulevard Poissonnière, nervous troops fired indiscriminately at bystanders on sidewalks and apartment balconies, killing well over two hundred civilians alongside roughly two dozen soldiers."
             ]
           },
           {
             heading: "Provincial Uprisings and the Road to Empire",
             content: [
-              "News of the Paris coup sparked far wider armed resistance outside the capital than Bonaparte's planners expected. Across thirty-two departments in central and southeastern France, particularly in the Basses-Alpes and Var alongside the DrÃ´me and NiÃ¨vre, roughly seventy thousand to one hundred thousand rural insurgents armed with hunting rifles and farm tools seized town halls and marched against prefectures in defense of the Republic. Poorly coordinated local columns collapsed quickly once regular army detachments arrived by rail and telegraph.",
+              "News of the Paris coup sparked far wider armed resistance outside the capital than Bonaparte's planners expected. Across thirty-two departments in central and southeastern France, particularly in the Basses-Alpes and Var alongside the Drôme and Nièvre, roughly seventy thousand to one hundred thousand rural insurgents armed with hunting rifles and farm tools seized town halls and marched against prefectures in defense of the Republic. Poorly coordinated local columns collapsed quickly once regular army detachments arrived by rail and telegraph.",
               "Bonaparte's interior ministry imposed martial law across affected departments and established joint military-civil commissions to purge republican networks. Authorities arrested roughly twenty-six thousand eight hundred people nationwide in the aftermath. Nearly ten thousand were sentenced to deportation to French Algeria or Penal Guiana while thousands more faced police surveillance, and outspoken exiles such as Victor Hugo fled abroad to Brussels and the Channel Islands.",
               "After closing opposition newspapers and silencing parliamentary critics, Bonaparte called a national plebiscite on December 20 and 21, 1851, asking voters to ratify his assumption of authority and a ten-year presidential mandate. Official returns recorded roughly 7.4 million votes in favor against 640,000 opposed under restored universal male suffrage."
             ]
@@ -911,28 +911,28 @@ export const December2Data: DayData = {
         year: "1899",
         urlSlug: "filipino-rearguard-battle-of-tirad-pass-1899",
         metaDescription: "On December 2, 1899, General Gregorio del Pilar and sixty Filipino soldiers fought a rearguard stand at Tirad Pass to delay pursuing United States troops.",
-        introduction: "High above the coastal plains of Ilocos Sur on December 2, 1899, twenty-four-year-old Brigadier General Gregorio del Pilar positioned sixty Filipino riflemen behind rough stone trenches carved across the narrow trail of Tirad Pass. Five hundred pursuing soldiers of the United States 33rd Volunteer Infantry Regiment climbed eastward out of ConcepciÃ³n toward the four-thousand-five-hundred-foot Cordillera ridge, determined to break the final barrier shielding Philippine President Emilio Aguinaldo.\n\nBy mid-afternoon, American troops who scaled an obscure flank path overwhelmed the ridge and killed del Pilar alongside fifty-two of his defenders. Although the position fell in five hours, the delaying action gave Aguinaldo's presidential party critical hours to retreat eastward through Cervantes into the remote mountain interior of northern Luzon.",
+        introduction: "High above the coastal plains of Ilocos Sur on December 2, 1899, twenty-four-year-old Brigadier General Gregorio del Pilar positioned sixty Filipino riflemen behind rough stone trenches carved across the narrow trail of Tirad Pass. Five hundred pursuing soldiers of the United States 33rd Volunteer Infantry Regiment climbed eastward out of Concepción toward the four-thousand-five-hundred-foot Cordillera ridge, determined to break the final barrier shielding Philippine President Emilio Aguinaldo.\n\nBy mid-afternoon, American troops who scaled an obscure flank path overwhelmed the ridge and killed del Pilar alongside fifty-two of his defenders. Although the position fell in five hours, the delaying action gave Aguinaldo's presidential party critical hours to retreat eastward through Cervantes into the remote mountain interior of northern Luzon.",
         sections: [
           {
             heading: "Aguinaldo's Northern Retreat Across Luzon",
             content: [
               "Conventional warfare during the Philippine-American War collapsed for the First Philippine Republic in November 1899 after Major General Arthur MacArthur pushed American columns north across the Central Luzon plain, capturing Tarlac and forcing Aguinaldo to disband regular field armies into mobile guerrilla zones. To evade General Samuel Young's cavalry screen near Pangasinan, Aguinaldo marched northward along the western coastal highway into Ilocos Sur with his cabinet and a small military escort.",
-              "Once American warships blockaded coastal ports and Young's flying columns pressed behind him, Aguinaldo turned sharply inland from Candon at the end of November toward the rugged wall of the Cordillera Central. His party reached the mountain village of ConcepciÃ³n on November 30 before climbing the winding trail through Tirad Pass toward Angaki and Cervantes.",
+              "Once American warships blockaded coastal ports and Young's flying columns pressed behind him, Aguinaldo turned sharply inland from Candon at the end of November toward the rugged wall of the Cordillera Central. His party reached the mountain village of Concepción on November 30 before climbing the winding trail through Tirad Pass toward Angaki and Cervantes.",
               "A trusted veteran of the Katipunan uprising against Spain from Bulacan, General Gregorio del Pilar volunteered to guard the pass with sixty riflemen armed largely with Mauser rifles. In his pocket diary, del Pilar recorded his sober awareness of the mission, writing that he faced a formidable enemy yet welcomed dying for his country rather than surrendering the trail."
             ]
           },
           {
             heading: "Fortifying the Narrow Stone Trail",
             content: [
-              "Tirad Pass carved a dramatic natural bottleneck across a razorback mountain crest rising sharply east of ConcepciÃ³n, today renamed Gregorio del Pilar municipality in Ilocos Sur. Along much of the climb, the path narrowed so tightly that only one or two soldiers could advance abreast between vertical rock faces and sheer drops into wooded gorges.",
+              "Tirad Pass carved a dramatic natural bottleneck across a razorback mountain crest rising sharply east of Concepción, today renamed Gregorio del Pilar municipality in Ilocos Sur. Along much of the climb, the path narrowed so tightly that only one or two soldiers could advance abreast between vertical rock faces and sheer drops into wooded gorges.",
               "Del Pilar ordered his men to stack three tiers of stone and earth trenches commanding the lower switchbacks, placing forward outposts along the slopes below the saddle while reserving his main firing line near the summit crest. Because mist frequently clung around the peak and tall cogon grass covered neighboring spurs, defenders enjoyed sweeping downhill fields of fire across the bare limestone trail.",
-              "Major Peyton C. March, commanding the pursuit battalion of roughly five hundred men from the 33rd U.S. Volunteer Infantry Regiment known informally as the Texas Regiment, reached ConcepciÃ³n late on December 1. Early on December 2, March pushed Company E up the steep ascent only to watch accurate Filipino Mauser fire pin his lead skirmishers against the rocks below the first stone breastwork."
+              "Major Peyton C. March, commanding the pursuit battalion of roughly five hundred men from the 33rd U.S. Volunteer Infantry Regiment known informally as the Texas Regiment, reached Concepción late on December 1. Early on December 2, March pushed Company E up the steep ascent only to watch accurate Filipino Mauser fire pin his lead skirmishers against the rocks below the first stone breastwork."
             ]
           },
           {
             heading: "Januario Galut Guides an Outflanking Climb",
             content: [
-              "After stalling along the exposed switchbacks without artillery support, Major March halted direct frontal assaults and searched for a route around the cliffs. According to American military dispatches and subsequent Philippine historical studies, a local Igorot resident from ConcepciÃ³n named Januario Galut guided a detachment of American riflemen onto a steep, overgrown goat path rising along the left flank of the pass.",
+              "After stalling along the exposed switchbacks without artillery support, Major March halted direct frontal assaults and searched for a route around the cliffs. According to American military dispatches and subsequent Philippine historical studies, a local Igorot resident from Concepción named Januario Galut guided a detachment of American riflemen onto a steep, overgrown goat path rising along the left flank of the pass.",
               "Later Philippine nationalist accounts debated Galut's motives, noting both friction between mountain villagers and retreating lowland troops as well as his familiarity with trails around his community. Whatever his reasoning, the hidden track enabled Texas Regiment sharpshooters under Lieutenant Wallace Tompkins to haul themselves through thick grass onto a rocky prominence directly above and behind the Filipino trenches.",
               "Around late morning, American troops opened fire from the high flank crag at the exact moment Major March launched a renewed frontal rush up the main trail. Converging crossfire from elevated ledges made the lower stone walls untenable, leaving del Pilar's exposed defenders unable to hold their trenches or fall back safely across the narrow saddle."
             ]
@@ -946,7 +946,7 @@ export const December2Data: DayData = {
             ]
           }
         ],
-        conclusion: "Del Pilar's stand at Tirad Pass failed to halt the American advance permanently, yet those five hours allowed Emilio Aguinaldo to evade capture for another sixteen months until American scouts and Macabebe auxiliaries seized him in Palanan, Isabela, on March 23, 1901. In 1955 the Philippine Congress formally renamed the town of ConcepciÃ³n as Gregorio del Pilar in tribute to the battle, while Filipino historians continue to honor December 2 as a defining rearguard stand of the Philippine-American War.",
+        conclusion: "Del Pilar's stand at Tirad Pass failed to halt the American advance permanently, yet those five hours allowed Emilio Aguinaldo to evade capture for another sixteen months until American scouts and Macabebe auxiliaries seized him in Palanan, Isabela, on March 23, 1901. In 1955 the Philippine Congress formally renamed the town of Concepción as Gregorio del Pilar in tribute to the battle, while Filipino historians continue to honor December 2 as a defining rearguard stand of the Philippine-American War.",
         faqs: [
           {
             question: "Why is the Battle of Tirad Pass often compared to Thermopylae?",
@@ -1249,7 +1249,7 @@ export const December2Data: DayData = {
           {
             heading: "Westwood Premiere and Critical Acclaim",
             content: [
-              "Miramax staged the Los Angeles premiere at Westwood's Mann Bruin Theater on December 2, 1997, showcasing Damon and Affleck alongside co-stars Robin Williams and Minnie Driver as well as Stellan SkarsgÃ¥rd. Reviewers praised the natural banter between Will's Southie crew and the unvarnished grief Williams brought to Sean Maguire's office monologues, including an improvised closing line when Williams read Will's farewell note.",
+              "Miramax staged the Los Angeles premiere at Westwood's Mann Bruin Theater on December 2, 1997, showcasing Damon and Affleck alongside co-stars Robin Williams and Minnie Driver as well as Stellan Skarsgård. Reviewers praised the natural banter between Will's Southie crew and the unvarnished grief Williams brought to Sean Maguire's office monologues, including an improvised closing line when Williams read Will's farewell note.",
               "Acoustic folk songs by Portland singer-songwriter Elliott Smith, especially the haunting closing ballad Miss Misery, anchored Van Sant's understated visual rhythm without swelling into melodrama. Audiences responded immediately when Miramax opened the film in seven theaters on December 5 before expanding nationwide in January 1998.",
               "Word of mouth carried Good Will Hunting steadily across multiplexes throughout winter and spring. Against a modest production cost, the film eventually earned roughly two hundred twenty-five million nine hundred thousand dollars worldwide, ranking among Miramax's highest-grossing dramatic releases of the 1990s."
             ]
@@ -2269,7 +2269,7 @@ export const December2Data: DayData = {
             heading: "Moscow Champions League Night Against Chelsea",
             content: [
               "Club success reached its peak in May 2008 during an all-English UEFA Champions League final against Chelsea inside Moscow's Luzhniki Stadium. Ronaldo soared above Michael Essien to head home Manchester United's opening goal in the twenty-sixth minute before Frank Lampard leveled before halftime.",
-              "After one hundred twenty tense minutes ended 1 to 1, Chelsea goalkeeper Petr ÄŒech saved Ronaldo's kick in the penalty shootout, leaving the Portuguese star sprawled face-down in relief once Edwin van der Sar stopped Nicolas Anelka to seal the European Cup. His tournament-leading tally of eight goals sealed his continental credentials."
+              "After one hundred twenty tense minutes ended 1 to 1, Chelsea goalkeeper Petr Čech saved Ronaldo's kick in the penalty shootout, leaving the Portuguese star sprawled face-down in relief once Edwin van der Sar stopped Nicolas Anelka to seal the European Cup. His tournament-leading tally of eight goals sealed his continental credentials."
             ]
           },
           {
@@ -2315,7 +2315,7 @@ export const December2Data: DayData = {
         year: "2019",
         urlSlug: "lionel-messi-claims-record-sixth-ballon-dor-2019",
         metaDescription: "On December 2, 2019, Barcelona star Lionel Messi won a record sixth Ballon d'Or trophy in Paris, edging defender Virgil van Dijk by seven voting points.",
-        introduction: "On December 2, 2019, inside the historic ThÃ©Ã¢tre du ChÃ¢telet in Paris, Barcelona captain Lionel Messi lifted his sixth Ballon d'Or trophy, breaking his five-award tie with longtime rival Cristiano Ronaldo. At thirty-two years old, the Argentine forward reclaimed France Football's golden prize after a gap of four years following his previous triumph in 2015.\n\nVictory arrived by one of the narrowest margins in award history. International football journalists handed Messi 686 points, leaving Liverpool and Netherlands center-back Virgil van Dijk just seven points behind in second place with 679 points.",
+        introduction: "On December 2, 2019, inside the historic Théâtre du Châtelet in Paris, Barcelona captain Lionel Messi lifted his sixth Ballon d'Or trophy, breaking his five-award tie with longtime rival Cristiano Ronaldo. At thirty-two years old, the Argentine forward reclaimed France Football's golden prize after a gap of four years following his previous triumph in 2015.\n\nVictory arrived by one of the narrowest margins in award history. International football journalists handed Messi 686 points, leaving Liverpool and Netherlands center-back Virgil van Dijk just seven points behind in second place with 679 points.",
         sections: [
           {
             heading: "Fifty-One Goals and European Golden Shoe Mastery",
@@ -2328,25 +2328,25 @@ export const December2Data: DayData = {
             heading: "A Seven-Point Razor Edge Over Virgil van Dijk",
             content: [
               "Liverpool's Champions League victory in Madrid gave defenders a rare realistic shot at football's top individual honor, led by Dutch captain Virgil van Dijk. Van Dijk anchored Liverpool's back line throughout their European run and UEFA Super Cup triumph while helping the Netherlands reach the inaugural UEFA Nations League final.",
-              "Final France Football tallies placed Messi first on 686 points against van Dijk's 679, with Juventus star Cristiano Ronaldo third on 476 points and Liverpool forward Sadio ManÃ© fourth with 347 points. On stage in Paris, van Dijk praised Messi's consistency graciously while Messi reflected on how little time remained in his prime playing years."
+              "Final France Football tallies placed Messi first on 686 points against van Dijk's 679, with Juventus star Cristiano Ronaldo third on 476 points and Liverpool forward Sadio Mané fourth with 347 points. On stage in Paris, van Dijk praised Messi's consistency graciously while Messi reflected on how little time remained in his prime playing years."
             ]
           },
           {
-            heading: "Megan Rapinoe Wins Women's Ballon d'Or FÃ©minin",
+            heading: "Megan Rapinoe Wins Women's Ballon d'Or Féminin",
             content: [
-              "The same December 2 ceremony at ThÃ©Ã¢tre du ChÃ¢telet spotlighted women's football as United States co-captain Megan Rapinoe won the second annual Ballon d'Or FÃ©minin. Rapinoe had captured both the Golden Ball and Golden Boot while leading the United States Women's National Team to its fourth FIFA Women's World Cup title in France that July.",
+              "The same December 2 ceremony at Théâtre du Châtelet spotlighted women's football as United States co-captain Megan Rapinoe won the second annual Ballon d'Or Féminin. Rapinoe had captured both the Golden Ball and Golden Boot while leading the United States Women's National Team to its fourth FIFA Women's World Cup title in France that July.",
               "Alongside the senior awards, Juventus and Netherlands defender Matthijs de Ligt collected the Kopa Trophy for best young player, while Liverpool goalkeeper Alisson Becker earned the inaugural Yashin Trophy. Together the ceremony celebrated an unusual balance between individual scoring brilliance and elite defensive contributions."
             ]
           },
           {
             heading: "An Unmatched Golden Ball Standard",
             content: [
-              "Messi's sixth trophy arrived ten years after his maiden 2009 Ballon d'Or, demonstrating extraordinary longevity at the pinnacle of club football. He did not stop there, adding a seventh Ballon d'Or in 2021 after Argentina's Copa AmÃ©rica win and an eighth in 2023 after captaining Argentina to the 2022 FIFA World Cup.",
+              "Messi's sixth trophy arrived ten years after his maiden 2009 Ballon d'Or, demonstrating extraordinary longevity at the pinnacle of club football. He did not stop there, adding a seventh Ballon d'Or in 2021 after Argentina's Copa América win and an eighth in 2023 after captaining Argentina to the 2022 FIFA World Cup.",
               "Even with later honors following, Paris in December 2019 held special distinction as the night Messi pulled clear of Cristiano Ronaldo in the all-time Ballon d'Or race."
             ]
           }
         ],
-        conclusion: "Seven voting points separated Lionel Messi from Virgil van Dijk on December 2, 2019, yet the evening forged sports history at ThÃ©Ã¢tre du ChÃ¢telet. That sixth Ballon d'Or solidified Messi's standing as the most decorated individual winner in European football history.",
+        conclusion: "Seven voting points separated Lionel Messi from Virgil van Dijk on December 2, 2019, yet the evening forged sports history at Théâtre du Châtelet. That sixth Ballon d'Or solidified Messi's standing as the most decorated individual winner in European football history.",
         faqs: [
           {
             question: "How close was the 2019 Ballon d'Or vote between Lionel Messi and Virgil van Dijk?",
@@ -2354,11 +2354,11 @@ export const December2Data: DayData = {
           },
           {
             question: "Who finished third and fourth in the 2019 Ballon d'Or standings?",
-            answer: "Juventus forward Cristiano Ronaldo placed third with 476 points, followed by Liverpool attacker Sadio ManÃ© in fourth place with 347 points."
+            answer: "Juventus forward Cristiano Ronaldo placed third with 476 points, followed by Liverpool attacker Sadio Mané in fourth place with 347 points."
           },
           {
-            question: "Who won the Ballon d'Or FÃ©minin at the December 2, 2019 ceremony?",
-            answer: "United States forward Megan Rapinoe won the 2019 Ballon d'Or FÃ©minin after guiding the U.S. team to victory at the 2019 Women's World Cup in France."
+            question: "Who won the Ballon d'Or Féminin at the December 2, 2019 ceremony?",
+            answer: "United States forward Megan Rapinoe won the 2019 Ballon d'Or Féminin after guiding the U.S. team to victory at the 2019 Women's World Cup in France."
           }
         ]
       }
@@ -2366,9 +2366,9 @@ export const December2Data: DayData = {
   ],
   birthdays: [
     {
-      year: "1825 â€” 1891",
+      year: "1825 — 1891",
       name: "Pedro II of Brazil",
-      description: "Second and last Emperor of Brazil whose 58-year reign oversaw major modernization (1825 â€” 1891).",
+      description: "Second and last Emperor of Brazil whose 58-year reign oversaw major modernization (1825 — 1891).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/DomPedro_II.jpg/330px-DomPedro_II.jpg",
       article: {
         title: "Pedro II of Brazil Scholar Monarch Who Guided Empire Through Half a Century",
@@ -2376,7 +2376,7 @@ export const December2Data: DayData = {
         year: "1825",
         urlSlug: "pedro-ii-of-brazil-emperor-biography-1825",
         metaDescription: "In Rio de Janeiro on December 2, 1825, future Emperor Pedro II was born and later ruled Brazil for fifty-eight years, backing science and abolition.",
-        introduction: "At the Palace of SÃ£o CristÃ³vÃ£o in Rio de Janeiro on December 2, 1825, Empress Maria Leopoldina gave birth to the future Emperor Pedro II, the first monarch of independent Brazil born on Brazilian soil. His father, Emperor Pedro I, abdicated in April 1831 to defend his daughter's dynastic claim in Portugal, leaving a five-year-old heir behind in South America. A nine-year regency marked by provincial uprisings tested the survival of the young constitutional monarchy.\n\nParliamentary leaders ended that turbulent regency in July 1840 through the Majority Coup, declaring fourteen-year-old Pedro II of legal age to rule. Across nearly five decades of personal governance, he transformed a fragile agrarian empire into a politically stable constitutional state that expanded telegraph lines and railways while moving steadily toward the abolition of slavery.",
+        introduction: "At the Palace of São Cristóvão in Rio de Janeiro on December 2, 1825, Empress Maria Leopoldina gave birth to the future Emperor Pedro II, the first monarch of independent Brazil born on Brazilian soil. His father, Emperor Pedro I, abdicated in April 1831 to defend his daughter's dynastic claim in Portugal, leaving a five-year-old heir behind in South America. A nine-year regency marked by provincial uprisings tested the survival of the young constitutional monarchy.\n\nParliamentary leaders ended that turbulent regency in July 1840 through the Majority Coup, declaring fourteen-year-old Pedro II of legal age to rule. Across nearly five decades of personal governance, he transformed a fragile agrarian empire into a politically stable constitutional state that expanded telegraph lines and railways while moving steadily toward the abolition of slavery.",
         sections: [
           {
             heading: "Lonely Palace Schooling and Imperial Coronation",
@@ -2393,9 +2393,9 @@ export const December2Data: DayData = {
             ]
           },
           {
-            heading: "Summer Capital in PetrÃ³polis and the Triple Alliance",
+            heading: "Summer Capital in Petrópolis and the Triple Alliance",
             content: [
-              "To escape coastal heat and yellow fever outbreaks in Rio de Janeiro, Pedro II developed the mountain town of PetrÃ³polis into an imperial summer capital connected by early Brazilian railroads and submarine telegraph cables. Domestic stability also faced severe military strain between 1864 and 1870 during the War of the Triple Alliance against Paraguay.",
+              "To escape coastal heat and yellow fever outbreaks in Rio de Janeiro, Pedro II developed the mountain town of Petrópolis into an imperial summer capital connected by early Brazilian railroads and submarine telegraph cables. Domestic stability also faced severe military strain between 1864 and 1870 during the War of the Triple Alliance against Paraguay.",
               "Allied troops from Brazil and Argentina alongside Uruguay prevailed after years of costly river and swamp campaigns. Victory raised the institutional prestige of the Brazilian army officer corps, a political shift that later reshaped the monarchy's fate."
             ]
           },
@@ -2407,7 +2407,7 @@ export const December2Data: DayData = {
             ]
           }
         ],
-        conclusion: "Pedro II spent his final two years in modest French exile in Paris, dying of pneumonia on December 5, 1891, three days after his sixty-sixth birthday. Brazilian authorities repatriated his remains in 1939 with state honors and interred him inside the Imperial Mausoleum at the Cathedral of PetrÃ³polis.",
+        conclusion: "Pedro II spent his final two years in modest French exile in Paris, dying of pneumonia on December 5, 1891, three days after his sixty-sixth birthday. Brazilian authorities repatriated his remains in 1939 with state honors and interred him inside the Imperial Mausoleum at the Cathedral of Petrópolis.",
         faqs: [
           {
             question: "How old was Pedro II when he became Emperor of Brazil?",
@@ -2425,9 +2425,9 @@ export const December2Data: DayData = {
       }
     },
     {
-      year: "1859 â€” 1891",
+      year: "1859 — 1891",
       name: "Georges Seurat",
-      description: "French post-Impressionist painter who pioneered Neo-Impressionism and Pointillism (1859 â€” 1891).",
+      description: "French post-Impressionist painter who pioneered Neo-Impressionism and Pointillism (1859 — 1891).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Georges_Seurat_1888_%28cropped%29.jpg/330px-Georges_Seurat_1888_%28cropped%29.jpg",
       article: {
         title: "Georges Seurat Parisian Painter Who Pioneered Pointillism and Optical Color Theory",
@@ -2435,20 +2435,20 @@ export const December2Data: DayData = {
         year: "1859",
         urlSlug: "georges-seurat-pointillism-painter-biography-1859",
         metaDescription: "In Paris on December 2, 1859, French artist Georges Seurat was born before founding Neo-Impressionism and painting on the Island of La Grande Jatte.",
-        introduction: "Georges-Pierre Seurat was born into a prosperous Parisian household on December 2, 1859, growing up during an era when French painting was breaking away from academic studio rules. Rather than abandoning structure for rapid Impressionist brushwork, he studied optical physics and color contrast manuals to construct paintings with scientific discipline. His quiet temperament masked relentless visual ambition.\n\nWithin a brief adult career lasting barely a decade, Seurat founded Neo-Impressionism and introduced the dot-based technique widely known as Pointillism. Works such as Bathers at AsniÃ¨res and A Sunday Afternoon on the Island of La Grande Jatte bridged nineteenth-century naturalism and twentieth-century geometric abstraction.",
+        introduction: "Georges-Pierre Seurat was born into a prosperous Parisian household on December 2, 1859, growing up during an era when French painting was breaking away from academic studio rules. Rather than abandoning structure for rapid Impressionist brushwork, he studied optical physics and color contrast manuals to construct paintings with scientific discipline. His quiet temperament masked relentless visual ambition.\n\nWithin a brief adult career lasting barely a decade, Seurat founded Neo-Impressionism and introduced the dot-based technique widely known as Pointillism. Works such as Bathers at Asnières and A Sunday Afternoon on the Island of La Grande Jatte bridged nineteenth-century naturalism and twentieth-century geometric abstraction.",
         sections: [
           {
             heading: "Academic Training and Optical Color Studies",
             content: [
-              "Seurat began formal drawing lessons under sculptor Justin Lequien before entering the prestigious Ã‰cole des Beaux-Arts in Paris in 1878. Under strict academic painter Henri Lehmann, a disciple of Jean-Auguste-Dominique Ingres, Seurat sharpened his command of classical contour and tonal balance.",
-              "Military service in Brest interrupted his academy routine in 1879, and he never returned to traditional studio instruction. Instead, Seurat devoured treatises by French chemist Michel-EugÃ¨ne Chevreul and American physicist Ogden Rood, examining how adjacent pure pigments intensify each other in the viewer's eye."
+              "Seurat began formal drawing lessons under sculptor Justin Lequien before entering the prestigious École des Beaux-Arts in Paris in 1878. Under strict academic painter Henri Lehmann, a disciple of Jean-Auguste-Dominique Ingres, Seurat sharpened his command of classical contour and tonal balance.",
+              "Military service in Brest interrupted his academy routine in 1879, and he never returned to traditional studio instruction. Instead, Seurat devoured treatises by French chemist Michel-Eugène Chevreul and American physicist Ogden Rood, examining how adjacent pure pigments intensify each other in the viewer's eye."
             ]
           },
           {
-            heading: "Bathers at AsniÃ¨res and Independent Exhibitions",
+            heading: "Bathers at Asnières and Independent Exhibitions",
             content: [
-              "Between 1883 and 1884, Seurat executed dozens of small oil sketches along the Seine River suburbs before assembling his monumental canvas Bathers at AsniÃ¨res. Factory smokestacks rose behind working-class youths resting along grassy riverbanks, giving contemporary urban leisure the stillness of Renaissance frescoes.",
-              "When the official Paris Salon jury rejected the canvas in 1884, Seurat joined Paul Signac and Albert Dubois-Pillet alongside Odilon Redon in founding the SociÃ©tÃ© des Artistes IndÃ©pendants. Their jury-free Salon des IndÃ©pendants gave modern painters a vital public platform."
+              "Between 1883 and 1884, Seurat executed dozens of small oil sketches along the Seine River suburbs before assembling his monumental canvas Bathers at Asnières. Factory smokestacks rose behind working-class youths resting along grassy riverbanks, giving contemporary urban leisure the stillness of Renaissance frescoes.",
+              "When the official Paris Salon jury rejected the canvas in 1884, Seurat joined Paul Signac and Albert Dubois-Pillet alongside Odilon Redon in founding the Société des Artistes Indépendants. Their jury-free Salon des Indépendants gave modern painters a vital public platform."
             ]
           },
           {
@@ -2462,7 +2462,7 @@ export const December2Data: DayData = {
             heading: "Gaslit Cabarets and Sudden Death in Paris",
             content: [
               "Later in the 1880s, Seurat shifted attention toward artificial lighting and expressive upward lines across indoor nightlife canvases such as Parade de cirque and Le Chahut. He guarded his private studio routine closely, concealing his relationship with model Madeleine Knobloch and their infant son Pierre-Georges even from close friends.",
-              "In March 1891, while installing entries for that spring's Salon des IndÃ©pendants, the thirty-one-year-old painter contracted an acute throat and respiratory infection, widely attributed by historians and medical scholars to diphtheria or infectious meningitis. He died in Paris on March 29, 1891, leaving The Circus slightly unfinished."
+              "In March 1891, while installing entries for that spring's Salon des Indépendants, the thirty-one-year-old painter contracted an acute throat and respiratory infection, widely attributed by historians and medical scholars to diphtheria or infectious meningitis. He died in Paris on March 29, 1891, leaving The Circus slightly unfinished."
             ]
           }
         ],
@@ -2473,20 +2473,20 @@ export const December2Data: DayData = {
             answer: "Seurat developed Divisionism, commonly called Pointillism, applying tiny dots of pure unmixed pigment side by side so the viewer's eye blends colors optically at a distance."
           },
           {
-            question: "Why did Seurat help start the Salon des IndÃ©pendants in 1884?",
-            answer: "After the conservative Paris Salon rejected his painting Bathers at AsniÃ¨res in 1884, Seurat co-founded the jury-free Salon des IndÃ©pendants with fellow artists to exhibit innovative work freely."
+            question: "Why did Seurat help start the Salon des Indépendants in 1884?",
+            answer: "After the conservative Paris Salon rejected his painting Bathers at Asnières in 1884, Seurat co-founded the jury-free Salon des Indépendants with fellow artists to exhibit innovative work freely."
           },
           {
             question: "How old was Georges Seurat when he died?",
-            answer: "Georges Seurat died at age thirty-one in Paris on March 29, 1891, after falling suddenly ill while preparing exhibits for the Salon des IndÃ©pendants."
+            answer: "Georges Seurat died at age thirty-one in Paris on March 29, 1891, after falling suddenly ill while preparing exhibits for the Salon des Indépendants."
           }
         ]
       }
     },
     {
-      year: "1891 â€” 1969",
+      year: "1891 — 1969",
       name: "Otto Dix",
-      description: "German painter and printmaker famed for stark depictions of Weimar society and war (1891 â€” 1969).",
+      description: "German painter and printmaker famed for stark depictions of Weimar society and war (1891 — 1969).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Otto_Dix_by_Hugo_Erfurth%2C_c._1929.jpg/330px-Otto_Dix_by_Hugo_Erfurth%2C_c._1929.jpg",
       article: {
         title: "Otto Dix German Painter Whose Unflinching Canvases Chronicled War and Weimar Society",
@@ -2507,7 +2507,7 @@ export const December2Data: DayData = {
             heading: "The 1924 Etching Cycle and Weimar Portraiture",
             content: [
               "In 1924, Dix published Der Krieg, a harrowing portfolio of fifty etchings and aquatints inspired in spirit by Francisco Goya's Disasters of War. Gas masks and barbed wire filled those cratered plates with clinical precision rather than heroic allegory.",
-              "Across that same decade in DÃ¼sseldorf and Berlin, he adopted exacting Renaissance glazing techniques on wood panels to portray journalists and doctors alongside cabaret dancers. In 1927, the Dresden Academy of Fine Arts named him professor. Between 1929 and 1932, he painted his monumental triptych Der Krieg in the format of a church altarpiece."
+              "Across that same decade in Düsseldorf and Berlin, he adopted exacting Renaissance glazing techniques on wood panels to portray journalists and doctors alongside cabaret dancers. In 1927, the Dresden Academy of Fine Arts named him professor. Between 1929 and 1932, he painted his monumental triptych Der Krieg in the format of a church altarpiece."
             ]
           },
           {
@@ -2543,9 +2543,9 @@ export const December2Data: DayData = {
       }
     },
     {
-      year: "1923 â€” 1977",
+      year: "1923 — 1977",
       name: "Maria Callas",
-      description: "American-born Greek soprano celebrated as one of opera's greatest dramatic singers (1923 â€” 1977).",
+      description: "American-born Greek soprano celebrated as one of opera's greatest dramatic singers (1923 — 1977).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/be/Maria_Callas_1958_%28cropped%29.jpg",
       article: {
         title: "Maria Callas Greek American Opera Soprano Who Revived Bel Canto Dramatic Singing",
@@ -2566,7 +2566,7 @@ export const December2Data: DayData = {
             heading: "Verona Breakthrough and Dramatic Versatility in Venice",
             content: [
               "Her European breakthrough arrived in August 1947 at the ancient Arena di Verona in Amilcare Ponchielli's La Gioconda, conducted by veteran maestro Tullio Serafin. Two years later in Venice during January 1949, Callas stunned Italian opera audiences inside Teatro La Fenice through an extraordinary vocal feat.",
-              "In the middle of singing Richard Wagner's heavy Die WalkÃ¼re, she stepped in on short notice to perform Elvira in Vincenzo Bellini's delicate I Puritani. Few sopranos in modern opera history had shifted between Wagnerian weight and agile bel canto coloratura within days."
+              "In the middle of singing Richard Wagner's heavy Die Walküre, she stepped in on short notice to perform Elvira in Vincenzo Bellini's delicate I Puritani. Few sopranos in modern opera history had shifted between Wagnerian weight and agile bel canto coloratura within days."
             ]
           },
           {
@@ -2592,7 +2592,7 @@ export const December2Data: DayData = {
           },
           {
             question: "What famous musical feat did Maria Callas accomplish in Venice in 1949?",
-            answer: "At Teatro La Fenice in January 1949, Callas substituted on short notice in Bellini's agile bel canto opera I Puritani during the very week she was singing Wagner's heavy Die WalkÃ¼re."
+            answer: "At Teatro La Fenice in January 1949, Callas substituted on short notice in Bellini's agile bel canto opera I Puritani during the very week she was singing Wagner's heavy Die Walküre."
           },
           {
             question: "When and where was Maria Callas's final staged opera performance?",
@@ -2602,9 +2602,9 @@ export const December2Data: DayData = {
       }
     },
     {
-      year: "1924 â€” 2010",
+      year: "1924 — 2010",
       name: "Alexander Haig",
-      description: "United States Army general, White House Chief of Staff, and Secretary of State (1924 â€” 2010).",
+      description: "United States Army general, White House Chief of Staff, and Secretary of State (1924 — 2010).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Alexander_Haig_Official_Portrait.jpg/330px-Alexander_Haig_Official_Portrait.jpg",
       article: {
         title: "Alexander Haig United States Army General Who Served as NATO Commander and Secretary",
@@ -2661,9 +2661,9 @@ export const December2Data: DayData = {
       }
     },
     {
-      year: "1939 â€” 2021",
+      year: "1939 — 2021",
       name: "Harry Reid",
-      description: "American attorney and politician who served as United States Senate Majority Leader (1939 â€” 2021).",
+      description: "American attorney and politician who served as United States Senate Majority Leader (1939 — 2021).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Harry_Reid_official_portrait.jpg/330px-Harry_Reid_official_portrait.jpg",
       article: {
         title: "Harry Reid Nevada Senator Who Led Democratic Majorities Through Historic Healthcare Legislation",
@@ -2810,7 +2810,7 @@ export const December2Data: DayData = {
           {
             heading: "The 1993 Hamburg Court Attack and Long Absence",
             content: [
-              "That historic streak ended abruptly on April 30, 1993, during a quarterfinal changeover against Magdalena Maleeva in Hamburg, Germany. GÃ¼nter Parche, an obsessed spectator and Graf supporter, reached over courtside barriers and stabbed Seles between the shoulder blades with a boning knife.",
+              "That historic streak ended abruptly on April 30, 1993, during a quarterfinal changeover against Magdalena Maleeva in Hamburg, Germany. Günter Parche, an obsessed spectator and Graf supporter, reached over courtside barriers and stabbed Seles between the shoulder blades with a boning knife.",
               "Though her physical wound healed within weeks, severe psychological trauma kept Seles off the WTA Tour for more than two years. Tournaments tightened player seating security permanently across professional tennis after the assault."
             ]
           },
@@ -2818,7 +2818,7 @@ export const December2Data: DayData = {
             heading: "Return as an American Champion and Hall of Fame Honor",
             content: [
               "After becoming a naturalized United States citizen in 1994, Seles returned to tour competition in August 1995 and immediately swept the Canadian Open without dropping a set before reaching the US Open final. Five months later in January 1996, she fought past Anke Huber in Melbourne to lift her ninth and final Grand Slam singles title.",
-              "She went on to win the singles bronze medal for the United States at the 2000 Sydney Olympics, defeating Jelena DokiÄ‡ in straight sets. Persistent foot injuries sidelined her after May 2003, leading to her formal retirement announcement in February 2008 and Hall of Fame induction in 2009."
+              "She went on to win the singles bronze medal for the United States at the 2000 Sydney Olympics, defeating Jelena Dokić in straight sets. Persistent foot injuries sidelined her after May 2003, leading to her formal retirement announcement in February 2008 and Hall of Fame induction in 2009."
             ]
           }
         ],
@@ -2850,7 +2850,7 @@ export const December2Data: DayData = {
         year: "1978",
         urlSlug: "nelly-furtado-canadian-singer-grammy-biography-1978",
         metaDescription: "In Victoria, British Columbia on December 2, 1978, Nelly Furtado was born before winning Grammy honors for I'm Like a Bird and topping charts with Loose.",
-        introduction: "Nelly Kim Furtado was born in Victoria, British Columbia, on December 2, 1978, to Portuguese parents AntÃ³nio JosÃ© and Maria Manuela Furtado, who had immigrated out of SÃ£o Miguel Island in the Azores. Her parents named her after Romanian Olympic gymnast Nadia ComÄƒneci's rival Nellie Kim, and she sang in both English and Portuguese as a child while helping her mother clean motel rooms during summers.\n\nHer post-high school move to Toronto placed her inside an eclectic underground hip-hop and trip-hop scene that shaped her genre-hopping songwriting. Across two decades of pop experimentation, she won both a Grammy Award and a Latin Grammy while shifting smoothly between folk-pop melodies and club-oriented dance tracks.",
+        introduction: "Nelly Kim Furtado was born in Victoria, British Columbia, on December 2, 1978, to Portuguese parents António José and Maria Manuela Furtado, who had immigrated out of São Miguel Island in the Azores. Her parents named her after Romanian Olympic gymnast Nadia Comăneci's rival Nellie Kim, and she sang in both English and Portuguese as a child while helping her mother clean motel rooms during summers.\n\nHer post-high school move to Toronto placed her inside an eclectic underground hip-hop and trip-hop scene that shaped her genre-hopping songwriting. Across two decades of pop experimentation, she won both a Grammy Award and a Latin Grammy while shifting smoothly between folk-pop melodies and club-oriented dance tracks.",
         sections: [
           {
             heading: "Victoria Upbringing and Toronto Musical Discovery",
@@ -2860,10 +2860,10 @@ export const December2Data: DayData = {
             ]
           },
           {
-            heading: "Folklore Roots and Football Anthem ForÃ§a",
+            heading: "Folklore Roots and Football Anthem Força",
             content: [
               "Rather than repeating her debut formula, Furtado leaned deeper into acoustic storytelling and her Azorean heritage on 2003 follow-up album Folklore. Tracks featuring banjo and traditional instrumentation gave the record an intimate tone even as commercial sales cooled across North America.",
-              "Europe embraced the record warmly, especially after bilingual single ForÃ§a became the official anthem of the 2004 UEFA European Football Championship hosted in Portugal. Furtado sang ForÃ§a live in Lisbon before the tournament final, cementing a lasting bond with Portuguese listeners."
+              "Europe embraced the record warmly, especially after bilingual single Força became the official anthem of the 2004 UEFA European Football Championship hosted in Portugal. Furtado sang Força live in Lisbon before the tournament final, cementing a lasting bond with Portuguese listeners."
             ]
           },
           {
@@ -2902,7 +2902,7 @@ export const December2Data: DayData = {
       year: "1981",
       name: "Britney Spears",
       description: "Grammy-winning American pop singer and best-selling recording artist.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Britney_Spears_GM_FFT_Los_Angeles.jpg/330px-Britney_Spears_GM_FFT_Los_Angeles.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Britney_Spears_2013_%28Straighten_Crop%29.jpg/330px-Britney_Spears_2013_%28Straighten_Crop%29.jpg",
       article: {
         title: "Britney Spears American Pop Singer Whose Global Hits Defined Turn of Century",
         seoTitle: "Britney Spears Born on December 2, 1981 Pop Singer Profile",
@@ -3078,68 +3078,68 @@ export const December2Data: DayData = {
   ],
   deaths: [
     {
-      year: "1485 â€” 1547",
-      name: "HernÃ¡n CortÃ©s",
-      description: "Spanish conquistador who led the expedition that toppled the Aztec Empire in Mexico (1485 â€” 1547).",
+      year: "1485 — 1547",
+      name: "Hernán Cortés",
+      description: "Spanish conquistador who led the expedition that toppled the Aztec Empire in Mexico (1485 — 1547).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg/330px-Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg",
       article: {
-        title: "HernÃ¡n CortÃ©s Spanish Conquistador Whose Mexican Expedition Toppled the Aztec Empire",
-        seoTitle: "HernÃ¡n CortÃ©s Died December 2, 1547 Spanish Conquistador Life",
+        title: "Hernán Cortés Spanish Conquistador Whose Mexican Expedition Toppled the Aztec Empire",
+        seoTitle: "Hernán Cortés Died December 2, 1547 Spanish Conquistador Life",
         year: "1547",
         urlSlug: "hernan-cortes-death-biography-1547",
-        metaDescription: "Spanish conquistador HernÃ¡n CortÃ©s died on December 2, 1547, near Seville after toppling the Aztec Empire and governing New Spain through bitter rivalries.",
-        introduction: "HernÃ¡n CortÃ©s died on December 2, 1547, at age sixty-two in the village of Castilleja de la Cuesta just west of Seville, ending a career that permanently altered the Atlantic world. His early years began around 1485 in MedellÃ­n in Extremadura, where he grew up in lesser nobility before studying law briefly at the University of Salamanca and sailing for Hispaniola in 1504.\n\nWithin two decades, his unauthorized 1519 expedition to the Mexican mainland brought down the Mexica state centered at Tenochtitlan and placed vast territories under the Spanish crown. Yet royal officials gradually curtailed his civil authority in New Spain, leaving the conqueror to spend his last years in Spain petitioning Emperor Charles V for honors and unpaid claims.",
+        metaDescription: "Spanish conquistador Hernán Cortés died on December 2, 1547, near Seville after toppling the Aztec Empire and governing New Spain through bitter rivalries.",
+        introduction: "Hernán Cortés died on December 2, 1547, at age sixty-two in the village of Castilleja de la Cuesta just west of Seville, ending a career that permanently altered the Atlantic world. His early years began around 1485 in Medellín in Extremadura, where he grew up in lesser nobility before studying law briefly at the University of Salamanca and sailing for Hispaniola in 1504.\n\nWithin two decades, his unauthorized 1519 expedition to the Mexican mainland brought down the Mexica state centered at Tenochtitlan and placed vast territories under the Spanish crown. Yet royal officials gradually curtailed his civil authority in New Spain, leaving the conqueror to spend his last years in Spain petitioning Emperor Charles V for honors and unpaid claims.",
         sections: [
           {
             heading: "Cuba Politics and the Unsanctioned 1519 Landing",
             content: [
-              "CortÃ©s joined Diego VelÃ¡zquez de CuÃ©llar in the conquest of Cuba in 1511 and rose to become mayor of Santiago de Cuba. When VelÃ¡zquez authorized a mainland reconnaissance mission in 1518, rivalry between the two men soon turned bitter. VelÃ¡zquez moved to revoke his subordinate's commission, yet CortÃ©s slipped out of port early in February 1519 with eleven vessels and several hundred soldiers.",
-              "Once along the Gulf coast, he founded the town council of Villa Rica de la Vera Cruz to bypass Cuban jurisdiction and answer directly to King Charles I. He then ordered his ships scuttled or grounded to prevent desertion. Local diplomacy quickly proved as decisive as steel weapons, because CortÃ©s secured support from the Totonacs of Cempoala and fought his way to an alliance with the independent republic of Tlaxcala, a longtime enemy of Tenochtitlan."
+              "Cortés joined Diego Velázquez de Cuéllar in the conquest of Cuba in 1511 and rose to become mayor of Santiago de Cuba. When Velázquez authorized a mainland reconnaissance mission in 1518, rivalry between the two men soon turned bitter. Velázquez moved to revoke his subordinate's commission, yet Cortés slipped out of port early in February 1519 with eleven vessels and several hundred soldiers.",
+              "Once along the Gulf coast, he founded the town council of Villa Rica de la Vera Cruz to bypass Cuban jurisdiction and answer directly to King Charles I. He then ordered his ships scuttled or grounded to prevent desertion. Local diplomacy quickly proved as decisive as steel weapons, because Cortés secured support from the Totonacs of Cempoala and fought his way to an alliance with the independent republic of Tlaxcala, a longtime enemy of Tenochtitlan."
             ]
           },
           {
             heading: "Tenochtitlan Alliances and the Siege of 1521",
             content: [
-              "Alongside Nahua interpreter Malintzin and thousands of Indigenous warriors, CortÃ©s marched into Tenochtitlan in November 1519 as a guest of Emperor Moctezuma II. Within days, Spanish troops seized Moctezuma inside his palace and tried to rule through him. In spring 1520, CortÃ©s marched back toward the coast to defeat a rival Spanish force sent under PÃ¡nfilo de NarvÃ¡ez, only to return to an armed uprising sparked by Pedro de Alvarado's massacre during the Toxcatl festival.",
-              "Moctezuma died during the ensuing clashes, and the Mexica drove the Spaniards and Tlaxcalans across the lake causeways with heavy losses during the retreat known as La Noche Triste. Over the following year, CortÃ©s regrouped in Tlaxcala and built thirteen dismantled brigantines for Lake Texcoco. With support from tens of thousands of Indigenous allies and amid a devastating smallpox outbreak inside the island capital, Spanish forces starved Tenochtitlan into surrender on August 13, 1521, capturing the last ruler CuauhtÃ©moc."
+              "Alongside Nahua interpreter Malintzin and thousands of Indigenous warriors, Cortés marched into Tenochtitlan in November 1519 as a guest of Emperor Moctezuma II. Within days, Spanish troops seized Moctezuma inside his palace and tried to rule through him. In spring 1520, Cortés marched back toward the coast to defeat a rival Spanish force sent under Pánfilo de Narváez, only to return to an armed uprising sparked by Pedro de Alvarado's massacre during the Toxcatl festival.",
+              "Moctezuma died during the ensuing clashes, and the Mexica drove the Spaniards and Tlaxcalans across the lake causeways with heavy losses during the retreat known as La Noche Triste. Over the following year, Cortés regrouped in Tlaxcala and built thirteen dismantled brigantines for Lake Texcoco. With support from tens of thousands of Indigenous allies and amid a devastating smallpox outbreak inside the island capital, Spanish forces starved Tenochtitlan into surrender on August 13, 1521, capturing the last ruler Cuauhtémoc."
             ]
           },
           {
             heading: "New Spain Governance Under Royal Scrutiny",
             content: [
-              "King Charles I named CortÃ©s governor and captain general of New Spain in 1522 while rebuilding Mexico City directly atop the ruins of Tenochtitlan. He distributed Indigenous labor grants known as encomiendas to his followers and sponsored early missionary orders alongside commercial estates producing sugar and livestock. In 1524, he founded the Hospital de la PurÃ­sima ConcepciÃ³n in Mexico City, an institution still operating today as the Hospital de JesÃºs Nazareno.",
-              "Royal suspicion soon checked his personal power. Crown lawyers feared that an ambitious conqueror might turn Mexico into an independent fiefdom. An expedition CortÃ©s led southward into Honduras proved disastrous, and during his long absence political enemies confiscated property in Mexico City. Upon returning to Spain in 1528 to defend his record, he received the hereditary title Marquis of the Valley of Oaxaca in 1529, though the king stripped him of civil governorship and installed the first viceroy, Antonio de Mendoza, in 1535."
+              "King Charles I named Cortés governor and captain general of New Spain in 1522 while rebuilding Mexico City directly atop the ruins of Tenochtitlan. He distributed Indigenous labor grants known as encomiendas to his followers and sponsored early missionary orders alongside commercial estates producing sugar and livestock. In 1524, he founded the Hospital de la Purísima Concepción in Mexico City, an institution still operating today as the Hospital de Jesús Nazareno.",
+              "Royal suspicion soon checked his personal power. Crown lawyers feared that an ambitious conqueror might turn Mexico into an independent fiefdom. An expedition Cortés led southward into Honduras proved disastrous, and during his long absence political enemies confiscated property in Mexico City. Upon returning to Spain in 1528 to defend his record, he received the hereditary title Marquis of the Valley of Oaxaca in 1529, though the king stripped him of civil governorship and installed the first viceroy, Antonio de Mendoza, in 1535."
             ]
           },
           {
             heading: "Pacific Voyages and Final Years Near Seville",
             content: [
-              "Without high civil office, CortÃ©s invested heavily in Pacific exploration during the 1530s. He financed ships searching for northern sea passages and personally sailed across the Gulf of California in 1536, leaving his name attached in Spanish usage to the Sea of CortÃ©s. Those ventures drained his fortune without uncovering rich kingdoms, while lawsuits over Indigenous tribute and boundary disputes multiplied in colonial courts.",
-              "CortÃ©s sailed back to Spain in 1540 hoping to win royal backing and joined Charles V's ill-fated Algiers campaign the next year. In failing health, he settled near Seville and dictated his will instructing that his remains return to Mexico. Pleurisy and dysentery claimed his life on December 2, 1547, in Castilleja de la Cuesta. After multiple reburials over several centuries, his bones now rest inside the wall of the Iglesia de JesÃºs Nazareno in Mexico City."
+              "Without high civil office, Cortés invested heavily in Pacific exploration during the 1530s. He financed ships searching for northern sea passages and personally sailed across the Gulf of California in 1536, leaving his name attached in Spanish usage to the Sea of Cortés. Those ventures drained his fortune without uncovering rich kingdoms, while lawsuits over Indigenous tribute and boundary disputes multiplied in colonial courts.",
+              "Cortés sailed back to Spain in 1540 hoping to win royal backing and joined Charles V's ill-fated Algiers campaign the next year. In failing health, he settled near Seville and dictated his will instructing that his remains return to Mexico. Pleurisy and dysentery claimed his life on December 2, 1547, in Castilleja de la Cuesta. After multiple reburials over several centuries, his bones now rest inside the wall of the Iglesia de Jesús Nazareno in Mexico City."
             ]
           }
         ],
-        conclusion: "HernÃ¡n CortÃ©s died far from the American viceroyalty he had helped establish, still embroiled in disputes with crown bureaucrats. His conquest destroyed the Mexica state and reshaped Atlantic trade, yet his declining political standing showed how swiftly the Spanish monarchy subordinated private conquerors to royal administration.",
+        conclusion: "Hernán Cortés died far from the American viceroyalty he had helped establish, still embroiled in disputes with crown bureaucrats. His conquest destroyed the Mexica state and reshaped Atlantic trade, yet his declining political standing showed how swiftly the Spanish monarchy subordinated private conquerors to royal administration.",
         faqs: [
           {
-            question: "Where and how did HernÃ¡n CortÃ©s die on December 2, 1547?",
-            answer: "CortÃ©s died of pleurisy and dysentery at age sixty-two in Castilleja de la Cuesta, a town immediately west of Seville, while preparing to return to Mexico."
+            question: "Where and how did Hernán Cortés die on December 2, 1547?",
+            answer: "Cortés died of pleurisy and dysentery at age sixty-two in Castilleja de la Cuesta, a town immediately west of Seville, while preparing to return to Mexico."
           },
           {
-            question: "Why did HernÃ¡n CortÃ©s scuttle his ships on the Mexican coast in 1519?",
-            answer: "He grounded and dismantled his fleet near Veracruz to prevent loyalists of Cuban governor Diego VelÃ¡zquez from sailing back and deserting the expedition."
+            question: "Why did Hernán Cortés scuttle his ships on the Mexican coast in 1519?",
+            answer: "He grounded and dismantled his fleet near Veracruz to prevent loyalists of Cuban governor Diego Velázquez from sailing back and deserting the expedition."
           },
           {
-            question: "Where are HernÃ¡n CortÃ©s's remains buried today?",
-            answer: "After initial burial near Seville and several later transfers in New Spain, his remains were sealed inside a wall niche at the Iglesia de JesÃºs Nazareno in Mexico City."
+            question: "Where are Hernán Cortés's remains buried today?",
+            answer: "After initial burial near Seville and several later transfers in New Spain, his remains were sealed inside a wall niche at the Iglesia de Jesús Nazareno in Mexico City."
           }
         ]
       }
     },
     {
-      year: "1814 â€” 1881",
+      year: "1814 — 1881",
       name: "Jenny von Westphalen",
-      description: "German theater critic, political activist, and wife of philosopher Karl Marx (1814 â€” 1881).",
+      description: "German theater critic, political activist, and wife of philosopher Karl Marx (1814 — 1881).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Jenny-von-Westphalen.jpg/330px-Jenny-von-Westphalen.jpg",
       article: {
         title: "Jenny von Westphalen German Theater Critic and Political Partner of Karl Marx",
@@ -3196,9 +3196,9 @@ export const December2Data: DayData = {
       }
     },
     {
-      year: "1868 â€” 1918",
+      year: "1868 — 1918",
       name: "Edmond Rostand",
-      description: "French poet and dramatist best known for the classic verse play Cyrano de Bergerac (1868 â€” 1918).",
+      description: "French poet and dramatist best known for the classic verse play Cyrano de Bergerac (1868 — 1918).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Edmond_Rostand.jpg/330px-Edmond_Rostand.jpg",
       article: {
         title: "Edmond Rostand French Poet and Dramatist Whose Cyrano Revived Verse Theater",
@@ -3206,27 +3206,27 @@ export const December2Data: DayData = {
         year: "1918",
         urlSlug: "edmond-rostand-death-biography-1918",
         metaDescription: "French poet and dramatist Edmond Rostand died in Paris on December 2, 1918, from Spanish flu after winning international acclaim for Cyrano de Bergerac.",
-        introduction: "Edmond Rostand died in Paris on December 2, 1918, at age fifty, struck down by the influenza pandemic weeks after returning to the capital to celebrate the Armistice. In 1868, Rostand entered a cultured bourgeois household in Marseille before turning away from his father's legal path during his studies in Paris at the CollÃ¨ge Stanislas.\n\nDuring an era dominated by gritty prose naturalism, Rostand restored sweeping rhymed alexandrines and heroic panache to Parisian theaters. His 1897 sensation Cyrano de Bergerac turned him into one of France's youngest members of the AcadÃ©mie franÃ§aise and made his quick-witted swordsman a fixture of world drama.",
+        introduction: "Edmond Rostand died in Paris on December 2, 1918, at age fifty, struck down by the influenza pandemic weeks after returning to the capital to celebrate the Armistice. In 1868, Rostand entered a cultured bourgeois household in Marseille before turning away from his father's legal path during his studies in Paris at the Collège Stanislas.\n\nDuring an era dominated by gritty prose naturalism, Rostand restored sweeping rhymed alexandrines and heroic panache to Parisian theaters. His 1897 sensation Cyrano de Bergerac turned him into one of France's youngest members of the Académie française and made his quick-witted swordsman a fixture of world drama.",
         sections: [
           {
             heading: "Marseille Roots and Literary Marriage in Paris",
             content: [
-              "Rostand spent summers in the Pyrenees at BagnÃ¨res-de-Luchon, where in 1886 he met young poet Rosemonde GÃ©rard. Shared enthusiasm for romantic verse quickly drew them together, and both launched literary careers in Paris as the decade closed. He published his first poetry volume, Les Musardises, in 1890 with private family backing.",
-              "On April 8, 1890, Rostand married GÃ©rard at the Church of Saint-Augustin in Paris, with composer Jules Massenet signing the marriage register as a witness. Soon after, the couple welcomed two sons, Jean and Maurice, both of whom later became prominent writers in their own right. Early stage comedy Les Romanesques won praise at the ComÃ©die-FranÃ§aise in 1894, followed by La Princesse Lointaine in 1895 starring Sarah Bernhardt."
+              "Rostand spent summers in the Pyrenees at Bagnères-de-Luchon, where in 1886 he met young poet Rosemonde Gérard. Shared enthusiasm for romantic verse quickly drew them together, and both launched literary careers in Paris as the decade closed. He published his first poetry volume, Les Musardises, in 1890 with private family backing.",
+              "On April 8, 1890, Rostand married Gérard at the Church of Saint-Augustin in Paris, with composer Jules Massenet signing the marriage register as a witness. Soon after, the couple welcomed two sons, Jean and Maurice, both of whom later became prominent writers in their own right. Early stage comedy Les Romanesques won praise at the Comédie-Française in 1894, followed by La Princesse Lointaine in 1895 starring Sarah Bernhardt."
             ]
           },
           {
             heading: "The 1897 Triumph of Cyrano de Bergerac",
             content: [
-              "Rostand wrote his five-act heroic comedy Cyrano de Bergerac expressly for renowned actor Constant Coquelin, famously known as Coquelin aÃ®nÃ©. Rehearsals at the ThÃ©Ã¢tre de la Porte Saint-Martin were frantic, and Rostand reportedly feared an embarrassing disaster before the curtain rose on December 28, 1897. Instead, the opening night crowd erupted into sustained applause long after midnight.",
+              "Rostand wrote his five-act heroic comedy Cyrano de Bergerac expressly for renowned actor Constant Coquelin, famously known as Coquelin aîné. Rehearsals at the Théâtre de la Porte Saint-Martin were frantic, and Rostand reportedly feared an embarrassing disaster before the curtain rose on December 28, 1897. Instead, the opening night crowd erupted into sustained applause long after midnight.",
               "Around the historical seventeenth-century soldier and writer Savinien de Cyrano de Bergerac, Rostand crafted a verse drama balancing acrobatic wit with heartbreak over unrequited love for Roxane. The play ran for hundreds of packed performances in Paris before crossing quickly into English translations and reviving international appetite for romantic verse drama."
             ]
           },
           {
-            heading: "L'Aiglon and Election to the AcadÃ©mie FranÃ§aise",
+            heading: "L'Aiglon and Election to the Académie Française",
             content: [
               "Celebrity pressure and recurrent pleurisy left Rostand exhausted before he turned to historical tragedy with L'Aiglon, which premiered in March 1900. Sarah Bernhardt took the trouser role of Napoleon Bonaparte's frail young son, the Duke of Reichstadt, living in gilded Austrian captivity. Audiences flocked to the six-act drama, cementing Rostand's status as France's most bankable living playwright.",
-              "In May 1901, at just thirty-three years old, Rostand was elected to Seat 31 of the AcadÃ©mie franÃ§aise, becoming one of the youngest writers ever chosen for the institution. Illness delayed his formal reception speech until June 1903. Medical advisers urged him to leave damp Parisian winters behind for dry mountain air in the French Basque Country."
+              "In May 1901, at just thirty-three years old, Rostand was elected to Seat 31 of the Académie française, becoming one of the youngest writers ever chosen for the institution. Illness delayed his formal reception speech until June 1903. Medical advisers urged him to leave damp Parisian winters behind for dry mountain air in the French Basque Country."
             ]
           },
           {
@@ -3245,7 +3245,7 @@ export const December2Data: DayData = {
           },
           {
             question: "Who played the original title role in Rostand's Cyrano de Bergerac?",
-            answer: "French stage star Constant Coquelin, known as Coquelin aÃ®nÃ©, originated Cyrano at the ThÃ©Ã¢tre de la Porte Saint-Martin on December 28, 1897."
+            answer: "French stage star Constant Coquelin, known as Coquelin aîné, originated Cyrano at the Théâtre de la Porte Saint-Martin on December 28, 1897."
           },
           {
             question: "Where is Villa Arnaga and why did Edmond Rostand build it?",
@@ -3255,10 +3255,10 @@ export const December2Data: DayData = {
       }
     },
     {
-      year: "1922 â€” 1985",
+      year: "1922 — 1985",
       name: "Philip Larkin",
-      description: "English poet, novelist, and librarian celebrated for The Whitsun Weddings (1922 â€” 1985).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Philip_Larkin_by_Humphrey_Ocean.jpg/330px-Philip_Larkin_by_Humphrey_Ocean.jpg",
+      description: "English poet, novelist, and librarian celebrated for The Whitsun Weddings (1922 — 1985).",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Philip_Larkin_at_Hull_train_station.JPG/330px-Philip_Larkin_at_Hull_train_station.JPG",
       article: {
         title: "Philip Larkin English Poet and Hull Librarian Behind The Whitsun Weddings",
         seoTitle: "Philip Larkin Died December 2, 1985 English Poet and Librarian",
@@ -3314,9 +3314,9 @@ export const December2Data: DayData = {
       }
     },
     {
-      year: "1900 â€” 1990",
+      year: "1900 — 1990",
       name: "Aaron Copland",
-      description: "Pulitzer and Oscar-winning American composer of Appalachian Spring and Fanfare for the Common Man (1900 â€” 1990).",
+      description: "Pulitzer and Oscar-winning American composer of Appalachian Spring and Fanfare for the Common Man (1900 — 1990).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Aaron_Copland_in_1962.jpg/330px-Aaron_Copland_in_1962.jpg",
       article: {
         title: "Aaron Copland American Composer Who Shaped Modern Concert Music and Ballet",
@@ -3336,7 +3336,7 @@ export const December2Data: DayData = {
           {
             heading: "Populist Turning Point During the Great Depression",
             content: [
-              "Economic collapse during the 1930s prompted Copland to reconsider austere concert modernism in favor of direct communication with wider listeners. Mexican folk songs heard during trips with composer Carlos ChÃ¡vez led him to score El SalÃ³n MÃ©xico in 1936 using bright woodwinds and shifting dance meters. Radio broadcasts and public school commissions soon carried his music beyond elite symphony halls.",
+              "Economic collapse during the 1930s prompted Copland to reconsider austere concert modernism in favor of direct communication with wider listeners. Mexican folk songs heard during trips with composer Carlos Chávez led him to score El Salón México in 1936 using bright woodwinds and shifting dance meters. Radio broadcasts and public school commissions soon carried his music beyond elite symphony halls.",
               "Choreographer Eugene Loring commissioned Copland's ballet Billy the Kid in 1938, embedding cowboy tunes inside wide, open fifth intervals that evoked western prairies. Four years later, Agnes de Mille staged his Rodeo for the Ballet Russe de Monte Carlo, blending square-dance fiddle energy with lyrical tenderness. Together those dance scores transformed folk material into durable repertory art."
             ]
           },
@@ -3373,23 +3373,23 @@ export const December2Data: DayData = {
       }
     },
     {
-      year: "1926 â€” 2020",
-      name: "ValÃ©ry Giscard d'Estaing",
-      description: "President of France from 1974 to 1981 and key architect of European integration (1926 â€” 2020).",
+      year: "1926 — 2020",
+      name: "Valéry Giscard d'Estaing",
+      description: "President of France from 1974 to 1981 and key architect of European integration (1926 — 2020).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Val%C3%A9ry_Giscard_d%27Estaing_1940s.jpg/330px-Val%C3%A9ry_Giscard_d%27Estaing_1940s.jpg",
       article: {
-        title: "ValÃ©ry Giscard d'Estaing French President Who Modernized Society and European Currency",
-        seoTitle: "ValÃ©ry Giscard d'Estaing Died December 2, 2020 French Leader",
+        title: "Valéry Giscard d'Estaing French President Who Modernized Society and European Currency",
+        seoTitle: "Valéry Giscard d'Estaing Died December 2, 2020 French Leader",
         year: "2020",
         urlSlug: "valery-giscard-destaing-death-biography-2020",
-        metaDescription: "Former French President ValÃ©ry Giscard d'Estaing died on December 2, 2020, at ninety-four after modernizing domestic laws and European monetary unity.",
-        introduction: "ValÃ©ry Giscard d'Estaing died on December 2, 2020, at age ninety-four at his family estate in Authon, Loir-et-Cher, from complications caused by COVID-19. Koblenz was his birthplace in 1926 during the French occupation of the Rhineland, and in 1944 he served in the Resistance during the liberation of Paris before fighting into Germany with the French First Army to earn the Croix de Guerre.\n\nEducated at the Ã‰cole Polytechnique and the Ã‰cole nationale d'administration, he served as finance minister before winning the 1974 presidential election at age forty-eight. His seven-year term modernized French civil liberties and laid lasting institutional foundations for European monetary unity.",
+        metaDescription: "Former French President Valéry Giscard d'Estaing died on December 2, 2020, at ninety-four after modernizing domestic laws and European monetary unity.",
+        introduction: "Valéry Giscard d'Estaing died on December 2, 2020, at age ninety-four at his family estate in Authon, Loir-et-Cher, from complications caused by COVID-19. Koblenz was his birthplace in 1926 during the French occupation of the Rhineland, and in 1944 he served in the Resistance during the liberation of Paris before fighting into Germany with the French First Army to earn the Croix de Guerre.\n\nEducated at the École Polytechnique and the École nationale d'administration, he served as finance minister before winning the 1974 presidential election at age forty-eight. His seven-year term modernized French civil liberties and laid lasting institutional foundations for European monetary unity.",
         sections: [
           {
             heading: "Technocratic Rise and the 1974 Election Victory",
             content: [
-              "Giscard entered the National Assembly in 1956 representing Puy-de-DÃ´me and quickly caught the notice of Gaullist leaders for his command of fiscal policy. In 1962 he became finance minister under Charles de Gaulle, returning to that post in 1969 under Georges Pompidou while building an independent centrist movement aligned with the governing coalition. His fluent television debates separated him from older wartime politicians.",
-              "After Pompidou's death in April 1974, Giscard bypassed veteran Gaullist Jacques Chaban-Delmas in the first presidential round. In the runoff on May 19, 1974, he narrowly defeated Socialist challenger FranÃ§ois Mitterrand by roughly four hundred thousand votes. At his inauguration as France's youngest Fifth Republic president up to that point, he walked along the Champs-Ã‰lysÃ©es in a business suit rather than riding inside an open military vehicle."
+              "Giscard entered the National Assembly in 1956 representing Puy-de-Dôme and quickly caught the notice of Gaullist leaders for his command of fiscal policy. In 1962 he became finance minister under Charles de Gaulle, returning to that post in 1969 under Georges Pompidou while building an independent centrist movement aligned with the governing coalition. His fluent television debates separated him from older wartime politicians.",
+              "After Pompidou's death in April 1974, Giscard bypassed veteran Gaullist Jacques Chaban-Delmas in the first presidential round. In the runoff on May 19, 1974, he narrowly defeated Socialist challenger François Mitterrand by roughly four hundred thousand votes. At his inauguration as France's youngest Fifth Republic president up to that point, he walked along the Champs-Élysées in a business suit rather than riding inside an open military vehicle."
             ]
           },
           {
@@ -3402,22 +3402,22 @@ export const December2Data: DayData = {
           {
             heading: "Helmut Schmidt and European Monetary Cooperation",
             content: [
-              "Across the Rhine, Giscard built a remarkably close working partnership with West German Chancellor Helmut Schmidt, chatting regularly in English to coordinate European responses to currency turmoil. Together in 1974 they backed creation of the European Council for regular summits of heads of government and endorsed direct elections to the European Parliament. In November 1975, Giscard hosted the first summit of major industrial democracies at the ChÃ¢teau de Rambouillet, launching what soon expanded into the G7.",
-              "To shield European trade from wild dollar swings, Giscard and Schmidt introduced the European Monetary System and its shared accounting unit, the ECU, in March 1979. That stability pact provided the institutional blueprint that led twenty years later to the euro currency. In foreign affairs, however, Giscard drew sharp criticism over French interventions in Africa and press reports regarding diamonds gifted by Central African ruler Jean-BÃ©del Bokassa."
+              "Across the Rhine, Giscard built a remarkably close working partnership with West German Chancellor Helmut Schmidt, chatting regularly in English to coordinate European responses to currency turmoil. Together in 1974 they backed creation of the European Council for regular summits of heads of government and endorsed direct elections to the European Parliament. In November 1975, Giscard hosted the first summit of major industrial democracies at the Château de Rambouillet, launching what soon expanded into the G7.",
+              "To shield European trade from wild dollar swings, Giscard and Schmidt introduced the European Monetary System and its shared accounting unit, the ECU, in March 1979. That stability pact provided the institutional blueprint that led twenty years later to the euro currency. In foreign affairs, however, Giscard drew sharp criticism over French interventions in Africa and press reports regarding diamonds gifted by Central African ruler Jean-Bédel Bokassa."
             ]
           },
           {
             heading: "The 1981 Defeat and European Convention",
             content: [
-              "Persistent inflation and rising joblessness alongside coalition fractures doomed Giscard's reelection campaign against FranÃ§ois Mitterrand in May 1981. After handing over the Ã‰lysÃ©e Palace, he remained active in regional Auvergne politics while winning return seats in both the French and European parliaments and sitting by right on France's Constitutional Council.",
-              "Between 2002 and 2003, European leaders chose him to chair the European Convention tasked with drafting a unified constitutional framework for an enlarging European Union. Members of the AcadÃ©mie franÃ§aise elected him in December 2003, and he spent his late eighties writing memoirs and novels before passing away in Authon on December 2, 2020, during a private family service."
+              "Persistent inflation and rising joblessness alongside coalition fractures doomed Giscard's reelection campaign against François Mitterrand in May 1981. After handing over the Élysée Palace, he remained active in regional Auvergne politics while winning return seats in both the French and European parliaments and sitting by right on France's Constitutional Council.",
+              "Between 2002 and 2003, European leaders chose him to chair the European Convention tasked with drafting a unified constitutional framework for an enlarging European Union. Members of the Académie française elected him in December 2003, and he spent his late eighties writing memoirs and novels before passing away in Authon on December 2, 2020, during a private family service."
             ]
           }
         ],
-        conclusion: "ValÃ©ry Giscard d'Estaing died nearly four decades after leaving the Ã‰lysÃ©e Palace, having modernized French social legislation while helping launch the Rambouillet summit tradition and the monetary framework behind the euro. Today the MusÃ©e d'Orsay in Paris formally bears his name in honor of the museum project he championed as president.",
+        conclusion: "Valéry Giscard d'Estaing died nearly four decades after leaving the Élysée Palace, having modernized French social legislation while helping launch the Rambouillet summit tradition and the monetary framework behind the euro. Today the Musée d'Orsay in Paris formally bears his name in honor of the museum project he championed as president.",
         faqs: [
           {
-            question: "What major social laws passed during ValÃ©ry Giscard d'Estaing's presidency?",
+            question: "What major social laws passed during Valéry Giscard d'Estaing's presidency?",
             answer: "His administration lowered the French voting age to eighteen in 1974 while enacting mutual-consent divorce and the 1975 Loi Veil decriminalizing abortion."
           },
           {
@@ -3425,8 +3425,8 @@ export const December2Data: DayData = {
             answer: "He launched the 1975 Rambouillet summit that evolved into the G7 and partnered with Helmut Schmidt in 1979 to build the European Monetary System."
           },
           {
-            question: "What museum in Paris was named after ValÃ©ry Giscard d'Estaing?",
-            answer: "After his death in 2020, France officially renamed the MusÃ©e d'Orsay and MusÃ©e de l'Orangerie public establishment in his honor for initiating the station's conversion."
+            question: "What museum in Paris was named after Valéry Giscard d'Estaing?",
+            answer: "After his death in 2020, France officially renamed the Musée d'Orsay and Musée de l'Orangerie public establishment in his honor for initiating the station's conversion."
           }
         ]
       }
@@ -3434,68 +3434,68 @@ export const December2Data: DayData = {
   ],
   famousDeathsInHistory: [
     {
-      year: "1485 â€” 1547",
-      name: "HernÃ¡n CortÃ©s",
-      description: "Spanish conquistador who led the expedition that toppled the Aztec Empire in Mexico (1485 â€” 1547).",
+      year: "1485 — 1547",
+      name: "Hernán Cortés",
+      description: "Spanish conquistador who led the expedition that toppled the Aztec Empire in Mexico (1485 — 1547).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg/330px-Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg",
       article: {
-        title: "HernÃ¡n CortÃ©s Spanish Conquistador Whose Mexican Expedition Toppled the Aztec Empire",
-        seoTitle: "HernÃ¡n CortÃ©s Died December 2, 1547 Spanish Conquistador Life",
+        title: "Hernán Cortés Spanish Conquistador Whose Mexican Expedition Toppled the Aztec Empire",
+        seoTitle: "Hernán Cortés Died December 2, 1547 Spanish Conquistador Life",
         year: "1547",
         urlSlug: "hernan-cortes-death-biography-1547",
-        metaDescription: "Spanish conquistador HernÃ¡n CortÃ©s died on December 2, 1547, near Seville after toppling the Aztec Empire and governing New Spain through bitter rivalries.",
-        introduction: "HernÃ¡n CortÃ©s died on December 2, 1547, at age sixty-two in the village of Castilleja de la Cuesta just west of Seville, ending a career that permanently altered the Atlantic world. His early years began around 1485 in MedellÃ­n in Extremadura, where he grew up in lesser nobility before studying law briefly at the University of Salamanca and sailing for Hispaniola in 1504.\n\nWithin two decades, his unauthorized 1519 expedition to the Mexican mainland brought down the Mexica state centered at Tenochtitlan and placed vast territories under the Spanish crown. Yet royal officials gradually curtailed his civil authority in New Spain, leaving the conqueror to spend his last years in Spain petitioning Emperor Charles V for honors and unpaid claims.",
+        metaDescription: "Spanish conquistador Hernán Cortés died on December 2, 1547, near Seville after toppling the Aztec Empire and governing New Spain through bitter rivalries.",
+        introduction: "Hernán Cortés died on December 2, 1547, at age sixty-two in the village of Castilleja de la Cuesta just west of Seville, ending a career that permanently altered the Atlantic world. His early years began around 1485 in Medellín in Extremadura, where he grew up in lesser nobility before studying law briefly at the University of Salamanca and sailing for Hispaniola in 1504.\n\nWithin two decades, his unauthorized 1519 expedition to the Mexican mainland brought down the Mexica state centered at Tenochtitlan and placed vast territories under the Spanish crown. Yet royal officials gradually curtailed his civil authority in New Spain, leaving the conqueror to spend his last years in Spain petitioning Emperor Charles V for honors and unpaid claims.",
         sections: [
           {
             heading: "Cuba Politics and the Unsanctioned 1519 Landing",
             content: [
-              "CortÃ©s joined Diego VelÃ¡zquez de CuÃ©llar in the conquest of Cuba in 1511 and rose to become mayor of Santiago de Cuba. When VelÃ¡zquez authorized a mainland reconnaissance mission in 1518, rivalry between the two men soon turned bitter. VelÃ¡zquez moved to revoke his subordinate's commission, yet CortÃ©s slipped out of port early in February 1519 with eleven vessels and several hundred soldiers.",
-              "Once along the Gulf coast, he founded the town council of Villa Rica de la Vera Cruz to bypass Cuban jurisdiction and answer directly to King Charles I. He then ordered his ships scuttled or grounded to prevent desertion. Local diplomacy quickly proved as decisive as steel weapons, because CortÃ©s secured support from the Totonacs of Cempoala and fought his way to an alliance with the independent republic of Tlaxcala, a longtime enemy of Tenochtitlan."
+              "Cortés joined Diego Velázquez de Cuéllar in the conquest of Cuba in 1511 and rose to become mayor of Santiago de Cuba. When Velázquez authorized a mainland reconnaissance mission in 1518, rivalry between the two men soon turned bitter. Velázquez moved to revoke his subordinate's commission, yet Cortés slipped out of port early in February 1519 with eleven vessels and several hundred soldiers.",
+              "Once along the Gulf coast, he founded the town council of Villa Rica de la Vera Cruz to bypass Cuban jurisdiction and answer directly to King Charles I. He then ordered his ships scuttled or grounded to prevent desertion. Local diplomacy quickly proved as decisive as steel weapons, because Cortés secured support from the Totonacs of Cempoala and fought his way to an alliance with the independent republic of Tlaxcala, a longtime enemy of Tenochtitlan."
             ]
           },
           {
             heading: "Tenochtitlan Alliances and the Siege of 1521",
             content: [
-              "Alongside Nahua interpreter Malintzin and thousands of Indigenous warriors, CortÃ©s marched into Tenochtitlan in November 1519 as a guest of Emperor Moctezuma II. Within days, Spanish troops seized Moctezuma inside his palace and tried to rule through him. In spring 1520, CortÃ©s marched back toward the coast to defeat a rival Spanish force sent under PÃ¡nfilo de NarvÃ¡ez, only to return to an armed uprising sparked by Pedro de Alvarado's massacre during the Toxcatl festival.",
-              "Moctezuma died during the ensuing clashes, and the Mexica drove the Spaniards and Tlaxcalans across the lake causeways with heavy losses during the retreat known as La Noche Triste. Over the following year, CortÃ©s regrouped in Tlaxcala and built thirteen dismantled brigantines for Lake Texcoco. With support from tens of thousands of Indigenous allies and amid a devastating smallpox outbreak inside the island capital, Spanish forces starved Tenochtitlan into surrender on August 13, 1521, capturing the last ruler CuauhtÃ©moc."
+              "Alongside Nahua interpreter Malintzin and thousands of Indigenous warriors, Cortés marched into Tenochtitlan in November 1519 as a guest of Emperor Moctezuma II. Within days, Spanish troops seized Moctezuma inside his palace and tried to rule through him. In spring 1520, Cortés marched back toward the coast to defeat a rival Spanish force sent under Pánfilo de Narváez, only to return to an armed uprising sparked by Pedro de Alvarado's massacre during the Toxcatl festival.",
+              "Moctezuma died during the ensuing clashes, and the Mexica drove the Spaniards and Tlaxcalans across the lake causeways with heavy losses during the retreat known as La Noche Triste. Over the following year, Cortés regrouped in Tlaxcala and built thirteen dismantled brigantines for Lake Texcoco. With support from tens of thousands of Indigenous allies and amid a devastating smallpox outbreak inside the island capital, Spanish forces starved Tenochtitlan into surrender on August 13, 1521, capturing the last ruler Cuauhtémoc."
             ]
           },
           {
             heading: "New Spain Governance Under Royal Scrutiny",
             content: [
-              "King Charles I named CortÃ©s governor and captain general of New Spain in 1522 while rebuilding Mexico City directly atop the ruins of Tenochtitlan. He distributed Indigenous labor grants known as encomiendas to his followers and sponsored early missionary orders alongside commercial estates producing sugar and livestock. In 1524, he founded the Hospital de la PurÃ­sima ConcepciÃ³n in Mexico City, an institution still operating today as the Hospital de JesÃºs Nazareno.",
-              "Royal suspicion soon checked his personal power. Crown lawyers feared that an ambitious conqueror might turn Mexico into an independent fiefdom. An expedition CortÃ©s led southward into Honduras proved disastrous, and during his long absence political enemies confiscated property in Mexico City. Upon returning to Spain in 1528 to defend his record, he received the hereditary title Marquis of the Valley of Oaxaca in 1529, though the king stripped him of civil governorship and installed the first viceroy, Antonio de Mendoza, in 1535."
+              "King Charles I named Cortés governor and captain general of New Spain in 1522 while rebuilding Mexico City directly atop the ruins of Tenochtitlan. He distributed Indigenous labor grants known as encomiendas to his followers and sponsored early missionary orders alongside commercial estates producing sugar and livestock. In 1524, he founded the Hospital de la Purísima Concepción in Mexico City, an institution still operating today as the Hospital de Jesús Nazareno.",
+              "Royal suspicion soon checked his personal power. Crown lawyers feared that an ambitious conqueror might turn Mexico into an independent fiefdom. An expedition Cortés led southward into Honduras proved disastrous, and during his long absence political enemies confiscated property in Mexico City. Upon returning to Spain in 1528 to defend his record, he received the hereditary title Marquis of the Valley of Oaxaca in 1529, though the king stripped him of civil governorship and installed the first viceroy, Antonio de Mendoza, in 1535."
             ]
           },
           {
             heading: "Pacific Voyages and Final Years Near Seville",
             content: [
-              "Without high civil office, CortÃ©s invested heavily in Pacific exploration during the 1530s. He financed ships searching for northern sea passages and personally sailed across the Gulf of California in 1536, leaving his name attached in Spanish usage to the Sea of CortÃ©s. Those ventures drained his fortune without uncovering rich kingdoms, while lawsuits over Indigenous tribute and boundary disputes multiplied in colonial courts.",
-              "CortÃ©s sailed back to Spain in 1540 hoping to win royal backing and joined Charles V's ill-fated Algiers campaign the next year. In failing health, he settled near Seville and dictated his will instructing that his remains return to Mexico. Pleurisy and dysentery claimed his life on December 2, 1547, in Castilleja de la Cuesta. After multiple reburials over several centuries, his bones now rest inside the wall of the Iglesia de JesÃºs Nazareno in Mexico City."
+              "Without high civil office, Cortés invested heavily in Pacific exploration during the 1530s. He financed ships searching for northern sea passages and personally sailed across the Gulf of California in 1536, leaving his name attached in Spanish usage to the Sea of Cortés. Those ventures drained his fortune without uncovering rich kingdoms, while lawsuits over Indigenous tribute and boundary disputes multiplied in colonial courts.",
+              "Cortés sailed back to Spain in 1540 hoping to win royal backing and joined Charles V's ill-fated Algiers campaign the next year. In failing health, he settled near Seville and dictated his will instructing that his remains return to Mexico. Pleurisy and dysentery claimed his life on December 2, 1547, in Castilleja de la Cuesta. After multiple reburials over several centuries, his bones now rest inside the wall of the Iglesia de Jesús Nazareno in Mexico City."
             ]
           }
         ],
-        conclusion: "HernÃ¡n CortÃ©s died far from the American viceroyalty he had helped establish, still embroiled in disputes with crown bureaucrats. His conquest destroyed the Mexica state and reshaped Atlantic trade, yet his declining political standing showed how swiftly the Spanish monarchy subordinated private conquerors to royal administration.",
+        conclusion: "Hernán Cortés died far from the American viceroyalty he had helped establish, still embroiled in disputes with crown bureaucrats. His conquest destroyed the Mexica state and reshaped Atlantic trade, yet his declining political standing showed how swiftly the Spanish monarchy subordinated private conquerors to royal administration.",
         faqs: [
           {
-            question: "Where and how did HernÃ¡n CortÃ©s die on December 2, 1547?",
-            answer: "CortÃ©s died of pleurisy and dysentery at age sixty-two in Castilleja de la Cuesta, a town immediately west of Seville, while preparing to return to Mexico."
+            question: "Where and how did Hernán Cortés die on December 2, 1547?",
+            answer: "Cortés died of pleurisy and dysentery at age sixty-two in Castilleja de la Cuesta, a town immediately west of Seville, while preparing to return to Mexico."
           },
           {
-            question: "Why did HernÃ¡n CortÃ©s scuttle his ships on the Mexican coast in 1519?",
-            answer: "He grounded and dismantled his fleet near Veracruz to prevent loyalists of Cuban governor Diego VelÃ¡zquez from sailing back and deserting the expedition."
+            question: "Why did Hernán Cortés scuttle his ships on the Mexican coast in 1519?",
+            answer: "He grounded and dismantled his fleet near Veracruz to prevent loyalists of Cuban governor Diego Velázquez from sailing back and deserting the expedition."
           },
           {
-            question: "Where are HernÃ¡n CortÃ©s's remains buried today?",
-            answer: "After initial burial near Seville and several later transfers in New Spain, his remains were sealed inside a wall niche at the Iglesia de JesÃºs Nazareno in Mexico City."
+            question: "Where are Hernán Cortés's remains buried today?",
+            answer: "After initial burial near Seville and several later transfers in New Spain, his remains were sealed inside a wall niche at the Iglesia de Jesús Nazareno in Mexico City."
           }
         ]
       }
     },
     {
-      year: "1814 â€” 1881",
+      year: "1814 — 1881",
       name: "Jenny von Westphalen",
-      description: "German theater critic, political activist, and wife of philosopher Karl Marx (1814 â€” 1881).",
+      description: "German theater critic, political activist, and wife of philosopher Karl Marx (1814 — 1881).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Jenny-von-Westphalen.jpg/330px-Jenny-von-Westphalen.jpg",
       article: {
         title: "Jenny von Westphalen German Theater Critic and Political Partner of Karl Marx",
@@ -3552,9 +3552,9 @@ export const December2Data: DayData = {
       }
     },
     {
-      year: "1868 â€” 1918",
+      year: "1868 — 1918",
       name: "Edmond Rostand",
-      description: "French poet and dramatist best known for the classic verse play Cyrano de Bergerac (1868 â€” 1918).",
+      description: "French poet and dramatist best known for the classic verse play Cyrano de Bergerac (1868 — 1918).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Edmond_Rostand.jpg/330px-Edmond_Rostand.jpg",
       article: {
         title: "Edmond Rostand French Poet and Dramatist Whose Cyrano Revived Verse Theater",
@@ -3562,27 +3562,27 @@ export const December2Data: DayData = {
         year: "1918",
         urlSlug: "edmond-rostand-death-biography-1918",
         metaDescription: "French poet and dramatist Edmond Rostand died in Paris on December 2, 1918, from Spanish flu after winning international acclaim for Cyrano de Bergerac.",
-        introduction: "Edmond Rostand died in Paris on December 2, 1918, at age fifty, struck down by the influenza pandemic weeks after returning to the capital to celebrate the Armistice. In 1868, Rostand entered a cultured bourgeois household in Marseille before turning away from his father's legal path during his studies in Paris at the CollÃ¨ge Stanislas.\n\nDuring an era dominated by gritty prose naturalism, Rostand restored sweeping rhymed alexandrines and heroic panache to Parisian theaters. His 1897 sensation Cyrano de Bergerac turned him into one of France's youngest members of the AcadÃ©mie franÃ§aise and made his quick-witted swordsman a fixture of world drama.",
+        introduction: "Edmond Rostand died in Paris on December 2, 1918, at age fifty, struck down by the influenza pandemic weeks after returning to the capital to celebrate the Armistice. In 1868, Rostand entered a cultured bourgeois household in Marseille before turning away from his father's legal path during his studies in Paris at the Collège Stanislas.\n\nDuring an era dominated by gritty prose naturalism, Rostand restored sweeping rhymed alexandrines and heroic panache to Parisian theaters. His 1897 sensation Cyrano de Bergerac turned him into one of France's youngest members of the Académie française and made his quick-witted swordsman a fixture of world drama.",
         sections: [
           {
             heading: "Marseille Roots and Literary Marriage in Paris",
             content: [
-              "Rostand spent summers in the Pyrenees at BagnÃ¨res-de-Luchon, where in 1886 he met young poet Rosemonde GÃ©rard. Shared enthusiasm for romantic verse quickly drew them together, and both launched literary careers in Paris as the decade closed. He published his first poetry volume, Les Musardises, in 1890 with private family backing.",
-              "On April 8, 1890, Rostand married GÃ©rard at the Church of Saint-Augustin in Paris, with composer Jules Massenet signing the marriage register as a witness. Soon after, the couple welcomed two sons, Jean and Maurice, both of whom later became prominent writers in their own right. Early stage comedy Les Romanesques won praise at the ComÃ©die-FranÃ§aise in 1894, followed by La Princesse Lointaine in 1895 starring Sarah Bernhardt."
+              "Rostand spent summers in the Pyrenees at Bagnères-de-Luchon, where in 1886 he met young poet Rosemonde Gérard. Shared enthusiasm for romantic verse quickly drew them together, and both launched literary careers in Paris as the decade closed. He published his first poetry volume, Les Musardises, in 1890 with private family backing.",
+              "On April 8, 1890, Rostand married Gérard at the Church of Saint-Augustin in Paris, with composer Jules Massenet signing the marriage register as a witness. Soon after, the couple welcomed two sons, Jean and Maurice, both of whom later became prominent writers in their own right. Early stage comedy Les Romanesques won praise at the Comédie-Française in 1894, followed by La Princesse Lointaine in 1895 starring Sarah Bernhardt."
             ]
           },
           {
             heading: "The 1897 Triumph of Cyrano de Bergerac",
             content: [
-              "Rostand wrote his five-act heroic comedy Cyrano de Bergerac expressly for renowned actor Constant Coquelin, famously known as Coquelin aÃ®nÃ©. Rehearsals at the ThÃ©Ã¢tre de la Porte Saint-Martin were frantic, and Rostand reportedly feared an embarrassing disaster before the curtain rose on December 28, 1897. Instead, the opening night crowd erupted into sustained applause long after midnight.",
+              "Rostand wrote his five-act heroic comedy Cyrano de Bergerac expressly for renowned actor Constant Coquelin, famously known as Coquelin aîné. Rehearsals at the Théâtre de la Porte Saint-Martin were frantic, and Rostand reportedly feared an embarrassing disaster before the curtain rose on December 28, 1897. Instead, the opening night crowd erupted into sustained applause long after midnight.",
               "Around the historical seventeenth-century soldier and writer Savinien de Cyrano de Bergerac, Rostand crafted a verse drama balancing acrobatic wit with heartbreak over unrequited love for Roxane. The play ran for hundreds of packed performances in Paris before crossing quickly into English translations and reviving international appetite for romantic verse drama."
             ]
           },
           {
-            heading: "L'Aiglon and Election to the AcadÃ©mie FranÃ§aise",
+            heading: "L'Aiglon and Election to the Académie Française",
             content: [
               "Celebrity pressure and recurrent pleurisy left Rostand exhausted before he turned to historical tragedy with L'Aiglon, which premiered in March 1900. Sarah Bernhardt took the trouser role of Napoleon Bonaparte's frail young son, the Duke of Reichstadt, living in gilded Austrian captivity. Audiences flocked to the six-act drama, cementing Rostand's status as France's most bankable living playwright.",
-              "In May 1901, at just thirty-three years old, Rostand was elected to Seat 31 of the AcadÃ©mie franÃ§aise, becoming one of the youngest writers ever chosen for the institution. Illness delayed his formal reception speech until June 1903. Medical advisers urged him to leave damp Parisian winters behind for dry mountain air in the French Basque Country."
+              "In May 1901, at just thirty-three years old, Rostand was elected to Seat 31 of the Académie française, becoming one of the youngest writers ever chosen for the institution. Illness delayed his formal reception speech until June 1903. Medical advisers urged him to leave damp Parisian winters behind for dry mountain air in the French Basque Country."
             ]
           },
           {
@@ -3601,7 +3601,7 @@ export const December2Data: DayData = {
           },
           {
             question: "Who played the original title role in Rostand's Cyrano de Bergerac?",
-            answer: "French stage star Constant Coquelin, known as Coquelin aÃ®nÃ©, originated Cyrano at the ThÃ©Ã¢tre de la Porte Saint-Martin on December 28, 1897."
+            answer: "French stage star Constant Coquelin, known as Coquelin aîné, originated Cyrano at the Théâtre de la Porte Saint-Martin on December 28, 1897."
           },
           {
             question: "Where is Villa Arnaga and why did Edmond Rostand build it?",
@@ -3611,10 +3611,10 @@ export const December2Data: DayData = {
       }
     },
     {
-      year: "1922 â€” 1985",
+      year: "1922 — 1985",
       name: "Philip Larkin",
-      description: "English poet, novelist, and librarian celebrated for The Whitsun Weddings (1922 â€” 1985).",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Philip_Larkin_by_Humphrey_Ocean.jpg/330px-Philip_Larkin_by_Humphrey_Ocean.jpg",
+      description: "English poet, novelist, and librarian celebrated for The Whitsun Weddings (1922 — 1985).",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Philip_Larkin_at_Hull_train_station.JPG/330px-Philip_Larkin_at_Hull_train_station.JPG",
       article: {
         title: "Philip Larkin English Poet and Hull Librarian Behind The Whitsun Weddings",
         seoTitle: "Philip Larkin Died December 2, 1985 English Poet and Librarian",
@@ -3670,9 +3670,9 @@ export const December2Data: DayData = {
       }
     },
     {
-      year: "1900 â€” 1990",
+      year: "1900 — 1990",
       name: "Aaron Copland",
-      description: "Pulitzer and Oscar-winning American composer of Appalachian Spring and Fanfare for the Common Man (1900 â€” 1990).",
+      description: "Pulitzer and Oscar-winning American composer of Appalachian Spring and Fanfare for the Common Man (1900 — 1990).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Aaron_Copland_in_1962.jpg/330px-Aaron_Copland_in_1962.jpg",
       article: {
         title: "Aaron Copland American Composer Who Shaped Modern Concert Music and Ballet",
@@ -3692,7 +3692,7 @@ export const December2Data: DayData = {
           {
             heading: "Populist Turning Point During the Great Depression",
             content: [
-              "Economic collapse during the 1930s prompted Copland to reconsider austere concert modernism in favor of direct communication with wider listeners. Mexican folk songs heard during trips with composer Carlos ChÃ¡vez led him to score El SalÃ³n MÃ©xico in 1936 using bright woodwinds and shifting dance meters. Radio broadcasts and public school commissions soon carried his music beyond elite symphony halls.",
+              "Economic collapse during the 1930s prompted Copland to reconsider austere concert modernism in favor of direct communication with wider listeners. Mexican folk songs heard during trips with composer Carlos Chávez led him to score El Salón México in 1936 using bright woodwinds and shifting dance meters. Radio broadcasts and public school commissions soon carried his music beyond elite symphony halls.",
               "Choreographer Eugene Loring commissioned Copland's ballet Billy the Kid in 1938, embedding cowboy tunes inside wide, open fifth intervals that evoked western prairies. Four years later, Agnes de Mille staged his Rodeo for the Ballet Russe de Monte Carlo, blending square-dance fiddle energy with lyrical tenderness. Together those dance scores transformed folk material into durable repertory art."
             ]
           },
@@ -3729,23 +3729,23 @@ export const December2Data: DayData = {
       }
     },
     {
-      year: "1926 â€” 2020",
-      name: "ValÃ©ry Giscard d'Estaing",
-      description: "President of France from 1974 to 1981 and key architect of European integration (1926 â€” 2020).",
+      year: "1926 — 2020",
+      name: "Valéry Giscard d'Estaing",
+      description: "President of France from 1974 to 1981 and key architect of European integration (1926 — 2020).",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Val%C3%A9ry_Giscard_d%27Estaing_1940s.jpg/330px-Val%C3%A9ry_Giscard_d%27Estaing_1940s.jpg",
       article: {
-        title: "ValÃ©ry Giscard d'Estaing French President Who Modernized Society and European Currency",
-        seoTitle: "ValÃ©ry Giscard d'Estaing Died December 2, 2020 French Leader",
+        title: "Valéry Giscard d'Estaing French President Who Modernized Society and European Currency",
+        seoTitle: "Valéry Giscard d'Estaing Died December 2, 2020 French Leader",
         year: "2020",
         urlSlug: "valery-giscard-destaing-death-biography-2020",
-        metaDescription: "Former French President ValÃ©ry Giscard d'Estaing died on December 2, 2020, at ninety-four after modernizing domestic laws and European monetary unity.",
-        introduction: "ValÃ©ry Giscard d'Estaing died on December 2, 2020, at age ninety-four at his family estate in Authon, Loir-et-Cher, from complications caused by COVID-19. Koblenz was his birthplace in 1926 during the French occupation of the Rhineland, and in 1944 he served in the Resistance during the liberation of Paris before fighting into Germany with the French First Army to earn the Croix de Guerre.\n\nEducated at the Ã‰cole Polytechnique and the Ã‰cole nationale d'administration, he served as finance minister before winning the 1974 presidential election at age forty-eight. His seven-year term modernized French civil liberties and laid lasting institutional foundations for European monetary unity.",
+        metaDescription: "Former French President Valéry Giscard d'Estaing died on December 2, 2020, at ninety-four after modernizing domestic laws and European monetary unity.",
+        introduction: "Valéry Giscard d'Estaing died on December 2, 2020, at age ninety-four at his family estate in Authon, Loir-et-Cher, from complications caused by COVID-19. Koblenz was his birthplace in 1926 during the French occupation of the Rhineland, and in 1944 he served in the Resistance during the liberation of Paris before fighting into Germany with the French First Army to earn the Croix de Guerre.\n\nEducated at the École Polytechnique and the École nationale d'administration, he served as finance minister before winning the 1974 presidential election at age forty-eight. His seven-year term modernized French civil liberties and laid lasting institutional foundations for European monetary unity.",
         sections: [
           {
             heading: "Technocratic Rise and the 1974 Election Victory",
             content: [
-              "Giscard entered the National Assembly in 1956 representing Puy-de-DÃ´me and quickly caught the notice of Gaullist leaders for his command of fiscal policy. In 1962 he became finance minister under Charles de Gaulle, returning to that post in 1969 under Georges Pompidou while building an independent centrist movement aligned with the governing coalition. His fluent television debates separated him from older wartime politicians.",
-              "After Pompidou's death in April 1974, Giscard bypassed veteran Gaullist Jacques Chaban-Delmas in the first presidential round. In the runoff on May 19, 1974, he narrowly defeated Socialist challenger FranÃ§ois Mitterrand by roughly four hundred thousand votes. At his inauguration as France's youngest Fifth Republic president up to that point, he walked along the Champs-Ã‰lysÃ©es in a business suit rather than riding inside an open military vehicle."
+              "Giscard entered the National Assembly in 1956 representing Puy-de-Dôme and quickly caught the notice of Gaullist leaders for his command of fiscal policy. In 1962 he became finance minister under Charles de Gaulle, returning to that post in 1969 under Georges Pompidou while building an independent centrist movement aligned with the governing coalition. His fluent television debates separated him from older wartime politicians.",
+              "After Pompidou's death in April 1974, Giscard bypassed veteran Gaullist Jacques Chaban-Delmas in the first presidential round. In the runoff on May 19, 1974, he narrowly defeated Socialist challenger François Mitterrand by roughly four hundred thousand votes. At his inauguration as France's youngest Fifth Republic president up to that point, he walked along the Champs-Élysées in a business suit rather than riding inside an open military vehicle."
             ]
           },
           {
@@ -3758,22 +3758,22 @@ export const December2Data: DayData = {
           {
             heading: "Helmut Schmidt and European Monetary Cooperation",
             content: [
-              "Across the Rhine, Giscard built a remarkably close working partnership with West German Chancellor Helmut Schmidt, chatting regularly in English to coordinate European responses to currency turmoil. Together in 1974 they backed creation of the European Council for regular summits of heads of government and endorsed direct elections to the European Parliament. In November 1975, Giscard hosted the first summit of major industrial democracies at the ChÃ¢teau de Rambouillet, launching what soon expanded into the G7.",
-              "To shield European trade from wild dollar swings, Giscard and Schmidt introduced the European Monetary System and its shared accounting unit, the ECU, in March 1979. That stability pact provided the institutional blueprint that led twenty years later to the euro currency. In foreign affairs, however, Giscard drew sharp criticism over French interventions in Africa and press reports regarding diamonds gifted by Central African ruler Jean-BÃ©del Bokassa."
+              "Across the Rhine, Giscard built a remarkably close working partnership with West German Chancellor Helmut Schmidt, chatting regularly in English to coordinate European responses to currency turmoil. Together in 1974 they backed creation of the European Council for regular summits of heads of government and endorsed direct elections to the European Parliament. In November 1975, Giscard hosted the first summit of major industrial democracies at the Château de Rambouillet, launching what soon expanded into the G7.",
+              "To shield European trade from wild dollar swings, Giscard and Schmidt introduced the European Monetary System and its shared accounting unit, the ECU, in March 1979. That stability pact provided the institutional blueprint that led twenty years later to the euro currency. In foreign affairs, however, Giscard drew sharp criticism over French interventions in Africa and press reports regarding diamonds gifted by Central African ruler Jean-Bédel Bokassa."
             ]
           },
           {
             heading: "The 1981 Defeat and European Convention",
             content: [
-              "Persistent inflation and rising joblessness alongside coalition fractures doomed Giscard's reelection campaign against FranÃ§ois Mitterrand in May 1981. After handing over the Ã‰lysÃ©e Palace, he remained active in regional Auvergne politics while winning return seats in both the French and European parliaments and sitting by right on France's Constitutional Council.",
-              "Between 2002 and 2003, European leaders chose him to chair the European Convention tasked with drafting a unified constitutional framework for an enlarging European Union. Members of the AcadÃ©mie franÃ§aise elected him in December 2003, and he spent his late eighties writing memoirs and novels before passing away in Authon on December 2, 2020, during a private family service."
+              "Persistent inflation and rising joblessness alongside coalition fractures doomed Giscard's reelection campaign against François Mitterrand in May 1981. After handing over the Élysée Palace, he remained active in regional Auvergne politics while winning return seats in both the French and European parliaments and sitting by right on France's Constitutional Council.",
+              "Between 2002 and 2003, European leaders chose him to chair the European Convention tasked with drafting a unified constitutional framework for an enlarging European Union. Members of the Académie française elected him in December 2003, and he spent his late eighties writing memoirs and novels before passing away in Authon on December 2, 2020, during a private family service."
             ]
           }
         ],
-        conclusion: "ValÃ©ry Giscard d'Estaing died nearly four decades after leaving the Ã‰lysÃ©e Palace, having modernized French social legislation while helping launch the Rambouillet summit tradition and the monetary framework behind the euro. Today the MusÃ©e d'Orsay in Paris formally bears his name in honor of the museum project he championed as president.",
+        conclusion: "Valéry Giscard d'Estaing died nearly four decades after leaving the Élysée Palace, having modernized French social legislation while helping launch the Rambouillet summit tradition and the monetary framework behind the euro. Today the Musée d'Orsay in Paris formally bears his name in honor of the museum project he championed as president.",
         faqs: [
           {
-            question: "What major social laws passed during ValÃ©ry Giscard d'Estaing's presidency?",
+            question: "What major social laws passed during Valéry Giscard d'Estaing's presidency?",
             answer: "His administration lowered the French voting age to eighteen in 1974 while enacting mutual-consent divorce and the 1975 Loi Veil decriminalizing abortion."
           },
           {
@@ -3781,8 +3781,8 @@ export const December2Data: DayData = {
             answer: "He launched the 1975 Rambouillet summit that evolved into the G7 and partnered with Helmut Schmidt in 1979 to build the European Monetary System."
           },
           {
-            question: "What museum in Paris was named after ValÃ©ry Giscard d'Estaing?",
-            answer: "After his death in 2020, France officially renamed the MusÃ©e d'Orsay and MusÃ©e de l'Orangerie public establishment in his honor for initiating the station's conversion."
+            question: "What museum in Paris was named after Valéry Giscard d'Estaing?",
+            answer: "After his death in 2020, France officially renamed the Musée d'Orsay and Musée de l'Orangerie public establishment in his honor for initiating the station's conversion."
           }
         ]
       }
@@ -3863,15 +3863,15 @@ export const December2Data: DayData = {
     authors: [
       {
         name: "Edmond Rostand",
-        year: "1868 â€” 1918",
+        year: "1868 — 1918",
         description: "Author of Cyrano de Bergerac.",
         imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Edmond_Rostand.jpg/330px-Edmond_Rostand.jpg"
       },
       {
         name: "Philip Larkin",
-        year: "1922 â€” 1985",
+        year: "1922 — 1985",
         description: "Renowned English poet and librarian.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Philip_Larkin_by_Humphrey_Ocean.jpg/330px-Philip_Larkin_by_Humphrey_Ocean.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Philip_Larkin_at_Hull_train_station.JPG/330px-Philip_Larkin_at_Hull_train_station.JPG"
       }
     ],
     scientists: [],
@@ -3879,7 +3879,7 @@ export const December2Data: DayData = {
     kings: [
       {
         name: "Pedro II of Brazil",
-        year: "1825 â€” 1891",
+        year: "1825 — 1891",
         description: "Emperor of Brazil.",
         imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/DomPedro_II.jpg/330px-DomPedro_II.jpg"
       }
@@ -3926,37 +3926,37 @@ export const December2Data: DayData = {
   sidebar: {
     famousBirthdaysThroughAges: [
       {
-        year: "1825 â€” 1891",
+        year: "1825 — 1891",
         name: "Pedro II of Brazil",
         description: "Emperor of Brazil",
         imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/DomPedro_II.jpg/330px-DomPedro_II.jpg"
       },
       {
-        year: "1859 â€” 1891",
+        year: "1859 — 1891",
         name: "Georges Seurat",
         description: "Pointillist painter",
         imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Georges_Seurat_1888_%28cropped%29.jpg/330px-Georges_Seurat_1888_%28cropped%29.jpg"
       },
       {
-        year: "1891 â€” 1969",
+        year: "1891 — 1969",
         name: "Otto Dix",
         description: "German painter",
         imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Otto_Dix_by_Hugo_Erfurth%2C_c._1929.jpg/330px-Otto_Dix_by_Hugo_Erfurth%2C_c._1929.jpg"
       },
       {
-        year: "1923 â€” 1977",
+        year: "1923 — 1977",
         name: "Maria Callas",
         description: "Operatic soprano",
         imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/be/Maria_Callas_1958_%28cropped%29.jpg"
       },
       {
-        year: "1924 â€” 2010",
+        year: "1924 — 2010",
         name: "Alexander Haig",
         description: "U.S. Secretary of State",
         imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Alexander_Haig_Official_Portrait.jpg/330px-Alexander_Haig_Official_Portrait.jpg"
       },
       {
-        year: "1939 â€” 2021",
+        year: "1939 — 2021",
         name: "Harry Reid",
         description: "U.S. Senate Majority Leader",
         imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Harry_Reid_official_portrait.jpg/330px-Harry_Reid_official_portrait.jpg"
@@ -3989,7 +3989,7 @@ export const December2Data: DayData = {
         year: "1981",
         name: "Britney Spears",
         description: "Pop singer",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Britney_Spears_GM_FFT_Los_Angeles.jpg/330px-Britney_Spears_GM_FFT_Los_Angeles.jpg"
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Britney_Spears_2013_%28Straighten_Crop%29.jpg/330px-Britney_Spears_2013_%28Straighten_Crop%29.jpg"
       },
       {
         year: "1983",
