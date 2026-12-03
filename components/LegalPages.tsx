@@ -59,11 +59,11 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, onBack, onNavigateLegal }
                 Who We Are
               </p>
               <h1 className="text-2xl md:text-4xl font-black tracking-tight text-gray-900 dark:text-white">
-                About On This Day World
+                About On This Day Archive
               </h1>
             </header>
             <p>
-              On This Day World started with a simple goal: making historical timelines genuinely enjoyable to read without burying readers in dry textbook jargon. Every calendar page brings together world-changing events, everyday cultural moments, music releases, sports upsets, and the lives of people born or remembered on that date.
+              On This Day Archive started with a simple goal: making historical timelines genuinely enjoyable to read without burying readers in dry textbook jargon. Every calendar page brings together world-changing events, everyday cultural moments, music releases, sports upsets, and the lives of people born or remembered on that date.
             </p>
             <h2 className="text-xl font-black text-gray-900 dark:text-white pt-2">
               How We Research &amp; Verify Dates
@@ -135,7 +135,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, onBack, onNavigateLegal }
               Last Updated: November 2026
             </p>
             <p>
-              On This Day World respects visitor privacy and is committed to protecting personal information collected while browsing our historical archives.
+              On This Day Archive respects visitor privacy and is committed to protecting personal information collected while browsing our historical archives.
             </p>
             <h2 className="text-xl font-black text-gray-900 dark:text-white pt-2">
               Information We Collect
@@ -172,7 +172,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, onBack, onNavigateLegal }
               Last Updated: November 2026
             </p>
             <p>
-              By accessing and using On This Day World, you agree to comply with these Terms of Use and all applicable laws governing educational and informational web resources.
+              By accessing and using On This Day Archive, you agree to comply with these Terms of Use and all applicable laws governing educational and informational web resources.
             </p>
             <h2 className="text-xl font-black text-gray-900 dark:text-white pt-2">
               Educational &amp; Informational Purpose
@@ -184,7 +184,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, onBack, onNavigateLegal }
               Intellectual Property &amp; Fair Use
             </h2>
             <p>
-              Original editorial compilations, site design, and curated summaries remain the property of On This Day World. Historical photographs displayed on the site remain subject to their respective public domain or Wikimedia Commons open licenses. Automated scraping or bulk redistribution of site content without prior written permission is prohibited.
+              Original editorial compilations, site design, and curated summaries remain the property of On This Day Archive. Historical photographs displayed on the site remain subject to their respective public domain or Wikimedia Commons open licenses. Automated scraping or bulk redistribution of site content without prior written permission is prohibited.
             </p>
             <h2 className="text-xl font-black text-gray-900 dark:text-white pt-2">
               Changes to These Terms
@@ -218,13 +218,13 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, onBack, onNavigateLegal }
               Educational Reference Disclaimer
             </h2>
             <p>
-              All historical timelines, summaries, and biographical entries published on On This Day World are compiled strictly for informational and educational reference. While our editorial team verifies historical dates and primary records carefully, no content should be treated as formal legal, financial, or academic certification.
+              All historical timelines, summaries, and biographical entries published on On This Day Archive are compiled strictly for informational and educational reference. While our editorial team verifies historical dates and primary records carefully, no content should be treated as formal legal, financial, or academic certification.
             </p>
             <h2 className="text-xl font-black text-gray-900 dark:text-white pt-2">
               Attribution Updates &amp; Copyright Removal Requests
             </h2>
             <p>
-              We fully respect the intellectual property rights of photographers, museums, archives, and content creators. If you own the rights to any image featured on On This Day World and wish to request updated photographer attribution, a direct license link, or immediate removal, please send a notice via our{' '}
+              We fully respect the intellectual property rights of photographers, museums, archives, and content creators. If you own the rights to any image featured on On This Day Archive and wish to request updated photographer attribution, a direct license link, or immediate removal, please send a notice via our{' '}
               <a
                 href="/contact"
                 onClick={(e) => {

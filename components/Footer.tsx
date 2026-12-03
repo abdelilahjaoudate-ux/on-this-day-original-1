@@ -27,7 +27,7 @@ const Footer: React.FC<FooterProps> = ({ onNavigateLegal }) => {
           <p className="max-w-3xl mx-auto mb-3 text-[12px] text-[#8a8a8a] leading-relaxed">
             Historical and biographical images are sourced from Wikimedia Commons and used under Public Domain or Creative Commons (CC BY / CC BY-SA) licenses.
           </p>
-          <p className="opacity-60">On This Day World | All Rights Reserved © 2026</p>
+          <p className="opacity-60">On This Day Archive | All Rights Reserved © 2026</p>
         </div>
       </footer>
   );

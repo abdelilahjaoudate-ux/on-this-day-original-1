@@ -5,12 +5,25 @@ import { normalizeFeaturedEventUrl } from './imageUtils';
 export interface SeoPayload {
   title: string;
   description: string;
+  keywords: string;
   imageUrl?: string;
+  imageAlt?: string;
   jsonLd: Record<string, unknown>;
 }
 
 const DEFAULT_FALLBACK_IMAGE =
   'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg';
+
+const BASE_KEYWORDS = [
+  'on this day',
+  'today in history',
+  'what happened on this day',
+  'historical events',
+  'famous birthdays',
+  'famous deaths',
+  'history timeline',
+  'on this day archive',
+];
 
 export function cleanPlainText(raw: string): string {
   return (raw || '')
@@ -39,12 +52,25 @@ function clampLength(text: string, maxLen: number): string {
   return (lastSpace > maxLen * 0.6 ? slice.slice(0, lastSpace) : slice).replace(/[.,;:–-]+$/, '') + '.';
 }
 
+function buildKeywordsString(terms: string[]): string {
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const term of terms) {
+    const cleaned = (term || '').trim();
+    const key = cleaned.toLowerCase();
+    if (!cleaned || seen.has(key)) continue;
+    seen.add(key);
+    out.push(cleaned);
+  }
+  return out.join(', ');
+}
+
 export function buildDaySeoPayload(
   dayData: DayData | null | undefined,
   month: string,
   day: string,
   origin: string,
-  options?: { isHome?: boolean; archiveCategory?: string }
+  options?: { isHome?: boolean; archiveCategory?: string; lastmod?: string }
 ): SeoPayload {
   const dateLabel = dayData?.date && dayData.date !== 'Unknown' ? dayData.date : `${month} ${day}`;
   const isHome = Boolean(options?.isHome);
@@ -55,30 +81,30 @@ export function buildDaySeoPayload(
 
   let title: string;
   if (archiveCategory) {
-    const candidate = `${dateLabel} ${archiveCategory} Archive | On This Day World`;
+    const candidate = `${dateLabel} ${archiveCategory} Archive | On This Day Archive`;
     title = candidate.length <= 60 ? candidate : `${dateLabel} ${archiveCategory} – History Archive`;
   } else if (isHome) {
-    title = 'On This Day World – Today in History, Events & Birthdays';
+    title = 'On This Day Archive – Today in History, Events & Birthdays';
   } else {
     const candidate = `${dateLabel} in History – Events, Birthdays & Facts`;
-    title = candidate.length <= 60 ? candidate : `${dateLabel} in History | On This Day World`;
+    title = candidate.length <= 60 ? candidate : `${dateLabel} in History | On This Day Archive`;
   }
 
   let description: string;
   if (archiveCategory) {
     description = clampLength(
-      `Browse the complete ${dateLabel} ${archiveCategory} history archive with verified dates, key turning points, and detailed event records on On This Day World.`,
+      `Browse what happened on ${dateLabel} in ${archiveCategory.toLowerCase()} history: verified dates, key turning points, and event timelines on On This Day Archive.`,
       160
     );
   } else if (isHome) {
     description =
-      'Discover what happened today or any day in history on On This Day World. Explore verified events, film, music, sport, inventions, birthdays, deaths & facts.';
+      'Discover what happened today or any day in history on On This Day Archive. Explore verified events, film, music, sport, inventions, birthdays, deaths & facts.';
   } else if (dayData && dayData.events && dayData.events.length > 0) {
     const lead = dayData.events[0];
     const leadShort = lead.title
       ? `${lead.year} ${lead.title}`
       : `${lead.year} ${cleanPlainText(lead.text).slice(0, 48)}`;
-    const fullCandidate = `Explore ${dateLabel} in history: ${leadShort}, historic firsts, inventions, famous birthdays, deaths, and rare facts on On This Day World.`;
+    const fullCandidate = `What happened on ${dateLabel} in history: ${leadShort}, historic firsts, inventions, famous birthdays, deaths & facts on On This Day Archive.`;
     if (fullCandidate.length <= 160) {
       description = fullCandidate;
     } else {
@@ -89,10 +115,48 @@ export function buildDaySeoPayload(
     }
   } else {
     description = clampLength(
-      `Discover verified historical events, famous birthdays, deaths, inventions, and cultural milestones for ${dateLabel} on On This Day World.`,
+      `Discover verified historical events, famous birthdays, deaths, inventions, and cultural milestones for ${dateLabel} on On This Day Archive.`,
       160
     );
   }
+
+  const leadTitle = dayData?.events?.[0]?.featuredImage?.title || dayData?.events?.[0]?.title;
+  const imageAlt = archiveCategory
+    ? `${dateLabel} ${archiveCategory} History Archive on On This Day Archive`
+    : leadTitle
+      ? `${leadTitle} – ${dateLabel} in History`
+      : `${dateLabel} Historical Events and Birthdays – On This Day Archive`;
+
+  const keywords = buildKeywordsString(
+    archiveCategory
+      ? [
+          `${dateLabel} ${archiveCategory} history`,
+          `what happened on ${dateLabel}`,
+          `${dateLabel} in history`,
+          `${archiveCategory} milestones`,
+          ...BASE_KEYWORDS,
+        ]
+      : isHome
+        ? [
+            ...BASE_KEYWORDS,
+            'what happened today in history',
+            'film history',
+            'music history',
+            'sport history',
+            'military history',
+            'famous weddings and divorces',
+          ]
+        : [
+            `on this day ${dateLabel}`,
+            `${dateLabel} in history`,
+            `what happened on ${dateLabel}`,
+            `${dateLabel} historical events`,
+            `${dateLabel} famous birthdays`,
+            `${dateLabel} famous deaths`,
+            ...(leadTitle ? [leadTitle] : []),
+            ...BASE_KEYWORDS,
+          ]
+  );
 
   const imageUrl = extractDayFeaturedImage(dayData) || DEFAULT_FALLBACK_IMAGE;
 
@@ -180,10 +244,19 @@ export function buildDaySeoPayload(
 
   const graph: Array<Record<string, unknown>> = [
     {
+      '@type': 'Organization',
+      '@id': `${origin}/#organization`,
+      name: 'On This Day Archive',
+      url: `${origin}/`,
+      email: 'contact@onthisdayarchive.com',
+    },
+    {
       '@type': 'WebSite',
       '@id': `${origin}/#website`,
-      name: 'On This Day World',
+      name: 'On This Day Archive',
       url: `${origin}/`,
+      inLanguage: 'en',
+      publisher: { '@id': `${origin}/#organization` },
       description:
         'Historical encyclopedia covering verified daily events, firsts, military history, film, music, sport, biographies, and records.',
     },
@@ -193,11 +266,14 @@ export function buildDaySeoPayload(
       url: canonicalUrl,
       name: title,
       description,
+      keywords,
       inLanguage: 'en',
+      ...(options?.lastmod ? { dateModified: options.lastmod } : {}),
       isPartOf: { '@id': `${origin}/#website` },
       primaryImageOfPage: {
         '@type': 'ImageObject',
         url: imageUrl,
+        caption: imageAlt,
       },
     },
     {
@@ -230,7 +306,9 @@ export function buildDaySeoPayload(
   return {
     title,
     description,
+    keywords,
     imageUrl,
+    imageAlt,
     jsonLd: {
       '@context': 'https://schema.org',
       '@graph': graph,
@@ -244,29 +322,66 @@ export function buildArticleSeoPayload(
   day: string,
   origin: string,
   canonicalUrl: string,
-  imageUrl?: string
+  imageUrl?: string,
+  options?: { category?: string; lastmod?: string }
 ): SeoPayload {
-  const title = clampLength(article.seoTitle || `${article.title} (${article.year}) | On This Day World`, 60);
+  const title = clampLength(article.seoTitle || `${article.title} (${article.year}) | On This Day Archive`, 60);
   const description = clampLength(
-    article.metaDescription || `Read the full historical account of ${article.title} on ${month} ${day}, ${article.year}.`,
+    article.metaDescription || `Read what happened on ${month} ${day}, ${article.year}: ${article.title} on On This Day Archive.`,
     160
   );
+  const dateLabel = `${month} ${day}`;
+  const category = options?.category || 'History';
+  const imageAlt = `${article.title} (${dateLabel}, ${article.year}) – On This Day Archive`;
+  const keywords = buildKeywordsString([
+    article.title,
+    `${dateLabel} ${article.year}`,
+    `${dateLabel} in history`,
+    `on this day ${dateLabel}`,
+    `${category} history`,
+    ...BASE_KEYWORDS,
+  ]);
 
   const graph: Array<Record<string, unknown>> = [
     {
+      '@type': 'Organization',
+      '@id': `${origin}/#organization`,
+      name: 'On This Day Archive',
+      url: `${origin}/`,
+      email: 'contact@onthisdayarchive.com',
+    },
+    {
       '@type': 'Article',
+      '@id': `${canonicalUrl}#article`,
       headline: article.title,
       description,
+      keywords,
+      articleSection: category,
       inLanguage: 'en',
-      mainEntityOfPage: canonicalUrl,
-      ...(imageUrl ? { image: [imageUrl] } : {}),
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': canonicalUrl,
+      },
+      ...(options?.lastmod ? { dateModified: options.lastmod, datePublished: options.lastmod } : {}),
+      ...(imageUrl
+        ? {
+            image: [
+              {
+                '@type': 'ImageObject',
+                url: imageUrl,
+                caption: imageAlt,
+              },
+            ],
+          }
+        : {}),
       author: {
         '@type': 'Organization',
-        name: 'On This Day World Editorial Desk',
+        name: 'On This Day Archive Editorial Desk',
       },
       publisher: {
+        '@id': `${origin}/#organization`,
         '@type': 'Organization',
-        name: 'On This Day World',
+        name: 'On This Day Archive',
       },
     },
     {
@@ -296,6 +411,9 @@ export function buildArticleSeoPayload(
   return {
     title,
     description,
+    keywords,
+    imageUrl,
+    imageAlt,
     jsonLd: {
       '@context': 'https://schema.org',
       '@graph': graph,

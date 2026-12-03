@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://ais-dev-2m7mtj7rpwrluk5wcf7zng-371152314347.us-east5.run.app/sitemap.xml
+Sitemap: https://onthisdayarchive.com/sitemap.xml

@@ -10,6 +10,7 @@ import {
   buildArticlesSitemapXml,
   SitemapMonthDataset,
 } from '../services/sitemapBuilder';
+import { buildRssXml, buildAtomXml } from '../services/feedBuilder';
 
 function getDayFileLastmod(month: string, day: string, fallback: string): string {
   try {
@@ -46,9 +47,11 @@ async function main() {
     fs.writeFile(path.join(publicDir, 'sitemap-core.xml'), buildCoreSitemapXml(origin, latestLastmod), 'utf-8'),
     fs.writeFile(path.join(publicDir, 'sitemap-days.xml'), buildDaysSitemapXml(origin, datasets, latestLastmod), 'utf-8'),
     fs.writeFile(path.join(publicDir, 'sitemap-articles.xml'), buildArticlesSitemapXml(origin, datasets, latestLastmod), 'utf-8'),
+    fs.writeFile(path.join(publicDir, 'rss.xml'), buildRssXml(origin, datasets, latestLastmod), 'utf-8'),
+    fs.writeFile(path.join(publicDir, 'atom.xml'), buildAtomXml(origin, datasets, latestLastmod), 'utf-8'),
   ]);
 
-  console.log(`Generated static sitemaps and robots.txt for ${origin} (lastmod ${latestLastmod}).`);
+  console.log(`Generated static sitemaps, feeds, and robots.txt for ${origin} (lastmod ${latestLastmod}).`);
 }
 
 main().catch((err) => {

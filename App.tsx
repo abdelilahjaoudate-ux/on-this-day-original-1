@@ -129,7 +129,7 @@ const App: React.FC = () => {
     description: string,
     imageUrl?: string,
     jsonLd?: Record<string, unknown>,
-    options?: { robots?: string; ogType?: string }
+    options?: { robots?: string; ogType?: string; keywords?: string; imageAlt?: string }
   ) => {
     const canonicalUrl = typeof window !== 'undefined' ? window.location.origin + window.location.pathname : '/';
     const robotsValue = options?.robots || 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
@@ -137,6 +137,9 @@ const App: React.FC = () => {
 
     document.title = title;
     setMetaTag('meta[name="description"]', 'name', 'description', description);
+    if (options?.keywords) {
+      setMetaTag('meta[name="keywords"]', 'name', 'keywords', options.keywords);
+    }
     setMetaTag('meta[name="robots"]', 'name', 'robots', robotsValue);
     setMetaTag('meta[property="og:type"]', 'property', 'og:type', ogTypeValue);
     setMetaTag('meta[property="og:title"]', 'property', 'og:title', title);
@@ -148,6 +151,9 @@ const App: React.FC = () => {
       setMetaTag('meta[property="og:image"]', 'property', 'og:image', imageUrl);
       setMetaTag('meta[name="twitter:image"]', 'name', 'twitter:image', imageUrl);
     }
+    const altText = options?.imageAlt || title;
+    setMetaTag('meta[property="og:image:alt"]', 'property', 'og:image:alt', altText);
+    setMetaTag('meta[name="twitter:image:alt"]', 'name', 'twitter:image:alt', altText);
     setCanonicalUrl(canonicalUrl);
     if (jsonLd) {
       setJsonLd(jsonLd);
@@ -160,8 +166,8 @@ const App: React.FC = () => {
     const dayImage = extractDayFeaturedImage(data);
 
     if (isNotFound) {
-      const notFoundTitle = 'Page Not Found (404) | On This Day World';
-      const notFoundDesc = 'The requested page could not be found. Browse verified daily historical timelines on On This Day World.';
+      const notFoundTitle = 'Page Not Found (404) | On This Day Archive';
+      const notFoundDesc = 'The requested page could not be found. Browse verified daily historical timelines on On This Day Archive.';
       updateMetaTags(
         notFoundTitle,
         notFoundDesc,
@@ -173,53 +179,76 @@ const App: React.FC = () => {
           description: notFoundDesc,
           url: canonicalUrl,
         },
-        { robots: 'noindex, follow', ogType: 'website' }
+        { robots: 'noindex, follow', ogType: 'website', imageAlt: notFoundTitle }
       );
     } else if (activeLegalPage) {
-      const legalTitles: Record<LegalPageSlug, { title: string; desc: string }> = {
+      const legalTitles: Record<LegalPageSlug, { title: string; desc: string; keywords: string }> = {
         about: {
-          title: 'About Us | On This Day World',
-          desc: 'Learn about On This Day World, our editorial standards, historical fact-checking process, and daily archive project.'
+          title: 'About Us | On This Day Archive',
+          desc: 'Learn about On This Day Archive, our editorial standards, historical fact-checking process, and daily archive project.',
+          keywords: 'about on this day archive, editorial standards, historical fact checking, history encyclopedia',
         },
         contact: {
-          title: 'Contact Us | On This Day World',
-          desc: 'Contact the On This Day World editorial team with historical date corrections, archival sources, or general inquiries.'
+          title: 'Contact Us | On This Day Archive',
+          desc: 'Contact the On This Day Archive editorial team with historical date corrections, archival sources, or general inquiries.',
+          keywords: 'contact on this day archive, historical corrections, editorial team, archival inquiry',
         },
         'privacy-policy': {
-          title: 'Privacy Policy | On This Day World',
-          desc: 'Read the Privacy Policy for On This Day World covering cookies, analytics, and third-party Google AdSense advertising.'
+          title: 'Privacy Policy | On This Day Archive',
+          desc: 'Read the Privacy Policy for On This Day Archive covering cookies, analytics, and third-party Google AdSense advertising.',
+          keywords: 'on this day archive privacy policy, cookies, data privacy, advertising disclosure',
         },
         'terms-of-use': {
-          title: 'Terms of Use | On This Day World',
-          desc: 'Review the Terms of Use, intellectual property notices, and educational reference guidelines for On This Day World.'
+          title: 'Terms of Use | On This Day Archive',
+          desc: 'Review the Terms of Use, intellectual property notices, and educational reference guidelines for On This Day Archive.',
+          keywords: 'on this day archive terms of use, educational guidelines, copyright terms',
         },
         disclaimer: {
-          title: 'Disclaimer & Image Credits | On This Day World',
-          desc: 'Read our historical content disclaimer, Wikimedia Commons image licensing disclosures, and copyright attribution process.'
+          title: 'Disclaimer & Image Credits | On This Day Archive',
+          desc: 'Read our historical content disclaimer, Wikimedia Commons image licensing disclosures, and copyright attribution process.',
+          keywords: 'on this day archive disclaimer, wikimedia commons image credits, historical sources',
         }
       };
       const meta = legalTitles[activeLegalPage];
-      updateMetaTags(meta.title, meta.desc, dayImage, {
-        '@context': 'https://schema.org',
-        '@type': 'WebPage',
-        name: meta.title,
-        description: meta.desc,
-        url: canonicalUrl,
-      });
+      updateMetaTags(
+        meta.title,
+        meta.desc,
+        dayImage,
+        {
+          '@context': 'https://schema.org',
+          '@type': 'WebPage',
+          name: meta.title,
+          description: meta.desc,
+          url: canonicalUrl,
+        },
+        { keywords: meta.keywords, imageAlt: meta.title }
+      );
     } else if (activeArticle) {
       const matchedEntry = activeArticle.urlSlug ? findArticleEntryBySlug(data, activeArticle.urlSlug) : null;
       const articleImg = matchedEntry?.imageUrl || dayImage;
-      const seo = buildArticleSeoPayload(activeArticle, currentMonth, currentDay, origin, canonicalUrl, articleImg);
-      updateMetaTags(seo.title, seo.description, articleImg, seo.jsonLd, { ogType: 'article' });
+      const seo = buildArticleSeoPayload(activeArticle, currentMonth, currentDay, origin, canonicalUrl, articleImg, {
+        category: matchedEntry?.category,
+      });
+      updateMetaTags(seo.title, seo.description, articleImg, seo.jsonLd, {
+        ogType: 'article',
+        keywords: seo.keywords,
+        imageAlt: seo.imageAlt,
+      });
     } else if (isShowingMore) {
       const seo = buildDaySeoPayload(data, currentMonth, currentDay, origin, {
         archiveCategory: activeCategory,
       });
-      updateMetaTags(seo.title, seo.description, seo.imageUrl, seo.jsonLd);
+      updateMetaTags(seo.title, seo.description, seo.imageUrl, seo.jsonLd, {
+        keywords: seo.keywords,
+        imageAlt: seo.imageAlt,
+      });
     } else if (data) {
       const isHome = typeof window !== 'undefined' && window.location.pathname === '/';
       const seo = buildDaySeoPayload(data, currentMonth, currentDay, origin, { isHome });
-      updateMetaTags(seo.title, seo.description, seo.imageUrl, seo.jsonLd);
+      updateMetaTags(seo.title, seo.description, seo.imageUrl, seo.jsonLd, {
+        keywords: seo.keywords,
+        imageAlt: seo.imageAlt,
+      });
     }
   }, [isNotFound, activeLegalPage, activeArticle, isShowingMore, activeCategory, currentMonth, currentDay, data]);
 

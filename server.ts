@@ -16,8 +16,19 @@ import {
   buildArticlesSitemapXml,
   SitemapMonthDataset,
 } from "./services/sitemapBuilder";
+import { buildRssXml, buildAtomXml } from "./services/feedBuilder";
 import fs from "fs/promises";
 import { existsSync, statSync } from "fs";
+
+function getSingleDayLastmod(month: string, day: string): string {
+  const fallback = new Date().toISOString().slice(0, 10);
+  try {
+    const stat = statSync(path.join(process.cwd(), "data", month, `${day}.ts`));
+    return stat.mtime.toISOString().slice(0, 10);
+  } catch {
+    return fallback;
+  }
+}
 
 function escapeHtmlAttr(value: string): string {
   return value
@@ -116,12 +127,15 @@ function injectRouteMetadata(
   let robotsDirective =
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
   let ogType = "website";
-  let title = "On This Day World – Today in History, Events & Birthdays";
+  let title = "On This Day Archive – Today in History, Events & Birthdays";
   let description =
-    "Discover what happened today or any day in history on On This Day World. Explore verified events, film, music, sport, inventions, birthdays, deaths & facts.";
+    "Discover what happened today or any day in history on On This Day Archive. Explore verified events, film, music, sport, inventions, birthdays, deaths & facts.";
+  let keywords =
+    "on this day, today in history, what happened on this day, historical events, famous birthdays, famous deaths, history timeline, on this day archive";
   let canonicalPath = reqPath === "/" ? "/" : reqPath.replace(/\/+$/, "") || "/";
   let imageUrl =
     "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg";
+  let imageAlt = "On This Day Archive – Historical Events and Birthdays";
   let dayDataForNoscript: DayData | null = null;
   let customNoscriptBlock: string | null = null;
   let initialMonth = "December";
@@ -129,7 +143,7 @@ function injectRouteMetadata(
   let jsonLdObj: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "On This Day World",
+    name: "On This Day Archive",
     url: `${origin}/`,
     description,
   };
@@ -137,9 +151,10 @@ function injectRouteMetadata(
   if (parsed.type === "not-found") {
     statusCode = 404;
     robotsDirective = "noindex, follow";
-    title = "Page Not Found (404) | On This Day World";
+    title = "Page Not Found (404) | On This Day Archive";
     description =
-      "The requested page could not be found. Explore verified daily historical timelines, biographies, and cultural milestones on On This Day World.";
+      "The requested page could not be found. Explore verified daily historical timelines, biographies, and cultural milestones on On This Day Archive.";
+    imageAlt = title;
     canonicalPath = parsed.path;
     customNoscriptBlock = `<noscript><main><h1>Page Not Found</h1><p>${escapeHtmlAttr(description)}</p><nav><a href="/">Today in History</a> | <a href="/december/1">December 1</a> | <a href="/december/2">December 2</a> | <a href="/december/3">December 3</a></nav></main></noscript>`;
     jsonLdObj = {
@@ -150,33 +165,40 @@ function injectRouteMetadata(
       url: `${origin}${canonicalPath}`,
     };
   } else if (parsed.type === "legal") {
-    const legalMeta: Record<string, { title: string; desc: string }> = {
+    const legalMeta: Record<string, { title: string; desc: string; keywords: string }> = {
       about: {
-        title: "About Us | On This Day World",
-        desc: "Learn about On This Day World, our editorial standards, historical fact-checking process, and daily archive project.",
+        title: "About Us | On This Day Archive",
+        desc: "Learn about On This Day Archive, our editorial standards, historical fact-checking process, and daily archive project.",
+        keywords: "about on this day archive, editorial standards, historical fact checking, history encyclopedia",
       },
       contact: {
-        title: "Contact Us | On This Day World",
-        desc: "Contact the On This Day World editorial team with historical date corrections, archival sources, or general inquiries.",
+        title: "Contact Us | On This Day Archive",
+        desc: "Contact the On This Day Archive editorial team with historical date corrections, archival sources, or general inquiries.",
+        keywords: "contact on this day archive, historical corrections, editorial team, archival inquiry",
       },
       "privacy-policy": {
-        title: "Privacy Policy | On This Day World",
-        desc: "Read the Privacy Policy for On This Day World covering cookies, analytics, and third-party Google AdSense advertising.",
+        title: "Privacy Policy | On This Day Archive",
+        desc: "Read the Privacy Policy for On This Day Archive covering cookies, analytics, and third-party Google AdSense advertising.",
+        keywords: "on this day archive privacy policy, cookies, data privacy, advertising disclosure",
       },
       "terms-of-use": {
-        title: "Terms of Use | On This Day World",
-        desc: "Review the Terms of Use, intellectual property notices, and educational reference guidelines for On This Day World.",
+        title: "Terms of Use | On This Day Archive",
+        desc: "Review the Terms of Use, intellectual property notices, and educational reference guidelines for On This Day Archive.",
+        keywords: "on this day archive terms of use, educational guidelines, copyright terms",
       },
       disclaimer: {
-        title: "Disclaimer & Image Credits | On This Day World",
+        title: "Disclaimer & Image Credits | On This Day Archive",
         desc: "Read our historical content disclaimer, Wikimedia Commons image licensing disclosures, and copyright attribution process.",
+        keywords: "on this day archive disclaimer, wikimedia commons image credits, historical sources",
       },
     };
     const meta = legalMeta[parsed.page];
     if (meta) {
       title = meta.title;
       description = meta.desc;
+      keywords = meta.keywords;
     }
+    imageAlt = title;
     canonicalPath = `/${parsed.page}`;
     jsonLdObj = {
       "@context": "https://schema.org",
@@ -198,24 +220,29 @@ function injectRouteMetadata(
       const canonicalUrl = `${origin}${canonicalPath}`;
       const bestImage = entry.imageUrl || extractDayFeaturedImage(dayData) || imageUrl;
       imageUrl = bestImage;
+      const lastmod = getSingleDayLastmod(parsed.month, parsed.day);
       const seo = buildArticleSeoPayload(
         entry.article,
         parsed.month,
         parsed.day,
         origin,
         canonicalUrl,
-        bestImage
+        bestImage,
+        { category: entry.category, lastmod }
       );
       title = seo.title;
       description = seo.description;
+      keywords = seo.keywords;
+      if (seo.imageAlt) imageAlt = seo.imageAlt;
       jsonLdObj = seo.jsonLd;
       customNoscriptBlock = buildArticleNoscriptHtml(entry.article, parsed.month, parsed.day);
     } else {
       statusCode = 404;
       robotsDirective = "noindex, follow";
-      title = "Article Not Found (404) | On This Day World";
+      title = "Article Not Found (404) | On This Day Archive";
       description =
-        "The requested historical article could not be found. Browse verified daily history events on On This Day World.";
+        "The requested historical article could not be found. Browse verified daily history events on On This Day Archive.";
+      imageAlt = title;
       canonicalPath = reqPath;
       customNoscriptBlock = `<noscript><main><h1>Article Not Found</h1><p>${escapeHtmlAttr(description)}</p><nav><a href="/">Today in History</a> | <a href="${buildDayPath(parsed.month, parsed.day)}">${escapeHtmlAttr(parsed.month)} ${escapeHtmlAttr(parsed.day)}</a></nav></main></noscript>`;
     }
@@ -224,13 +251,17 @@ function injectRouteMetadata(
     initialDay = parsed.day;
     const dayData = getServerDayData(parsed.month, parsed.day);
     dayDataForNoscript = dayData;
+    const lastmod = getSingleDayLastmod(parsed.month, parsed.day);
     const seo = buildDaySeoPayload(dayData, parsed.month, parsed.day, origin, {
       isHome: parsed.type === "home",
       archiveCategory: parsed.type === "archive" ? parsed.category : undefined,
+      lastmod,
     });
     title = seo.title;
     description = seo.description;
+    keywords = seo.keywords;
     if (seo.imageUrl) imageUrl = seo.imageUrl;
+    if (seo.imageAlt) imageAlt = seo.imageAlt;
     jsonLdObj = seo.jsonLd;
 
     if (parsed.type === "archive") {
@@ -245,10 +276,12 @@ function injectRouteMetadata(
   const canonicalUrl = `${origin}${canonicalPath}`;
   const safeTitle = escapeHtmlAttr(title);
   const safeDesc = escapeHtmlAttr(description);
+  const safeKeywords = escapeHtmlAttr(keywords);
   const safeRobots = escapeHtmlAttr(robotsDirective);
   const safeOgType = escapeHtmlAttr(ogType);
   const safeUrl = escapeHtmlAttr(canonicalUrl);
   const safeImg = escapeHtmlAttr(imageUrl);
+  const safeImgAlt = escapeHtmlAttr(imageAlt);
   const safeJsonLd = JSON.stringify(jsonLdObj).replace(/<\/script/gi, "<\\/script");
   const noscriptBlock =
     customNoscriptBlock || buildNoscriptHtml(dayDataForNoscript, title, description);
@@ -275,6 +308,7 @@ function injectRouteMetadata(
   const injectedHtml = html
     .replace(/<title>.*?<\/title>/is, `<title>${safeTitle}</title>`)
     .replace(/<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i, `<meta name="description" content="${safeDesc}" />`)
+    .replace(/<meta\s+name="keywords"\s+content="[^"]*"\s*\/?>/i, `<meta name="keywords" content="${safeKeywords}" />`)
     .replace(/<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i, `<meta name="robots" content="${safeRobots}" />`)
     .replace(/<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/i, `<link rel="canonical" href="${safeUrl}" />`)
     .replace(/<meta\s+property="og:type"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:type" content="${safeOgType}" />`)
@@ -282,9 +316,11 @@ function injectRouteMetadata(
     .replace(/<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:title" content="${safeTitle}" />`)
     .replace(/<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:description" content="${safeDesc}" />`)
     .replace(/<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image" content="${safeImg}" />`)
+    .replace(/<meta\s+property="og:image:alt"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:alt" content="${safeImgAlt}" />`)
     .replace(/<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/?>/i, `<meta name="twitter:title" content="${safeTitle}" />`)
     .replace(/<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/?>/i, `<meta name="twitter:description" content="${safeDesc}" />`)
     .replace(/<meta\s+name="twitter:image"\s+content="[^"]*"\s*\/?>/i, `<meta name="twitter:image" content="${safeImg}" />`)
+    .replace(/<meta\s+name="twitter:image:alt"\s+content="[^"]*"\s*\/?>/i, `<meta name="twitter:image:alt" content="${safeImgAlt}" />`)
     .replace(
       /<script\s+id="dynamic-ld-json"\s+type="application\/ld\+json">[\s\S]*?<\/script>/i,
       `<script id="dynamic-ld-json" type="application/ld+json">${safeJsonLd}</script>`
@@ -339,6 +375,24 @@ function getNormalizedSitemapDatasets(): { datasets: SitemapMonthDataset[]; late
 app.get("/robots.txt", (req, res) => {
   const origin = getRequestOrigin(req);
   res.set("Content-Type", "text/plain; charset=utf-8").send(buildRobotsTxt(origin));
+});
+
+app.get("/rss.xml", (req, res) => {
+  const origin = getRequestOrigin(req);
+  const { datasets, latestLastmod } = getNormalizedSitemapDatasets();
+  res
+    .set("Content-Type", "application/rss+xml; charset=utf-8")
+    .set("Cache-Control", "public, max-age=3600")
+    .send(buildRssXml(origin, datasets, latestLastmod));
+});
+
+app.get("/atom.xml", (req, res) => {
+  const origin = getRequestOrigin(req);
+  const { datasets, latestLastmod } = getNormalizedSitemapDatasets();
+  res
+    .set("Content-Type", "application/atom+xml; charset=utf-8")
+    .set("Cache-Control", "public, max-age=3600")
+    .send(buildAtomXml(origin, datasets, latestLastmod));
 });
 
 app.get("/sitemap.xml", (req, res) => {
