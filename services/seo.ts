@@ -345,12 +345,10 @@ export function buildDaySeoPayload(
 
   const aboutEntities: Array<Record<string, unknown>> = [
     ...events.slice(0, 4).map((ev) => {
-      const isoStart = formatHistoricalIsoDate(ev.year, month, day);
       const evSlug = ev.article?.urlSlug;
       return {
-        '@type': 'Event',
+        '@type': 'Thing',
         name: ev.title ? `${ev.year}: ${ev.title}` : `${ev.year}: ${cleanPlainText(ev.text).slice(0, 80)}`,
-        ...(isoStart ? { startDate: isoStart } : {}),
         description: cleanPlainText(ev.text),
         ...(evSlug ? { url: `${origin}${buildArticlePath(month, day, evSlug)}` } : {}),
       };
@@ -496,7 +494,6 @@ export function buildArticleSeoPayload(
   ];
   const keywords = buildKeywordsString([...tagList, ...BASE_KEYWORDS]);
   const wordCount = countArticleWords(article);
-  const isoEventDate = formatHistoricalIsoDate(article.year, month, day);
 
   const graph: Array<Record<string, unknown>> = [
     {
@@ -541,9 +538,8 @@ export function buildArticleSeoPayload(
         cssSelector: ['article h1', 'article p'],
       },
       about: {
-        '@type': 'Event',
+        '@type': 'Thing',
         name: article.title,
-        ...(isoEventDate ? { startDate: isoEventDate } : {}),
         description,
       },
       ...(options?.lastmod ? { dateModified: options.lastmod, datePublished: options.lastmod } : {}),
