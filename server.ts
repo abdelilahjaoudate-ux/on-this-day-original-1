@@ -158,7 +158,7 @@ function injectRouteMetadata(
       "The requested page could not be found. Explore verified daily historical timelines, biographies, and cultural milestones on On This Day Archive.";
     imageAlt = title;
     canonicalPath = parsed.path;
-    customNoscriptBlock = `<noscript><main><h1>Page Not Found</h1><p>${escapeHtmlAttr(description)}</p><nav><a href="/">Today in History</a> | <a href="/december/1">December 1</a> | <a href="/december/2">December 2</a> | <a href="/december/3">December 3</a> | <a href="/december/4">December 4</a></nav></main></noscript>`;
+    customNoscriptBlock = `<noscript><main><h1>Page Not Found</h1><p>${escapeHtmlAttr(description)}</p><nav><a href="/">Today in History</a> | <a href="/december/1">December 1</a> | <a href="/december/2">December 2</a> | <a href="/december/3">December 3</a> | <a href="/december/4">December 4</a> | <a href="/december/5">December 5</a></nav></main></noscript>`;
     jsonLdObj = {
       "@context": "https://schema.org",
       "@type": "WebPage",
