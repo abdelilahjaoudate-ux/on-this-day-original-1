@@ -75,7 +75,7 @@ const Header: React.FC<HeaderProps> = ({
                   <div className="flex items-center gap-3 md:gap-4">
                       <div className="w-11 h-11 md:w-12 md:h-12 rounded-full overflow-hidden flex items-center justify-center shadow-lg transition-all duration-300 group-hover:scale-105 shrink-0 ring-1 ring-white/15 bg-[#02081a]">
                           <img
-                            src="/assets/aistudio/__________________________________1__f14abef1.png"
+                            src="/assets/aistudio/______________________________________067ed13f.png"
                             alt="On This Day Archive"
                             loading="eager"
                             decoding="async"
