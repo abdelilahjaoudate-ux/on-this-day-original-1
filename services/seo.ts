@@ -84,7 +84,7 @@ export function buildDaySeoPayload(
     const candidate = `${dateLabel} ${archiveCategory} Archive | On This Day Archive`;
     title = candidate.length <= 60 ? candidate : `${dateLabel} ${archiveCategory} – History Archive`;
   } else if (isHome) {
-    title = 'On This Day Archive – Today in History, Events & Birthdays';
+    title = 'On This Day Archive – Today in History, Film, Music & Sport';
   } else {
     const candidate = `${dateLabel} in History – Events, Birthdays & Facts`;
     title = candidate.length <= 60 ? candidate : `${dateLabel} in History | On This Day Archive`;
@@ -98,7 +98,7 @@ export function buildDaySeoPayload(
     );
   } else if (isHome) {
     description =
-      'Discover what happened today or any day in history on On This Day Archive. Explore verified events, film, music, sport, inventions, birthdays, deaths & facts.';
+      'Find out what happened today or any day in history on On This Day Archive. Verified events, firsts, inventions, film, music, sport, birthdays, deaths & facts.';
   } else if (dayData && dayData.events && dayData.events.length > 0) {
     const lead = dayData.events[0];
     const leadShort = lead.title

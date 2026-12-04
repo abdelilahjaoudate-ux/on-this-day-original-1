@@ -127,9 +127,9 @@ function injectRouteMetadata(
   let robotsDirective =
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
   let ogType = "website";
-  let title = "On This Day Archive – Today in History, Events & Birthdays";
+  let title = "On This Day Archive – Today in History, Film, Music & Sport";
   let description =
-    "Discover what happened today or any day in history on On This Day Archive. Explore verified events, film, music, sport, inventions, birthdays, deaths & facts.";
+    "Find out what happened today or any day in history on On This Day Archive. Verified events, firsts, inventions, film, music, sport, birthdays, deaths & facts.";
   let keywords =
     "on this day, today in history, what happened on this day, historical events, famous birthdays, famous deaths, history timeline, on this day archive";
   let canonicalPath = reqPath === "/" ? "/" : reqPath.replace(/\/+$/, "") || "/";
