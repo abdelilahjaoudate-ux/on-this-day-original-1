@@ -4,6 +4,7 @@ import { FAMOUS_FIGURES_IMAGES, GLOBAL_IMAGE_CACHE } from '../services/sharedCon
 import { getPersonImageSources, normalizePortraitUrl, PORTRAIT_THUMB_WIDTH } from '../services/imageUtils';
 import { PersonPlaceholder } from './PersonPlaceholder';
 import { SmartSidebarParagraph } from '../services/textFit';
+import { buildArticlePath } from '../services/router';
 
 interface SidebarProps {
   birthdays: HistoricalPerson[];
@@ -59,8 +60,9 @@ const SidebarPersonItem: React.FC<{
     isCelebrity?: boolean;
     isDeath?: boolean;
     isPriority?: boolean;
+    href?: string;
     onClick?: () => void;
-}> = ({ person, isCelebrity, isDeath, isPriority, onClick }) => {
+}> = ({ person, isCelebrity, isDeath, isPriority, href, onClick }) => {
   if (!person) return null;
   const { rawSrc, optimizedSrc } = getPersonImageSources(person, GLOBAL_IMAGE_CACHE, FAMOUS_FIGURES_IMAGES);
   const [imgSrc, setImgSrc] = useState<string | null>(optimizedSrc);
@@ -153,11 +155,8 @@ const SidebarPersonItem: React.FC<{
     return rawName;
   };
 
-  return (
-    <div 
-      onClick={onClick}
-      className={`flex flex-col group ${onClick ? 'cursor-pointer hover:scale-[1.01] hover:opacity-95' : 'cursor-default'} w-full mb-4 text-center transition-all`}
-    >
+  const cardContent = (
+    <>
       <div className={`w-full aspect-[2.7/4] overflow-hidden mb-2.5 shadow-md rounded-sm border bg-gray-100 dark:bg-gray-800 border-gray-200 dark:border-gray-700 relative`}>
         {imgSrc && !imgError ? (
           <img 
@@ -193,6 +192,31 @@ const SidebarPersonItem: React.FC<{
             {getSubtitle()}
         </p>
       </div>
+    </>
+  );
+
+  const wrapperClass = `flex flex-col group ${onClick || href ? 'cursor-pointer hover:scale-[1.01] hover:opacity-95' : 'cursor-default'} w-full mb-4 text-center transition-all no-underline`;
+
+  if (href) {
+    return (
+      <a
+        href={href}
+        onClick={(e) => {
+          if (onClick) {
+            e.preventDefault();
+            onClick();
+          }
+        }}
+        className={wrapperClass}
+      >
+        {cardContent}
+      </a>
+    );
+  }
+
+  return (
+    <div onClick={onClick} className={wrapperClass}>
+      {cardContent}
     </div>
   );
 };
@@ -315,6 +339,7 @@ const Sidebar: React.FC<SidebarProps> = ({ birthdays, celebrities, deaths, milit
                 key={`birth-${p.name}-${i}`} 
                 person={p} 
                 isPriority={true}
+                href={p.article?.urlSlug ? buildArticlePath(month, day, p.article.urlSlug) : undefined}
                 onClick={onEventClick ? () => onEventClick({
                   year: p.year,
                   title: `${p.name} - Biography and Achievements`,
@@ -379,6 +404,7 @@ const Sidebar: React.FC<SidebarProps> = ({ birthdays, celebrities, deaths, milit
                 key={`celeb-${p.name}-${i}`} 
                 person={p} 
                 isCelebrity={true} 
+                href={p.article?.urlSlug ? buildArticlePath(month, day, p.article.urlSlug) : undefined}
                 onClick={onEventClick ? () => onEventClick({
                   year: p.year,
                   title: `${p.name} - Celebrity Spotlight`,
@@ -433,6 +459,7 @@ const Sidebar: React.FC<SidebarProps> = ({ birthdays, celebrities, deaths, milit
                 key={`death-${p.name}-${i}`} 
                 person={p} 
                 isDeath={true} 
+                href={p.article?.urlSlug ? buildArticlePath(month, day, p.article.urlSlug) : undefined}
                 onClick={onEventClick ? () => onEventClick({
                   year: p.year,
                   title: `${p.name} - Memorial and Legacy`,

@@ -70,8 +70,11 @@ export const SmartEventRowWithReadMore: React.FC<{
   year: string;
   text: string;
   onReadMore?: () => void;
-}> = ({ year, text, onReadMore }) => {
+  readMoreHref?: string;
+}> = ({ year, text, onReadMore, readMoreHref }) => {
   const cleanText = (text || '').trim().replace(/\s+/g, ' ');
+  const readMoreClassName =
+    'inline-flex items-center justify-center align-middle whitespace-nowrap ms-1 font-sans font-black uppercase bg-[#ffffff] dark:bg-[#21262d] text-[#0099ff] dark:text-[#0099ff] border border-gray-200 dark:border-gray-700 hover:border-[#0099ff] dark:hover:border-[#0099ff] active:translate-y-0.5 rounded-sm shadow-sm text-[10.5px] px-2 py-0.5 tracking-tight md:text-[15px] md:px-3.5 md:py-1 md:tracking-wide leading-none transition-all cursor-pointer select-none no-underline';
 
   return (
     <div
@@ -88,16 +91,30 @@ export const SmartEventRowWithReadMore: React.FC<{
       {onReadMore && (
         <>
           {' '}
-          <button
-            type="button"
-            onClick={(e) => {
-              e.stopPropagation();
-              onReadMore();
-            }}
-            className="inline-flex items-center justify-center align-middle whitespace-nowrap ms-1 font-sans font-black uppercase bg-[#ffffff] dark:bg-[#21262d] text-[#0099ff] dark:text-[#0099ff] border border-gray-200 dark:border-gray-700 hover:border-[#0099ff] dark:hover:border-[#0099ff] active:translate-y-0.5 rounded-sm shadow-sm text-[10.5px] px-2 py-0.5 tracking-tight md:text-[15px] md:px-3.5 md:py-1 md:tracking-wide leading-none transition-all cursor-pointer select-none"
-          >
-            Read More ›
-          </button>
+          {readMoreHref ? (
+            <a
+              href={readMoreHref}
+              onClick={(e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                onReadMore();
+              }}
+              className={readMoreClassName}
+            >
+              Read More ›
+            </a>
+          ) : (
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                onReadMore();
+              }}
+              className={readMoreClassName}
+            >
+              Read More ›
+            </button>
+          )}
         </>
       )}
     </div>

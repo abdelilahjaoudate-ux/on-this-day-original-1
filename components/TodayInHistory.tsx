@@ -4,6 +4,7 @@ import { HistoricalEvent } from '../types';
 import { SmartEventRowWithReadMore } from '../services/textFit';
 import FeaturedEventImage from './FeaturedEventImage';
 import { extractFeaturedImageFromEvent } from '../services/reportParser';
+import { buildArticlePath } from '../services/router';
 
 interface TodayInHistoryProps {
   day: string;
@@ -43,6 +44,7 @@ const TodayInHistory: React.FC<TodayInHistoryProps> = ({
           year={event.year}
           text={parsed.cleanText}
           onReadMore={() => onReadMore(event)}
+          readMoreHref={event.article?.urlSlug ? buildArticlePath(month, day, event.article.urlSlug) : undefined}
         />
         {shouldRenderFeaturedImage && (
           <FeaturedEventImage

@@ -286,6 +286,14 @@ const App: React.FC = () => {
         imageAlt: seo.imageAlt,
       });
     } else if (data) {
+      if (
+        pendingArticleSlugRef.current ||
+        pendingArchiveCategoryRef.current ||
+        !data.events ||
+        data.events.length === 0
+      ) {
+        return;
+      }
       const isHome = typeof window !== 'undefined' && window.location.pathname === '/';
       const seo = buildDaySeoPayload(data, currentMonth, currentDay, origin, { isHome });
       updateMetaTags(seo.title, seo.description, seo.imageUrl, seo.jsonLd, {
@@ -1229,6 +1237,7 @@ const App: React.FC = () => {
             
             <div id="section-firsts">
               <CultureSection 
+                month={currentMonth} day={currentDay}
                 onReadMore={(e) => handleReadMore(e, "First Time Ever")}
                 title={`${dateStr} First Time Ever`} color={getCategoryMeta("First Time Ever").color} 
                 events={data.firstTimeEver || []} icon={getCategoryMeta("First Time Ever").icon} 
@@ -1239,6 +1248,7 @@ const App: React.FC = () => {
               {(data.war || []).length > 0 && 
                 <div id="section-war">
                   <CultureSection 
+                    month={currentMonth} day={currentDay}
                     onReadMore={(e) => handleReadMore(e, "War")}
                     title={`${dateStr} in War`} color={getCategoryMeta("War").color} 
                     events={data.war!} icon={getCategoryMeta("War").icon} 
@@ -1248,6 +1258,7 @@ const App: React.FC = () => {
               {(data.film || []).length > 0 && 
                 <div id="section-film">
                   <CultureSection 
+                    month={currentMonth} day={currentDay}
                     onReadMore={(e) => handleReadMore(e, "Film & TV")}
                     title={`${dateStr} in Film & TV`} color={getCategoryMeta("Film & TV").color} 
                     events={data.film} icon={getCategoryMeta("Film & TV").icon} 
@@ -1257,6 +1268,7 @@ const App: React.FC = () => {
               {(data.crimes || []).length > 0 && 
                 <div id="section-crimes">
                   <CultureSection 
+                    month={currentMonth} day={currentDay}
                     onReadMore={(e) => handleReadMore(e, "Crimes")}
                     title={`${dateStr} Crimes & Thefts`} color={getCategoryMeta("Crimes").color} 
                     events={data.crimes!} icon={getCategoryMeta("Crimes").icon} 
@@ -1266,6 +1278,7 @@ const App: React.FC = () => {
               {(data.music || []).length > 0 && 
                 <div id="section-music">
                   <CultureSection 
+                    month={currentMonth} day={currentDay}
                     onReadMore={(e) => handleReadMore(e, "Music")}
                     title={`${dateStr} in Music`} color={getCategoryMeta("Music").color} 
                     events={data.music} icon={getCategoryMeta("Music").icon} 
@@ -1275,6 +1288,7 @@ const App: React.FC = () => {
               {(data.sport || []).length > 0 && 
                 <div id="section-sport">
                   <CultureSection 
+                    month={currentMonth} day={currentDay}
                     onReadMore={(e) => handleReadMore(e, "Sport")}
                     title={`${dateStr} in Sport`} color={getCategoryMeta("Sport").color} 
                     events={data.sport} icon={getCategoryMeta("Sport").icon} 
@@ -1302,7 +1316,7 @@ const App: React.FC = () => {
   );
 };
 
-const CultureSection: React.FC<{ title: string; events: HistoricalEvent[]; color: string; icon: React.ReactNode; onReadMore: (e: HistoricalEvent) => void; }> = ({ title, events, color, icon, onReadMore }) => {
+const CultureSection: React.FC<{ month: string; day: string; title: string; events: HistoricalEvent[]; color: string; icon: React.ReactNode; onReadMore: (e: HistoricalEvent) => void; }> = ({ month, day, title, events, color, icon, onReadMore }) => {
   return (
     <div className="bg-white dark:bg-[#161b22] border border-[#eee] dark:border-gray-800 shadow-sm rounded-sm overflow-hidden mb-8" style={{ borderTopColor: color, borderTopWidth: '4px' }}>
       <div className="bg-[#f0f0f0] dark:bg-[#1a1f26] border-b border-[#eee] dark:border-gray-800 px-3.5 md:px-5 py-3 flex items-center justify-between transition-colors">
@@ -1323,6 +1337,7 @@ const CultureSection: React.FC<{ title: string; events: HistoricalEvent[]; color
                   year={event.year}
                   text={parsed.cleanText}
                   onReadMore={() => onReadMore(event)}
+                  readMoreHref={event.article?.urlSlug ? buildArticlePath(month, day, event.article.urlSlug) : undefined}
                 />
               </div>
             );
