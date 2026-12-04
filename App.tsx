@@ -131,7 +131,8 @@ const App: React.FC = () => {
     jsonLd?: Record<string, unknown>,
     options?: { robots?: string; ogType?: string; keywords?: string; imageAlt?: string }
   ) => {
-    const canonicalUrl = typeof window !== 'undefined' ? window.location.origin + window.location.pathname : '/';
+    const cleanPath = typeof window !== 'undefined' ? (window.location.pathname === '/' ? '/' : window.location.pathname.replace(/\/+$/, '') || '/') : '/';
+    const canonicalUrl = typeof window !== 'undefined' ? window.location.origin + cleanPath : '/';
     const robotsValue = options?.robots || 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
     const ogTypeValue = options?.ogType || 'website';
 
@@ -162,7 +163,8 @@ const App: React.FC = () => {
 
   useEffect(() => {
     const origin = typeof window !== 'undefined' ? window.location.origin : '';
-    const canonicalUrl = typeof window !== 'undefined' ? window.location.origin + window.location.pathname : '/';
+    const cleanPath = typeof window !== 'undefined' ? (window.location.pathname === '/' ? '/' : window.location.pathname.replace(/\/+$/, '') || '/') : '/';
+    const canonicalUrl = typeof window !== 'undefined' ? window.location.origin + cleanPath : '/';
     const dayImage = extractDayFeaturedImage(data);
 
     if (isNotFound) {
