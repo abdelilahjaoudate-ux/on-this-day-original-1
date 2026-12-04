@@ -132,9 +132,9 @@ export function buildRssXml(
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <title>On This Day Archive – Today in History, Film, Music &amp; Sport</title>
+    <title>Today in History: Events &amp; Birthdays | On This Day Archive</title>
     <link>${escapeXmlText(cleanOrigin)}/</link>
-    <description>Daily verified historical events, historic firsts, film, music, sport milestones, famous birthdays, and biographies on On This Day Archive.</description>
+    <description>What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports.</description>
     <language>en-us</language>
     <lastBuildDate>${escapeXmlText(lastBuildDate)}</lastBuildDate>
     <atom:link href="${escapeXmlText(cleanOrigin)}/rss.xml" rel="self" type="application/rss+xml" />
@@ -170,8 +170,8 @@ export function buildAtomXml(
   return `<?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>${escapeXmlText(cleanOrigin)}/</id>
-  <title>On This Day Archive – Today in History, Film, Music &amp; Sport</title>
-  <subtitle>Discover what happened today or any day in history: verified events, birthdays, deaths, music, film, sport, and cultural milestones.</subtitle>
+  <title>Today in History: Events &amp; Birthdays | On This Day Archive</title>
+  <subtitle>What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports.</subtitle>
   <updated>${escapeXmlText(updated)}</updated>
   <link rel="self" type="application/atom+xml" href="${escapeXmlText(cleanOrigin)}/atom.xml" />
   <link rel="alternate" type="text/html" href="${escapeXmlText(cleanOrigin)}/" />

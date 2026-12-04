@@ -3,10 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0d1117" />
+    <meta name="author" content="On This Day Archive" />
+    <meta name="application-name" content="On This Day Archive" />
+    <meta name="apple-mobile-web-app-title" content="On This Day Archive" />
     <link rel="icon" type="image/png" href="/assets/aistudio/______________________________________067ed13f.png" />
-    <title>On This Day Archive – Today in History, Film, Music &amp; Sport</title>
-    <meta name="description" content="Find out what happened today or any day in history on On This Day Archive. Verified events, firsts, inventions, film, music, sport, birthdays, deaths &amp; facts." />
-    <meta name="keywords" content="on this day, today in history, what happened on this day, historical events, famous birthdays, famous deaths, history timeline, on this day archive" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/______________________________________067ed13f.png" />
+    <title>Today in History: Events &amp; Birthdays | On This Day Archive</title>
+    <meta name="description" content="What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports." />
+    <meta name="keywords" content="today in history, this day in history, on this day, on this day in history, on this day archive, what happened today, what happened today in history, what happened on this day, historical events today, today in world history, famous birthdays today, who was born today, famous deaths today, who died today, notable deaths today, on this day in music, on this day in film, on this day in sports history, inventions on this day, world firsts on this day" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="google-site-verification" content="9QxnMRyUi3rp9MMR0SYeiwFt_CZiX_6ZCReuJmdlgfY" />
     <!--SSR_CANONICAL-->
@@ -16,21 +21,55 @@
     <meta property="og:locale" content="en_US" />
     <meta property="og:site_name" content="On This Day Archive" />
     <!--SSR_OG_URL-->
-    <meta property="og:title" content="On This Day Archive – Today in History, Film, Music &amp; Sport" />
-    <meta property="og:description" content="Find out what happened today or any day in history on On This Day Archive. Verified events, firsts, inventions, film, music, sport, birthdays, deaths &amp; facts." />
+    <meta property="og:title" content="Today in History: Events &amp; Birthdays | On This Day Archive" />
+    <meta property="og:description" content="What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports." />
     <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg" />
-    <meta property="og:image:alt" content="On This Day Archive – Historical Events and Birthdays" />
+    <meta property="og:image:alt" content="Today in History: Events &amp; Birthdays | On This Day Archive" />
+    <!--SSR_ARTICLE_META-->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="On This Day Archive – Today in History, Film, Music &amp; Sport" />
-    <meta name="twitter:description" content="Find out what happened today or any day in history on On This Day Archive. Verified events, firsts, inventions, film, music, sport, birthdays, deaths &amp; facts." />
+    <meta name="twitter:domain" content="onthisdayarchive.com" />
+    <meta name="twitter:title" content="Today in History: Events &amp; Birthdays | On This Day Archive" />
+    <meta name="twitter:description" content="What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports." />
     <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg" />
-    <meta name="twitter:image:alt" content="On This Day Archive – Historical Events and Birthdays" />
+    <meta name="twitter:image:alt" content="Today in History: Events &amp; Birthdays | On This Day Archive" />
     <script id="dynamic-ld-json" type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "On This Day Archive",
-        "description": "Find out what happened today or any day in history on On This Day Archive. Verified events, firsts, inventions, film, music, sport, birthdays, deaths & facts."
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://onthisdayarchive.com/#organization",
+            "name": "On This Day Archive",
+            "alternateName": "On This Day",
+            "url": "https://onthisdayarchive.com/",
+            "email": "contact@onthisdayarchive.com",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://onthisdayarchive.com/assets/aistudio/______________________________________067ed13f.png",
+              "width": 512,
+              "height": 512
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://onthisdayarchive.com/#website",
+            "name": "On This Day Archive",
+            "alternateName": ["On This Day", "Today in History", "This Day in History", "What Happened Today"],
+            "url": "https://onthisdayarchive.com/",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://onthisdayarchive.com/#organization" },
+            "description": "What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports."
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://onthisdayarchive.com/#webpage",
+            "url": "https://onthisdayarchive.com/",
+            "name": "Today in History: Events & Birthdays | On This Day Archive",
+            "isPartOf": { "@id": "https://onthisdayarchive.com/#website" },
+            "inLanguage": "en",
+            "description": "What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports."
+          }
+        ]
       }
     </script>
     <link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>
@@ -80,7 +119,24 @@
 </head>
   <body>
     <div id="root"></div>
-    <!--SSR_NOSCRIPT_PLACEHOLDER-->
+    <noscript>
+      <main>
+        <h1>Today in History: Events &amp; Birthdays | On This Day Archive</h1>
+        <p>What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports.</p>
+        <nav aria-label="Historical Calendar Navigation">
+          <a href="/">Today in History</a> |
+          <a href="/december/1">December 1 in History</a> |
+          <a href="/december/2">December 2 in History</a> |
+          <a href="/december/3">December 3 in History</a> |
+          <a href="/december/4">December 4 in History</a> |
+          <a href="/about">About Us</a> |
+          <a href="/contact">Contact Us</a> |
+          <a href="/privacy-policy">Privacy Policy</a> |
+          <a href="/terms-of-use">Terms of Use</a> |
+          <a href="/disclaimer">Disclaimer</a>
+        </nav>
+      </main>
+    </noscript>
     <!--SSR_INITIAL_DATA-->
     <script type="module" src="/index.tsx"></script>
   </body>

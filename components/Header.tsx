@@ -76,7 +76,7 @@ const Header: React.FC<HeaderProps> = ({
                       <div className="w-11 h-11 md:w-12 md:h-12 rounded-full overflow-hidden flex items-center justify-center shadow-lg transition-all duration-300 group-hover:scale-105 shrink-0 ring-1 ring-white/15 bg-[#02081a]">
                           <img
                             src="/assets/aistudio/______________________________________067ed13f.png"
-                            alt="On This Day Archive"
+                            alt="On This Day"
                             loading="eager"
                             decoding="async"
                             className="w-full h-full object-cover scale-[1.1]"
@@ -87,7 +87,7 @@ const Header: React.FC<HeaderProps> = ({
                             On This Day
                         </h1>
                         <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#38b6ff] mt-0.5 lg:hidden">
-                            History Archive
+                            Today in History
                         </span>
                       </div>
                   </div>

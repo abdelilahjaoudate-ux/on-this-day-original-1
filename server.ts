@@ -127,15 +127,16 @@ function injectRouteMetadata(
   let robotsDirective =
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
   let ogType = "website";
-  let title = "On This Day Archive – Today in History, Film, Music & Sport";
+  let title = "Today in History: Events & Birthdays | On This Day Archive";
   let description =
-    "Find out what happened today or any day in history on On This Day Archive. Verified events, firsts, inventions, film, music, sport, birthdays, deaths & facts.";
+    "What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports.";
   let keywords =
-    "on this day, today in history, what happened on this day, historical events, famous birthdays, famous deaths, history timeline, on this day archive";
+    "today in history, this day in history, on this day, on this day in history, on this day archive, what happened today, what happened today in history, historical events today, famous birthdays today, who died today";
   let canonicalPath = reqPath === "/" ? "/" : reqPath.replace(/\/+$/, "") || "/";
   let imageUrl =
     "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg";
-  let imageAlt = "On This Day Archive – Historical Events and Birthdays";
+  let imageAlt = "Today in History: Events & Birthdays | On This Day Archive";
+  let articleMetaTags = "";
   let dayDataForNoscript: DayData | null = null;
   let customNoscriptBlock: string | null = null;
   let initialMonth = "December";
@@ -144,6 +145,7 @@ function injectRouteMetadata(
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "On This Day Archive",
+    alternateName: ["On This Day", "Today in History"],
     url: `${origin}/`,
     description,
   };
@@ -156,7 +158,7 @@ function injectRouteMetadata(
       "The requested page could not be found. Explore verified daily historical timelines, biographies, and cultural milestones on On This Day Archive.";
     imageAlt = title;
     canonicalPath = parsed.path;
-    customNoscriptBlock = `<noscript><main><h1>Page Not Found</h1><p>${escapeHtmlAttr(description)}</p><nav><a href="/">Today in History</a> | <a href="/december/1">December 1</a> | <a href="/december/2">December 2</a> | <a href="/december/3">December 3</a></nav></main></noscript>`;
+    customNoscriptBlock = `<noscript><main><h1>Page Not Found</h1><p>${escapeHtmlAttr(description)}</p><nav><a href="/">Today in History</a> | <a href="/december/1">December 1</a> | <a href="/december/2">December 2</a> | <a href="/december/3">December 3</a> | <a href="/december/4">December 4</a></nav></main></noscript>`;
     jsonLdObj = {
       "@context": "https://schema.org",
       "@type": "WebPage",
@@ -168,13 +170,13 @@ function injectRouteMetadata(
     const legalMeta: Record<string, { title: string; desc: string; keywords: string }> = {
       about: {
         title: "About Us | On This Day Archive",
-        desc: "Learn about On This Day Archive, our editorial standards, historical fact-checking process, and daily archive project.",
+        desc: "Learn about On This Day Archive, our editorial standards, historical fact-checking process, and daily timeline project.",
         keywords: "about on this day archive, editorial standards, historical fact checking, history encyclopedia",
       },
       contact: {
         title: "Contact Us | On This Day Archive",
         desc: "Contact the On This Day Archive editorial team with historical date corrections, archival sources, or general inquiries.",
-        keywords: "contact on this day archive, historical corrections, editorial team, archival inquiry",
+        keywords: "contact on this day archive, historical corrections, editorial team, history inquiry",
       },
       "privacy-policy": {
         title: "Privacy Policy | On This Day Archive",
@@ -188,7 +190,7 @@ function injectRouteMetadata(
       },
       disclaimer: {
         title: "Disclaimer & Image Credits | On This Day Archive",
-        desc: "Read our historical content disclaimer, Wikimedia Commons image licensing disclosures, and copyright attribution process.",
+        desc: "Read our historical content disclaimer, Wikimedia Commons image licensing disclosures, and copyright attribution process on On This Day Archive.",
         keywords: "on this day archive disclaimer, wikimedia commons image credits, historical sources",
       },
     };
@@ -234,6 +236,22 @@ function injectRouteMetadata(
       description = seo.description;
       keywords = seo.keywords;
       if (seo.imageAlt) imageAlt = seo.imageAlt;
+      const ogArticleParts: string[] = [];
+      if (seo.section) {
+        ogArticleParts.push(`<meta property="article:section" content="${escapeHtmlAttr(seo.section)}" />`);
+      }
+      if (seo.publishedTime) {
+        ogArticleParts.push(`<meta property="article:published_time" content="${escapeHtmlAttr(seo.publishedTime)}" />`);
+      }
+      if (seo.modifiedTime) {
+        ogArticleParts.push(`<meta property="article:modified_time" content="${escapeHtmlAttr(seo.modifiedTime)}" />`);
+      }
+      if (seo.tags) {
+        for (const tag of seo.tags.slice(0, 6)) {
+          ogArticleParts.push(`<meta property="article:tag" content="${escapeHtmlAttr(tag)}" />`);
+        }
+      }
+      articleMetaTags = ogArticleParts.join("\n    ");
       jsonLdObj = seo.jsonLd;
       customNoscriptBlock = buildArticleNoscriptHtml(entry.article, parsed.month, parsed.day);
     } else {
@@ -317,6 +335,7 @@ function injectRouteMetadata(
     .replace(/<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:description" content="${safeDesc}" />`)
     .replace(/<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image" content="${safeImg}" />`)
     .replace(/<meta\s+property="og:image:alt"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:alt" content="${safeImgAlt}" />`)
+    .replace("<!--SSR_ARTICLE_META-->", articleMetaTags)
     .replace(/<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/?>/i, `<meta name="twitter:title" content="${safeTitle}" />`)
     .replace(/<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/?>/i, `<meta name="twitter:description" content="${safeDesc}" />`)
     .replace(/<meta\s+name="twitter:image"\s+content="[^"]*"\s*\/?>/i, `<meta name="twitter:image" content="${safeImg}" />`)
@@ -326,7 +345,7 @@ function injectRouteMetadata(
       `<script id="dynamic-ld-json" type="application/ld+json">${safeJsonLd}</script>`
     )
     .replace("<!--SSR_PRELOAD_IMAGE-->", preloadTag)
-    .replace("<!--SSR_NOSCRIPT_PLACEHOLDER-->", noscriptBlock)
+    .replace(/<noscript>[\s\S]*?<\/noscript>|<!--SSR_NOSCRIPT_PLACEHOLDER-->/i, noscriptBlock)
     .replace("<!--SSR_INITIAL_DATA-->", initialDataScript);
 
   return { html: injectedHtml, statusCode };

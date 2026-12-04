@@ -129,7 +129,16 @@ const App: React.FC = () => {
     description: string,
     imageUrl?: string,
     jsonLd?: Record<string, unknown>,
-    options?: { robots?: string; ogType?: string; keywords?: string; imageAlt?: string }
+    options?: {
+      robots?: string;
+      ogType?: string;
+      keywords?: string;
+      imageAlt?: string;
+      publishedTime?: string;
+      modifiedTime?: string;
+      section?: string;
+      tags?: string[];
+    }
   ) => {
     const cleanPath = typeof window !== 'undefined' ? (window.location.pathname === '/' ? '/' : window.location.pathname.replace(/\/+$/, '') || '/') : '/';
     const canonicalUrl = typeof window !== 'undefined' ? window.location.origin + cleanPath : '/';
@@ -155,6 +164,34 @@ const App: React.FC = () => {
     const altText = options?.imageAlt || title;
     setMetaTag('meta[property="og:image:alt"]', 'property', 'og:image:alt', altText);
     setMetaTag('meta[name="twitter:image:alt"]', 'name', 'twitter:image:alt', altText);
+
+    // Clean previous dynamic article:* meta tags before applying current route's article metadata
+    document
+      .querySelectorAll(
+        'meta[property="article:section"], meta[property="article:published_time"], meta[property="article:modified_time"], meta[property="article:tag"]'
+      )
+      .forEach((node) => node.remove());
+
+    if (ogTypeValue === 'article') {
+      if (options?.section) {
+        setMetaTag('meta[property="article:section"]', 'property', 'article:section', options.section);
+      }
+      if (options?.publishedTime) {
+        setMetaTag('meta[property="article:published_time"]', 'property', 'article:published_time', options.publishedTime);
+      }
+      if (options?.modifiedTime) {
+        setMetaTag('meta[property="article:modified_time"]', 'property', 'article:modified_time', options.modifiedTime);
+      }
+      if (options?.tags && options.tags.length > 0) {
+        options.tags.slice(0, 6).forEach((tag) => {
+          const el = document.createElement('meta');
+          el.setAttribute('property', 'article:tag');
+          el.setAttribute('content', tag);
+          document.head.appendChild(el);
+        });
+      }
+    }
+
     setCanonicalUrl(canonicalUrl);
     if (jsonLd) {
       setJsonLd(jsonLd);
@@ -187,13 +224,13 @@ const App: React.FC = () => {
       const legalTitles: Record<LegalPageSlug, { title: string; desc: string; keywords: string }> = {
         about: {
           title: 'About Us | On This Day Archive',
-          desc: 'Learn about On This Day Archive, our editorial standards, historical fact-checking process, and daily archive project.',
+          desc: 'Learn about On This Day Archive, our editorial standards, historical fact-checking process, and daily timeline project.',
           keywords: 'about on this day archive, editorial standards, historical fact checking, history encyclopedia',
         },
         contact: {
           title: 'Contact Us | On This Day Archive',
           desc: 'Contact the On This Day Archive editorial team with historical date corrections, archival sources, or general inquiries.',
-          keywords: 'contact on this day archive, historical corrections, editorial team, archival inquiry',
+          keywords: 'contact on this day archive, historical corrections, editorial team, history inquiry',
         },
         'privacy-policy': {
           title: 'Privacy Policy | On This Day Archive',
@@ -207,7 +244,7 @@ const App: React.FC = () => {
         },
         disclaimer: {
           title: 'Disclaimer & Image Credits | On This Day Archive',
-          desc: 'Read our historical content disclaimer, Wikimedia Commons image licensing disclosures, and copyright attribution process.',
+          desc: 'Read our historical content disclaimer, Wikimedia Commons image licensing disclosures, and copyright attribution process on On This Day Archive.',
           keywords: 'on this day archive disclaimer, wikimedia commons image credits, historical sources',
         }
       };
@@ -235,6 +272,10 @@ const App: React.FC = () => {
         ogType: 'article',
         keywords: seo.keywords,
         imageAlt: seo.imageAlt,
+        section: seo.section,
+        publishedTime: seo.publishedTime,
+        modifiedTime: seo.modifiedTime,
+        tags: seo.tags,
       });
     } else if (isShowingMore) {
       const seo = buildDaySeoPayload(data, currentMonth, currentDay, origin, {

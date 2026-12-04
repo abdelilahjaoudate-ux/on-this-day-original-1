@@ -1,5 +1,5 @@
 import { DayData, ArticleContent } from '../types';
-import { buildDayPath, buildArchivePath } from './router';
+import { buildDayPath, buildArchivePath, buildArticlePath } from './router';
 import { normalizeFeaturedEventUrl } from './imageUtils';
 
 export interface SeoPayload {
@@ -8,22 +8,116 @@ export interface SeoPayload {
   keywords: string;
   imageUrl?: string;
   imageAlt?: string;
+  publishedTime?: string;
+  modifiedTime?: string;
+  section?: string;
+  tags?: string[];
   jsonLd: Record<string, unknown>;
 }
 
 const DEFAULT_FALLBACK_IMAGE =
   'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg';
 
+const SITE_LOGO_PATH = '/assets/aistudio/______________________________________067ed13f.png';
+
+const MONTH_INDEX_MAP: Record<string, string> = {
+  january: '01',
+  february: '02',
+  march: '03',
+  april: '04',
+  may: '05',
+  june: '06',
+  july: '07',
+  august: '08',
+  september: '09',
+  october: '10',
+  november: '11',
+  december: '12',
+};
+
 const BASE_KEYWORDS = [
-  'on this day',
   'today in history',
-  'what happened on this day',
-  'historical events',
-  'famous birthdays',
-  'famous deaths',
-  'history timeline',
+  'this day in history',
+  'on this day',
+  'on this day in history',
   'on this day archive',
+  'what happened today',
+  'what happened today in history',
+  'what happened on this day',
+  'historical events today',
+  'today in world history',
+  'famous birthdays today',
+  'who was born today',
+  'famous deaths today',
+  'who died today',
+  'notable deaths today',
 ];
+
+const CATEGORY_KEYWORDS: Record<string, string[]> = {
+  General: [
+    'today in world history',
+    'what happened today in history',
+    'historical events today',
+  ],
+  'First Time Ever': [
+    'world firsts on this day',
+    'historic firsts today',
+    'inventions on this day',
+    'today in science history',
+  ],
+  War: [
+    'military history on this day',
+    'historic battles today',
+    'today in military history',
+  ],
+  'Film & TV': [
+    'on this day in film',
+    'today in movie history',
+    'movies released today in history',
+  ],
+  Music: [
+    'on this day in music',
+    'today in music history',
+    'albums released on this day',
+  ],
+  Sport: [
+    'on this day in sports history',
+    'today in sports history',
+    'historic sports moments today',
+  ],
+  Crimes: [
+    'on this day in true crime',
+    'famous crimes on this day',
+    'notable legal cases in history',
+  ],
+};
+
+function formatHistoricalIsoDate(yearStr: string | undefined, month: string, day: string): string | undefined {
+  const cleanedYear = (yearStr || '').trim();
+  if (!/^\d{3,4}$/.test(cleanedYear)) return undefined;
+  const yearNum = Number.parseInt(cleanedYear, 10);
+  if (!Number.isFinite(yearNum) || yearNum < 100) return undefined;
+  const monthNum = MONTH_INDEX_MAP[month.trim().toLowerCase()];
+  const dayNum = Number.parseInt(day, 10);
+  if (!monthNum || !Number.isFinite(dayNum) || dayNum < 1 || dayNum > 31) return undefined;
+  const paddedYear = String(yearNum).padStart(4, '0');
+  const paddedDay = String(dayNum).padStart(2, '0');
+  return `${paddedYear}-${monthNum}-${paddedDay}`;
+}
+
+function countArticleWords(article: ArticleContent): number {
+  const parts: string[] = [article.introduction || '', article.conclusion || ''];
+  if (article.sections) {
+    for (const sec of article.sections) {
+      parts.push(sec.heading || '', ...(sec.content || []));
+    }
+  }
+  if (article.paragraphs) {
+    parts.push(...article.paragraphs);
+  }
+  const combined = parts.join(' ').trim();
+  return combined ? combined.split(/\s+/).length : 0;
+}
 
 export function cleanPlainText(raw: string): string {
   return (raw || '')
@@ -81,83 +175,90 @@ export function buildDaySeoPayload(
 
   let title: string;
   if (archiveCategory) {
-    const candidate = `${dateLabel} ${archiveCategory} Archive | On This Day Archive`;
-    title = candidate.length <= 60 ? candidate : `${dateLabel} ${archiveCategory} – History Archive`;
+    const candidate = `${dateLabel} ${archiveCategory} History | On This Day Archive`;
+    title = candidate.length <= 64 ? candidate : `${dateLabel} ${archiveCategory} | On This Day Archive`;
   } else if (isHome) {
-    title = 'On This Day Archive – Today in History, Film, Music & Sport';
+    title = 'Today in History: Events & Birthdays | On This Day Archive';
   } else {
-    const candidate = `${dateLabel} in History – Events, Birthdays & Facts`;
-    title = candidate.length <= 60 ? candidate : `${dateLabel} in History | On This Day Archive`;
+    const candidate = `${dateLabel} in History – Events & Facts | On This Day Archive`;
+    title = candidate.length <= 64 ? candidate : `${dateLabel} in History | On This Day Archive`;
   }
 
   let description: string;
   if (archiveCategory) {
     description = clampLength(
-      `Browse what happened on ${dateLabel} in ${archiveCategory.toLowerCase()} history: verified dates, key turning points, and event timelines on On This Day Archive.`,
+      `What happened on ${dateLabel} in ${archiveCategory.toLowerCase()} history? Browse verified dates, milestones, and timelines on On This Day Archive.`,
       160
     );
   } else if (isHome) {
     description =
-      'Find out what happened today or any day in history on On This Day Archive. Verified events, firsts, inventions, film, music, sport, birthdays, deaths & facts.';
+      'What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports.';
   } else if (dayData && dayData.events && dayData.events.length > 0) {
     const lead = dayData.events[0];
     const leadShort = lead.title
       ? `${lead.year} ${lead.title}`
-      : `${lead.year} ${cleanPlainText(lead.text).slice(0, 48)}`;
-    const fullCandidate = `What happened on ${dateLabel} in history: ${leadShort}, historic firsts, inventions, famous birthdays, deaths & facts on On This Day Archive.`;
+      : `${lead.year} ${cleanPlainText(lead.text).slice(0, 44)}`;
+    const fullCandidate = `What happened on ${dateLabel} in history? ${leadShort}, famous birthdays, who died today, inventions & facts on On This Day Archive.`;
     if (fullCandidate.length <= 160) {
       description = fullCandidate;
     } else {
       description = clampLength(
-        `Explore ${dateLabel} in history: ${lead.year} ${cleanPlainText(lead.title || lead.text).slice(0, 42)}, famous birthdays, deaths, firsts, and daily facts.`,
+        `Explore ${dateLabel} in history: ${lead.year} ${cleanPlainText(lead.title || lead.text).slice(0, 40)}, famous birthdays, deaths, firsts & facts on On This Day Archive.`,
         160
       );
     }
   } else {
     description = clampLength(
-      `Discover verified historical events, famous birthdays, deaths, inventions, and cultural milestones for ${dateLabel} on On This Day Archive.`,
+      `What happened on ${dateLabel} in history? Discover verified historical events, famous birthdays, deaths, inventions & facts on On This Day Archive.`,
       160
     );
   }
 
   const leadTitle = dayData?.events?.[0]?.featuredImage?.title || dayData?.events?.[0]?.title;
   const imageAlt = archiveCategory
-    ? `${dateLabel} ${archiveCategory} History Archive on On This Day Archive`
-    : leadTitle
-      ? `${leadTitle} – ${dateLabel} in History`
-      : `${dateLabel} Historical Events and Birthdays – On This Day Archive`;
+    ? `${dateLabel} ${archiveCategory} History | On This Day Archive`
+    : isHome
+      ? 'Today in History: Events & Birthdays | On This Day Archive'
+      : leadTitle
+        ? `${leadTitle} – ${dateLabel} in History | On This Day Archive`
+        : `${dateLabel} Historical Events and Birthdays | On This Day Archive`;
 
-  const keywords = buildKeywordsString(
-    archiveCategory
+  const categoryExtra = archiveCategory ? CATEGORY_KEYWORDS[archiveCategory] || [] : [];
+
+  const keywordList = archiveCategory
+    ? [
+        `${dateLabel} ${archiveCategory} history`,
+        `on this day in ${archiveCategory.toLowerCase()} ${dateLabel}`,
+        `${dateLabel} in history`,
+        ...categoryExtra,
+        ...BASE_KEYWORDS.slice(0, 8),
+      ]
+    : isHome
       ? [
-          `${dateLabel} ${archiveCategory} history`,
-          `what happened on ${dateLabel}`,
-          `${dateLabel} in history`,
-          `${archiveCategory} milestones`,
           ...BASE_KEYWORDS,
+          'on this day in music',
+          'on this day in film',
+          'on this day in sports history',
+          'inventions on this day',
+          'world firsts on this day',
         ]
-      : isHome
-        ? [
-            ...BASE_KEYWORDS,
-            'what happened today in history',
-            'film history',
-            'music history',
-            'sport history',
-            'military history',
-            'famous weddings and divorces',
-          ]
-        : [
-            `on this day ${dateLabel}`,
-            `${dateLabel} in history`,
-            `what happened on ${dateLabel}`,
-            `${dateLabel} historical events`,
-            `${dateLabel} famous birthdays`,
-            `${dateLabel} famous deaths`,
-            ...(leadTitle ? [leadTitle] : []),
-            ...BASE_KEYWORDS,
-          ]
-  );
+      : [
+          `on this day ${dateLabel}`,
+          `${dateLabel} in history`,
+          `what happened on ${dateLabel}`,
+          `${dateLabel} historical events`,
+          `celebrity birthdays today`,
+          `celebrities born on this day`,
+          `who died today in history`,
+          `celebrity deaths on this day`,
+          'famous quotes on this day',
+          'royal weddings on this day',
+          'world records broken on this day',
+          ...(leadTitle ? [leadTitle] : []),
+          ...BASE_KEYWORDS,
+        ];
 
+  const keywords = buildKeywordsString(keywordList);
   const imageUrl = extractDayFeaturedImage(dayData) || DEFAULT_FALLBACK_IMAGE;
 
   const events = (dayData?.events || []).slice(0, 6);
@@ -237,39 +338,85 @@ export function buildDaySeoPayload(
     breadcrumbItems.push({
       '@type': 'ListItem',
       position: 3,
-      name: `${archiveCategory} Archive`,
+      name: `${archiveCategory} History`,
       item: canonicalUrl,
     });
   }
+
+  const aboutEntities: Array<Record<string, unknown>> = [
+    ...events.slice(0, 4).map((ev) => {
+      const isoStart = formatHistoricalIsoDate(ev.year, month, day);
+      const evSlug = ev.article?.urlSlug;
+      return {
+        '@type': 'Event',
+        name: ev.title ? `${ev.year}: ${ev.title}` : `${ev.year}: ${cleanPlainText(ev.text).slice(0, 80)}`,
+        ...(isoStart ? { startDate: isoStart } : {}),
+        description: cleanPlainText(ev.text),
+        ...(evSlug ? { url: `${origin}${buildArticlePath(month, day, evSlug)}` } : {}),
+      };
+    }),
+    ...birthdays.slice(0, 3).map((person) => {
+      const isoBirth = formatHistoricalIsoDate(person.year, month, day);
+      return {
+        '@type': 'Person',
+        name: person.name,
+        ...(isoBirth ? { birthDate: isoBirth } : {}),
+        ...(person.description ? { description: cleanPlainText(person.description) } : {}),
+      };
+    }),
+    ...deaths.slice(0, 3).map((person) => {
+      const isoDeath = formatHistoricalIsoDate(person.year, month, day);
+      return {
+        '@type': 'Person',
+        name: person.name,
+        ...(isoDeath ? { deathDate: isoDeath } : {}),
+        ...(person.description ? { description: cleanPlainText(person.description) } : {}),
+      };
+    }),
+  ];
 
   const graph: Array<Record<string, unknown>> = [
     {
       '@type': 'Organization',
       '@id': `${origin}/#organization`,
       name: 'On This Day Archive',
+      alternateName: 'On This Day',
       url: `${origin}/`,
       email: 'contact@onthisdayarchive.com',
+      logo: {
+        '@type': 'ImageObject',
+        url: `${origin}${SITE_LOGO_PATH}`,
+        width: 512,
+        height: 512,
+      },
     },
     {
       '@type': 'WebSite',
       '@id': `${origin}/#website`,
       name: 'On This Day Archive',
+      alternateName: ['On This Day', 'Today in History', 'This Day in History', 'What Happened Today'],
       url: `${origin}/`,
       inLanguage: 'en',
       publisher: { '@id': `${origin}/#organization` },
       description:
-        'Historical encyclopedia covering verified daily events, firsts, military history, film, music, sport, biographies, and records.',
+        'Historical encyclopedia covering today in history, verified daily events, firsts, military history, film, music, sport, biographies, and records.',
     },
     {
       '@type': 'CollectionPage',
       '@id': `${canonicalUrl}#webpage`,
       url: canonicalUrl,
       name: title,
+      headline: title,
       description,
       keywords,
       inLanguage: 'en',
-      ...(options?.lastmod ? { dateModified: options.lastmod } : {}),
+      ...(options?.lastmod ? { datePublished: options.lastmod, dateModified: options.lastmod } : {}),
       isPartOf: { '@id': `${origin}/#website` },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', 'header'],
+      },
+      ...(aboutEntities.length > 0 ? { about: aboutEntities } : {}),
       primaryImageOfPage: {
         '@type': 'ImageObject',
         url: imageUrl,
@@ -287,12 +434,16 @@ export function buildDaySeoPayload(
       '@type': 'ItemList',
       name: `${dateLabel} Historical Events`,
       numberOfItems: events.length,
-      itemListElement: events.map((ev, index) => ({
-        '@type': 'ListItem',
-        position: index + 1,
-        name: `${ev.year}: ${ev.title || cleanPlainText(ev.text).slice(0, 75)}`,
-        description: cleanPlainText(ev.text),
-      })),
+      itemListElement: events.map((ev, index) => {
+        const slug = ev.article?.urlSlug;
+        return {
+          '@type': 'ListItem',
+          position: index + 1,
+          name: `${ev.year}: ${ev.title || cleanPlainText(ev.text).slice(0, 75)}`,
+          description: cleanPlainText(ev.text),
+          ...(slug ? { url: `${origin}${buildArticlePath(month, day, slug)}` } : {}),
+        };
+      }),
     });
   }
 
@@ -309,6 +460,7 @@ export function buildDaySeoPayload(
     keywords,
     imageUrl,
     imageAlt,
+    ...(options?.lastmod ? { modifiedTime: options.lastmod } : {}),
     jsonLd: {
       '@context': 'https://schema.org',
       '@graph': graph,
@@ -325,30 +477,50 @@ export function buildArticleSeoPayload(
   imageUrl?: string,
   options?: { category?: string; lastmod?: string }
 ): SeoPayload {
-  const title = clampLength(article.seoTitle || `${article.title} (${article.year}) | On This Day Archive`, 60);
+  const title = clampLength(article.seoTitle || `${article.title} (${article.year}) | On This Day Archive`, 65);
   const description = clampLength(
-    article.metaDescription || `Read what happened on ${month} ${day}, ${article.year}: ${article.title} on On This Day Archive.`,
+    article.metaDescription || `What happened on ${month} ${day}, ${article.year}? Read the full story of ${article.title} on On This Day Archive.`,
     160
   );
   const dateLabel = `${month} ${day}`;
   const category = options?.category || 'History';
   const imageAlt = `${article.title} (${dateLabel}, ${article.year}) – On This Day Archive`;
-  const keywords = buildKeywordsString([
+  const tagList = [
     article.title,
     `${dateLabel} ${article.year}`,
     `${dateLabel} in history`,
     `on this day ${dateLabel}`,
+    `what happened on ${dateLabel} ${article.year}`,
     `${category} history`,
-    ...BASE_KEYWORDS,
-  ]);
+    `${article.title} history`,
+  ];
+  const keywords = buildKeywordsString([...tagList, ...BASE_KEYWORDS]);
+  const wordCount = countArticleWords(article);
+  const isoEventDate = formatHistoricalIsoDate(article.year, month, day);
 
   const graph: Array<Record<string, unknown>> = [
     {
       '@type': 'Organization',
       '@id': `${origin}/#organization`,
       name: 'On This Day Archive',
+      alternateName: 'On This Day',
       url: `${origin}/`,
       email: 'contact@onthisdayarchive.com',
+      logo: {
+        '@type': 'ImageObject',
+        url: `${origin}${SITE_LOGO_PATH}`,
+        width: 512,
+        height: 512,
+      },
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${origin}/#website`,
+      name: 'On This Day Archive',
+      alternateName: ['On This Day', 'Today in History'],
+      url: `${origin}/`,
+      inLanguage: 'en',
+      publisher: { '@id': `${origin}/#organization` },
     },
     {
       '@type': 'Article',
@@ -358,9 +530,21 @@ export function buildArticleSeoPayload(
       keywords,
       articleSection: category,
       inLanguage: 'en',
+      ...(wordCount > 0 ? { wordCount } : {}),
+      isPartOf: { '@id': `${origin}/#website` },
       mainEntityOfPage: {
         '@type': 'WebPage',
         '@id': canonicalUrl,
+      },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['article h1', 'article p'],
+      },
+      about: {
+        '@type': 'Event',
+        name: article.title,
+        ...(isoEventDate ? { startDate: isoEventDate } : {}),
+        description,
       },
       ...(options?.lastmod ? { dateModified: options.lastmod, datePublished: options.lastmod } : {}),
       ...(imageUrl
@@ -382,6 +566,12 @@ export function buildArticleSeoPayload(
         '@id': `${origin}/#organization`,
         '@type': 'Organization',
         name: 'On This Day Archive',
+        logo: {
+          '@type': 'ImageObject',
+          url: `${origin}${SITE_LOGO_PATH}`,
+          width: 512,
+          height: 512,
+        },
       },
     },
     {
@@ -414,9 +604,14 @@ export function buildArticleSeoPayload(
     keywords,
     imageUrl,
     imageAlt,
+    publishedTime: options?.lastmod,
+    modifiedTime: options?.lastmod,
+    section: category,
+    tags: tagList,
     jsonLd: {
       '@context': 'https://schema.org',
       '@graph': graph,
     },
   };
 }
+

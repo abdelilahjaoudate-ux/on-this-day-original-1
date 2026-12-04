@@ -90,11 +90,11 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, onBack, onNavigateLegal }
                 Editorial Desk
               </p>
               <h1 className="text-2xl md:text-4xl font-black tracking-tight text-gray-900 dark:text-white">
-                Contact Us
+                Contact On This Day Archive
               </h1>
             </header>
             <p>
-              We welcome messages from readers, students, educators, and researchers. Whether you noticed a historical date that deserves a closer check, would like to suggest a notable event for a specific calendar day, or need to reach us about image credits or general site feedback, our editorial team reads every note sent to us.
+              We welcome messages from readers, students, educators, and researchers to On This Day Archive. Whether you noticed a historical date that deserves a closer check, would like to suggest a notable event for a specific calendar day, or need to reach us about image credits or general site feedback, our editorial team reads every note sent to us.
             </p>
             <h2 className="text-xl font-black text-gray-900 dark:text-white pt-2">
               Email Our Editorial Team

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <title>On This Day Archive – Today in History, Film, Music &amp; Sport</title>
+    <title>Today in History: Events &amp; Birthdays | On This Day Archive</title>
     <link>https://onthisdayarchive.com/</link>
-    <description>Daily verified historical events, historic firsts, film, music, sport milestones, famous birthdays, and biographies on On This Day Archive.</description>
+    <description>What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports.</description>
     <language>en-us</language>
     <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://onthisdayarchive.com/rss.xml" rel="self" type="application/rss+xml" />
