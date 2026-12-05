@@ -79,7 +79,7 @@ const Header: React.FC<HeaderProps> = ({
                             alt="On This Day"
                             loading="eager"
                             decoding="async"
-                            className="w-full h-full object-cover scale-[1.1]"
+                            className="w-full h-full object-cover"
                           />
                       </div>
                       <div className="flex flex-col justify-center">

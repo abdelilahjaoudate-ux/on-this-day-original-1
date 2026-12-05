@@ -1,7 +1,7 @@
 import { DayData, HistoricalEvent, HistoricalPerson } from '../types';
 
-export const PORTRAIT_THUMB_WIDTH = 330;
-export const FEATURED_THUMB_WIDTH = 500;
+export const PORTRAIT_THUMB_WIDTH = 500;
+export const FEATURED_THUMB_WIDTH = 960;
 
 /**
  * Normalizes Wikimedia URLs onto upload.wikimedia.org (which index.html preconnects)
@@ -64,7 +64,7 @@ export const normalizeFeaturedEventUrl = (
       /\/(lossy-page\d+-)?(\d+)px-([^/?#]+)$/i,
       (full, prefix = '', pxStr, filename) => {
         const px = parseInt(pxStr, 10);
-        if (!Number.isNaN(px) && (px >= 700 || px < 350)) {
+        if (!Number.isNaN(px) && (px < targetWidth || px >= 1280)) {
           return `/${prefix}${targetWidth}px-${filename}`;
         }
         return full;
