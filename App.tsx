@@ -142,7 +142,7 @@ const App: React.FC = () => {
   ) => {
     const cleanPath = typeof window !== 'undefined' ? (window.location.pathname === '/' ? '/' : window.location.pathname.replace(/\/+$/, '') || '/') : '/';
     const canonicalUrl = typeof window !== 'undefined' ? window.location.origin + cleanPath : '/';
-    const robotsValue = options?.robots || 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+    const robotsValue = options?.robots || 'index, follow, max-image-preview:none, max-snippet:-1, max-video-preview:-1';
     const ogTypeValue = options?.ogType || 'website';
 
     document.title = title;
@@ -203,6 +203,7 @@ const App: React.FC = () => {
     const cleanPath = typeof window !== 'undefined' ? (window.location.pathname === '/' ? '/' : window.location.pathname.replace(/\/+$/, '') || '/') : '/';
     const canonicalUrl = typeof window !== 'undefined' ? window.location.origin + cleanPath : '/';
     const dayImage = extractDayFeaturedImage(data);
+    const siteLogoUrl = origin ? `${origin}/logo-512x512.png` : '/logo-512x512.png';
 
     if (isNotFound) {
       const notFoundTitle = 'Page Not Found (404) | On This Day Archive';
@@ -210,7 +211,7 @@ const App: React.FC = () => {
       updateMetaTags(
         notFoundTitle,
         notFoundDesc,
-        dayImage,
+        siteLogoUrl,
         {
           '@context': 'https://schema.org',
           '@type': 'WebPage',
@@ -252,7 +253,7 @@ const App: React.FC = () => {
       updateMetaTags(
         meta.title,
         meta.desc,
-        dayImage,
+        siteLogoUrl,
         {
           '@context': 'https://schema.org',
           '@type': 'WebPage',

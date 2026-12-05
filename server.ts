@@ -125,17 +125,16 @@ function injectRouteMetadata(
   const parsed = parseRoute(reqPath);
   let statusCode = 200;
   let robotsDirective =
-    "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
+    "index, follow, max-image-preview:none, max-snippet:-1, max-video-preview:-1";
   let ogType = "website";
-  let title = "Today in History: Events & Birthdays | On This Day Archive";
+  let title = "Today in History: On This Day Events, Birthdays & Deaths";
   let description =
-    "What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports.";
+    "What happened today in history? Explore on this day: famous events, celebrity birthdays, notable deaths, world firsts, war, music, film & sports.";
   let keywords =
     "today in history, this day in history, on this day, on this day in history, on this day archive, what happened today, what happened today in history, historical events today, famous birthdays today, who died today";
   let canonicalPath = reqPath === "/" ? "/" : reqPath.replace(/\/+$/, "") || "/";
-  let imageUrl =
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg";
-  let imageAlt = "Today in History: Events & Birthdays | On This Day Archive";
+  let imageUrl = `${origin}/logo-512x512.png`;
+  let imageAlt = "On This Day Archive Logo";
   let articleMetaTags = "";
   let dayDataForNoscript: DayData | null = null;
   let customNoscriptBlock: string | null = null;

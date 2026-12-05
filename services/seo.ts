@@ -15,10 +15,7 @@ export interface SeoPayload {
   jsonLd: Record<string, unknown>;
 }
 
-const DEFAULT_FALLBACK_IMAGE =
-  'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg/500px-Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg';
-
-const SITE_LOGO_PATH = '/assets/aistudio/______________________________________067ed13f.png';
+const SITE_LOGO_PATH = '/logo-512x512.png';
 
 const MONTH_INDEX_MAP: Record<string, string> = {
   january: '01',
@@ -178,10 +175,9 @@ export function buildDaySeoPayload(
     const candidate = `${dateLabel} ${archiveCategory} History | On This Day Archive`;
     title = candidate.length <= 64 ? candidate : `${dateLabel} ${archiveCategory} | On This Day Archive`;
   } else if (isHome) {
-    title = 'Today in History: Events & Birthdays | On This Day Archive';
+    title = 'Today in History: On This Day Events, Birthdays & Deaths';
   } else {
-    const candidate = `${dateLabel} in History – Events & Facts | On This Day Archive`;
-    title = candidate.length <= 64 ? candidate : `${dateLabel} in History | On This Day Archive`;
+    title = `${dateLabel} in History: On This Day Events, Birthdays, Deaths`;
   }
 
   let description: string;
@@ -192,24 +188,10 @@ export function buildDaySeoPayload(
     );
   } else if (isHome) {
     description =
-      'What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports.';
-  } else if (dayData && dayData.events && dayData.events.length > 0) {
-    const lead = dayData.events[0];
-    const leadShort = lead.title
-      ? `${lead.year} ${lead.title}`
-      : `${lead.year} ${cleanPlainText(lead.text).slice(0, 44)}`;
-    const fullCandidate = `What happened on ${dateLabel} in history? ${leadShort}, famous birthdays, who died today, inventions & facts on On This Day Archive.`;
-    if (fullCandidate.length <= 160) {
-      description = fullCandidate;
-    } else {
-      description = clampLength(
-        `Explore ${dateLabel} in history: ${lead.year} ${cleanPlainText(lead.title || lead.text).slice(0, 40)}, famous birthdays, deaths, firsts & facts on On This Day Archive.`,
-        160
-      );
-    }
+      'What happened today in history? Explore on this day: famous events, celebrity birthdays, notable deaths, world firsts, war, music, film & sports.';
   } else {
     description = clampLength(
-      `What happened on ${dateLabel} in history? Discover verified historical events, famous birthdays, deaths, inventions & facts on On This Day Archive.`,
+      `What happened on ${dateLabel}? Explore on this day in history: famous events, celebrity birthdays, deaths, world firsts, war, music, film & sports.`,
       160
     );
   }
@@ -218,10 +200,10 @@ export function buildDaySeoPayload(
   const imageAlt = archiveCategory
     ? `${dateLabel} ${archiveCategory} History | On This Day Archive`
     : isHome
-      ? 'Today in History: Events & Birthdays | On This Day Archive'
+      ? 'Today in History: On This Day Events, Birthdays & Deaths'
       : leadTitle
         ? `${leadTitle} – ${dateLabel} in History | On This Day Archive`
-        : `${dateLabel} Historical Events and Birthdays | On This Day Archive`;
+        : `${dateLabel} in History: On This Day Events, Birthdays, Deaths`;
 
   const categoryExtra = archiveCategory ? CATEGORY_KEYWORDS[archiveCategory] || [] : [];
 
@@ -259,7 +241,9 @@ export function buildDaySeoPayload(
         ];
 
   const keywords = buildKeywordsString(keywordList);
-  const imageUrl = extractDayFeaturedImage(dayData) || DEFAULT_FALLBACK_IMAGE;
+  const imageUrl = isHome
+    ? `${origin}${SITE_LOGO_PATH}`
+    : extractDayFeaturedImage(dayData) || `${origin}${SITE_LOGO_PATH}`;
 
   const events = (dayData?.events || []).slice(0, 6);
   const birthdays = [...(dayData?.birthdays || []), ...(dayData?.celebrities || [])].slice(0, 5);
@@ -415,11 +399,6 @@ export function buildDaySeoPayload(
         cssSelector: ['h1', 'header'],
       },
       ...(aboutEntities.length > 0 ? { about: aboutEntities } : {}),
-      primaryImageOfPage: {
-        '@type': 'ImageObject',
-        url: imageUrl,
-        caption: imageAlt,
-      },
     },
     {
       '@type': 'BreadcrumbList',

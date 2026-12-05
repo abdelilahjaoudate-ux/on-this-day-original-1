@@ -1,7 +1,7 @@
 import { DayData } from '../types';
 import { buildDayPath, buildArticlePath } from './router';
 import { collectDayArticleEntries } from './articleLookup';
-import { cleanPlainText, extractDayFeaturedImage } from './seo';
+import { cleanPlainText } from './seo';
 
 export interface FeedMonthDataset {
   month: string;
@@ -17,7 +17,6 @@ interface FeedItem {
   category: string;
   isoDate: string;
   rfcDate: string;
-  imageUrl?: string;
 }
 
 function escapeXmlText(value: string): string {
@@ -72,13 +71,12 @@ function collectFeedItems(
 
       items.push({
         id: dayUrl,
-        title: `${dateLabel} in History – Events, Birthdays & Facts`,
+        title: `${dateLabel} in History: On This Day Events, Birthdays, Deaths`,
         link: dayUrl,
         description: leadSummary,
         category: 'This Day in History',
         isoDate,
         rfcDate,
-        imageUrl: extractDayFeaturedImage(dayData),
       });
 
       const articles = collectDayArticleEntries(dayData);
@@ -94,7 +92,6 @@ function collectFeedItems(
           category: entry.category,
           isoDate,
           rfcDate,
-          imageUrl: entry.imageUrl,
         });
       }
     }
@@ -114,27 +111,23 @@ export function buildRssXml(
 
   const itemsXml = items
     .map((item) => {
-      const mediaTag =
-        item.imageUrl && /^https?:\/\//i.test(item.imageUrl)
-          ? `\n      <media:content url="${escapeXmlText(item.imageUrl)}" medium="image" />`
-          : '';
       return `    <item>
       <title>${escapeXmlText(item.title)}</title>
       <link>${escapeXmlText(item.link)}</link>
       <guid isPermaLink="true">${escapeXmlText(item.id)}</guid>
       <pubDate>${escapeXmlText(item.rfcDate)}</pubDate>
       <category>${escapeXmlText(item.category)}</category>
-      <description>${escapeXmlText(item.description)}</description>${mediaTag}
+      <description>${escapeXmlText(item.description)}</description>
     </item>`;
     })
     .join('\n');
 
   return `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Today in History: Events &amp; Birthdays | On This Day Archive</title>
+    <title>Today in History: On This Day Events, Birthdays &amp; Deaths</title>
     <link>${escapeXmlText(cleanOrigin)}/</link>
-    <description>What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports.</description>
+    <description>What happened today in history? Explore on this day: famous events, celebrity birthdays, notable deaths, world firsts, war, music, film &amp; sports.</description>
     <language>en-us</language>
     <lastBuildDate>${escapeXmlText(lastBuildDate)}</lastBuildDate>
     <atom:link href="${escapeXmlText(cleanOrigin)}/rss.xml" rel="self" type="application/rss+xml" />
@@ -170,8 +163,8 @@ export function buildAtomXml(
   return `<?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>${escapeXmlText(cleanOrigin)}/</id>
-  <title>Today in History: Events &amp; Birthdays | On This Day Archive</title>
-  <subtitle>What happened today in history? Explore major historical events, famous birthdays, notable deaths, inventions, and milestones in film, music, and sports.</subtitle>
+  <title>Today in History: On This Day Events, Birthdays &amp; Deaths</title>
+  <subtitle>What happened today in history? Explore on this day: famous events, celebrity birthdays, notable deaths, world firsts, war, music, film &amp; sports.</subtitle>
   <updated>${escapeXmlText(updated)}</updated>
   <link rel="self" type="application/atom+xml" href="${escapeXmlText(cleanOrigin)}/atom.xml" />
   <link rel="alternate" type="text/html" href="${escapeXmlText(cleanOrigin)}/" />

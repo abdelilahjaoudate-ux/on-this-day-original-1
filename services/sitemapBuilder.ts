@@ -1,6 +1,6 @@
 import { DayData } from '../types';
 import { buildDayPath, buildArchivePath, buildArticlePath } from './router';
-import { collectDayArticleEntries, collectDayImageEntries } from './articleLookup';
+import { collectDayArticleEntries } from './articleLookup';
 
 export interface SitemapMonthDataset {
   month: string;
@@ -83,16 +83,9 @@ export function buildDaysSitemapXml(
       if (!dayData || !dayData.events || dayData.events.length === 0) continue;
 
       const dayLastmod = lastmodByDay?.[day] || fallbackLastmod;
-      const images = collectDayImageEntries(dayData);
-      const imageXml = images
-        .map((img) => {
-          const titleTag = img.title ? `\n      <image:title>${escapeXml(img.title)}</image:title>` : '';
-          return `    <image:image>\n      <image:loc>${escapeXml(img.url)}</image:loc>${titleTag}\n    </image:image>`;
-        })
-        .join('\n');
 
       blocks.push(
-        `  <url>\n    <loc>${escapeXml(`${cleanOrigin}${buildDayPath(month, day)}`)}</loc>\n    <lastmod>${escapeXml(dayLastmod)}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>${imageXml ? `\n${imageXml}` : ''}\n  </url>`
+        `  <url>\n    <loc>${escapeXml(`${cleanOrigin}${buildDayPath(month, day)}`)}</loc>\n    <lastmod>${escapeXml(dayLastmod)}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>`
       );
 
       const archivePairs: Array<[string, unknown[] | undefined]> = [
@@ -115,7 +108,7 @@ export function buildDaysSitemapXml(
     }
   }
 
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${blocks.join('\n')}\n</urlset>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${blocks.join('\n')}\n</urlset>\n`;
 }
 
 export function buildArticlesSitemapXml(
@@ -137,17 +130,13 @@ export function buildArticlesSitemapXml(
 
       for (const item of articles) {
         const loc = `${cleanOrigin}${buildArticlePath(month, day, item.slug)}`;
-        const imageBlock =
-          item.imageUrl && /^https?:\/\//i.test(item.imageUrl)
-            ? `\n    <image:image>\n      <image:loc>${escapeXml(item.imageUrl)}</image:loc>\n      <image:title>${escapeXml(item.article.title)}</image:title>\n    </image:image>`
-            : '';
 
         blocks.push(
-          `  <url>\n    <loc>${escapeXml(loc)}</loc>\n    <lastmod>${escapeXml(dayLastmod)}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>${imageBlock}\n  </url>`
+          `  <url>\n    <loc>${escapeXml(loc)}</loc>\n    <lastmod>${escapeXml(dayLastmod)}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>`
         );
       }
     }
   }
 
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${blocks.join('\n')}\n</urlset>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${blocks.join('\n')}\n</urlset>\n`;
 }
