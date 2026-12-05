@@ -1,5 +1,5 @@
 /// <reference types="vite/client" />
-import { DayData } from "../types";
+import { DayData, ArticleContent } from "../types";
 import { normalizeDayDataImages } from "./imageUtils";
 
 declare global {
@@ -8,6 +8,12 @@ declare global {
       month: string;
       day: string;
       data: DayData;
+    };
+    __INITIAL_ARTICLE__?: {
+      month: string;
+      day: string;
+      slug: string;
+      article: ArticleContent;
     };
   }
 }
@@ -33,6 +39,25 @@ export function getInitialWindowDayData(month: string, day: string): DayData | n
     return normalized;
   }
   return memoryDayCache[makeKey(month, day)] || null;
+}
+
+export function getInitialWindowArticle(
+  month: string,
+  day: string,
+  slug: string
+): ArticleContent | null {
+  if (typeof window === "undefined") return null;
+  const ssr = window.__INITIAL_ARTICLE__;
+  if (
+    ssr &&
+    ssr.article &&
+    ssr.month?.toLowerCase() === month.toLowerCase() &&
+    String(ssr.day) === String(day) &&
+    ssr.slug?.toLowerCase() === slug.toLowerCase()
+  ) {
+    return ssr.article;
+  }
+  return null;
 }
 
 export async function loadDayDataAsync(month: string, day: string): Promise<DayData | null> {

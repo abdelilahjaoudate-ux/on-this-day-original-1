@@ -12,7 +12,7 @@ import QuotesFromTheGreats from './components/QuotesFromTheGreats';
 import { DayData, HistoricalEvent, ArticleContent } from './types';
 import { fetchHistoryData, fetchFullArticle, fetchMoreEvents, saveToPersistentCache, getFromPersistentCache } from './services/geminiService';
 import { DEFAULT_HISTORY_DATA, getOrderedAvailableDates } from "./services/sharedConstants";
-import { getInitialWindowDayData, loadDayDataAsync } from "./services/dayDataLoader";
+import { getInitialWindowDayData, getInitialWindowArticle, loadDayDataAsync } from "./services/dayDataLoader";
 import { parseRoute, buildDayPath, buildArchivePath, buildArticlePath, buildLegalPath, getTodayRouteDate, LegalPageSlug } from './services/router';
 import { buildDaySeoPayload, buildArticleSeoPayload, extractDayFeaturedImage } from './services/seo';
 import { findArticleEntryBySlug } from './services/articleLookup';
@@ -26,10 +26,15 @@ const App: React.FC = () => {
   const initialMonth = (initialRoute.type === 'legal' || initialRoute.type === 'not-found') ? todayDefault.month : initialRoute.month;
   const initialDay = (initialRoute.type === 'legal' || initialRoute.type === 'not-found') ? todayDefault.day : initialRoute.day;
   const initialLoadedDay = getInitialWindowDayData(initialMonth, initialDay);
+  const initialPreloadedArticle =
+    initialRoute.type === 'article'
+      ? getInitialWindowArticle(initialMonth, initialDay, initialRoute.slug)
+      : null;
   const initialArticleMatch =
     initialRoute.type === 'article' && initialLoadedDay
       ? findArticleEntryBySlug(initialLoadedDay, initialRoute.slug)
       : null;
+  const initialResolvedArticle = initialArticleMatch?.article || initialPreloadedArticle || null;
   const initialNotFound =
     initialRoute.type === 'not-found' ||
     Boolean(initialRoute.type === 'article' && initialLoadedDay && !initialArticleMatch);
@@ -45,14 +50,14 @@ const App: React.FC = () => {
     typeof window !== 'undefined' ? window.matchMedia('(min-width: 1024px)').matches : true
   );
   const [activeArticle, setActiveArticle] = useState<ArticleContent | null>(
-    initialArticleMatch ? initialArticleMatch.article : null
+    initialResolvedArticle
   );
   const [activeLegalPage, setActiveLegalPage] = useState<LegalPageSlug | null>(initialRoute.type === 'legal' ? initialRoute.page : null);
   const [isShowingMore, setIsShowingMore] = useState<boolean>(initialRoute.type === 'archive');
   const [isNotFound, setIsNotFound] = useState<boolean>(initialNotFound);
   const pendingArchiveCategoryRef = useRef<string | null>(initialRoute.type === 'archive' ? initialRoute.category : null);
   const pendingArticleSlugRef = useRef<string | null>(
-    initialRoute.type === 'article' && !initialLoadedDay ? initialRoute.slug : null
+    initialRoute.type === 'article' && !initialResolvedArticle ? initialRoute.slug : null
   );
   
   // Ref to store scroll position and previous view state
