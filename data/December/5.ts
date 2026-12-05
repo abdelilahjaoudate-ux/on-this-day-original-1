@@ -3513,7 +3513,7 @@ export const December5Data: DayData = {
       year: "1934 — 2021",
       name: "Joan Didion",
       description: "Acclaimed American essayist and novelist celebrated for Slouching Towards Bethlehem, The White Album, and The Year of Magical Thinking.",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Didion1970.jpg/330px-Didion1970.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Didion1970_%28cropped%29.jpg/330px-Didion1970_%28cropped%29.jpg",
       article: joanDidionArticle
     }
   ],
@@ -3740,7 +3740,7 @@ export const December5Data: DayData = {
         name: "Joan Didion",
         year: "1934 — 2021",
         description: "American essayist and New Journalism pioneer.",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Didion1970.jpg/330px-Didion1970.jpg",
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Didion1970_%28cropped%29.jpg/330px-Didion1970_%28cropped%29.jpg",
         article: joanDidionArticle
       }
     ],
@@ -3882,7 +3882,7 @@ export const December5Data: DayData = {
         year: "1934 — 2021",
         name: "Joan Didion",
         description: "American essayist & novelist",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Didion1970.jpg/330px-Didion1970.jpg",
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Didion1970_%28cropped%29.jpg/330px-Didion1970_%28cropped%29.jpg",
         article: joanDidionArticle
       }
     ],

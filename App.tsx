@@ -1096,10 +1096,6 @@ const App: React.FC = () => {
                    <SmartArticleParagraph text={activeArticle.conclusion} />
                 </footer>
                 )}
-
-                <div className="mt-10 md:mt-16 flex justify-center">
-                    <button onClick={handleBackToMain} className="bg-[#1a1a1a] dark:bg-[#21262d] text-white border border-gray-300 dark:border-gray-700 hover:border-[#0099ff] px-8 md:px-10 py-3.5 md:py-4 font-black uppercase tracking-widest text-[13px] md:text-[14px] transition-all">End of Archive Report</button>
-                </div>
               </div>
             </article>
           </div>
