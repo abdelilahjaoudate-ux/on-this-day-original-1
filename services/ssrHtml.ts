@@ -417,7 +417,7 @@ export function injectRouteMetadata(
     )
     .replace(
       /<!--SSR_ROOT_START-->[\s\S]*?<!--SSR_ROOT_END-->/i,
-      `<!--SSR_ROOT_START-->${semanticBodyHtml}<!--SSR_ROOT_END-->`
+      `<!--SSR_ROOT_START--><!--SSR_ROOT_END-->`
     )
     .replace(/<noscript>[\s\S]*?<\/noscript>|<!--SSR_NOSCRIPT_PLACEHOLDER-->/i, noscriptBlock)
     .replace(
