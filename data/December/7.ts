@@ -2418,50 +2418,56 @@ export const December7Data: DayData = {
         year: "1863",
         urlSlug: "richard-sears-mail-order-founder-biography-1863",
         metaDescription: "On December 7, 1863, entrepreneur Richard Warren Sears was born in Minnesota before co-founding Sears, Roebuck and Co. and transforming American retail.",
-        introduction: "Richard Warren Sears was born in Stewartville, Minnesota on December 7, 1863, spending his childhood amid agricultural towns transformed by expanding nineteenth-century railroads. After his father lost family savings in farm machinery speculation, young Sears left school early and learned Morse telegraphy to help support his mother and sisters.\n\nWork along rural Minnesota rail lines gave him direct insight into how isolated farm families suffered high markups from local general stores. By converting an unwanted shipment of gold-filled watches into a mail-order enterprise alongside watchmaker Alvah C. Roebuck, Sears built a catalog empire that linked rural kitchens to urban factories coast to coast.",
+        introduction: "Richard Warren Sears was born in Stewartville, Minnesota on December 7, 1863, spending his childhood in small farm towns reshaped by newly laid midwestern railroads. His father, James Warren Sears, worked as a blacksmith and wagon-maker before losing the family savings in farm implement speculation around the late 1870s. Young Richard left school early to master Morse telegraphy and help support his mother alongside his three sisters.\n\nWork along rural Minnesota rail depots showed Sears exactly how isolated farm households overpaid local general stores for basic manufactured goods. One unclaimed crate of pocket watches handed him an unexpected retail opening. Alongside skilled Indiana watchmaker Alvah Curtis Roebuck and Chicago clothier Julius Rosenwald, he constructed a national mail-order giant that tied prairie kitchens directly to industrial factories.",
         sections: [
           {
             heading: "Minnesota Rail Depots and Unsolicited Gold Watches",
             content: [
-              "By his early twenties, Sears operated the Minneapolis and St. Louis Railway freight and telegraph office in tiny North Redwood, Minnesota. Station agents regularly handled freight invoices alongside lumber orders and express packages for surrounding wheat and dairy farmers.",
-              "During autumn 1886, a local jeweler refused delivery on an unsolicited box of gold-filled pocket watches shipped by a Chicago wholesaler. Sears recognized a commercial opportunity rather than paperwork trouble and obtained permission out of the shipper's Chicago office to sell the timepieces at twelve dollars apiece to fellow railway station agents and train conductors down the line, netting substantial commissions inside months."
+              "By age twenty-two, Sears served as the Minneapolis and St. Louis Railway freight and telegraph agent in tiny North Redwood, Minnesota. Station agents handled far more than train dispatches. They weighed incoming farm grain and logged express parcels, selling coal or lumber on the side to stretch modest railway wages.",
+              "In 1886, a nearby jeweler refused delivery on an unsolicited C.O.D. shipment of gold-filled pocket watches mailed by Edward Rogers of Chicago. Rather than send the crate straight back to Illinois, Sears wrote to the wholesaler and secured permission to sell the watches himself on commission. He priced each timepiece between roughly twelve and fourteen dollars, far below conventional town jewelry counters.",
+              "Fellow train conductors and neighboring depot clerks quickly became his first traveling sales network. Within six months, Sears pocketed nearly five thousand dollars in commissions and ordered fresh crates straight from Chicago wholesalers. One wooden telegraph counter had quietly ignited a regional retail experiment.",
+              "Rural buyers soon trusted his written word across county lines. Even busy farmhands appreciated clear prices printed without backroom haggling."
             ]
           },
           {
             heading: "R. W. Sears Watch Company Joins Alvah Roebuck",
             content: [
-              "Profits multiplied so rapidly that Sears quit his railway post and launched the R. W. Sears Watch Company in Minneapolis before moving operations south to Chicago during 1887. To service repairs and honor written product guarantees promised inside his advertisements, he hired young Indiana watchmaker Alvah Curtis Roebuck through a newspaper listing.",
-              "Sears temporarily sold his early watch venture in 1889 for roughly one hundred thousand dollars and attempted retirement in Iowa at age twenty-five. Restless within months, he returned to Chicago alongside Roebuck and formally incorporated Sears, Roebuck and Company in 1893, widening merchandise offerings beyond timepieces into sewing machines plus bicycles alongside musical instruments and farm hardware."
+              "Watch orders multiplied so fast that Sears left his railroad post and shifted operations to Minneapolis, forming the R. W. Sears Watch Company in late 1886. He relocated headquarters south to Chicago in 1887 so his packages could ride outbound railway mail lines in every direction. Farmers hesitated before mailing hard cash to an unseen merchant, so Sears printed bold written guarantees promising repairs or full refunds.",
+              "Those service pledges required trained mechanical hands. In April 1887, Sears placed a Chicago newspaper advertisement seeking a skilled watchmaker and hired twenty-three-year-old repairman Alvah Curtis Roebuck. Sears drafted persuasive sales copy while Roebuck inspected gear movements and repaired broken mainsprings.",
+              "Success sparked restless ambition. In 1889, Sears sold his thriving Chicago watch business for roughly one hundred thousand dollars and bought farm mortgages in Iowa, hoping to retire at twenty-five. Boredom pulled him straight back into trade within months. Partnered again with Roebuck, he relaunched mail-order operations under the name Sears, Roebuck and Co. in September 1893, aiming squarely at established Chicago rival Montgomery Ward.",
+              "Their early 1894 catalog stretched to three hundred twenty-two pages packed with Sears's own hand-written copy. He widened inventory steadily past timepieces into sewing machines and bicycles alongside parlor organs and buggies."
             ]
           },
           {
             heading: "Julius Rosenwald and Rural Catalog Expansion",
             content: [
-              "Clever promotional prose drove every printed page of the expanding Sears catalog, which Sears personally packed with folksy testimonials and direct money-back pledges. High mail volume soon swamped Chicago shipping rooms until Sears brought clothing manufacturer Julius Rosenwald into partnership in 1895 to organize warehouse logistics and capital.",
-              "Federal postal policy favored mail delivery dramatically after the United States Post Office introduced Rural Free Delivery in 1896 and Parcel Post shipping in 1913. Farm families across prairie counties pored over thick seasonal wish books nicknamed the Farmer's Bible, ordering prefabricated barns alongside buggies plus medical supplies and tailored suits straight to wooden mailboxes at fixed cash prices below country merchants."
+              "Sears treated every catalog page like a friendly kitchen-table conversation with rural buyers. He wrote folksy descriptions himself, crowding tiny woodcut pages with plain talk about steel quality and factory-direct prices. Soon his 1897 catalog swelled past seven hundred pages and billed the firm as the Cheapest Supply House on Earth. His famous 'Send No Money' offers invited skeptical farmers to inspect parcels at local express offices before paying a cent.",
+              "Runaway volume swamped Chicago packing rooms while manufacturers demanded cash up front. To bring order to chaos, Sears sold a half-stake in 1895 to Chicago clothing supplier Julius Rosenwald and his brother-in-law Aaron Nusbaum. Rosenwald enforced strict quality inspections and later financed the massive forty-acre Homan Avenue distribution complex on Chicago's West Side, where pneumatic tubes and conveyor belts moved tens of thousands of daily packages straight toward waiting freight cars.",
+              "Federal postal reforms handed the Chicago partners an extraordinary national tailwind. When the United States Post Office rolled out Rural Free Delivery starting in 1896 and national Parcel Post in 1913, mail carriers hauled heavy merchandise crates right up rural dirt roads. Farm families studied thick seasonal wish books nicknamed the Farmer's Bible, ordering wool suits and cast-iron ranges alongside cream separators and precut kit homes."
             ]
           },
           {
             heading: "Corporate Friction and Early Departure From Chicago",
             content: [
-              "While Sears excelled at flamboyant catalog copy and bold promotional schemes, Rosenwald favored strict financial accounting and cautious corporate fulfillment. Sears regularly printed glowing descriptions of merchandise before factory suppliers could even manufacture enough inventory, leaving Chicago packing floors scrambling to cover sudden shortages.",
-              "Poor health and sharp executive disagreements following Sears, Roebuck's 1906 public stock offering led Sears to resign as president in November 1908. He retired quietly onto his sprawling Lake County farm near Grayslake, Illinois, living as an affluent landowner far removed from Chicago's bustling warehouse complex."
+              "Friction between exuberant salesmanship and disciplined warehouse logistics sharpened once annual revenue surged past fifty million dollars. Sears routinely printed tempting bargains before buyers secured factory stock, forcing Rosenwald's clerks into costly substitutions or angry refunds. Rosenwald insisted on honest catalog specifications so rural families would trust the Chicago brand permanently.",
+              "After Goldman Sachs and Lehman Brothers took Sears, Roebuck and Co. public in 1906, outside directors backed Rosenwald's demand for audited margins over reckless promotion. Exhausted by chronic illness and sharp boardroom battles over advertising accuracy, Sears resigned the company presidency in November 1908 at age forty-four.",
+              "Outside business hours, Sears kept an unusually quiet personal profile in the Chicago suburb of Oak Park, Illinois before retreating completely onto an estate near Grayslake in Lake County. Wealthy from stock dividends, he stepped away from active management and spent his final years far from the roaring Chicago mail chutes he had pioneered."
             ]
           }
         ],
-        conclusion: "Richard Warren Sears died of chronic kidney disease at Waukesha, Wisconsin on September 28, 1914, only months after turning fifty years old. His Chicago catalog empire grew afterward into America's dominant twentieth-century department store chain under Rosenwald and Robert Wood, proving rural mail-order salesmanship had permanently altered consumer commerce.",
+        conclusion: "Richard Warren Sears died of Bright's disease in Waukesha, Wisconsin on September 28, 1914, only months after turning fifty. Under Julius Rosenwald and later General Robert Wood, the Chicago mail-order enterprise opened urban department stores across North America, scaling the rural distribution engine Sears had launched inside a Minnesota train depot.",
         faqs: [
           {
             question: "How did Richard Sears start selling watches in 1886?",
-            answer: "While working as a railway station agent in North Redwood, Minnesota, Sears purchased or took over an unwanted crate of pocket watches and resold them by mail and telegraph to fellow railroad employees."
+            answer: "While serving as a railway station agent in North Redwood, Minnesota, Sears obtained permission from a Chicago wholesaler to sell an unclaimed C.O.D. shipment of gold-filled pocket watches to railroad colleagues."
           },
           {
-            question: "When did Sears and Alvah Roebuck formally establish Sears, Roebuck and Co.?",
-            answer: "They incorporated Sears, Roebuck and Company in Chicago in 1893, two years before Chicago clothier Julius Rosenwald joined to modernize warehouse operations."
+            question: "When did Sears and Alvah Roebuck formally adopt the name Sears, Roebuck and Co.?",
+            answer: "After partnering earlier in Chicago watch repairs during 1887, they formally launched Sears, Roebuck and Co. in September 1893, two years before Julius Rosenwald bought into the partnership."
           },
           {
             question: "Why did Richard Sears retire from his company in 1908?",
-            answer: "Declining health alongside growing business disagreements with partner Julius Rosenwald over aggressive advertising and inventory fulfillment led Sears to step down at age forty-four."
+            answer: "Worsening health combined with growing executive disputes with Julius Rosenwald over aggressive catalog promises and inventory fulfillment led Sears to step down in November 1908."
           }
         ]
       }
@@ -2477,50 +2483,55 @@ export const December7Data: DayData = {
         year: "1873",
         urlSlug: "willa-cather-prairie-novelist-biography-1873",
         metaDescription: "On December 7, 1873, Pulitzer Prize-winning writer Willa Cather was born in Virginia before immortalizing Nebraska frontier pioneers in classic novels.",
-        introduction: "Willa Sibert Cather was born near Winchester in Virginia's Back Creek Valley on December 7, 1873, spending her early childhood surrounded by Shenandoah farmland. When she was nine years old, her parents packed household belongings and joined westward settlers in Webster County, Nebraska, eventually settling in the frontier rail town of Red Cloud.\n\nDaily contact with Czech alongside Scandinavian and German immigrant neighbors struggling against prairie droughts reshaped Cather's literary imagination forever. After honing crisp prose as a Pittsburgh schoolteacher and New York magazine editor, she emerged during the 1910s as one of America's finest novelists, capturing rural endurance in O Pioneers! and My Ántonia while earning the 1923 Pulitzer Prize.",
+        introduction: "Willa Sibert Cather was born near Winchester in Virginia's Back Creek Valley on December 7, 1873, spending her earliest years amid Shenandoah apple orchards and Blue Ridge hills. In April 1883, when she was nine years old, her parents packed their Virginia household and joined relatives homesteading in Webster County, Nebraska. Eighteen months on the open prairie divide preceded the family's move into the small Burlington railroad town of Red Cloud in 1884.\n\nDaily encounters with Czech and Scandinavian immigrant settlers struggling against blizzards and isolation transformed Cather's creative imagination. Years spent as a Pittsburgh schoolteacher and New York magazine editor eventually gave way to full-time fiction. Classics such as O Pioneers! and My Ántonia reshaped American literature while her wartime novel One of Ours captured the 1923 Pulitzer Prize.",
         sections: [
           {
             heading: "Virginia Childhood and Nebraska Prairie Awakening",
             content: [
-              "Relocation out of lush Virginia pastures in 1883 exposed young Willa Cather to flat, windswept tallgrass plains where immigrant families carved sod dugouts out of empty soil. Rather than shrinking from stark weather and rural isolation, Cather rode ponies across surrounding divides to visit farm women speaking broken English over Bohemian pastries and Nordic folktales.",
-              "Once her family moved into Red Cloud, she read Greek and Latin classics alongside local physicians and storekeepers while staging amateur theatrical plays. Initially planning to study medicine at the University of Nebraska in Lincoln, Cather abandoned laboratory science after a freshman essay appeared in print and drew immediate faculty acclaim."
+              "That childhood move away from lush Virginia pastures at age nine delivered an unforgettable shock. Cather later recalled feeling erased by the immense flat horizon of southern Nebraska, where tall red grass stretched unbroken by fences and European newcomers lived inside earthen sod dugouts. She rode her pony across winding prairie trails to deliver mail and listen closely as immigrant farmwives told folk stories.",
+              "Inside Red Cloud, her father Charles operated a farm loan and real estate office while her mother Mary Virginia encouraged independent reading. Young Willa read Latin and Greek texts with English shopkeeper William Ducker while shadowing local physicians on rural buggy calls. In June 1890, she graduated from Red Cloud High School as one of three students, delivering an earnest Opera House commencement address titled 'Superstition vs. Investigation' rooted in her early love of science.",
+              "Later that year, she entered the University of Nebraska at Lincoln intending to study medicine and become a surgeon. That scientific plan ended abruptly when freshman composition instructor Ebenezer Hunt submitted her essay on Thomas Carlyle to the Nebraska State Journal. Her own prose printed in black ink shifted her ambitions permanently toward journalism and fiction."
             ]
           },
           {
             heading: "Pittsburgh Journalism and McClure's Magazine Years",
             content: [
-              "After graduation at the University of Nebraska in 1895, Cather moved eastward into Pittsburgh to edit the Home Monthly and write sharp drama criticism for the Pittsburgh Leader. Between 1901 and 1906, she taught high school English and Latin while publishing early short stories in national periodicals.",
-              "Her talent caught publisher S. S. McClure, who recruited her to Manhattan in 1906 to serve on the editorial staff of McClure's Magazine, eventually promoting her to managing editor. Friendship with Boston writer Sarah Orne Jewett proved decisive: Jewett urged Cather to quit exhausting magazine deadlines and trust her deep childhood memories of prairie immigrant communities."
+              "After graduating in 1895 into a nationwide economic slump, Cather moved east to Pittsburgh in 1896 to edit the family journal Home Monthly and review drama for the Pittsburgh Leader. She attended touring symphony concerts and stage plays several nights weekly, sharpening exacting standards for musical phrasing and artistic discipline.",
+              "Between 1901 and 1906, Cather taught high school Latin and English in Pittsburgh while publishing her debut verse collection April Twilights in 1903 and short fiction volume The Troll Garden in 1905. Those incisive stories caught publisher S. S. McClure, who traveled to Pittsburgh and recruited her onto the staff of McClure's Magazine in New York City in 1906.",
+              "Within two years she rose to managing editor of America's foremost investigative monthly, shaping articles by Ida Tarbell alongside serialized biographies of Mary Baker Eddy. Yet relentless editorial deadlines starved her own writing until Boston author Sarah Orne Jewett offered decisive counsel in 1908. Jewett urged Cather to quit magazine offices and write faithfully out of her Nebraska youth rather than imitate polite East Coast drawing-room fiction.",
+              "Cather took Jewett's letter to heart and resigned her full-time editorial post in 1912. Years of disciplined reporting had taught her exactly what unnecessary ornament to cut."
             ]
           },
           {
             heading: "Great Plains Trilogy and Pulitzer Prize Triumph",
             content: [
-              "Cather left McClure's behind in 1912 to focus full time on fiction and published her Nebraska breakthrough O Pioneers! in 1913, centering strong-willed Swedish settler Alexandra Bergson. She followed rapidly with The Song of the Lark in 1915 and My Ántonia in 1918, immortalizing Czech immigrant farmworker Ántonia Shimerda through unadorned, luminous prose.",
-              "Cather branched outward toward wartime history after visiting battlefields and letters left by her young cousin killed in France, winning the 1923 Pulitzer Prize for One of Ours. Subsequent masterpieces including Death Comes for the Archbishop in 1927 shifted her calm observational lens toward seventeenth-century New Mexico Catholic missions."
+              "After testing her wings with her uneven first novel Alexander's Bridge in 1912, Cather heeded Jewett's advice and turned homeward to the plains. Her 1913 breakthrough O Pioneers! followed Swedish homesteader Alexandra Bergson, treating plowing and land stewardship with classical dignity rarely granted to rural immigrant women in American fiction.",
+              "Two years later, The Song of the Lark charted an ambitious Colorado minister's daughter ascending to Wagnerian opera stages. Next came My Ántonia in 1918, narrated by Jim Burden looking back on Bohemian farm girl Ántonia Shimerda through warm, unhurried seasonal episodes. Cather stripped away contrived plot twists, letting human grit and prairie horizons carry quiet emotional weight.",
+              "World War I drew her gaze toward French battlefields after her young cousin Grosvenor Cather fell at Cantigny in May 1918. Built around his wartime letters and her own visits to American military cemeteries in France, One of Ours appeared in 1922 and won the Pulitzer Prize for Fiction in May 1923. Later novels including A Lost Lady in 1923 and Death Comes for the Archbishop in 1927 shifted toward New Mexico missionary history, followed by her 1931 Quebec historical novel Shadows on the Rock."
             ]
           },
           {
             heading: "Edith Lewis Partnership and Later Literary Craft",
             content: [
-              "For nearly forty years beginning in New York, Cather shared her domestic life and literary workspace with fellow editor Edith Lewis, spending quiet writing summers on Grand Manan Island in New Brunswick. Fiercely protective of personal privacy, Cather ordered her private correspondence destroyed and prohibited cinematic adaptations of her novels during her lifetime.",
-              "Although younger 1930s social critics occasionally accused her late historical fiction of retreating from urban labor unrest, readers worldwide kept her Nebraska novels in steady print. Her disciplined rejection of ornate Victorian excess influenced contemporaries including Sinclair Lewis and Wallace Stevens."
+              "In New York City after 1908, Cather shared her apartment and editorial sounding board with fellow writer and advertising copywriter Edith Lewis. Together they spent tranquil writing summers at the Shattuck Inn in Jaffrey, New Hampshire and built a seaside cottage on Grand Manan Island in New Brunswick far from Manhattan gossip.",
+              "Fiercely protective of book design, Cather left conservative Houghton Mifflin for young publisher Alfred A. Knopf in 1920 so her novels would feature clean typography and steady promotion. Appalled by an early silent screen version of A Lost Lady, she barred future Hollywood film adaptations of her books and forbade posthumous publication of her private letters.",
+              "Through the Great Depression, left-wing critics sometimes faulted her historical fiction for ignoring urban factory unrest. Everyday readers thought differently, keeping her prairie novels steadily in print as contemporaries including Sinclair Lewis and Eudora Welty praised her lean, musical sentences. In 1944, the National Institute of Arts and Letters awarded Cather its prestigious Gold Medal for Fiction honoring her entire life's work."
             ]
           }
         ],
-        conclusion: "Willa Cather suffered a cerebral hemorrhage and died in her Park Avenue apartment in New York City on April 24, 1947, at age seventy-three. Her grave lies beside Edith Lewis inside Old Burying Ground in Jaffrey, New Hampshire, marking a body of prairie and Southwestern fiction recognized among the finest achievements in twentieth-century American letters.",
+        conclusion: "Willa Cather suffered a fatal cerebral hemorrhage at her Park Avenue apartment in Manhattan on April 24, 1947, at age seventy-three. Buried beside Edith Lewis in the Old Burying Ground in Jaffrey, New Hampshire, she left a lasting body of Great Plains and Southwestern novels central to modern American letters.",
         faqs: [
           {
             question: "Which Willa Cather novel won the Pulitzer Prize?",
-            answer: "Her World War I novel One of Ours won the Pulitzer Prize for Fiction in 1923, following her famed Nebraska novels O Pioneers! and My Ántonia."
+            answer: "Her World War I novel One of Ours, inspired in part by her cousin killed in France, won the Pulitzer Prize for Fiction in 1923."
           },
           {
-            question: "Where did Willa Cather spend the formative years that inspired her prairie novels?",
-            answer: "After relocating from Virginia at age nine, she grew up near Red Cloud in Webster County, Nebraska, surrounded by Czech and Scandinavian immigrant homesteaders."
+            question: "Where did Willa Cather spend the childhood years behind My Ántonia?",
+            answer: "After moving from Virginia at age nine in 1883, she lived in Webster County and Red Cloud, Nebraska among Czech, Scandinavian, and German homesteaders."
           },
           {
-            question: "What magazine did Cather edit before devoting herself fully to fiction?",
-            answer: "Between 1906 and 1912, Cather worked in New York City as an editor and managing editor for McClure's Magazine."
+            question: "What role did Sarah Orne Jewett play in Willa Cather's career?",
+            answer: "The older New England novelist advised Cather in 1908 to step away from magazine editing at McClure's and draw deeply on her Nebraska frontier memories."
           }
         ]
       }
@@ -2536,50 +2547,55 @@ export const December7Data: DayData = {
         year: "1905",
         urlSlug: "gerard-kuiper-planetary-scientist-biography-1905",
         metaDescription: "On December 7, 1905, planetary scientist Gerard Kuiper was born in the Netherlands before discovering Miranda and Titan's methane while guiding NASA.",
-        introduction: "Gerard Peter Kuiper was born in the North Holland village of Tuitjenhorn on December 7, 1905, the son of a village tailor whose sharp eyesight allowed the boy to spot faint stars unaided. He trained at Leiden University alongside stellar astronomers including Ejnar Hertzsprung, earning his doctorate in 1933 before emigrating to the United States and becoming an American citizen in 1937.\n\nAt a mid-century moment when most astrophysicists studied distant galaxies and dismissed our own neighborhood as stale territory, Kuiper revived planetary science as an active empirical discipline. Kuiper identified atmospheres on outer moons while co-guiding NASA Apollo lunar landing surveys and predicting an icy outer disk beyond Neptune, linking his name permanently to the Kuiper Belt.",
+        introduction: "Gerard Peter Kuiper was born in the North Holland village of Tuitjenhorn on December 7, 1905, the eldest son of tailor Hendrik Kuiper and Antje de Vries. Gifted with extraordinarily sharp eyesight, the boy spotted faint stars invisible to neighbors and developed an early passion for optical instruments. He trained in astronomy at Leiden University under stellar authorities Ejnar Hertzsprung and Willem de Sitter, completing his doctoral thesis on binary stars in 1933.\n\nSoon afterward, Kuiper accepted a research fellowship in California and became an American citizen in 1937. When most astrophysicists focused almost solely on distant galaxies and stars, he rebuilt planetary astronomy with infrared spectroscopy and early NASA spacecraft cameras. His discoveries of outer moons and planetary atmospheres earned him wide recognition as a founder of modern planetary science.",
         sections: [
           {
             heading: "Leiden Training and American Observatory Directorships",
             content: [
-              "During graduate research at Leiden University in the late 1920s, Kuiper initially cataloged binary star systems with optical micrometers across Dutch skies. A 1933 move westward to Lick Observatory in California launched an illustrious American career that soon carried him through Harvard and onto the University of Chicago faculty.",
-              "Across Yerkes Observatory in Wisconsin and McDonald Observatory in west Texas, Kuiper twice served as observatory director while pioneering infrared spectroscopy across night skies. Wartime service with the Allied Alsos intelligence mission in Europe even sent him into liberated Germany to interview Axis scientists and track German wartime optical technology."
+              "Kuiper entered Leiden University in 1924 and joined a renowned Dutch astronomy school built around exact measurement and telescope design. He completed his Ph.D. in June 1933 through rigorous micrometer studies of double stars, then crossed the Atlantic for a postdoctoral post at Lick Observatory atop Mount Hamilton, California.",
+              "In 1936, he married Sarah Parker Fuller and joined the faculty of the University of Chicago, basing his daily work at Yerkes Observatory in Williams Bay, Wisconsin. Kuiper quickly forged strong scientific ties in west Texas when Chicago partnered to operate the new eighty-two-inch reflector at McDonald Observatory on Mount Locke.",
+              "World War II pulled Kuiper temporarily into military science at Harvard's Radio Research Laboratory, where he worked on radar countermeasures. In 1945 he entered shattered Germany with the secret Allied Alsos intelligence mission alongside physicist Samuel Goudsmit, interviewing German scientists and studying wartime advances in military infrared detectors."
             ]
           },
           {
             heading: "Discovering Methane on Titan Beside Miranda and Nereid",
             content: [
-              "When Kuiper aimed brand-new wartime lead-sulfide infrared detectors toward Saturn during winter 1944 at McDonald Observatory, he spotted unmistakable methane absorption bands shrouding Saturn's largest satellite, Titan. That breakthrough proved Titan possessed a thick, chemically active atmosphere unlike Earth's barren Moon.",
-              "Through the eighty-two-inch McDonald reflector, Kuiper discovered Uranus's fifth known moon, Miranda, in February 1948 alongside Neptune's distant retrograde satellite, Nereid, in May 1949. He simultaneously analyzed infrared sunlight reflected off Mars, confirming carbon dioxide dominated the thin Martian sky long before robotic probes arrived."
+              "Back at academic observatories after 1945, Kuiper served two terms directing both Yerkes and McDonald observatories while adapting newly perfected lead-sulfide infrared spectrometers for planetary work. In the winter of 1943 and early 1944, he aimed the eighty-two-inch McDonald telescope at Saturn's largest moon, Titan, spotting clear methane gas absorption bands.",
+              "That detection proved Titan held a dense, chemically active atmosphere, setting it apart from every other known moon in the solar system. Shortly afterward, Kuiper obtained infrared spectra of Mars showing carbon dioxide dominated the Martian air while water-ice frost coated its seasonal polar caps.",
+              "Careful photographic plate surveys at McDonald Observatory also enlarged the known family of outer planetary moons. On February 16, 1948, Kuiper spotted Miranda, the small, geologically fractured innermost major moon of Uranus. Fifteen months later on May 1, 1949, deep photographic exposures revealed Nereid circling Neptune along an unusually elongated orbit.",
+              "Beyond telescope discoveries, Kuiper organized sweeping scholarly reference books. In 1953, he began editing the authoritative University of Chicago compendium series titled The Solar System, giving young planetary researchers their first unified graduate textbooks."
             ]
           },
           {
             heading: "Predicting the Outer Belt Beyond Neptune",
             content: [
-              "In a wide-ranging theoretical paper published in 1951, Kuiper examined how icy planetesimals coalesced along the fringes of the early solar nebula. Because Neptune's gravitational pull prevented scattered frozen debris beyond roughly thirty astronomical units from clumping into a major planet, he deduced a persistent ring of small frozen bodies once circled beyond Neptune.",
-              "Though later astronomers refined whether short-period comets came from his exact predicted zone or a slightly more distant reservoir, observers finally detected the first trans-Neptunian body after Pluto in 1992. Planetary scientists permanently named that icy outer zone the Kuiper Belt, while NASA later honored his airborne infrared instrumentation aboard the Kuiper Airborne Observatory."
+              "Kuiper paired keen observational habits with bold theoretical models of how planets condensed inside the primordial solar nebula. In a 1951 essay published inside J. Allen Hynek's symposium volume Astrophysics, he examined protoplanetary disk density and argued that raw material beyond Neptune stayed too thin to build a full-sized planet.",
+              "Because Pluto seemed tiny beside giant outer worlds, Kuiper reasoned that leftover icy planetesimals beyond thirty astronomical units would survive as a flat ring of frozen debris. Irish astronomer Kenneth Edgeworth had outlined a related concept during the 1940s, though Kuiper's dynamical study drew far broader attention across astronomy.",
+              "For four decades that outer belt remained unproven theory, debated beside Jan Oort's far wider spherical comet cloud. Then in August 1992, David Jewitt and Jane Luu found icy object 1992 QB1 past Neptune, launching hundreds of outer solar system discoveries. Astronomers named that icy zone the Kuiper Belt, while the American Astronomical Society honored his broad career in 1959 with the Henry Norris Russell Lectureship."
             ]
           },
           {
             heading: "Lunar and Planetary Laboratory and Apollo Missions",
             content: [
-              "Clashes over university funding in Illinois led Kuiper to establish the Lunar and Planetary Laboratory at the University of Arizona in Tucson in 1960, turning southern Arizona into an international center for space exploration. He mentored young graduate researcher Carl Sagan and assembled photographic lunar atlases that prepared him directly for President Kennedy's space race.",
-              "When NASA launched Ranger alongside Surveyor and Lunar Orbiter probes across the 1960s, Kuiper worked on imaging teams interpreting crisp surface craters and boulder fields to select safe touchdown plains for Apollo astronauts. Colleagues praised his relentless work ethic as central to turning telescope astronomy into modern planetary geology."
+              "Weary of administrative friction inside Chicago astronomy departments, Kuiper moved south to Tucson in 1960 to establish the Lunar and Planetary Laboratory at the University of Arizona. He hired geologists and optical engineers alongside planetary chemists, turning Tucson into an international space exploration hub where young Carl Sagan also studied.",
+              "Ahead of crewed lunar flights, Kuiper organized teams compiling systematic photographic lunar atlases under shifting sunlight angles. NASA appointed him principal investigator for the Ranger spacecraft television experiments, which beamed back thousands of sharp close-up crater images seconds before Ranger 7 struck the Moon in July 1964, followed by Ranger 8 and Ranger 9 in 1965. After inspecting those first Ranger 7 pictures, Kuiper famously compared the upper lunar dust surface to walking on crunchy snow.",
+              "High-altitude infrared measurements also opened a new window from jet aircraft. NASA later honored his airborne astronomy pioneering by naming its C-141 jet observatory the Kuiper Airborne Observatory in the 1970s. Back on the ground, his Ranger and Lunar Orbiter terrain assessments guided Apollo 11 astronauts safely down onto smooth basalt plains in Mare Tranquillitatis in July 1969."
             ]
           }
         ],
-        conclusion: "Gerard Peter Kuiper died of a heart attack on December 23, 1973 while vacationing in Mexico City, sixteen days after turning sixty-eight. His Tucson Lunar and Planetary Laboratory continued operating deep-space instruments through Voyager alongside Cassini and New Horizons missions that directly photographed the distant moons and icy outer worlds he spent decades mapping.",
+        conclusion: "Gerard Peter Kuiper died of a sudden heart attack on December 23, 1973 while vacationing in Mexico City, sixteen days past his sixty-eighth birthday. His University of Arizona Lunar and Planetary Laboratory went on to build imaging instruments aboard Voyager and Cassini, alongside New Horizons cameras that revealed close-up worlds across the icy outer belt he mapped from Earth.",
         faqs: [
           {
-            question: "Which moons did Gerard Kuiper discover?",
-            answer: "At McDonald Observatory in Texas, Kuiper discovered Uranus's moon Miranda in 1948 and Neptune's moon Nereid in 1949."
+            question: "Which two moons did Gerard Kuiper discover at McDonald Observatory?",
+            answer: "Kuiper discovered Uranus's fifth known moon, Miranda, in February 1948 and Neptune's distant outer moon, Nereid, in May 1949."
           },
           {
-            question: "What discovery did Kuiper make regarding Saturn's moon Titan in 1944?",
-            answer: "Through infrared spectroscopy, Kuiper detected methane gas in Titan's spectrum, proving it was the first known solar system moon wrapped in a substantial atmosphere."
+            question: "What discovery did Kuiper make about Saturn's moon Titan in 1944?",
+            answer: "Using lead-sulfide infrared spectroscopy, Kuiper detected methane gas bands in Titan's spectrum, proving it was the first known moon wrapped in a dense atmosphere."
           },
           {
-            question: "How was Gerard Kuiper involved in NASA's Apollo program?",
-            answer: "After founding the Lunar and Planetary Laboratory in Tucson in 1960, Kuiper helped analyze Ranger and Surveyor lunar imagery to verify safe landing sites for astronauts."
+            question: "How did Gerard Kuiper support NASA's Apollo program?",
+            answer: "After founding the Lunar and Planetary Laboratory in Tucson in 1960, Kuiper served as principal investigator on the Ranger missions and helped evaluate lunar terrain for Apollo landing sites."
           }
         ]
       }
@@ -2590,55 +2606,59 @@ export const December7Data: DayData = {
       description: "American jazz trumpeter, bandleader, and actor famed for Sing, Sing, Sing, Just a Gigolo, and voicing King Louie in The Jungle Book.",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Louis_Prima.jpg/330px-Louis_Prima.jpg",
       article: {
-        title: "Louis Prima New Orleans Jazz Trumpeter Who Reinvented American Swing and Lounge Entertainment",
+        title: "Louis Prima New Orleans Jazz Trumpeter Who Reinvented American Swing and Lounge",
         seoTitle: "Louis Prima Born on December 7, 1910 Musician Biography",
         year: "1910",
         urlSlug: "louis-prima-jazz-trumpeter-bandleader-biography-1910",
         metaDescription: "On December 7, 1910, jazz trumpeter Louis Prima was born in New Orleans before composing Sing, Sing, Sing and fronting famous Las Vegas lounge shows.",
-        introduction: "Louis Leo Prima was born in the culturally vibrant Tremé neighborhood of New Orleans on December 7, 1910, growing up to Sicilian immigrant parents steeped in neighborhood brass parades. Although his mother initially bought him a violin, young Prima switched quickly to trumpet after falling under the rhythmic spell of local jazz pioneers like King Oliver and Louis Armstrong.\n\nAcross five boisterous decades, Prima refused to fit neatly inside one musical genre, swinging smoothly across Dixieland brass alongside big-band composition plus Italian-American novelty hits and wild jump blues. He penned Benny Goodman's swing anthem 'Sing, Sing, Sing' and transformed Las Vegas casino lounges alongside Keely Smith, becoming one of the liveliest entertainers of mid-century America.",
+        introduction: "Louis Leo Prima was born in the culturally vibrant Tremé neighborhood of New Orleans on December 7, 1910, raised by Sicilian immigrant parents Angelina Caravella and Anthony Prima. Although his mother first bought him a classical violin, young Louis switched eagerly to trumpet after chasing Crescent City brass parades led by King Oliver and young Louis Armstrong.\n\nAcross five high-voltage decades, Prima refused to fit inside one tidy musical label. He fused New Orleans hot jazz with 1930s swing songwriting alongside Italian-American novelty hits and blistering jump blues. Composer of Benny Goodman's anthem 'Sing, Sing, Sing' and architect of late-night Las Vegas lounge entertainment alongside Keely Smith, Prima stood among mid-century America's sharpest live showmen.",
         sections: [
           {
             heading: "New Orleans Brass Parades and Manhattan Swing Street",
             content: [
-              "Prima cut his professional teeth inside New Orleans theater pit orchestras and French Quarter clubs during the late 1920s, developing a brassy, gravelly vocal shout to complement his biting trumpet phrasing. When bandleader Red Nichols heard him play in 1934, Prima moved north to Manhattan and opened as a sensation at the Famous Door on 52nd Street.",
-              "His seven-piece New Orleans Gang packed cramped speakeasy rooms along Swing Street with raucous humor and sizzling horn solos. In 1936, Prima composed and recorded 'Sing, Sing, Sing (With a Swing),' adding dramatic tom-tom rhythms before Benny Goodman and drummer Gene Krupa turned an expanded instrumental arrangement into swing music's defining Carnegie Hall showcase."
+              "Beside his older brother Leon and local trumpeter Wingy Manone, Prima sharpened his biting horn tone inside French Quarter dance clubs and the Saenger Theatre pit orchestra in the late 1920s. He matched piercing brass solos with a gravelly, shouting baritone voice echoing Crescent City street vendors.",
+              "Bandleader Red Nichols caught Prima's electric stage energy in New Orleans during 1934 and urged him northward to New York City. Soon Prima opened at the Famous Door on Manhattan's West 52nd Street leading a tight seven-piece unit named Louis Prima and His New Orleans Gang, packing narrow club rooms until closing time. Audiences loved his rapid humor between fiery trumpet choruses.",
+              "Hollywood came calling briefly as Prima appeared in Bing Crosby's Rhythm on the Range and Alice Faye's You Can't Have Everything, yet songwriting cemented his swing immortality. In 1936, Prima wrote and cut 'Sing, Sing, Sing (With a Swing)' for Brunswick Records around driving tom-tom accents. Two years later, Benny Goodman and drummer Gene Krupa turned Prima's number into a twelve-minute instrumental storm at Carnegie Hall."
             ]
           },
           {
             heading: "Big Band Italian Novelties and Postwar Shifting Tastes",
             content: [
-              "Prima expanded into a full big band through the 1940s and scored war-era jukebox favorites by playfully exaggerating Italian immigrant dialect alongside upbeat swing arrangements on hits including 'Angelina' and 'Oh Marie.' Audiences packed ballroom dance floors across Chicago and Atlantic City for energetic floor shows where Prima jumped joyfully across stage risers.",
-              "Postwar economics and rising television audiences forced dozens of touring swing big bands out of business by the early 1950s. Fewer club bookings and personal financial strain pushed Prima to trim down to a lean, brass-driven combo anchored by fiery New Orleans tenor saxophonist Sam Butera and the Witnesses."
+              "To chase larger ballroom paydays, Prima launched a full big band in 1940 and leaned happily into his Sicilian-American roots throughout World War II. Dressed in flashy loud suits, he turned cheerful dialect songs into jukebox staples across East Coast ballrooms. His 1944 Hit and Majestic 78 rpm pairing of 'Angelina' (named after his mother) alongside 'Robin Hood' filled dance floors across New York and New Jersey.",
+              "His hit 'Civilization (Bongo, Bongo, Bongo)' with Danny Kaye kept crowds spinning at Atlantic City piers and Chicago theaters into the late 1940s. Yet postwar economics battered touring orchestras as steep bus costs and home television sets drained grand dance halls. Ballroom owners slashed band budgets overnight.",
+              "By 1953, Prima stared down thinning bookings alongside mounting debt and three broken marriages. Rather than fade onto quiet nostalgia circuits, he stripped down to a tight combo anchored by powerhouse New Orleans tenor saxophonist Sam Butera and the Witnesses. Leaner logistics restored his speed and stage bite."
             ]
           },
           {
             heading: "Las Vegas Lounge Reinvention With Keely Smith",
             content: [
-              "A late-night residency inside the Sahara Hotel's Casbar Lounge in Las Vegas during 1954 sparked one of entertainment history's sharpest second acts. Rather than playing sleepy background standards for blackjack players, Prima and Sam Butera cranked driving shuffle grooves straight until dawn.",
-              "Beside Prima's frantic mugging stood his fourth wife, twenty-something Virginia singer Keely Smith, whose deadpan facial poise and smoky pitch created effortless comic chemistry. Their Capitol Records albums captured electric live lounge shows featuring blended medleys like 'Just a Gigolo / I Ain't Got Nobody' and 'That Old Black Magic,' winning one of the inaugural Grammy Awards in 1959."
+              "In late 1954, the Sahara Hotel in Las Vegas hired Prima's compact band to liven up quiet graveyard hours inside its small Casbar Lounge beside casino blackjack tables. Instead of playing sleepy dinner standards, Prima and Sam Butera unleashed roaring horn shuffles past four every morning.",
+              "Right beside Prima's wild mugging and nonstop trumpet leaps stood his fourth wife, Virginia-born vocalist Keely Smith, whom he had hired in 1948 and married in 1953. Smith's cool deadpan stare and crisp bob haircut formed an irresistible contrast against Prima's comic mayhem. Gamblers packed four deep around the lounge until hotel executives stretched their contract year after year.",
+              "Capitol Records bottled that live voltage on the 1956 album The Wildest!, led by Prima's classic medley 'Just a Gigolo / I Ain't Got Nobody' and 'Jump, Jive an' Wail.' In 1958, their swinging call-and-response single 'That Old Black Magic' reached number eighteen on the Billboard Hot 100 and won Best Performance by a Vocal Group or Chorus at the first annual Grammy Awards in May 1959."
             ]
           },
           {
             heading: "Disney Voice Stardom and Modern Swing Revival",
             content: [
-              "Even after his marriage and stage partnership with Smith ended in divorce in 1961, Prima continued headlining Nevada and Lake Tahoe casinos for over another decade. Walt Disney Animation Studios sought out his infectious New Orleans scats in 1967 to voice orangutan ruler King Louie in The Jungle Book, where 'I Wan'na Be Like You' introduced his bounding joy to countless younger fans.",
-              "Thirty years after his final concert recordings, 1990s neo-swing groups spearheaded by the Brian Setzer Orchestra covered Prima's 'Jump, Jive an' Wail' straight back onto pop charts and television commercials."
+              "Even after Prima and Smith divorced in 1961, Prima filled Nevada lounges across Las Vegas and Lake Tahoe for another decade alongside Sam Butera and new vocalists. His punchy backbeat quietly shaped early rock-and-roll sax players and modern casino headliners. He later founded his own Prima Magnagroove record label around 1973 to keep fresh New Orleans sessions circulating independently.",
+              "In 1967, Walt Disney Studios hired Prima to voice jazz-crazed orangutan monarch King Louie in the animated classic The Jungle Book. Prima traded rapid scat choruses with Phil Harris on 'I Wan'na Be Like You,' giving family cinema one of its most buoyant musical scenes and winning fresh young listeners.",
+              "Two decades after his death, 1990s neo-swing groups led by the Brian Setzer Orchestra covered 'Jump, Jive an' Wail,' sending Prima's 1956 Casbar Lounge groove straight back onto modern radio and Grammy telecasts. On July 25, 2010, Los Angeles officials honored his centennial year with a posthumous star on the Hollywood Walk of Fame."
             ]
           }
         ],
-        conclusion: "After suffering a brain tumor surgery in 1975 that left him in a coma for nearly three years, Louis Prima died in New Orleans on August 24, 1978, at age sixty-seven. Burial inside Metairie Cemetery placed him beneath the opening bars of 'Just a Gigolo,' preserving his unmistakable fusion of Crescent City jazz alongside jump rhythm and Las Vegas showmanship across American popular culture.",
+        conclusion: "After brain surgery for a benign meningioma tumor in October 1975, Louis Prima remained in a coma for nearly three years until dying in New Orleans on August 24, 1978, at age sixty-seven. Carved beneath the opening musical notes of 'Just a Gigolo' at Metairie Cemetery, his headstone salutes a tireless bandleader who welded Crescent City brass onto Las Vegas nightlife.",
         faqs: [
           {
             question: "What famous 1936 swing standard did Louis Prima write?",
-            answer: "Prima wrote 'Sing, Sing, Sing (With a Swing),' which Benny Goodman and Gene Krupa later transformed into a celebrated big-band showcase."
+            answer: "Prima composed 'Sing, Sing, Sing (With a Swing)' in 1936 before Benny Goodman and Gene Krupa turned an instrumental arrangement into a famous Carnegie Hall centerpiece."
           },
           {
-            question: "Who partnered with Louis Prima on stage during his Las Vegas Sahara lounge era?",
-            answer: "Singer Keely Smith and saxophonist Sam Butera and the Witnesses formed Prima's signature Las Vegas combo, winning a Grammy Award for 'That Old Black Magic.'"
+            question: "Who teamed with Louis Prima to transform Las Vegas lounge shows in the 1950s?",
+            answer: "Singer Keely Smith and New Orleans tenor saxophonist Sam Butera and the Witnesses anchored Prima's Sahara Casbar Lounge shows, winning a Grammy Award for 'That Old Black Magic.'"
           },
           {
-            question: "Which beloved animated Disney character did Louis Prima voice in 1967?",
-            answer: "He voiced orangutan King Louie in The Jungle Book, singing 'I Wan'na Be Like You' alongside Phil Harris."
+            question: "Which Disney character did Louis Prima voice in 1967?",
+            answer: "He voiced orangutan King Louie in The Jungle Book, singing the scat-driven duet 'I Wan'na Be Like You' with Phil Harris."
           }
         ]
       }
@@ -2654,38 +2674,42 @@ export const December7Data: DayData = {
         year: "1915",
         urlSlug: "eli-wallach-tuco-character-actor-biography-1915",
         metaDescription: "On December 7, 1915, acclaimed character actor Eli Wallach was born in Brooklyn before captivating audiences in Baby Doll and Sergio Leone westerns.",
-        introduction: "Eli Herschel Wallach was born in the Red Hook section of Brooklyn, New York on December 7, 1915, raised in a Yiddish-speaking Polish Jewish household above his parents' candy store in a largely Italian neighborhood. He graduated in history out of the University of Texas at Austin, where he learned the horseback riding skills that later served his Western career, before earning a master's degree in education at City College of New York.\n\nWorld War II interrupted early stage studies as Wallach served as a U.S. Army Medical Administrative Corps captain across North Africa and France, directing hospital camp shows alongside fellow recruits. He returned to Manhattan in 1945 to train at the Neighborhood Playhouse and join the Actors Studio, building a nearly seventy-year stage and cinema career crowned by an Honorary Oscar at age ninety-four.",
+        introduction: "Eli Herschel Wallach was born at 156 Union Street in the Red Hook section of Brooklyn, New York on December 7, 1915, raised by Polish Jewish immigrants Abraham and Bertha Schorr Wallach above their neighborhood candy shop. Encouraged toward practical work, he earned a bachelor's degree in history at the University of Texas at Austin in 1936, where low tuition came with an unexpected lifelong skill: horseback riding. Two years later he finished a master's degree in education at City College of New York.\n\nStage training under Sanford Meisner at Manhattan's Neighborhood Playhouse paused when World War II began. Wallach served in the U.S. Army Medical Administrative Corps across Hawaii and Casablanca before reaching France, rising to captain while staging soldier plays. Back in New York by 1945, he helped launch the Actors Studio and built a nearly seventy-year acting career capped by an Academy Honorary Award at age ninety-four.",
         sections: [
           {
             heading: "Broadway Triumphs and Founding Member of the Actors Studio",
             content: [
-              "Wallach made his Broadway debut in 1945 right out of Army uniforms and immersed himself inside Method acting techniques taught by Lee Strasberg alongside close peers Marlon Brando and Maureen Stapleton. Rather than chasing handsome matinee hero roles, Wallach excelled at earthy vulnerability wrapped inside streetwise charm.",
-              "Playwright Tennessee Williams cast him opposite Maureen Stapleton in The Rose Tattoo during 1951, handing Wallach a Tony Award for his exuberant portrayal of Sicilian truck driver Alvaro Mangiacavallo. Even after lucrative film contracts poured inward, Wallach faithfully stepped back onto Broadway boards across decades alongside his wife, actress Anne Jackson, whom he married in 1948."
+              "Within months of leaving military uniform in November 1945, Wallach made his Broadway debut at the Belasco Theatre as a Crew Chief in Harry Kleiner's wartime play Skydrift. Rather than chase tidy leading-man parts, he joined young peers Marlon Brando and Maureen Stapleton as charter members of the Actors Studio in 1947, embracing psychological Method training rooted in lived detail.",
+              "His major stage triumph came in 1951 when Tennessee Williams cast him opposite Maureen Stapleton in The Rose Tattoo. As exuberant Sicilian truck driver Alvaro Mangiacavallo, Wallach balanced slapstick energy with tender vulnerability, capturing the Tony Award for Best Featured Actor in a Play. Critics marveled at how effortlessly a Brooklyn native inhabited rustic Sicilian humor.",
+              "In March 1948, Wallach married fellow theater performer Anne Jackson, forging one of New York's longest-running stage partnerships across sixty-six years of marriage. Even once movie salaries climbed sharply, the couple regularly stepped back onto Broadway and Off-Broadway stages in plays by Eugène Ionesco and Arthur Miller."
             ]
           },
           {
             heading: "Baby Doll and The Misfits Alongside Villainous Charm in The Magnificent Seven",
             content: [
-              "Wallach delayed screen work for more than a decade after theater debut until director Elia Kazan coaxed him onto Mississippi cotton plantations for Tennessee Williams's controversial drama Baby Doll in 1956. His portrayal of slick cotton-gin operator Silva Vaccaro earned Wallach a British Academy Film Award and immediate Hollywood attention.",
-              "Four years later, director John Sturges tapped Wallach as charismatic bandit leader Calvera in The Magnificent Seven opposite Yul Brynner and Steve McQueen. Wallach brought dark humor and quiet desperation to Calvera rather than one-note cruelty, following swiftly with warm, melancholic turns opposite Clark Gable and Marilyn Monroe in John Huston's final completed western, The Misfits."
+              "Wallach skipped Hollywood cameras for more than a decade after theater debut until Elia Kazan brought him to Mississippi cotton towns for Tennessee Williams's sharp 1956 screen drama Baby Doll. As calculating cotton-gin owner Silva Vaccaro opposite Carroll Baker, Wallach delivered sly menace that won him a British Academy Film Award and a Golden Globe nomination. Two years later in Don Siegel's gritty San Francisco thriller The Lineup, he chilled audiences as cold hitman Dancer.",
+              "In 1960, director John Sturges cast Wallach as gold-toothed bandit leader Calvera in The Magnificent Seven alongside Yul Brynner and Steve McQueen. Wallach flatly refused to play a flat cardboard heavy, giving Calvera nervous wit and practical concern for feeding his outlaws until the bandit stole scenes from the hired gunfighters.",
+              "Almost immediately, John Huston tapped Wallach to play heartbroken mechanic Guido in Arthur Miller's The Misfits, placing him onscreen beside Clark Gable and Marilyn Monroe in both stars' final completed feature film."
             ]
           },
           {
             heading: "Sergio Leone's Spaghetti Western Icon Tuco Ramirez",
             content: [
-              "Italian director Sergio Leone initially cast Wallach in 1966 to play roguish Mexican bandit Tuco Benedicto Pacifico Juan Maria Ramirez in The Good, the Bad and the Ugly after admiring Wallach's brief cameo aboard a horse train in How the West Was Won. Under blistering Spanish heat in Almería, Wallach improvised memorable physical moments that defined the epic.",
-              "Leone handed Wallach considerable leeway over Tuco's grimy wardrobe alongside rapid cross-signing gestures and sardonic dialogue opposite Clint Eastwood's stoic Blondie and Lee Van Cleef's Angel Eyes. Though Eastwood received top marquee billing, film critics consistently recognized Tuco as the emotional heartbeat propelling the three-hour masterpiece."
+              "In 1966, Italian filmmaker Sergio Leone needed a fiery counterweight to stand between Clint Eastwood's quiet Blondie and Lee Van Cleef's icy Angel Eyes. Impressed by Wallach's gritty railroad holdup turn in How the West Was Won, Leone offered him the sprawling part of Tuco Benedicto Pacifico Juan Maria Ramirez in The Good, the Bad and the Ugly.",
+              "Across dusty sets in Almería, Spain, Wallach threw himself straight into dangerous physical stunts without doubles, surviving a near-miss beside a moving locomotive in iron handcuffs and an accidental bottle of acid placed near prop water. Leone welcomed Wallach's own character touches, letting him wear suspenders to hold his revolver and flick rapid cross-signing gestures after narrow escapes.",
+              "Eastwood held top marquee billing, yet audiences and film critics quickly hailed Tuco as the volatile heart powering Leone's three-hour western. Wallach's snarled warning, 'When you have to shoot, shoot, don't talk,' entered permanent cinema lore. Oddly enough, his next major wave of mail came from children after he played icy villain Mr. Freeze in two 1967 Season 2 episodes of television's Batman."
             ]
           },
           {
             heading: "Six Decades of Character Range and Late Career Honors",
             content: [
-              "Wallach declined quiet retirement as peers slowed down and kept working energetically past his nineties across sharp supporting gems. He charmed mob cinema fans as deceptively fragile Don Altobello in Francis Ford Coppola's The Godfather Part III in 1990, sparred beside Jack Nicholson in The Two Jakes, and delivered tender late-life wisdom opposite Kate Winslet in The Holiday in 2006.",
-              "In November 2010, the Academy of Motion Picture Arts and Sciences awarded Wallach an Honorary Oscar praising a lifetime of chameleonic character invention. Despite never winning a competitive Academy nomination earlier, colleagues across generations hailed the award as long-overdue justice for one of American screen acting's sharpest professionals."
+              "Wallach rejected quiet retirement, turning in razor-sharp supporting performances well into his nineties across cinema and network drama. In 1990, he portrayed polite, deadly mafioso Don Altobello in Francis Ford Coppola's The Godfather Part III while simultaneously sparring onscreen with Jack Nicholson in The Two Jakes. At age eighty-nine in 2005, he published a witty Broadway and Hollywood memoir reflecting on six decades in character roles.",
+              "Younger audiences embraced his gentle warmth at age ninety-one in Nancy Meyers's 2006 hit The Holiday, where he played retired screenwriter Arthur Abbott advising Kate Winslet's character. Four years later in Roman Polanski's thriller The Ghost Writer, he delivered dry comic menace at ninety-four.",
+              "On November 13, 2010, the Academy of Motion Picture Arts and Sciences presented Wallach with an Honorary Oscar at the second Governors Awards ceremony. Never once nominated competitively during six decades on screen, the veteran stage craftsman stood before cheering Hollywood peers to accept belated golden recognition."
             ]
           }
         ],
-        conclusion: "Eli Wallach died of natural causes at his home in Manhattan on June 24, 2014, at age ninety-eight, survived by Anne Jackson after sixty-six years of marriage and their three children. Across theater stages and desert western locations, his refusal to flatten villains or comic eccentrics into clichés set an unmatched standard for American character acting.",
+        conclusion: "Eli Wallach died at his Manhattan home on June 24, 2014, at age ninety-eight, survived by Anne Jackson and their three children. Across Broadway stages and dusty Spanish western locations, his gift for giving bandits and aging mentors unforgettable human warmth set a lasting benchmark for American character acting.",
         faqs: [
           {
             question: "What role did Eli Wallach play in Sergio Leone's The Good, the Bad and the Ugly?",
@@ -2693,11 +2717,11 @@ export const December7Data: DayData = {
           },
           {
             question: "Did Eli Wallach ever win an Academy Award?",
-            answer: "Yes, he received an Honorary Academy Award in November 2010 at age 94 honoring his lifetime body of memorable character performances."
+            answer: "Yes, the Academy awarded him an Honorary Oscar in November 2010 at age ninety-four honoring his lifetime career of memorable character roles."
           },
           {
-            question: "What war service did Eli Wallach complete before launching his Broadway career?",
-            answer: "During World War II, Wallach served in the U.S. Army Medical Administrative Corps in North Africa and France, reaching the rank of captain."
+            question: "Where did Eli Wallach first learn to ride horses before starring in westerns?",
+            answer: "He learned horseback riding while earning his bachelor's degree in history at the University of Texas at Austin during the mid-1930s."
           }
         ]
       }
@@ -2709,42 +2733,46 @@ export const December7Data: DayData = {
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/M%C3%A1rio_Soares_-_Claude_Truong-Ngoc_1978_%28cropped%29.jpg/330px-M%C3%A1rio_Soares_-_Claude_Truong-Ngoc_1978_%28cropped%29.jpg",
       article: {
         title: "Mário Soares Democratic Statesman Who Guided Portugal Out of Dictatorship Into Europe",
-        seoTitle: "Mario Soares Born on December 7, 1924 Portuguese Statesman",
+        seoTitle: "Mário Soares Born on December 7, 1924 Portuguese Statesman",
         year: "1924",
         urlSlug: "mario-soares-portuguese-prime-minister-president-biography-1924",
         metaDescription: "On December 7, 1924, statesman Mário Soares was born in Lisbon before resisting the Estado Novo dictatorship and serving as prime minister and president.",
-        introduction: "Mário Alberto Nobre Lopes Soares was born in Lisbon on December 7, 1924 into an antifascist republican household where opposition to authoritarian rule shaped daily conversation. Soares studied history alongside philosophy and law at the University of Lisbon during the 1940s and 1950s, quickly placing his legal talent at the service of political prisoners prosecuted under Prime Minister António de Oliveira Salazar's Estado Novo regime.\n\nPortugal's PIDE secret police jailed him twelve times, deported him to São Tomé, and pushed him into French exile where he co-founded the Portuguese Socialist Party in 1973. Days after the April 1974 Carnation Revolution, he returned triumphantly to stabilize fragile parliamentary democracy while guiding African decolonization and steering Portugal into the European Economic Community.",
+        introduction: "Mário Alberto Nobre Lopes Soares was born in Lisbon on December 7, 1924 into a staunchly republican household where resistance to military dictatorship shaped daily conversation. His father, João Lopes Soares, had served briefly as colonial minister in Portugal's First Republic before founding the independent Lisbon school Colégio Moderno after right-wing generals seized power. Educated in history and philosophy at the University of Lisbon before earning a law degree, Soares spent his young adulthood defending political prisoners targeted by Prime Minister António de Oliveira Salazar's Estado Novo regime.\n\nHounded relentlessly by Portugal's PIDE secret police, Soares survived twelve arrests alongside internal deportation to São Tomé and Parisian exile where he co-founded the Portuguese Socialist Party in 1973. He swept back into Lisbon three days after the April 1974 Carnation Revolution to steady fragile parliamentary democracy and steer Portugal out of colonial war into Western Europe.",
         sections: [
           {
             heading: "Prison Cell Defiance Under Salazar and Caetano",
             content: [
-              "During student resistance in the late 1940s, Soares faced repeated police raids and detention inside Lisbon's Aljube and Caxias prisons without relinquishing legal advocacy. When PIDE officers held him behind bars in February 1949, he married fellow activist and actress Maria de Jesus Barroso by proxy from his cell.",
-              "Once he earned his law degree in 1957, Soares courageously defended families of slain opposition figures, most prominently representing relatives of assassinated opposition general Humberto Delgado. Prime Minister Marcello Caetano expelled him without trial to the Atlantic island of São Tomé in 1968 before sending him into Parisian exile in 1970, where he taught university courses while rallying European social democrats."
+              "Active inside student opposition circles since the late 1940s, Soares drew constant surveillance from PIDE agents watching Lisbon campuses. Confined inside Aljube political prison in February 1949 for backing opposition presidential candidate Norton de Matos, he married fellow activist and actress Maria de Jesus Barroso by proxy through jailhouse bars.",
+              "Once he completed his law degree in 1957, Soares turned Lisbon courtrooms into rare spaces of public defiance. He represented jailed students and defended the family of murdered opposition general Humberto Delgado, gathering evidence that exposed PIDE agents behind Delgado's February 1965 assassination near the Spanish border. Later he also directed his late father's Colégio Moderno between arrests.",
+              "Shortly after Marcello Caetano replaced Salazar in 1968, police deported Soares without trial to the Atlantic island of São Tomé. Released briefly before facing fresh arrest, he went into exile in Paris in 1970, teaching at the universities of Vincennes and Rennes while building warm alliances with European social democrats."
             ]
           },
           {
             heading: "Co-Founding the Socialist Party and the Carnation Revolution",
             content: [
-              "Together with fellow Portuguese dissidents in the West German spa town of Bad Münstereifel in April 1973, Soares transformed their earlier movement Acção Socialista Portuguesa into the formal Portuguese Socialist Party. One year later, young military captains toppled Europe's longest surviving right-wing dictatorship in Lisbon's peaceful Carnation Revolution of April 25, 1974.",
-              "Soares boarded the famous Freedom Train back into Lisbon within days to roaring crowds waving red carnations. As foreign minister inside turbulent provisional cabinets, he opened rapid negotiations ending exhausting colonial wars across Angola and Mozambique alongside Guinea-Bissau plus Cape Verde and São Tomé and Príncipe, though rapid retreats left fierce debate among displaced colonial settlers."
+              "On April 19, 1973, Soares met fellow exiles inside the West German spa town of Bad Münstereifel to transform their underground Acção Socialista Portuguesa into the formal Portuguese Socialist Party, becoming its first secretary-general. Just over one year later, junior officers of the Armed Forces Movement toppled Europe's oldest right-wing dictatorship in Lisbon's largely bloodless Carnation Revolution on April 25, 1974.",
+              "Soares boarded the overnight Sud Express out of Paris, quickly christened the Comboio da Liberdade or Freedom Train, stepping onto Lisbon's Santa Apolónia platform on April 28 before roaring crowds waving red carnations. Appointed foreign minister in provisional cabinets, he opened urgent talks in London and Lusaka alongside Algiers to end exhausting thirteen-year African colonial wars.",
+              "Through the Lusaka Agreement of September 7, 1974 and subsequent accords across 1975, Portugal ended imperial control over Guinea-Bissau and Mozambique, alongside Angola and Cape Verde plus São Tomé and Príncipe. Hundreds of thousands of Portuguese settlers fled back to Lisbon abruptly amid chaotic transitions, sparking fierce domestic arguments over decolonization speed."
             ]
           },
           {
             heading: "Confronting Extremes as Democratic Prime Minister",
             content: [
-              "As street rallies and factory seizures threatened to pull revolutionary Lisbon toward Soviet-aligned single-party rule during the tense Hot Summer of 1975, Soares emerged as the chief civilian defender of pluralist ballot-box democracy. His mass demonstrations and backing from Western European allies kept elections open and ensured the Socialist Party emerged first in 1976 parliamentary polling.",
-              "Across two terms as prime minister in 1976 to 1978 and 1983 to 1985, Soares imposed painful International Monetary Fund austerity budgets to rescue bankrupt public treasuries. Despite fierce economic discontent at home, he kept focused on integrating Portugal inside Western Europe, signing Portugal's accession treaty to the European Economic Community inside Jerónimos Monastery in June 1985."
+              "In Portugal's turbulent Hot Summer of 1975, competing military factions pushed the young republic toward either a far-left takeover or conservative counter-coup. Buoyed by the Socialists' first-place showing in April 1975 Constituent Assembly elections, Soares rallied huge crowds at Lisbon's Fonte Luminosa square on July 19, 1975, denouncing Communist-backed newspaper seizures and demanding free multiparty rule.",
+              "After voters ratified a democratic constitution and returned the Socialists to power in April 1976, Soares became Portugal's first constitutional prime minister. On March 28, 1977, his cabinet formally lodged Portugal's membership application to join the European Economic Community. When economic crisis returned in 1983, Soares forged a historic grand coalition with the rival Social Democratic Party known as the Bloco Central to push through painful International Monetary Fund reforms.",
+              "Strikes and austerity cuts battered his short-term approval ratings, yet Soares kept Europe firmly in sight. On June 12, 1985 inside Lisbon's limestone Jerónimos Monastery, he signed Portugal's treaty of accession to the European Economic Community, bringing the nation into the common market on January 1, 1986."
             ]
           },
           {
             heading: "Two Presidential Terms and European Elder Statesman",
             content: [
-              "Barely months after leaving the prime minister's office, Soares stunned opponents in February 1986 by rallying democratic voters out of a narrow early deficit to win Portugal's presidency, becoming the first civilian head of state in sixty years. Voters re-elected him overwhelmingly with over seventy percent of ballots in 1991, honoring his calm open presidencies touring interior towns.",
-              "After concluding ten years at Belém Palace in 1996, Soares served a term inside the European Parliament and established the Mário Soares Foundation in Lisbon to preserve democratic resistance archives. Colleagues across rival political parties credited his lifelong moderation with anchoring constitutional stability across post-revolutionary Iberia."
+              "Months after leaving the prime minister's office, Soares entered the 1986 presidential race trailing badly in early surveys behind conservative front-runner Diogo Freitas do Amaral. He crisscrossed neglected interior towns to unite non-communist voters, winning the February 16 runoff with 51.18 percent to become Portugal's first civilian head of state in six decades.",
+              "His signature Open Presidencies brought government hearings into rural villages across the country, propelling him to a sweeping 70.35 percent re-election triumph in 1991. As an even-handed constitutional moderator beside center-right prime minister Aníbal Cavaco Silva, Soares proved bitter ideological opponents could share power peacefully inside democratic Lisbon.",
+              "After vacating Belém Palace in 1996 following two full five-year terms, Soares entered the European Parliament between 1999 and 2004 and led the Mário Soares Foundation in Lisbon. Even an unsuccessful third presidential bid at age eighty-one in January 2006 failed to dim public affection for the elder statesman."
             ]
           }
         ],
-        conclusion: "Mário Soares died at the Red Cross Hospital in Lisbon on January 7, 2017, one month past his ninety-second birthday. Portugal honored him with three days of national mourning and state funeral rites at Prazeres Cemetery, recognizing a statesman who left behind modern democratic Portugal fully integrated inside the European Union he spent decades working to join.",
+        conclusion: "Mário Soares died at the Red Cross Hospital in Lisbon on January 7, 2017, one month after his ninety-second birthday. Honored with three days of national mourning and democratic Portugal's first state funeral before burial alongside Maria Barroso at Lisbon's Cemitério dos Prazeres, he left behind a stable European republic anchored in decades of civic stubbornness.",
         faqs: [
           {
             question: "Where did Mário Soares help found the Portuguese Socialist Party in 1973?",
@@ -2752,7 +2780,7 @@ export const December7Data: DayData = {
           },
           {
             question: "Which historic 1985 treaty did Soares sign as Prime Minister of Portugal?",
-            answer: "On June 12, 1985, Soares signed Portugal's treaty of accession to the European Economic Community, bringing the nation into the European bloc on January 1, 1986."
+            answer: "On June 12, 1985 at Jerónimos Monastery, Soares signed Portugal's treaty of accession to the European Economic Community, taking effect on January 1, 1986."
           },
           {
             question: "What offices did Mário Soares hold inside democratic Portugal?",
