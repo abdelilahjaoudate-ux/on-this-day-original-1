@@ -61,6 +61,7 @@ html[lang^="he"] * {
   letter-spacing: 0 !important;
   word-spacing: normal !important;
   text-justify: auto !important;
+  hyphens: none !important;
 }
 
 html.translated-rtl .text-left,

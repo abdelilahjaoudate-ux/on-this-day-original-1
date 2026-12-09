@@ -51,7 +51,8 @@ const FunFactBanner: React.FC<FunFactBannerProps> = ({ text, date, year, variant
         <div className="w-full">
           <SmartSidebarParagraph
             text={text}
-            className="w-full max-w-none text-[#cbd5e1] text-[15px] md:text-[21.5px] leading-[1.55] md:leading-[1.6] font-sans font-bold text-start [text-wrap:pretty] hyphens-none"
+            balanceLines={true}
+            className="w-full max-w-none text-[#cbd5e1] text-[15px] md:text-[21.5px] leading-[1.55] md:leading-[1.6] font-sans font-bold text-justify [text-justify:inter-word] [text-wrap:pretty] hyphens-none"
           />
         </div>
         

@@ -1,4 +1,6 @@
-import React from 'react';
+import React, { useEffect, useLayoutEffect, useRef } from 'react';
+
+const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
 
 /**
  * Formats text to prevent orphan last words when needed.
@@ -25,31 +27,255 @@ export function applySmartAutoFitParagraph(_element: HTMLElement | null): void {
 
 const stripConflictingJustification = (className: string): string => {
   return className
-    .replace(/\btext-justify\b/g, '')
+    .replace(/\btext-(?:start|left|right|center|justify)\b/g, '')
     .replace(/\[text-align-last:[^\]]+\]/g, '')
     .replace(/\[text-justify:[^\]]+\]/g, '')
+    .replace(/\[text-wrap:[^\]]+\]/g, '')
     .replace(/\[letter-spacing:[^\]]+\]/g, '')
     .replace(/\[word-spacing:[^\]]+\]/g, '')
     .replace(/\s+/g, ' ')
     .trim();
 };
 
+const measureLineWidths = (el: HTMLElement): number[] => {
+  if (typeof document === 'undefined') return [];
+  const range = document.createRange();
+  range.selectNodeContents(el);
+  const rawRects = Array.from(range.getClientRects()).filter(
+    (r) => r.width >= 1 && r.height >= 1
+  );
+  if (rawRects.length === 0) return [];
+
+  const lines: { top: number; left: number; right: number }[] = [];
+  for (const r of rawRects) {
+    const threshold = Math.max(4, r.height * 0.45);
+    const existing = lines.find((l) => Math.abs(l.top - r.top) < threshold);
+    if (existing) {
+      existing.left = Math.min(existing.left, r.left);
+      existing.right = Math.max(existing.right, r.right);
+    } else {
+      lines.push({ top: r.top, left: r.left, right: r.right });
+    }
+  }
+  return lines.map((l) => l.right - l.left);
+};
+
+const balanceParagraphLines = (el: HTMLElement | null): void => {
+  if (!el || typeof window === 'undefined') return;
+
+  el.style.paddingInlineEnd = '';
+  el.style.fontSize = '';
+  el.style.textAlign = '';
+  el.style.textWrap = '';
+  el.style.hyphens = '';
+  (el.style as CSSStyleDeclaration & { hyphenateLimitChars?: string }).hyphenateLimitChars = '';
+
+  const totalWidth = el.getBoundingClientRect().width;
+  if (totalWidth < 120) return;
+
+  const computed = window.getComputedStyle(el);
+  const basePx = parseFloat(computed.fontSize);
+  if (!basePx || isNaN(basePx)) return;
+
+  const isRtl =
+    computed.direction === 'rtl' || /[\u0600-\u06FF\u0590-\u05FF]/.test(el.textContent || '');
+
+  // Evaluate natural (unjustified) line widths to bound how much extra space
+  // text-align: justify would add between words on each non-final line.
+  const evaluateCandidate = (
+    fontPx: number,
+    wrapMode: 'pretty' | 'wrap',
+    hyphenMode: 'none' | 'auto'
+  ) => {
+    el.style.fontSize = Math.abs(fontPx - basePx) > 0.05 ? `${fontPx.toFixed(2)}px` : '';
+    el.style.textAlign = 'start';
+    el.style.textWrap = wrapMode;
+    el.style.hyphens = hyphenMode;
+    if (hyphenMode === 'auto') {
+      (el.style as CSSStyleDeclaration & { hyphenateLimitChars?: string }).hyphenateLimitChars = '9 4 4';
+    } else {
+      (el.style as CSSStyleDeclaration & { hyphenateLimitChars?: string }).hyphenateLimitChars = '';
+    }
+
+    const widths = measureLineWidths(el);
+    const count = widths.length;
+    if (count <= 1) {
+      return { count, worstExtraSpace: 0, lastRatio: 1, fontPx, wrapMode, hyphenMode };
+    }
+
+    let worstExtraSpace = 0;
+    const avgWordSpan = Math.max(36, fontPx * 3.5);
+    for (let i = 0; i < count - 1; i++) {
+      const slack = Math.max(0, totalWidth - widths[i]);
+      const estSpaces = Math.max(1, Math.round(widths[i] / avgWordSpan) - 1);
+      const extraPerSpace = slack / estSpaces;
+      if (extraPerSpace > worstExtraSpace) {
+        worstExtraSpace = extraPerSpace;
+      }
+    }
+
+    const lastRatio = widths[count - 1] / totalWidth;
+    return { count, worstExtraSpace, lastRatio, fontPx, wrapMode, hyphenMode };
+  };
+
+  const minPx = Math.max(12.8, basePx - 1.5);
+  const rawDeltas = [0, -0.4, -0.8, -1.2, -1.5];
+  const fontCandidates = Array.from(
+    new Set(rawDeltas.map((d) => Number(Math.max(minPx, basePx + d).toFixed(2))))
+  );
+
+  let best: ReturnType<typeof evaluateCandidate> | null = null;
+  let bestScore = Infinity;
+
+  const scoreCandidate = (res: ReturnType<typeof evaluateCandidate>) => {
+    const gapPenalty = res.worstExtraSpace > 7 ? res.worstExtraSpace * 4 : res.worstExtraSpace;
+    const orphanPenalty = res.lastRatio < 0.22 ? 6 : 0;
+    const shrinkPenalty = Math.abs(basePx - res.fontPx) * 1.4;
+    const hyphenPenalty = res.hyphenMode === 'auto' ? 4.5 : 0;
+    const wrapPenalty = res.wrapMode === 'wrap' ? 0.5 : 0;
+    return gapPenalty + orphanPenalty + shrinkPenalty + hyphenPenalty + wrapPenalty;
+  };
+
+  // Pass 1: No hyphenation — try tiny font adjustments + wrap/pretty modes
+  for (const fontPx of fontCandidates) {
+    for (const wrapMode of ['pretty', 'wrap'] as const) {
+      const res = evaluateCandidate(fontPx, wrapMode, 'none');
+      const score = scoreCandidate(res);
+      if (score < bestScore) {
+        bestScore = score;
+        best = res;
+      }
+      if (res.worstExtraSpace <= 5.8 && res.lastRatio >= 0.24 && Math.abs(basePx - fontPx) <= 0.85) {
+        break;
+      }
+    }
+    if (best && best.worstExtraSpace <= 5.8 && best.lastRatio >= 0.24) {
+      break;
+    }
+  }
+
+  // Pass 2: If even after micro-sizing a line still stretches > 7.5px per space (LTR only),
+  // allow 9+ letter soft hyphenation so spaces never look distorted.
+  if (!isRtl && (!best || best.worstExtraSpace > 7.5)) {
+    for (const fontPx of fontCandidates) {
+      for (const wrapMode of ['pretty', 'wrap'] as const) {
+        const res = evaluateCandidate(fontPx, wrapMode, 'auto');
+        const score = scoreCandidate(res);
+        if (score < bestScore) {
+          bestScore = score;
+          best = res;
+        }
+      }
+    }
+  }
+
+  if (!best) return;
+
+  el.style.fontSize = Math.abs(best.fontPx - basePx) > 0.05 ? `${best.fontPx.toFixed(2)}px` : '';
+  el.style.textWrap = best.wrapMode;
+  el.style.hyphens = best.hyphenMode;
+  if (best.hyphenMode === 'auto') {
+    (el.style as CSSStyleDeclaration & { hyphenateLimitChars?: string }).hyphenateLimitChars = '9 4 4';
+  } else {
+    (el.style as CSSStyleDeclaration & { hyphenateLimitChars?: string }).hyphenateLimitChars = '';
+  }
+  el.style.textAlign = 'justify';
+};
+
 /**
  * Renders sidebar/card paragraphs as a single continuous text node (never split per word)
  * so machine translation (e.g., Google Translate to Arabic) translates complete sentences
- * in proper grammatical order without scrambling words or breaking RTL letter connections.
+ * in proper grammatical order without scrambling words or breaking RTL letter connections,
+ * while preventing excessive word spacing under justification.
  */
 export const SmartSidebarParagraph: React.FC<{
   text: string;
   yearPrefix?: string;
   prefixClassName?: string;
   className?: string;
-}> = ({ text, yearPrefix, prefixClassName = '', className = '' }) => {
+  balanceLines?: boolean;
+}> = ({ text, yearPrefix, prefixClassName = '', className = '', balanceLines = false }) => {
   const cleanText = (text || '').trim().replace(/\s+/g, ' ');
   const safeClass = stripConflictingJustification(className);
+  const pRef = useRef<HTMLParagraphElement | null>(null);
+
+  useIsomorphicLayoutEffect(() => {
+    const el = pRef.current;
+    if (!el) return;
+
+    if (!balanceLines) {
+      el.style.paddingInlineEnd = '';
+      el.style.fontSize = '';
+      el.style.textAlign = '';
+      el.style.textWrap = '';
+      el.style.hyphens = '';
+      return;
+    }
+
+    let rafId = 0;
+    let lastWidth = Math.round(el.getBoundingClientRect().width);
+    let cancelled = false;
+
+    const runBalance = () => {
+      if (cancelled) return;
+      balanceParagraphLines(el);
+    };
+
+    runBalance();
+
+    if (typeof document !== 'undefined' && 'fonts' in document && document.fonts?.ready) {
+      document.fonts.ready.then(() => {
+        if (!cancelled) {
+          cancelAnimationFrame(rafId);
+          rafId = requestAnimationFrame(runBalance);
+        }
+      }).catch(() => {});
+    }
+
+    let resizeObserver: ResizeObserver | null = null;
+    if (typeof ResizeObserver !== 'undefined') {
+      resizeObserver = new ResizeObserver(() => {
+        const nextWidth = Math.round(el.getBoundingClientRect().width);
+        if (Math.abs(nextWidth - lastWidth) >= 2) {
+          lastWidth = nextWidth;
+          cancelAnimationFrame(rafId);
+          rafId = requestAnimationFrame(runBalance);
+        }
+      });
+      resizeObserver.observe(el);
+    }
+
+    let mutationObserver: MutationObserver | null = null;
+    if (typeof MutationObserver !== 'undefined') {
+      mutationObserver = new MutationObserver(() => {
+        cancelAnimationFrame(rafId);
+        rafId = requestAnimationFrame(runBalance);
+      });
+      mutationObserver.observe(el, {
+        childList: true,
+        subtree: true,
+        characterData: true
+      });
+    }
+
+    return () => {
+      cancelled = true;
+      cancelAnimationFrame(rafId);
+      resizeObserver?.disconnect();
+      mutationObserver?.disconnect();
+    };
+  }, [cleanText, yearPrefix, balanceLines]);
 
   return (
-    <p dir="auto" className={`${safeClass} text-start [text-wrap:pretty] hyphens-none`}>
+    <p
+      ref={pRef}
+      dir="auto"
+      className={`${safeClass} ${
+        balanceLines
+          ? 'text-justify [text-justify:inter-word] [text-wrap:pretty] hyphens-none'
+          : 'text-start [text-wrap:pretty] hyphens-none'
+      }`}
+    >
       {yearPrefix && (
         <>
           <span dir="ltr" className={prefixClassName}>

@@ -253,9 +253,9 @@ const SidebarCard: React.FC<{
                 )}
              </div>
              <div className="flex flex-col w-full text-left">
-                <h3 className={`font-black uppercase leading-none mb-1.5 drop-shadow-sm ${
+                <h3 className={`font-black uppercase leading-[1.15] mb-1.5 drop-shadow-sm ${
                   isRecords 
-                    ? 'text-[16.5px] min-[370px]:text-[17px] md:text-[18px] tracking-[-0.03em] whitespace-nowrap text-amber-700 dark:text-[#fbbf24]' 
+                    ? 'text-[15px] min-[370px]:text-[16.5px] md:text-[18px] tracking-[-0.02em] text-amber-700 dark:text-[#fbbf24]' 
                     : 'text-[20px] tracking-tight text-emerald-700 dark:text-[#10b981]'
                 }`}>
                   {title}
@@ -371,7 +371,8 @@ const Sidebar: React.FC<SidebarProps> = ({ birthdays, celebrities, deaths, milit
           <div className="w-full">
             <SmartSidebarParagraph
               text={activeFact.text}
-              className="w-full max-w-none text-[14.5px] md:text-[15px] text-gray-200 font-bold leading-normal antialiased select-text text-start [text-wrap:pretty] hyphens-none"
+              balanceLines={true}
+              className="w-full max-w-none text-[14.5px] md:text-[15px] text-gray-200 font-bold leading-normal antialiased select-text text-justify [text-justify:inter-word] [text-wrap:pretty] hyphens-none"
             />
           </div>
           
