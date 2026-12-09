@@ -1224,7 +1224,7 @@ const App: React.FC = () => {
         </div>
       </div>
 
-      <main className={`w-full px-2.5 md:px-8 py-6 md:py-10 transition-opacity duration-300 ${isLoading ? 'opacity-50' : 'opacity-100'}`}>
+      <main className={`w-full px-1.5 md:px-8 py-6 md:py-10 transition-opacity duration-300 ${isLoading ? 'opacity-50' : 'opacity-100'}`}>
         <div className="max-w-[1500px] mx-auto grid grid-cols-1 lg:grid-cols-[1fr_350px] gap-8">
           <div className="min-w-0">
 
@@ -1321,13 +1321,13 @@ const App: React.FC = () => {
 const CultureSection: React.FC<{ month: string; day: string; title: string; events: HistoricalEvent[]; color: string; icon: React.ReactNode; onReadMore: (e: HistoricalEvent) => void; }> = ({ month, day, title, events, color, icon, onReadMore }) => {
   return (
     <div className="bg-white dark:bg-[#161b22] border border-[#eee] dark:border-gray-800 shadow-sm rounded-sm overflow-hidden mb-8" style={{ borderTopColor: color, borderTopWidth: '4px' }}>
-      <div className="bg-[#f0f0f0] dark:bg-[#1a1f26] border-b border-[#eee] dark:border-gray-800 px-3.5 md:px-5 py-3 flex items-center justify-between transition-colors">
+      <div className="bg-[#f0f0f0] dark:bg-[#1a1f26] border-b border-[#eee] dark:border-gray-800 px-3 md:px-5 py-3 flex items-center justify-between transition-colors">
         <div className="flex items-center gap-3">
           <div style={{ color: color }}>{icon}</div>
           <h3 className="text-[20px] md:text-[26px] font-black uppercase tracking-tighter pt-1 text-[#1a1a1a] dark:text-gray-100">{title}</h3>
         </div>
       </div>
-      <div className="px-2.5 py-3.5 md:p-5 space-y-3 md:space-y-4 w-full">
+      <div className="px-2 py-3.5 md:p-5 space-y-3 md:space-y-4 w-full">
         {(events || []).slice(0, 6).map((event, idx) => {
             const parsed = extractFeaturedImageFromEvent(event);
             return (

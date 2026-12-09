@@ -33,10 +33,10 @@ const WeddingsAndDivorces: React.FC<WeddingsAndDivorcesProps> = ({ weddings, div
         
         {/* Famous Weddings Column */}
         <div className="bg-white dark:bg-[#161b22] border border-[#eee] dark:border-gray-800 shadow-sm rounded-sm overflow-hidden">
-          <div className="bg-[#f8f9fa] dark:bg-[#0d1117] border-b border-[#eee] dark:border-gray-800 px-3 md:px-5 py-4">
+          <div className="bg-[#f8f9fa] dark:bg-[#0d1117] border-b border-[#eee] dark:border-gray-800 px-2.5 md:px-5 py-4">
             <h3 className={titleClass}>Famous Weddings</h3>
           </div>
-          <div className="px-2.5 py-3.5 md:p-5 flex flex-col gap-3.5 w-full">
+          <div className="px-2 py-3.5 md:p-5 flex flex-col gap-3.5 w-full">
             {displayWeddings.map((item, index) => (
               <RelationshipItem
                 key={`wedding-${index}`}
@@ -48,10 +48,10 @@ const WeddingsAndDivorces: React.FC<WeddingsAndDivorcesProps> = ({ weddings, div
 
         {/* Famous Divorces Column */}
         <div className="bg-white dark:bg-[#161b22] border border-[#eee] dark:border-gray-800 shadow-sm rounded-sm overflow-hidden">
-          <div className="bg-[#f8f9fa] dark:bg-[#0d1117] border-b border-[#eee] dark:border-gray-800 px-3 md:px-5 py-4">
+          <div className="bg-[#f8f9fa] dark:bg-[#0d1117] border-b border-[#eee] dark:border-gray-800 px-2.5 md:px-5 py-4">
             <h3 className={titleClass}>Famous Divorces</h3>
           </div>
-          <div className="px-2.5 py-3.5 md:p-5 flex flex-col gap-3.5 w-full">
+          <div className="px-2 py-3.5 md:p-5 flex flex-col gap-3.5 w-full">
             {displayDivorces.map((item, index) => (
               <RelationshipItem
                 key={`divorce-${index}`}

@@ -69,7 +69,7 @@ const TodayInHistory: React.FC<TodayInHistoryProps> = ({
           <div className="absolute -bottom-1 left-0 right-0 h-1.5 bg-[#0088ee] clip-path-notch"></div>
         </div>
 
-        <div className="flex-grow flex items-center px-4 md:px-8 justify-between">
+        <div className="flex-grow flex items-center px-3 md:px-8 justify-between">
           <div className="flex items-center gap-3.5 md:gap-5">
             <div className="w-6 h-6 rounded-full border-[4px] border-[#0099ff] flex items-center justify-center bg-white dark:bg-[#1c2128] shadow-sm">
               <div className="w-2 h-2 rounded-full bg-[#0099ff]"></div>
@@ -90,7 +90,7 @@ const TodayInHistory: React.FC<TodayInHistoryProps> = ({
       </div>
 
       {/* Events Timeline Section */}
-      <div className="w-full px-2.5 md:px-5 py-4 md:py-5">
+      <div className="w-full px-2 md:px-5 py-4 md:py-5">
            <div className="flex flex-col text-left w-full">
                {(events || []).map((event, index) => renderEvent(event, index, index === 0))}
            </div>
