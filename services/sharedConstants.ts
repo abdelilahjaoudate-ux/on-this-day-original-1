@@ -10,7 +10,7 @@ export const MONTHS = [
 export const DAYS = Array.from({ length: 31 }, (_, i) => (i + 1).toString());
 
 export const AVAILABLE_ARCHIVE_DAYS: Record<string, string[]> = {
-  December: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11'],
+  December: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'],
 };
 
 export const AVAILABLE_MONTHS: string[] = Object.keys(AVAILABLE_ARCHIVE_DAYS);
