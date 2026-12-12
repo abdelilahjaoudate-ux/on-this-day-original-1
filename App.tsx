@@ -10,10 +10,10 @@ import WeddingsAndDivorces from './components/WeddingsAndDivorces';
 import FamousDeaths from './components/FamousDeaths';
 import QuotesFromTheGreats from './components/QuotesFromTheGreats';
 import { DayData, HistoricalEvent, ArticleContent } from './types';
-import { fetchHistoryData, fetchFullArticle, fetchMoreEvents, saveToPersistentCache, getFromPersistentCache } from './services/geminiService';
+import { fetchHistoryData, fetchFullArticle, saveToPersistentCache, getFromPersistentCache } from './services/geminiService';
 import { DEFAULT_HISTORY_DATA, getOrderedAvailableDates } from "./services/sharedConstants";
 import { getInitialWindowDayData, getInitialWindowArticle, loadDayDataAsync } from "./services/dayDataLoader";
-import { parseRoute, buildDayPath, buildArchivePath, buildArticlePath, buildLegalPath, getTodayRouteDate, LegalPageSlug } from './services/router';
+import { parseRoute, buildDayPath, buildArticlePath, buildLegalPath, getTodayRouteDate, LegalPageSlug } from './services/router';
 import { buildDaySeoPayload, buildArticleSeoPayload, extractDayFeaturedImage } from './services/seo';
 import { findArticleEntryBySlug } from './services/articleLookup';
 import { generateHighQualityFallbackArticle, ensureArticleWordCount, getWordCount } from './services/articleGenerator';
@@ -42,10 +42,7 @@ const App: React.FC = () => {
   const [currentDay, setCurrentDay] = useState<string>(initialDay);
   const [currentMonth, setCurrentMonth] = useState<string>(initialMonth);
   const [data, setData] = useState<DayData>(() => initialLoadedDay || DEFAULT_HISTORY_DATA);
-  const [moreEvents, setMoreEvents] = useState<HistoricalEvent[]>([]);
-  const [activeCategory, setActiveCategory] = useState<string>(initialRoute.type === 'archive' ? initialRoute.category : "General");
   const [isLoading, setIsLoading] = useState<boolean>(false);
-  const [isLoadingMore, setIsLoadingMore] = useState<boolean>(false);
   const [isDesktop, setIsDesktop] = useState<boolean>(() =>
     typeof window !== 'undefined' ? window.matchMedia('(min-width: 1024px)').matches : true
   );
@@ -53,16 +50,14 @@ const App: React.FC = () => {
     initialResolvedArticle
   );
   const [activeLegalPage, setActiveLegalPage] = useState<LegalPageSlug | null>(initialRoute.type === 'legal' ? initialRoute.page : null);
-  const [isShowingMore, setIsShowingMore] = useState<boolean>(initialRoute.type === 'archive');
   const [isNotFound, setIsNotFound] = useState<boolean>(initialNotFound);
-  const pendingArchiveCategoryRef = useRef<string | null>(initialRoute.type === 'archive' ? initialRoute.category : null);
   const pendingArticleSlugRef = useRef<string | null>(
     initialRoute.type === 'article' && !initialResolvedArticle ? initialRoute.slug : null
   );
   
-  // Ref to store scroll position and previous view state
+  // Ref to store scroll position
   const scrollPositionRef = useRef<number>(0);
-  const savedViewStateRef = useRef<{ isShowingMore: boolean; activeCategory: string; moreEvents: HistoricalEvent[]; scrollY: number } | null>(null);
+  const savedViewStateRef = useRef<{ scrollY: number } | null>(null);
 
   const syncUrl = (path: string, replace: boolean = false) => {
     if (typeof window === 'undefined') return;
@@ -147,7 +142,7 @@ const App: React.FC = () => {
   ) => {
     const cleanPath = typeof window !== 'undefined' ? (window.location.pathname === '/' ? '/' : window.location.pathname.replace(/\/+$/, '') || '/') : '/';
     const canonicalUrl = typeof window !== 'undefined' ? window.location.origin + cleanPath : '/';
-    const robotsValue = options?.robots || 'index, follow, max-image-preview:none, max-snippet:-1, max-video-preview:-1';
+    const robotsValue = options?.robots || 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
     const ogTypeValue = options?.ogType || 'website';
 
     document.title = title;
@@ -270,7 +265,7 @@ const App: React.FC = () => {
       );
     } else if (activeArticle) {
       const matchedEntry = activeArticle.urlSlug ? findArticleEntryBySlug(data, activeArticle.urlSlug) : null;
-      const articleImg = matchedEntry?.imageUrl || dayImage;
+      const articleImg = matchedEntry?.ownImageUrl || siteLogoUrl;
       const seo = buildArticleSeoPayload(activeArticle, currentMonth, currentDay, origin, canonicalUrl, articleImg, {
         category: matchedEntry?.category,
       });
@@ -283,18 +278,9 @@ const App: React.FC = () => {
         modifiedTime: seo.modifiedTime,
         tags: seo.tags,
       });
-    } else if (isShowingMore) {
-      const seo = buildDaySeoPayload(data, currentMonth, currentDay, origin, {
-        archiveCategory: activeCategory,
-      });
-      updateMetaTags(seo.title, seo.description, seo.imageUrl, seo.jsonLd, {
-        keywords: seo.keywords,
-        imageAlt: seo.imageAlt,
-      });
     } else if (data) {
       if (
         pendingArticleSlugRef.current ||
-        pendingArchiveCategoryRef.current ||
         !data.events ||
         data.events.length === 0
       ) {
@@ -307,7 +293,7 @@ const App: React.FC = () => {
         imageAlt: seo.imageAlt,
       });
     }
-  }, [isNotFound, activeLegalPage, activeArticle, isShowingMore, activeCategory, currentMonth, currentDay, data]);
+  }, [isNotFound, activeLegalPage, activeArticle, currentMonth, currentDay, data]);
 
   // Helper to get category metadata for consistent branding
   const getCategoryMeta = (cat: string) => {
@@ -361,13 +347,6 @@ const App: React.FC = () => {
       ...(data.sport || []),
       ...(data.crimes || []),
       ...(data.war || []),
-      ...(data.moreEvents || []),
-      ...(data.moreFirstTimeEver || []),
-      ...(data.moreFilm || []),
-      ...(data.moreMusic || []),
-      ...(data.moreSport || []),
-      ...(data.moreCrimes || []),
-      ...(data.moreWar || []),
       ...(data.recordsBroken || []),
     ];
 
@@ -501,13 +480,6 @@ const App: React.FC = () => {
       ...(data.sport || []),
       ...(data.crimes || []),
       ...(data.war || []),
-      ...(data.moreEvents || []),
-      ...(data.moreFirstTimeEver || []),
-      ...(data.moreFilm || []),
-      ...(data.moreMusic || []),
-      ...(data.moreSport || []),
-      ...(data.moreCrimes || []),
-      ...(data.moreWar || []),
       ...(data.recordsBroken || []),
       ...(data.sidebar?.inventionArchive || []),
       ...(data.sidebar?.historicalRecords || []),
@@ -519,12 +491,6 @@ const App: React.FC = () => {
   }, [data, currentMonth, currentDay]);
 
   useEffect(() => {
-    if (moreEvents && moreEvents.length > 0) {
-      backgroundPrecacheArticles(moreEvents, currentMonth, currentDay);
-    }
-  }, [moreEvents, currentMonth, currentDay]);
-
-  useEffect(() => {
     const handlePopState = () => {
       const parsed = parseRoute(window.location.pathname);
       setActiveArticle(null);
@@ -532,14 +498,10 @@ const App: React.FC = () => {
       if (parsed.type === 'not-found') {
         setIsNotFound(true);
         setActiveLegalPage(null);
-        setIsShowingMore(false);
-        pendingArchiveCategoryRef.current = null;
         pendingArticleSlugRef.current = null;
       } else if (parsed.type === 'legal') {
         setIsNotFound(false);
         setActiveLegalPage(parsed.page);
-        setIsShowingMore(false);
-        pendingArchiveCategoryRef.current = null;
         pendingArticleSlugRef.current = null;
       } else {
         setIsNotFound(false);
@@ -547,8 +509,6 @@ const App: React.FC = () => {
         setCurrentMonth(parsed.month);
         setCurrentDay(parsed.day);
         if (parsed.type === 'article') {
-          pendingArchiveCategoryRef.current = null;
-          setIsShowingMore(false);
           if (parsed.month === currentMonth && parsed.day === currentDay && data?.events) {
             const match = findArticleEntryBySlug(data, parsed.slug);
             if (match) {
@@ -560,15 +520,8 @@ const App: React.FC = () => {
           } else {
             pendingArticleSlugRef.current = parsed.slug;
           }
-        } else if (parsed.type === 'archive') {
-          pendingArticleSlugRef.current = null;
-          pendingArchiveCategoryRef.current = parsed.category;
-          setActiveCategory(parsed.category);
-          setIsShowingMore(true);
         } else {
           pendingArticleSlugRef.current = null;
-          pendingArchiveCategoryRef.current = null;
-          setIsShowingMore(false);
         }
       }
     };
@@ -578,27 +531,6 @@ const App: React.FC = () => {
 
   useEffect(() => {
     let isCancelled = false;
-    const pendingArchive = pendingArchiveCategoryRef.current;
-    if (!pendingArchive) {
-      setMoreEvents([]); 
-      setIsShowingMore(false);
-    }
-
-    const applyArchiveIfPending = (dayObj: DayData) => {
-      if (!pendingArchive) return;
-      pendingArchiveCategoryRef.current = null;
-      let list: HistoricalEvent[] = [];
-      if (pendingArchive === "General") list = dayObj.moreEvents || [];
-      else if (pendingArchive === "First Time Ever") list = dayObj.moreFirstTimeEver || [];
-      else if (pendingArchive === "Film & TV") list = dayObj.moreFilm || [];
-      else if (pendingArchive === "War") list = dayObj.moreWar || [];
-      else if (pendingArchive === "Music") list = dayObj.moreMusic || [];
-      else if (pendingArchive === "Sport") list = dayObj.moreSport || [];
-      else if (pendingArchive === "Crimes") list = dayObj.moreCrimes || [];
-      setActiveCategory(pendingArchive);
-      setMoreEvents(list);
-      setIsShowingMore(true);
-    };
 
     const applyArticleIfPending = (dayObj: DayData) => {
       const pendingSlug = pendingArticleSlugRef.current;
@@ -618,7 +550,6 @@ const App: React.FC = () => {
       const ssrData = getInitialWindowDayData(currentMonth, currentDay);
       if (ssrData) {
         setData(ssrData);
-        applyArchiveIfPending(ssrData);
         applyArticleIfPending(ssrData);
         setIsLoading(false);
         prefetchMoreEventsDelayed(currentDay, currentMonth);
@@ -631,7 +562,6 @@ const App: React.FC = () => {
       if (isCancelled) return;
       if (localData) {
         setData(localData);
-        applyArchiveIfPending(localData);
         applyArticleIfPending(localData);
         setIsLoading(false);
         prefetchMoreEventsDelayed(currentDay, currentMonth);
@@ -651,7 +581,6 @@ const App: React.FC = () => {
           if (!isCancelled) {
             const finalData = { ...DEFAULT_HISTORY_DATA, ...historyData };
             setData(finalData);
-            applyArchiveIfPending(finalData);
             applyArticleIfPending(finalData);
             setIsLoading(false);
             prefetchMoreEventsDelayed(currentDay, currentMonth);
@@ -676,7 +605,7 @@ const App: React.FC = () => {
     return () => { isCancelled = true; };
   }, [currentDay, currentMonth]);
 
-  const handleSearch = (day: string, month: string, query?: string) => {
+  const handleSearch = (day: string, month: string) => {
     const nextDay = day || currentDay;
     const nextMonth = month || currentMonth;
     setCurrentDay(nextDay);
@@ -684,8 +613,6 @@ const App: React.FC = () => {
     setActiveArticle(null);
     setActiveLegalPage(null);
     setIsNotFound(false);
-    setIsShowingMore(false);
-    pendingArchiveCategoryRef.current = null;
     pendingArticleSlugRef.current = null;
     syncUrl(buildDayPath(nextMonth, nextDay));
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -696,8 +623,6 @@ const App: React.FC = () => {
     setActiveArticle(null);
     setActiveLegalPage(null);
     setIsNotFound(false);
-    setIsShowingMore(false);
-    pendingArchiveCategoryRef.current = null;
     pendingArticleSlugRef.current = null;
     setCurrentMonth(today.month);
     setCurrentDay(today.day);
@@ -708,8 +633,6 @@ const App: React.FC = () => {
   const handleNavigateLegal = (page: LegalPageSlug) => {
     setActiveArticle(null);
     setIsNotFound(false);
-    setIsShowingMore(false);
-    pendingArchiveCategoryRef.current = null;
     pendingArticleSlugRef.current = null;
     setActiveLegalPage(page);
     syncUrl(buildLegalPath(page));
@@ -717,11 +640,8 @@ const App: React.FC = () => {
   };
 
   const handleReadMore = async (rawEvent: HistoricalEvent, eventCategory?: string) => {
-    // Save current view state (including archive status and scroll position) before opening article
+    // Save current scroll position before opening article
     savedViewStateRef.current = {
-      isShowingMore,
-      activeCategory,
-      moreEvents,
       scrollY: window.scrollY
     };
     scrollPositionRef.current = window.scrollY;
@@ -792,117 +712,18 @@ const App: React.FC = () => {
     }
   };
 
-  const handleLoadMore = async (category: string = "General") => {
-    setActiveCategory(category);
-    
-    // Save current scroll position
-    scrollPositionRef.current = window.scrollY;
-
-    // Determine currently visible events to avoid duplication
-    let visibleEvents: HistoricalEvent[] = [];
-    if (category === "General") visibleEvents = data.events || [];
-    else if (category === "First Time Ever") visibleEvents = data.firstTimeEver || [];
-    else if (category === "Film & TV") visibleEvents = data.film || [];
-    else if (category === "War") visibleEvents = data.war || [];
-    else if (category === "Music") visibleEvents = data.music || [];
-    else if (category === "Sport") visibleEvents = data.sport || [];
-    else if (category === "Crimes") visibleEvents = data.crimes || [];
-
-    const filterDuplicates = (list: HistoricalEvent[]) => {
-      return list.filter(item => !visibleEvents.some(v => v.year === item.year && v.text === item.text));
-    };
-
-    // 1. Check if we have this data locally in our current data object
-    let localMoreData: HistoricalEvent[] | undefined = undefined;
-    if (category === "General") localMoreData = data.moreEvents;
-    else if (category === "First Time Ever") localMoreData = data.moreFirstTimeEver;
-    else if (category === "Film & TV") localMoreData = data.moreFilm;
-    else if (category === "War") localMoreData = data.moreWar;
-    else if (category === "Music") localMoreData = data.moreMusic;
-    else if (category === "Sport") localMoreData = data.moreSport;
-    else if (category === "Crimes") localMoreData = data.moreCrimes;
-
-    if (localMoreData && localMoreData.length > 0) {
-      const filtered = filterDuplicates(localMoreData);
-      setMoreEvents(filtered.length > 0 ? filtered : localMoreData);
-      setIsShowingMore(true);
-      syncUrl(buildArchivePath(currentMonth, currentDay, category));
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      return;
-    }
-
-    // 2. Check Database (Persistent Cache) for "Direct Appearance"
-    const cacheKey = `more_events_${category.toLowerCase().replace(/ & /g, '_').replace(/ /g, '_')}_${currentMonth}_${currentDay}`.toLowerCase();
-    const cachedData = await getFromPersistentCache(cacheKey);
-    
-    if (cachedData && Array.isArray(cachedData) && cachedData.length > 0) {
-      const filtered = filterDuplicates(cachedData);
-      setMoreEvents(filtered.length > 0 ? filtered : cachedData);
-      setIsShowingMore(true);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      return; 
-    }
-
-    // 3. Not found locally or in cache, proceed to fetch via API or fall back to available category events
-    setMoreEvents([]);
-    setIsLoadingMore(true);
-    try {
-      const extra = await fetchMoreEvents(currentDay, currentMonth, category);
-      const filtered = filterDuplicates(extra);
-      if (filtered.length > 0) {
-        setMoreEvents(filtered);
-      } else if (extra && extra.length > 0) {
-        setMoreEvents(extra);
-      } else if (visibleEvents.length > 0) {
-        setMoreEvents(visibleEvents);
-      } else {
-        setMoreEvents(data.events || []);
-      }
-      setIsShowingMore(true);
-      syncUrl(buildArchivePath(currentMonth, currentDay, category));
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    } catch (err) {
-      console.error("Manual fetch failed", err);
-      setMoreEvents(visibleEvents.length > 0 ? visibleEvents : (data.events || []));
-      setIsShowingMore(true);
-      syncUrl(buildArchivePath(currentMonth, currentDay, category));
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    } finally {
-      setIsLoadingMore(false);
-    }
-  };
-
-  // Helper function to return to previous view (Archive or Homepage) and restore scroll position
+  // Helper function to return to timeline view and restore scroll position
   const handleBackToMain = () => {
     const savedState = savedViewStateRef.current;
     setIsNotFound(false);
-    
-    if (savedState && savedState.isShowingMore) {
-      // Return to Archive view!
-      setIsShowingMore(true);
-      setActiveCategory(savedState.activeCategory);
-      setMoreEvents(savedState.moreEvents);
-      setActiveArticle(null);
-      setActiveLegalPage(null);
-      savedViewStateRef.current = null;
-      syncUrl(buildArchivePath(currentMonth, currentDay, savedState.activeCategory));
-      
-      setTimeout(() => {
-        window.scrollTo({ top: savedState.scrollY, behavior: 'instant' });
-      }, 0);
-    } else {
-      // Return to Homepage timeline view!
-      const savedPos = savedState ? savedState.scrollY : scrollPositionRef.current;
-      setActiveArticle(null);
-      setActiveLegalPage(null);
-      setIsShowingMore(false);
-      savedViewStateRef.current = null;
-      syncUrl(buildDayPath(currentMonth, currentDay));
-      
-      setTimeout(() => {
-        window.scrollTo({ top: savedPos, behavior: 'instant' });
-      }, 0);
-    }
+    const savedPos = savedState ? savedState.scrollY : scrollPositionRef.current;
+    setActiveArticle(null);
+    setActiveLegalPage(null);
+    savedViewStateRef.current = null;
+    syncUrl(buildDayPath(currentMonth, currentDay));
+    setTimeout(() => {
+      window.scrollTo({ top: savedPos, behavior: 'instant' });
+    }, 0);
   };
 
   const handleBackToHomepage = () => {
@@ -910,7 +731,6 @@ const App: React.FC = () => {
     setActiveArticle(null);
     setActiveLegalPage(null);
     setIsNotFound(false);
-    setIsShowingMore(false);
     syncUrl(buildDayPath(currentMonth, currentDay));
     setTimeout(() => {
       window.scrollTo({ top: scrollPositionRef.current || 0, behavior: 'instant' });
@@ -921,7 +741,6 @@ const App: React.FC = () => {
     setActiveArticle(null);
     setActiveLegalPage(null);
     setIsNotFound(false);
-    setIsShowingMore(false);
     syncUrl(buildDayPath(currentMonth, currentDay));
     setTimeout(() => {
       const element = document.getElementById(`section-${categoryCode}`);
@@ -961,21 +780,6 @@ const App: React.FC = () => {
 
   const shortMonth = currentMonth.substring(0, 3);
   const dateStr = `${shortMonth} ${currentDay}`;
-
-  const renderEventItem = (event: HistoricalEvent, index: number) => {
-    const parsed = extractFeaturedImageFromEvent(event);
-    return (
-      <div
-        key={`${event.year}-${index}`}
-        className="border-b border-[#eee] dark:border-gray-800 last:border-0 py-3.5 md:py-7 first:pt-0 w-full"
-      >
-        <SmartEventRowWithReadMore
-          year={event.year}
-          text={parsed.cleanText}
-        />
-      </div>
-    );
-  };
 
   if (isNotFound) {
     return (
@@ -1042,6 +846,9 @@ const App: React.FC = () => {
     const wordCount = fullContentText ? fullContentText.split(/\s+/).length : 0;
     const readingTime = Math.ceil(wordCount / 200);
 
+    const articleEntry = activeArticle.urlSlug ? findArticleEntryBySlug(data, activeArticle.urlSlug) : null;
+    const articleHeroImageUrl = articleEntry?.ownImageUrl;
+
     return (
       <div className="min-h-screen bg-white dark:bg-[#0d1117] font-sans text-gray-900 dark:text-gray-100 transition-colors duration-300">
         <Header onSearch={handleSearch} isLoading={isLoading} onCategoryClick={handleCategoryClick} onHomeClick={handleHomeClick} day={currentDay} month={currentMonth} />
@@ -1050,7 +857,7 @@ const App: React.FC = () => {
             <button onClick={handleBackToMain} className="group flex items-center gap-3 bg-white dark:bg-[#21262d] border border-gray-300 dark:border-gray-700 hover:border-[#0099ff] px-5 py-2 rounded-sm transition-all shadow-sm">
               <span className="text-gray-400 group-hover:text-[#0099ff] transition-colors">❮</span>
               <span className="text-[#333] dark:text-gray-300 group-hover:text-[#0099ff] font-bold text-[14px] uppercase tracking-wider pt-0.5">
-                {savedViewStateRef.current?.isShowingMore ? 'Back to Archive' : 'Back to Timeline'}
+                Back to Timeline
               </span>
             </button>
           </div>
@@ -1061,6 +868,15 @@ const App: React.FC = () => {
               <header className="mb-5 md:mb-9 border-b-[4px] md:border-b-[5px] border-[#0099ff] dark:border-[#38b6ff] pb-3.5 md:pb-5">
                 <SmartArticleHeading text={activeArticle.title} level="h1" />
               </header>
+
+              {articleHeroImageUrl && (
+                <ArticleHeroImage
+                  key={articleHeroImageUrl}
+                  src={articleHeroImageUrl}
+                  alt={activeArticle.title}
+                  isPortrait={Boolean(articleEntry?.isPortrait)}
+                />
+              )}
 
               <div className="space-y-6 md:space-y-10">
                 {activeArticle.introduction && (
@@ -1106,78 +922,6 @@ const App: React.FC = () => {
           </div>
         </main>
         <Footer onNavigateLegal={handleNavigateLegal} />
-      </div>
-    );
-  }
-
-  if (isShowingMore) {
-    const meta = getCategoryMeta(activeCategory);
-    return (
-      <div className="min-h-screen bg-white dark:bg-[#0d1117] font-sans text-gray-800 dark:text-gray-200 transition-colors duration-300">
-        <Header onSearch={handleSearch} isLoading={isLoading} onCategoryClick={handleCategoryClick} onHomeClick={handleHomeClick} day={currentDay} month={currentMonth} />
-        {/* ARCHIVE NAVIGATION HEADER */}
-        <div className="w-full bg-[#23292f] dark:bg-[#23292f] shadow-sm h-[54px] flex items-center border-b border-[#191d22] sticky top-[68px] z-40">
-          <div className="max-w-[1400px] mx-auto w-full px-4 flex items-center gap-4">
-            <button 
-              onClick={handleBackToHomepage} 
-              className="text-white bg-white/10 px-5 py-1.5 rounded-[3px] hover:bg-white/20 transition-all font-black text-[14px] md:text-[16px] uppercase tracking-widest border border-white/20 flex items-center gap-2.5 active:scale-95 shadow-sm"
-            >
-              <span className="text-base md:text-lg">❮</span> Back to main
-            </button>
-            <div className="text-white font-black text-base md:text-[18px] uppercase tracking-widest flex-grow text-center hidden sm:block">
-              {currentMonth} {currentDay} Archive
-            </div>
-            {/* RESERVED AD SPACE ON RIGHT */}
-            <div className="w-[300px] hidden lg:block"></div>
-          </div>
-        </div>
-        <main className="w-full px-4 md:px-8 py-10">
-          {/* UPDATED GRID TO OPTIMIZE FOR TITLES AND GOOGLE ADS (300PX) */}
-          <div className="max-w-[1500px] mx-auto grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-8">
-            <div className="min-w-0">
-               {/* CATEGORY SPECIFIC ARCHIVE HEADER */}
-               <div className="flex items-stretch h-[85px] mb-8 shadow-sm">
-                <div className="flex flex-col items-center justify-center w-[100px] relative shrink-0" style={{ backgroundColor: meta.color }}>
-                  <span className="text-white text-[11px] font-black uppercase tracking-[0.15em] mt-1 opacity-95">{shortMonth}</span>
-                  <span className="text-white text-[40px] font-black leading-none mb-1">{currentDay}</span>
-                  <div className="absolute -bottom-1 left-0 right-0 h-1.5 clip-path-notch" style={{ backgroundColor: meta.color, filter: 'brightness(0.9)' }}></div>
-                </div>
-                <div className="flex-grow bg-[#f4f4f4] dark:bg-[#111] border-t border-b border-gray-200 dark:border-gray-800 flex items-center px-8 justify-between">
-                  <div className="flex items-center gap-5">
-                    <div className="w-6 h-6 rounded-full border-[4px] flex items-center justify-center bg-white dark:bg-[#1c2128] shadow-sm" style={{ borderColor: meta.color }}>
-                      <div className="w-2 h-2 rounded-full" style={{ backgroundColor: meta.color }}></div>
-                    </div>
-                    <h2 className="text-[#111] dark:text-gray-100 font-black text-[20px] md:text-[26px] uppercase tracking-tighter leading-none">
-                        {activeCategory} Archives
-                    </h2>
-                  </div>
-                  <div className="font-black text-[15px] md:text-[17px] uppercase tracking-widest pt-0.5 hidden sm:block" style={{ color: meta.color }}>
-                    {currentMonth} {currentDay}
-                  </div>
-                </div>
-              </div>
-              <div className="bg-white dark:bg-transparent">
-                  {moreEvents.length > 0 ? moreEvents.map((event, idx) => renderEventItem(event, idx)) : (
-                    <div className="py-20 text-center text-gray-400 font-bold uppercase tracking-widest animate-pulse">Loading Unique Archive Content...</div>
-                  )}
-              </div>
-              <div className="mt-12 text-center">
-                 <button onClick={() => window.scrollTo({top: 0, behavior: 'smooth'})} className="bg-gray-100 dark:bg-[#21262d] text-gray-500 dark:text-gray-400 font-black px-8 py-3 rounded-sm uppercase tracking-widest hover:bg-gray-200 dark:hover:bg-[#30363d] transition-all">↑ Back to Top</button>
-              </div>
-            </div>
-            {/* CLEAN AD SPACE HOLDER */}
-            <aside className="hidden lg:block pt-0">
-               <div className="sticky top-24 w-full h-[600px] flex flex-col items-center justify-start border-l border-gray-50 dark:border-gray-800 pl-4">
-                  {/* GOOGLE ADS SPACE (300px Wide) */}
-                  <div className="w-[300px] h-[250px] bg-gray-50/20 dark:bg-[#0d1117]/20 rounded-sm flex items-center justify-center mb-8">
-                     <span className="text-[10px] text-gray-300 dark:text-gray-700 font-bold uppercase tracking-widest italic">ADVERTISEMENT</span>
-                  </div>
-               </div>
-            </aside>
-          </div>
-        </main>
-        <Footer onNavigateLegal={handleNavigateLegal} />
-        <style>{`.clip-path-notch { clip-path: polygon(0 0, 100% 0, 50% 100%); }`}</style>
       </div>
     );
   }
@@ -1233,7 +977,7 @@ const App: React.FC = () => {
               <TodayInHistory 
                 onReadMore={(e) => handleReadMore(e, "General")} 
                 day={currentDay} month={currentMonth} 
-                events={data.events || []} moreEvents={[]} 
+                events={data.events || []}
               />
             </div>
             
@@ -1330,6 +1074,7 @@ const CultureSection: React.FC<{ month: string; day: string; title: string; even
       <div className="px-2 py-3.5 md:p-5 space-y-3 md:space-y-4 w-full">
         {(events || []).slice(0, 6).map((event, idx) => {
             const parsed = extractFeaturedImageFromEvent(event);
+            const hasRealArticle = Boolean(event.article && event.article.urlSlug);
             return (
               <div
                 key={idx}
@@ -1338,14 +1083,42 @@ const CultureSection: React.FC<{ month: string; day: string; title: string; even
                 <SmartEventRowWithReadMore
                   year={event.year}
                   text={parsed.cleanText}
-                  onReadMore={() => onReadMore(event)}
-                  readMoreHref={event.article?.urlSlug ? buildArticlePath(month, day, event.article.urlSlug) : undefined}
+                  onReadMore={hasRealArticle ? () => onReadMore(event) : undefined}
+                  readMoreHref={hasRealArticle ? buildArticlePath(month, day, event.article!.urlSlug!) : undefined}
                 />
               </div>
             );
         })}
       </div>
     </div>
+  );
+};
+
+const ArticleHeroImage: React.FC<{ src: string; alt: string; isPortrait: boolean }> = ({
+  src,
+  alt,
+  isPortrait,
+}) => {
+  const [failed, setFailed] = useState(false);
+
+  if (failed) return null;
+
+  return (
+    <figure className="mb-6 md:mb-8 overflow-hidden rounded-sm border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-[#161b22] p-2 sm:p-3">
+      <img
+        src={src}
+        alt={alt}
+        loading="eager"
+        decoding="async"
+        referrerPolicy="no-referrer"
+        onError={() => setFailed(true)}
+        className={
+          isPortrait
+            ? "mx-auto max-h-[420px] w-auto object-contain rounded-sm"
+            : "mx-auto w-full max-h-[440px] object-contain rounded-sm"
+        }
+      />
+    </figure>
   );
 };
 

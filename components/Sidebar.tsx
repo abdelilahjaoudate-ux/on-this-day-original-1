@@ -340,7 +340,7 @@ const Sidebar: React.FC<SidebarProps> = ({ birthdays, celebrities, deaths, milit
                 person={p} 
                 isPriority={true}
                 href={p.article?.urlSlug ? buildArticlePath(month, day, p.article.urlSlug) : undefined}
-                onClick={onEventClick ? () => onEventClick({
+                onClick={onEventClick && p.article?.urlSlug ? () => onEventClick({
                   year: p.year,
                   title: `${p.name} - Biography and Achievements`,
                   text: `${p.name}, born on ${month} ${day}, ${p.year}. Description: ${p.description || "A prominent historical figure whose contributions left a significant mark on the era."}`,
@@ -406,7 +406,7 @@ const Sidebar: React.FC<SidebarProps> = ({ birthdays, celebrities, deaths, milit
                 person={p} 
                 isCelebrity={true} 
                 href={p.article?.urlSlug ? buildArticlePath(month, day, p.article.urlSlug) : undefined}
-                onClick={onEventClick ? () => onEventClick({
+                onClick={onEventClick && p.article?.urlSlug ? () => onEventClick({
                   year: p.year,
                   title: `${p.name} - Celebrity Spotlight`,
                   text: `${p.name}, born on ${month} ${day}, ${p.year}. Description: ${p.description || "A recognized individual who achieved notable public acclaim and success in their field."}`,
@@ -461,7 +461,7 @@ const Sidebar: React.FC<SidebarProps> = ({ birthdays, celebrities, deaths, milit
                 person={p} 
                 isDeath={true} 
                 href={p.article?.urlSlug ? buildArticlePath(month, day, p.article.urlSlug) : undefined}
-                onClick={onEventClick ? () => onEventClick({
+                onClick={onEventClick && p.article?.urlSlug ? () => onEventClick({
                   year: p.year,
                   title: `${p.name} - Memorial and Legacy`,
                   text: `${p.name} passed away on ${month} ${day}, ${p.year}. Life achievements: ${p.description || "A highly respected and influential historical figure whose passing marked the end of an extraordinary life story."}`,

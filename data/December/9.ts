@@ -61,20 +61,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "The Capitulation of Ayacucho ended imperial Spanish military rule over Peru, prompting Sucre to march southeast into Upper Peru early in 1825 to oversee the birth of Bolivia. Although Brigadier José Ramón Rodil held Callao's fortress until January 1826, no European army again challenged the sovereignty of South America's Andean republics.",
-        faqs: [
-          {
-            question: "Who commanded the opposing armies at the Battle of Ayacucho on December 9, 1824?",
-            answer: "General Antonio José de Sucre commanded the United Liberation Army of Peru against Spanish Viceroy José de la Serna and his chief of staff, Lieutenant General José de Canterac."
-          },
-          {
-            question: "Where did the Battle of Ayacucho take place?",
-            answer: "Fighting occurred on the Pampa de la Quinua plateau at over 3,000 meters elevation, roughly thirty-seven kilometers northeast of Huamanga (modern Ayacucho), beneath the western slopes of Cerro Condorcunca."
-          },
-          {
-            question: "What did the Capitulation of Ayacucho accomplish?",
-            answer: "Signed late on December 9, 1824, the agreement surrendered remaining Spanish forces and royalist territory in Peru in exchange for safe passage to Spain and legal protections for soldiers and residents."
-          }
-        ]
       }
     },
     {
@@ -124,20 +110,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "After two decades of legal impasse triggered by papal rejection of lay parish boards, Premier Raymond Poincaré's government and the Vatican reached the 1923 and 1924 accord permitting diocesan associations under direct episcopal authority. Today the December 9, 1905 statute still governs state-church finances across metropolitan France alongside Alsace-Moselle's regional exception.",
-        faqs: [
-          {
-            question: "What did the French Separation Law of December 9, 1905 abolish?",
-            answer: "The statute ended the 1801 Napoleonic Concordat, stopped public funding of clergy salaries, and declared that the French Republic neither recognized nor subsidized any religion."
-          },
-          {
-            question: "Who wrote and steered the 1905 French secularism law through Parliament?",
-            answer: "Socialist-republican deputy Aristide Briand served as primary rapporteur and architect of the compromise bill under Prime Minister Maurice Rouvier's cabinet."
-          },
-          {
-            question: "Does the 1905 law apply to every region of France today?",
-            answer: "No. Alsace and Moselle were part of Germany in 1905 and retained the older Concordat system upon returning to France in 1918, along with specific overseas territorial rules."
-          }
-        ]
       }
     },
     {
@@ -188,20 +160,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Delegates completed their constitutional mandate nearly three years (precisely two years, eleven months, eighteen days) after that December 9 sitting, signing Prem Behari Narain Raizada's handwritten English calligraphy manuscript illuminated by Nandalal Bose and his Santiniketan artists on January 24, 1950. The Constituent Assembly then served as India's Provisional Parliament until voters elected the first regular Lok Sabha between 1951 and 1952.",
-        faqs: [
-          {
-            question: "Who presided over the opening day of India's Constituent Assembly on December 9, 1946?",
-            answer: "Senior jurist Dr. Sachchidananda Sinha served as temporary chairman following French parliamentary tradition on December 9, before Dr. Rajendra Prasad was elected permanent president on December 11, 1946."
-          },
-          {
-            question: "How many members attended the first Constituent Assembly sitting?",
-            answer: "Only 207 delegates signed the attendance register on December 9, 1946, out of 389 envisioned seats because the All-India Muslim League boycotted the opening session."
-          },
-          {
-            question: "When did the Constitution drafted by the Assembly come into effect?",
-            answer: "The Constituent Assembly adopted the Constitution on November 26, 1949, and it came into full legal force on January 26, 1950."
-          }
-        ]
       }
     },
     {
@@ -251,20 +209,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "After Tanganyika gained independence on December 9, 1961 and later united with Zanzibar in 1964, Julius Nyerere served as head of state until stepping down voluntarily from the presidency in 1985. December 9 remains Tanzania's national Independence Day, observed annually across Dar es Salaam and mainland provinces.",
-        faqs: [
-          {
-            question: "Who represented Britain during Tanganyika's independence ceremony on December 9, 1961?",
-            answer: "Prince Philip, Duke of Edinburgh, represented Queen Elizabeth II in Dar es Salaam and handed the constitutional instruments of independence to Prime Minister Julius Nyerere alongside outgoing Governor Sir Richard Turnbull."
-          },
-          {
-            question: "Why did Lieutenant Alexander Nyirenda climb Mount Kilimanjaro on December 9, 1961?",
-            answer: "Nyirenda climbed to the summit at midnight to raise Tanganyika's flag and light the Uhuru Torch, fulfilling Julius Nyerere's call for a guiding flame above Africa's highest peak."
-          },
-          {
-            question: "When did Tanganyika become part of Tanzania?",
-            answer: "Tanganyika became a republic on December 9, 1962, and united with Zanzibar on April 26, 1964 to form the country renamed Tanzania later that year."
-          }
-        ]
       }
     },
     {
@@ -314,20 +258,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Although George W. Bush took the presidential oath on January 20, 2001 following Gore's concession, the December 9 stay prompted sweeping legislative overhaul across American elections. Congress enacted the Help America Vote Act of 2002 to replace mechanical punch-card machines nationwide, while subsequent media-consortium reviews of Florida's uncounted ballots concluded that outcomes varied depending on which statewide counting standard examiners applied.",
-        faqs: [
-          {
-            question: "What did the U.S. Supreme Court order in Bush v. Gore on December 9, 2000?",
-            answer: "Voting five to four, the Court issued an emergency stay halting Florida's statewide manual ballot recounts and scheduled expedited oral argument for Monday, December 11, 2000."
-          },
-          {
-            question: "Why did Justice Antonin Scalia and Justice John Paul Stevens clash over the December 9 stay?",
-            answer: "Justice Scalia argued that standardless recounts threatened irreparable harm to electoral legitimacy, while Justice Stevens countered that halting the counting of lawful votes inflicted the real harm ahead of the December 12 deadline."
-          },
-          {
-            question: "How many votes separated George W. Bush and Al Gore in Florida's certified total?",
-            answer: "Florida Secretary of State Katherine Harris certified George W. Bush ahead of Al Gore by 537 votes out of nearly six million ballots cast statewide."
-          }
-        ]
       }
     },
     {
@@ -378,20 +308,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "After entering into force on December 14, 2005, the treaty opened in Mérida expanded to bind 191 state parties under ongoing peer-review evaluations administered through the UNODC. Prosecutors and justice ministries today rely routinely on Chapter V mutual legal requests initiated under the Mérida framework to freeze foreign holdings and repatriate diverted public wealth.",
-        faqs: [
-          {
-            question: "Where did nations open the UN Convention against Corruption for signature on December 9, 2003?",
-            answer: "Diplomats convened at the Centro de Convenciones Yucatán Siglo XXI in Mérida, Mexico, where forty-five countries signed on opening day and ninety-five signed during the conference."
-          },
-          {
-            question: "What made Chapter V of the Mérida treaty historically significant?",
-            answer: "Chapter V established the first legally binding global mechanism requiring countries to trace, freeze, confiscate, and return stolen public assets hidden abroad back to their countries of origin."
-          },
-          {
-            question: "Why is International Anti-Corruption Day observed every year on December 9?",
-            answer: "The United Nations General Assembly designated December 9 in Resolution 58/4 to commemorate the exact opening day of the 2003 Mérida High-Level Signing Conference."
-          }
-        ]
       }
     }
   ],
@@ -443,20 +359,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "After leaving Louisiana's governor's office on January 13, 1873 and narrowly losing his three-year fight for a United States Senate seat in 1876, P. B. S. Pinchback remained active in Louisiana public education and national Republican conventions for decades. No other African American served as governor of any American state until L. Douglas Wilder won election as Governor of Virginia in November 1989, more than a century after Pinchback's December 9 oath.",
-        faqs: [
-          {
-            question: "How did P. B. S. Pinchback become Governor of Louisiana on December 9, 1872?",
-            answer: "Under Louisiana's 1868 constitution, Lieutenant Governor Pinchback automatically assumed executive power when the state House of Representatives impeached and suspended Governor Henry Clay Warmoth."
-          },
-          {
-            question: "How long did P. B. S. Pinchback serve as governor?",
-            answer: "Pinchback served for thirty-five days, from December 9, 1872 until Governor-elect William Pitt Kellogg took office on January 13, 1873."
-          },
-          {
-            question: "Who was the next African American to serve as a U.S. state governor after Pinchback?",
-            answer: "L. Douglas Wilder of Virginia became the second African American governor in United States history when elected in 1989 and inaugurated in January 1990."
-          }
-        ]
       }
     },
     {
@@ -506,20 +408,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "After Gabriel Narutowicz's assassination on December 16, 1922, Sejm Marshal Maciej Rataj served briefly as acting head of state before the National Assembly elected Stanisław Wojciechowski as Poland's second president on December 20, 1922. Executed at Warsaw's Citadel in January 1923, gunman Eligiusz Niewiadomski left behind deep polarization that contributed directly four years later to Marshal Piłsudski's May 1926 coup d'état.",
-        faqs: [
-          {
-            question: "Who elected Gabriel Narutowicz as Poland's first president on December 9, 1922?",
-            answer: "A joint National Assembly of the Sejm and Senate elected Narutowicz in Warsaw on the fifth ballot by 289 votes to 227 over conservative candidate Maurycy Zamoyski."
-          },
-          {
-            question: "Why did right-wing nationalists protest Gabriel Narutowicz's election?",
-            answer: "Nationalist politicians and newspapers denounced his victory because decisive runoff votes came from centrist peasant parties and the Bloc of National Minorities."
-          },
-          {
-            question: "What happened to Gabriel Narutowicz after taking office?",
-            answer: "Sworn in on December 11, 1922, Narutowicz was assassinated just five days later on December 16 by painter Eligiusz Niewiadomski at Warsaw's Zachęta Art Gallery."
-          }
-        ]
       }
     },
     {
@@ -569,20 +457,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "After entering into force on January 12, 1951 upon securing twenty initial ratifications, the convention gradually expanded to bind more than 150 state parties, though the United States itself withheld ratification until November 1988. Raphael Lemkin died largely impoverished in New York in August 1959, leaving behind the global legal standard enacted at the Palais de Chaillot on December 9, 1948.",
-        faqs: [
-          {
-            question: "What was the exact United Nations vote on the Genocide Convention on December 9, 1948?",
-            answer: "Meeting at the Palais de Chaillot in Paris, participating UN General Assembly members adopted Resolution 260 A unanimously by 56 votes to 0."
-          },
-          {
-            question: "Who coined the term genocide and led the campaign for the 1948 treaty?",
-            answer: "Polish-Jewish legal scholar Raphael Lemkin coined the word in his 1944 book Axis Rule in Occupied Europe and lobbied diplomats relentlessly until the treaty passed."
-          },
-          {
-            question: "When did the 1948 Genocide Convention legally enter into force?",
-            answer: "After securing the required twenty national ratifications under Article XIII, the Genocide Convention entered into binding international force on January 12, 1951."
-          }
-        ]
       }
     },
     {
@@ -632,20 +506,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "After May 8, 1980 ratification by the World Health Assembly, national health ministries ended routine civilian smallpox vaccination worldwide while storing emergency reserves alongside just two authorized maximum-containment viral repositories in the United States and Russia. More than four decades after December 9, 1979, smallpox remains the only human disease ever eradicated globally.",
-        faqs: [
-          {
-            question: "What did the Global Commission certify in Geneva on December 9, 1979?",
-            answer: "Chaired by Australian virologist Frank Fenner, the World Health Organization panel signed the formal certification confirming global eradication of naturally occurring smallpox."
-          },
-          {
-            question: "Who was the last person to contract smallpox naturally?",
-            answer: "Somali hospital cook Ali Maow Maalin contracted Variola minor on October 26, 1977 in Merca, Somalia, recovering fully after massive local ring vaccination."
-          },
-          {
-            question: "When did the World Health Assembly formally ratify smallpox eradication?",
-            answer: "Acting upon the Global Commission's December 9, 1979 certification report, the Thirty-third World Health Assembly declared global smallpox eradication on May 8, 1980."
-          }
-        ]
       }
     },
     {
@@ -695,20 +555,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "After completing Discovery mission STS-116 on December 22, 2006 and returning to space aboard STS-128 in 2009, Christer Fuglesang left active flight duties and began leading spaceflight research at KTH Royal Institute of Technology in Stockholm. His December 9, 2006 launch marked the start of Sweden's direct human participation aboard the International Space Station.",
-        faqs: [
-          {
-            question: "Which spacecraft carried Christer Fuglesang into orbit on December 9, 2006?",
-            answer: "Fuglesang launched aboard Space Shuttle Discovery on mission STS-116 from Launch Complex 39B at Kennedy Space Center in Florida."
-          },
-          {
-            question: "Why did astronauts perform an unplanned fourth spacewalk during STS-116?",
-            answer: "Christer Fuglesang and Robert Curbeam conducted an extra spacewalk on December 18, 2006 to manually free jammed guide wires and retract the station's P6 solar array wing."
-          },
-          {
-            question: "What was the European Space Agency name for Christer Fuglesang's flight?",
-            answer: "ESA named the flight the Celsius mission in honor of eighteenth-century Swedish astronomer and physicist Anders Celsius."
-          }
-        ]
       }
     },
     {
@@ -758,20 +604,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "After the December 9, 2013 Science publications, NASA extended Curiosity's mission repeatedly as the rover climbed more than eight hundred vertical meters up Mount Sharp's sedimentary flanks. More than a decade after analyzing Sheepbed mudstone, Curiosity continues examining Gale Crater's ancient climate shift while NASA's Perseverance rover caches deltaic core samples for return to Earth.",
-        faqs: [
-          {
-            question: "What did NASA Curiosity scientists announce on December 9, 2013?",
-            answer: "In six companion papers published in Science and presented at the AGU meeting in San Francisco, scientists confirmed Gale Crater once held a long-lived freshwater lake habitable for microbial life."
-          },
-          {
-            question: "Where did Curiosity drill to prove Mars had an ancient freshwater lake?",
-            answer: "Curiosity drilled two sites called John Klein and Cumberland inside the Sheepbed mudstone formation at Yellowknife Bay in Gale Crater."
-          },
-          {
-            question: "Did the December 9, 2013 Curiosity study prove alien life once existed on Mars?",
-            answer: "No. Scientists confirmed that Yellowknife Bay possessed neutral freshwater and chemical energy sources capable of supporting microbes, without claiming proof of past Martian organisms."
-          }
-        ]
       }
     }
   ],
@@ -823,20 +655,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Belisarius held Rome throughout a grueling yearlong siege lasting until March 538, when Gothic columns finally burned their timber camps and retreated north. Pope Silverius fared far worse; accused of treasonable correspondence with the besiegers during 537, the pontiff was deposed under Belisarius's authority and exiled to the island of Palmarola before dying in custody.",
-        faqs: [
-          {
-            question: "Which gate did Belisarius use to enter Rome on December 9, 536?",
-            answer: "Belisarius entered Rome through the southeastern Asinarian Gate while the retreating Ostrogothic garrison exited simultaneously through the northern Flaminian Gate."
-          },
-          {
-            question: "Why did Ostrogothic King Witiges abandon Rome without fighting in December 536?",
-            answer: "Witiges lacked enough troops to man Rome's twelve-mile walls and distrusted the city's Roman population, choosing to regroup in Ravenna before launching a counterattack."
-          },
-          {
-            question: "What happened to Gothic commander Leuderis after Belisarius took Rome?",
-            answer: "Leuderis stayed behind in Rome after his troops withdrew and was sent by Belisarius to Constantinople alongside the keys to Rome's gates for Emperor Justinian."
-          }
-        ]
       }
     },
     {
@@ -886,20 +704,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Following the loss of Norfolk on January 1, 1776 and a final repulse at Gwynn's Island that summer, Lord Dunmore sailed permanently back toward Britain, ending royal administration across Virginia forever. The 2nd Virginia Regiment's disciplined stand at Great Bridge demonstrated that colonial provincial troops could stand toe to toe against British regular infantry.",
-        faqs: [
-          {
-            question: "Who won the Battle of Great Bridge on December 9, 1775?",
-            answer: "Virginia Patriot troops led by Colonel William Woodford defeated advancing British grenadiers and Loyalist forces, inflicting heavy losses while suffering just one wounded soldier."
-          },
-          {
-            question: "Why was the causeway at Great Bridge so important strategically?",
-            answer: "The narrow wooden causeway across flooded marshland served as the primary dry land approach toward Norfolk, funneling British regulars into concentrated Patriot musket fire."
-          },
-          {
-            question: "What happened to Lord Dunmore after the Battle of Great Bridge?",
-            answer: "Dunmore evacuated Fort Murray and Norfolk aboard Royal Navy vessels, never regaining control of Virginia after Norfolk burned on January 1, 1776."
-          }
-        ]
       }
     },
     {
@@ -949,20 +753,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Mayor Hussein al-Husayni briefly oversaw civilian municipal duties under incoming British military administration before contracting severe pneumonia and dying in Jerusalem in January 1918, barely five weeks after carrying out the truce flag. Following the Ottoman Empire's armistice later that year, Britain administered Jerusalem and Palestine under League of Nations Mandate authority until 1948.",
-        faqs: [
-          {
-            question: "Who surrendered Jerusalem to British troops on December 9, 1917?",
-            answer: "Jerusalem Mayor Hussein Salim al-Husayni walked west out of the city under a white flag carrying Ottoman Governor Izzat Bey's letter of surrender."
-          },
-          {
-            question: "Why were multiple British soldiers involved in Jerusalem's surrender?",
-            answer: "Two army cooks and Sergeants James Sedgewick and Frederick Hurcomb first refused the surrender letter before Brigadier-General C. F. Watson and Major-General John Shea accepted it."
-          },
-          {
-            question: "When did General Edmund Allenby formally enter Jerusalem?",
-            answer: "General Allenby walked on foot into Jerusalem through Jaffa Gate on December 11, 1917, two days after Mayor al-Husayni delivered the surrender."
-          }
-        ]
       }
     },
     {
@@ -1012,20 +802,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "For organizing and flying perilous low-altitude night sorties across the Meghna River starting December 9, 1971, Group Captain Chandan Singh earned the Maha Vir Chakra, India's second-highest wartime gallantry decoration. The Meghna Heli Bridge entered Indian military doctrine as a classic operational demonstration of helicopter mobility overcoming major natural river barriers.",
-        faqs: [
-          {
-            question: "What was the Meghna Heli Bridge launched on December 9, 1971?",
-            answer: "It was a rapid Indian Air Force Mi-4 helicopter airlift carrying infantry battalions across the unbridged Meghna River near Ashuganj toward Raipura and Narsingdi during the 1971 Bangladesh War."
-          },
-          {
-            question: "Who planned and led the December 9 Meghna helicopter crossing?",
-            answer: "Indian IV Corps commander Lieutenant General Sagat Singh conceived the crossing alongside Indian Air Force Group Captain Chandan Singh, using No. 105 and No. 110 Helicopter Units."
-          },
-          {
-            question: "Which infantry units were first flown across the Meghna River?",
-            answer: "Troops of 4 Guards landed first on the night of December 9, followed by 10 Bihar and 18 Rajput of the 311 Mountain Brigade over the next thirty-six hours."
-          }
-        ]
       }
     },
     {
@@ -1075,20 +851,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Gul Agha Sherzai governed Kandahar province after Hamid Karzai's December 22 inauguration, while international coalition forces established major airbase operations at Kandahar International Airport. Although Taliban urban rule ended in December 2001, Mullah Omar remained at large until his death in 2013 and insurgent guerrilla fighting soon returned across southern rural districts.",
-        faqs: [
-          {
-            question: "What happened in Kandahar on December 9, 2001?",
-            answer: "Incoming Afghan leader Hamid Karzai brokered a power-sharing agreement between rival tribal commanders Gul Agha Sherzai and Mullah Naqibullah, stabilizing Kandahar after the Taliban's withdrawal."
-          },
-          {
-            question: "How did the Taliban lose control of Kandahar in December 2001?",
-            answer: "Faced with U.S. airstrikes and advancing militias led by Hamid Karzai and Gul Agha Sherzai, Taliban leader Mullah Omar agreed to hand the city to local elders around December 6 and fled."
-          },
-          {
-            question: "Who became governor of Kandahar under the December 9 settlement?",
-            answer: "Anti-Taliban commander Gul Agha Sherzai was agreed upon as provincial governor after Mullah Naqibullah declined top military command to help prevent factional fighting."
-          }
-        ]
       }
     },
     {
@@ -1138,20 +900,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Following Baghdad's December 9, 2017 victory announcement and the December 10 military parade, Iraqi security forces shifted into sustained counterinsurgency patrols across Hamrin Mountains ridges and Anbar desert wadis. Across the neighboring Syrian border, allied Kurdish and Arab forces of the Syrian Democratic Forces eliminated Islamic State's final territorial pocket at Baghouz in March 2019.",
-        faqs: [
-          {
-            question: "What did Iraqi Prime Minister Haider al-Abadi announce on December 9, 2017?",
-            answer: "Abadi declared final military victory over Islamic State in Baghdad after Iraqi forces cleared the Al-Jazeera desert and secured complete control along the Iraq-Syria border."
-          },
-          {
-            question: "Which was the last Iraqi town held by Islamic State before December 9, 2017?",
-            answer: "Iraqi forces recaptured Rawa in western Anbar province on November 17, 2017, two weeks after retaking Al-Qaim, before sweeping the open western desert."
-          },
-          {
-            question: "How did Iraq commemorate the December 9, 2017 victory declaration?",
-            answer: "The Iraqi government declared December 10 a national public holiday and held a major military victory parade inside Baghdad's Green Zone."
-          }
-        ]
       }
     }
   ],
@@ -1205,20 +953,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "When Granada transferred production out of Quay Street to larger custom sets at Salford Quays in 2013, brick facades recreated Weatherfield directly adjacent to the terraced districts that inspired Tony Warren half a century earlier. Coronation Street has run continuously since December 9, 1960 and stands as the longest-running continuing television soap opera in world history.",
-        faqs: [
-          {
-            question: "Where was the first episode of Coronation Street filmed and broadcast?",
-            answer: "Granada Television broadcast Episode 1 live from Studio 2 at its Quay Street headquarters in Manchester at 7:00 p.m. on December 9, 1960."
-          },
-          {
-            question: "Why did creator Tony Warren drop the original title Florizel Street?",
-            answer: "Warren discarded Florizel Street shortly before production began after a Granada studio tea lady told him the name sounded like a brand of disinfectant."
-          },
-          {
-            question: "Which original December 9, 1960 cast member remained in the series for decades?",
-            answer: "William Roache debuted as Ken Barlow on December 9, 1960 and continued portraying the character for more than six decades."
-          }
-        ]
       }
     },
     {
@@ -1269,20 +1003,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Commercial broadcast exclusivity transitioned onto Apple TV+ streaming in 2020 alongside seasonal public-television broadcast partnerships, ending continuous major-network transmission after more than five decades. Preserved in the United States National Film Registry, the December 9, 1965 special showed unhurried animation and acoustic jazz could command mass holiday audiences without formulaic studio polish.",
-        faqs: [
-          {
-            question: "Which company originally sponsored A Charlie Brown Christmas on December 9, 1965?",
-            answer: "The Coca-Cola Company commissioned and sponsored the broadcast through its advertising agency McCann-Erickson, placing animated Coca-Cola references inside the original 1965 airing."
-          },
-          {
-            question: "Who composed the jazz soundtrack for A Charlie Brown Christmas?",
-            answer: "San Francisco jazz pianist Vince Guaraldi composed and performed the score alongside bassist Fred Marshall and drummer Jerry Granelli, creating pieces such as Linus and Lucy."
-          },
-          {
-            question: "Which children's choir sang on the 1965 CBS broadcast?",
-            answer: "A youth choir from St. Paul's Episcopal Church in San Rafael, California recorded the choral numbers under choir director Barry Mineah."
-          }
-        ]
       }
     },
     {
@@ -1333,20 +1053,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Months passed after December 9 before Brian De Palma admitted publicly that theaters had projected his uncut master print following the eighteen-to-two appeal victory, sharpening lasting debate over studio censorship boundaries. Born amid fierce ratings battles and skeptical opening reviews in 1983, Scarface grew into one of Hollywood's most quoted adult crime dramas.",
-        faqs: [
-          {
-            question: "Why did the MPAA give Scarface an X rating three times before its December 9, 1983 release?",
-            answer: "The ratings board cited cumulative profanity beside frequent cocaine depictions and extreme violence before an MPAA appeals panel voted 18 to 2 to award an R rating."
-          },
-          {
-            question: "Why was much of Scarface filmed in California rather than Miami?",
-            answer: "Opposition from Cuban American groups and Miami officials limited local permits, prompting producers to shoot main interiors and the finale mansion in Los Angeles and Montecito."
-          },
-          {
-            question: "Who wrote the screenplay for the 1983 remake of Scarface?",
-            answer: "Screenwriter Oliver Stone wrote the modernized script, shifting the 1932 Chicago setting to 1980s Miami during the Mariel boatlift."
-          }
-        ]
       }
     },
     {
@@ -1397,20 +1103,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "After its December 9, 2005 five-theater debut and March 2006 Oscar triumphs, Brokeback Mountain entered the United States National Film Registry in 2018 alongside an acclaimed operatic adaptation. The Chronicles of Narnia concluded its theatrical trilogy in 2010 before later streaming producers revived development on C. S. Lewis's cycle.",
-        faqs: [
-          {
-            question: "How many theaters initially screened Brokeback Mountain on December 9, 2005?",
-            answer: "Focus Features opened Brokeback Mountain in five theaters split across New York beside Los Angeles and San Francisco, averaging over 109,000 dollars per venue."
-          },
-          {
-            question: "How much did The Chronicles of Narnia earn on its opening weekend?",
-            answer: "Walt Disney Pictures and Walden Media's adaptation debuted in 3,616 North American theaters with 65.5 million dollars over opening weekend, en route to 745 million dollars worldwide."
-          },
-          {
-            question: "Which Academy Awards did Brokeback Mountain win after its December 2005 release?",
-            answer: "Out of eight Oscar nominations, Brokeback Mountain won Best Director for Ang Lee beside Best Adapted Screenplay for Larry McMurtry and Diana Ossana plus Best Original Score for Gustavo Santaolalla."
-          }
-        ]
       }
     },
     {
@@ -1461,20 +1153,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "After opening in the United States on December 9, 2011 following prolonged financing battles, We Need to Talk About Kevin re-established Lynne Ramsay's uncompromising craft and set the stage for her 2017 Cannes winner You Were Never Really Here. Tilda Swinton's spare portrait of ostracized grief remains one of the sharpest literary screen performances of its decade.",
-        faqs: [
-          {
-            question: "When did We Need to Talk About Kevin open in United States theaters?",
-            answer: "Oscilloscope Laboratories gave the film a limited awards-qualifying United States release in New York and Los Angeles on December 9, 2011, following its May Cannes premiere and October UK debut."
-          },
-          {
-            question: "Who directed and co-wrote We Need to Talk About Kevin?",
-            answer: "Scottish filmmaker Lynne Ramsay directed the adaptation and co-wrote the screenplay with Rory Stewart Kinnear from Lionel Shriver's 2003 novel."
-          },
-          {
-            question: "Where was We Need to Talk About Kevin primarily filmed?",
-            answer: "Principal photography took place over thirty days mainly in Stamford, Connecticut, including scenes shot inside J. M. Wright Technical High School."
-          }
-        ]
       }
     }
   ],
@@ -1526,20 +1204,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Auguste Vaillant became the first person guillotined in nineteenth-century France for a bombing that claimed zero lives, leaving a brief wave of vengeance that claimed President Sadi Carnot four months later. Within a single year after December 9, 1893, sweeping anti-anarchist repression drove militant French revolutionaries underground and shifted European police surveillance permanently.",
-        faqs: [
-          {
-            question: "Did anyone die in Auguste Vaillant's December 9, 1893 bombing in Paris?",
-            answer: "No one died in the Palais Bourbon explosion; roughly twenty deputies alongside spectators and clerks sustained shrapnel injuries alongside Vaillant himself."
-          },
-          {
-            question: "How did Chamber President Charles Dupuy respond right after the blast?",
-            answer: "Presiding speaker Charles Dupuy refused to suspend proceedings, telling stunned deputies calmly, 'The session continues, gentlemen.'"
-          },
-          {
-            question: "What happened to Auguste Vaillant and French President Sadi Carnot afterward?",
-            answer: "After President Sadi Carnot refused clemency, Vaillant was guillotined on February 5, 1894; anarchist Sante Geronimo Caserio then assassinated Carnot in Lyon in June 1894."
-          }
-        ]
       }
     },
     {
@@ -1589,20 +1253,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Federal Judge James P. McGranery's thirty-year sentence on December 9, 1950 closed Harry Gold's criminal case while opening the explosive Rosenberg espionage prosecution four months later. Paroled out of Lewisburg in May 1966, Gold lived quietly as a hospital chemist in Philadelphia until his death in 1972, leaving declassified Venona cables to confirm his central wartime courier role.",
-        faqs: [
-          {
-            question: "Why did Judge James P. McGranery sentence Harry Gold to thirty years on December 9, 1950?",
-            answer: "McGranery imposed the maximum thirty-year term for conspiracy to commit wartime espionage, stating a harsh penalty was essential to deter others from passing classified weapons data."
-          },
-          {
-            question: "Which atomic scientists and informants did Harry Gold act as courier for?",
-            answer: "Using the codename Raymond, Gold collected nuclear weapons calculations from British physicist Klaus Fuchs in Santa Fe and Los Alamos machinist David Greenglass in Albuquerque."
-          },
-          {
-            question: "How long did Harry Gold actually serve in prison after his 1950 sentence?",
-            answer: "Gold served roughly sixteen years at the federal penitentiary in Lewisburg, Pennsylvania before receiving parole in May 1966 and working again as a Philadelphia hospital chemist."
-          }
-        ]
       }
     },
     {
@@ -1652,20 +1302,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Federal agents' dawn knock on December 9, 2008 ended Rod Blagojevich's governorship within two months through Illinois's first gubernatorial impeachment removal and led to fourteen years of federal sentencing in 2011. President Donald Trump's February 2020 commutation and February 2025 full pardon closed one of modern American politics' loudest pay-to-play corruption sagas.",
-        faqs: [
-          {
-            question: "Why did FBI agents arrest Illinois Governor Rod Blagojevich on December 9, 2008?",
-            answer: "Federal prosecutors led by U.S. Attorney Patrick Fitzgerald charged Blagojevich with conspiring to leverage his appointment power over Barack Obama's vacant U.S. Senate seat alongside other state actions for personal gain."
-          },
-          {
-            question: "How did the Illinois legislature respond following Blagojevich's arrest?",
-            answer: "The Illinois House impeached Blagojevich in January 2009 by a 114-to-1 vote, and the Illinois Senate removed him unanimously 59 to 0 on January 29, 2009."
-          },
-          {
-            question: "Did Rod Blagojevich serve his entire fourteen-year prison sentence?",
-            answer: "No. After serving about eight years at FCI Englewood in Littleton, Colorado, Blagojevich had his sentence commuted by President Donald Trump in February 2020 and received a full pardon in February 2025."
-          }
-        ]
       }
     },
     {
@@ -1715,20 +1351,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "The December 9, 2020 assassination of Jaime Daniel Castaño Zacarías in Jerez left his family alongside provincial Zacatecas journalists facing heightened danger and shrinking press coverage around organized crime. Cited regularly by UNESCO and the Committee to Protect Journalists, his unsolved killing remains an emblem of impunity confronting local reporters across Mexico.",
-        faqs: [
-          {
-            question: "Where and when was Mexican photojournalist Jaime Daniel Castaño Zacarías killed?",
-            answer: "Gunmen shot and killed Jaime Daniel Castaño Zacarías on December 9, 2020 in Jerez, Zacatecas, shortly after he photographed two bodies beside the Fresnillo-Jerez highway."
-          },
-          {
-            question: "What evidence suggested Castaño Zacarías was targeted specifically for his reporting?",
-            answer: "Witnesses reported he was ordered to delete his roadside photographs before fleeing, and investigators found his camera's memory card missing after he was killed."
-          },
-          {
-            question: "Which international groups condemned the murder of Jaime Daniel Castaño Zacarías?",
-            answer: "UNESCO alongside the Committee to Protect Journalists (CPJ) and Article 19 all condemned the assassination and pressed Mexican authorities for a transparent investigation."
-          }
-        ]
       }
     },
     {
@@ -1778,20 +1400,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "A single morning customer tip inside an Altoona McDonald's on December 9, 2024 ended five days of nationwide speculation and placed physical weapons evidence alongside handwritten notebooks into federal prosecutors' hands. Nearly two years later, following his August 2026 federal guilty plea in Manhattan, Luigi Mangione awaited federal sentencing while testing double-jeopardy limits across parallel American courts.",
-        faqs: [
-          {
-            question: "Where was Luigi Mangione arrested on December 9, 2024?",
-            answer: "Local police arrested Luigi Mangione inside a McDonald's restaurant on Plank Road in Altoona, Pennsylvania, after a customer and employee recognized him from NYPD images."
-          },
-          {
-            question: "What evidence did Altoona police recover during Mangione's arrest?",
-            answer: "Officers recovered a 3D-printed nine-millimeter ghost gun fitted with a suppressor alongside fake New Jersey identification plus cash and handwritten notebook pages criticizing health insurers."
-          },
-          {
-            question: "What happened in Luigi Mangione's federal case in 2026?",
-            answer: "In August 2026, Mangione pleaded guilty in Manhattan federal court to interstate stalking charges resulting in death ahead of December 2026 sentencing, while challenging remaining state murder counts."
-          }
-        ]
       }
     }
   ],
@@ -1843,20 +1451,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "When Motown reissued Meet The Supremes in March 1965 under new cover art and true stereo mixing, the once-overlooked December 9, 1962 vinyl pressing became a historical baseline for America's highest-charting female vocal group. Its early Detroit grooves still preserve the four-voice quartet foundation behind The Supremes' rise.",
-        faqs: [
-          {
-            question: "Why did Barbara Martin leave The Supremes before Meet The Supremes was released?",
-            answer: "Barbara Martin recorded harmonies across most sessions for Meet The Supremes before leaving early in 1962 to start a family, leaving Diana Ross with Florence Ballard and Mary Wilson as a trio on the cover."
-          },
-          {
-            question: "Did Meet The Supremes sell well upon its initial December 9, 1962 release?",
-            answer: "No. Initial mono shipments sold modestly and missed the main album charts until Motown reissued the record in March 1965 after the group's string of number-one singles."
-          },
-          {
-            question: "Who suggested the group name The Supremes?",
-            answer: "Original group member Florence Ballard chose The Supremes in January 1961 from a list prepared by Motown songwriter Janie Bradford."
-          }
-        ]
       }
     },
     {
@@ -1906,20 +1500,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Armed with UK top-ten album momentum following Fresh Cream's December 9, 1966 release, Eric Clapton alongside Jack Bruce and Ginger Baker crossed the Atlantic in March 1967 for their first American concerts. Their debut LP remains a cornerstone in transforming British club blues into improvised rock.",
-        faqs: [
-          {
-            question: "Why was the single I Feel Free omitted from the original UK edition of Fresh Cream?",
-            answer: "Producer Robert Stigwood followed 1960s British record-industry convention keeping hit singles off LP tracklists, issuing I Feel Free separately on December 9, 1966 before Atco included it on the US LP."
-          },
-          {
-            question: "Which London studios were used to record Fresh Cream in 1966?",
-            answer: "Cream recorded tracks between July and November 1966 at Rayrik Studios in Chalk Farm and Ryemuse Studios in Mayfair with engineer John Timperley."
-          },
-          {
-            question: "How high did Fresh Cream climb on the British album charts?",
-            answer: "Fresh Cream peaked at number six on the UK Albums Chart while companion single I Feel Free reached number eleven on the UK Singles Chart."
-          }
-        ]
       }
     },
     {
@@ -1969,20 +1549,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Eleven days after Apple Records issued Dark Horse in America on December 9, 1974, George Harrison wrapped up his North American tour at Madison Square Garden in New York and vowed never to mount another rushed marathon concert schedule. Although critical sniping stung deeply at the time, his 1974 album captured genuine personal candor alongside his lifelong partnership with Olivia Arias.",
-        faqs: [
-          {
-            question: "Why did George Harrison's voice sound raspy on the Dark Horse album?",
-            answer: "Harrison developed severe laryngitis while mixing late studio tracks in Los Angeles and rehearsing for his 1974 North American arena tour, singing through acute vocal strain rather than delaying release."
-          },
-          {
-            question: "Who led the backing band on George Harrison's Dark Horse sessions and tour?",
-            answer: "Jazz-funk saxophonist Tom Scott served as musical arranger and bandleader alongside keyboardist Billy Preston and drummer Jim Keltner with bassist Willie Weeks plus guitarist Robben Ford."
-          },
-          {
-            question: "How did Dark Horse perform on the United States music charts?",
-            answer: "Dark Horse reached number four on the US Billboard 200 and earned an RIAA gold certification despite lukewarm critical notices and missing the UK albums chart."
-          }
-        ]
       }
     },
     {
@@ -2032,20 +1598,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Ten years after debuting atop the Billboard 200 on December 9, 2014 without a single featured guest artist, 2014 Forest Hills Drive reached six-times RIAA platinum status and anchored Dreamville Records' commercial independence. J. Cole turned a foreclosed North Carolina childhood house into modern hip-hop's defining monument to solo artistic self-reliance.",
-        faqs: [
-          {
-            question: "Why is J. Cole's album titled 2014 Forest Hills Drive?",
-            answer: "The title combines the release year with the street address of J. Cole's childhood home in Fayetteville, North Carolina, which he later repurchased after earlier family foreclosure."
-          },
-          {
-            question: "How many copies did 2014 Forest Hills Drive sell in its first week?",
-            answer: "The album opened at number one on the US Billboard 200 with roughly 353,000 pure album sales (375,000 equivalent units) despite having no pre-release singles or guest features."
-          },
-          {
-            question: "What rare RIAA certification milestone did 2014 Forest Hills Drive achieve?",
-            answer: "It became the first rap album in twenty-five years to earn platinum certification with zero featured guest artists, eventually climbing to six-times platinum status."
-          }
-        ]
       }
     },
     {
@@ -2095,20 +1647,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "After reaching ten weeks atop the Billboard 200 following its December 9, 2022 arrival and adding Grammy victories in 2024 plus the LANA deluxe chapter in December 2024, SOS turned five anxious studio years into a defining commercial triumph. SZA reshaped modern R&B boundaries by proving messy genre experiments could command global mainstream charts.",
-        faqs: [
-          {
-            question: "What inspired the cover artwork of SZA's December 9, 2022 album SOS?",
-            answer: "SZA modeled the cover photograph, depicting her seated alone on a diving board over open blue sea, after a famous 1997 paparazzi photo of Princess Diana sitting on the yacht Jonikal."
-          },
-          {
-            question: "How long did SZA's SOS stay at number one on the Billboard 200?",
-            answer: "SOS led the US Billboard 200 for ten non-consecutive weeks across 2022 and 2023, later returning to number one following its December 2024 LANA deluxe release."
-          },
-          {
-            question: "Which Grammy Awards did SZA win for SOS in 2024?",
-            answer: "At the 66th Annual Grammy Awards, SZA won Best Progressive R&B Album for SOS alongside Best R&B Song for Snooze and Best Pop Duo/Group Performance for Ghost in the Machine."
-          }
-        ]
       }
     }
   ],
@@ -2160,20 +1698,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "After Abe Cohen rushed nine pairs of borrowed basketball sneakers into the Polo Grounds locker room on December 9, 1934, the New York Giants turned a 13 to 3 third-quarter deficit into a 30 to 13 NFL Championship win over Chicago. Their twenty-seven-point fourth-quarter burst halted an undefeated Bears season and permanently entered pro football history as the Sneakers Game.",
-        faqs: [
-          {
-            question: "Who retrieved the basketball sneakers for the New York Giants on December 9, 1934?",
-            answer: "Giants team tailor and sideline assistant Abe Cohen traveled to nearby Manhattan College after end Ray Flaherty suggested the idea to coach Steve Owen, returning with nine pairs of basketball shoes."
-          },
-          {
-            question: "What was the temperature and field condition during the 1934 NFL Championship Game?",
-            answer: "Overnight freezing rain left the Polo Grounds turf covered in solid ice while game-time temperatures hovered around nine degrees Fahrenheit before 35,059 fans."
-          },
-          {
-            question: "How did the Giants come back against the undefeated Chicago Bears?",
-            answer: "Down 13 to 3 entering the fourth quarter, New York players gained instant traction in basketball sneakers and scored twenty-seven unanswered points behind Ken Strong and Ed Danowski to win 30 to 13."
-          }
-        ]
       }
     },
     {
@@ -2223,20 +1747,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "That 10,000-yard rushing milestone on December 9, 1990 against Minnesota set the stage for Ottis Anderson's late-winter charge through the NFC playoffs and Super Bowl XXV in Tampa. When he retired after 1992 with 10,273 total rushing yards, his New York revival stood among pro football's sturdiest second acts.",
-        faqs: [
-          {
-            question: "How many players had reached 10,000 NFL rushing yards before Ottis Anderson?",
-            answer: "Seven players had topped 10,000 career rushing yards prior to December 9, 1990, making Anderson the eighth member of the club in league history."
-          },
-          {
-            question: "How did Ottis Anderson perform during New York's December 9, 1990 game against Minnesota?",
-            answer: "Anderson gained twenty-six rushing yards and scored two rushing touchdowns in the Giants' 23 to 15 Week 14 victory at Giants Stadium."
-          },
-          {
-            question: "What major honor did Ottis Anderson win later in the 1990 NFL postseason?",
-            answer: "He won Super Bowl XXV Most Valuable Player honors on January 27, 1991 after rushing for 102 yards and a touchdown in New York's 20 to 19 win over Buffalo."
-          }
-        ]
       }
     },
     {
@@ -2286,20 +1796,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "When Tracy McGrady's final three-pointer dropped through the net with 1.7 seconds remaining on December 9, 2004, the Houston Rockets walked off Toyota Center's floor with an 81 to 80 triumph over the eventual champion San Antonio Spurs. His thirteen-point burst across thirty-five seconds remains a defining benchmark for late-game shooting precision in pro basketball.",
-        faqs: [
-          {
-            question: "How many shots did Tracy McGrady make during his 35-second comeback against San Antonio?",
-            answer: "McGrady sank four consecutive three-pointers plus one bonus free throw over Tim Duncan between 35.0 and 1.7 seconds left, totaling thirteen points without a miss."
-          },
-          {
-            question: "Who turned the ball over to set up Tracy McGrady's game-winning shot?",
-            answer: "San Antonio guard Devin Brown slipped while handling an inbound pass under heavy pressure inside the final five seconds, allowing McGrady to scoop up the loose ball and score."
-          },
-          {
-            question: "How many total points did Tracy McGrady score in the December 9, 2004 game?",
-            answer: "McGrady finished with thirty-three total points in Houston's 81 to 80 victory, scoring thirteen of them during the final thirty-five seconds."
-          }
-        ]
       }
     },
     {
@@ -2349,20 +1845,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "His 359th clean throw at Lambeau Field on December 9, 2018 broke Tom Brady's 358-pass mark and launched Aaron Rodgers toward an all-time NFL record of 402 consecutive passes without an interception. Even after Brady fell just three throws short of catching him in 2022, Rodgers's autumn 2018 precision continues to stand alone in league annals.",
-        faqs: [
-          {
-            question: "Which pass broke Tom Brady's NFL interception-free streak on December 9, 2018?",
-            answer: "Aaron Rodgers passed Tom Brady's mark of 358 on his 359th consecutive clean attempt, a twenty-four-yard third-quarter touchdown pass to Randall Cobb against Atlanta."
-          },
-          {
-            question: "How many consecutive passes did Aaron Rodgers reach before the streak finally ended?",
-            answer: "Rodgers stretched the NFL record to 402 consecutive interception-free pass attempts before Chicago Bears safety Eddie Jackson intercepted him on December 16, 2018."
-          },
-          {
-            question: "How close did Tom Brady come to breaking Aaron Rodgers's 402-pass record?",
-            answer: "In the 2022 season with Tampa Bay, Brady reached 399 consecutive attempts without an interception before throwing a pick in Munich, falling three throws short."
-          }
-        ]
       }
     },
     {
@@ -2412,20 +1894,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Milestone NHL victory number 500 via a thirty-save shutout at Montreal's Bell Centre on December 9, 2021 placed Marc-André Fleury alongside boyhood Quebec icons Martin Brodeur and Patrick Roy. By the time he retired in 2025 with 575 career wins, that crisp winter shutout stood out as an unforgettable bridge between his hometown roots and second place all-time.",
-        faqs: [
-          {
-            question: "Which goaltenders had reached 500 NHL wins before Marc-André Fleury?",
-            answer: "Only Hockey Hall of Famers Martin Brodeur (691 wins) and Patrick Roy (551 wins) had reached 500 regular-season NHL victories before Fleury joined them on December 9, 2021."
-          },
-          {
-            question: "Who scored the Chicago Blackhawks goals in Fleury's 500th win against Montreal?",
-            answer: "Captain Jonathan Toews scored a second-period power-play goal and Henrik Borgström added a third-period wrist shot while Fleury stopped all thirty Canadiens shots in a 2 to 0 win."
-          },
-          {
-            question: "Where did Marc-André Fleury finish on the NHL all-time wins list when he retired?",
-            answer: "Fleury retired after the 2024 to 2025 NHL season with 575 regular-season victories across 1,051 games, ranking second all-time behind Martin Brodeur."
-          }
-        ]
       }
     }
   ],
@@ -2477,20 +1945,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Born on December 9, 1608 in London, John Milton bridged Renaissance humanist scholarship and English revolutionary politics before dictating Paradise Lost in complete blindness. Centuries after his burial at St. Giles-without-Cripplegate in 1674, Areopagitica alongside his blank-verse epics remain foundational pillars of English letters and free-press argument.",
-        faqs: [
-          {
-            question: "How did John Milton compose Paradise Lost after losing his sight?",
-            answer: "Completely blind by 1652, Milton memorized blank-verse lines during early morning hours and dictated them directly to scribes, paid assistants, or family members."
-          },
-          {
-            question: "What prompted John Milton to write Areopagitica in 1644?",
-            answer: "Milton wrote Areopagitica to oppose Parliament's 1643 Licensing Order after authorities censured his earlier unlicensed pamphlets advocating broader divorce laws."
-          },
-          {
-            question: "Why did John Milton avoid execution after the 1660 Stuart Restoration?",
-            answer: "Despite brief imprisonment and public burning of his republican tracts, allies in Parliament including poet Andrew Marvell helped secure his inclusion under the 1660 Indemnity Act."
-          }
-        ]
       }
     },
     {
@@ -2540,20 +1994,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Born in Stralsund in December 1742, Carl Wilhelm Scheele transformed eighteenth-century chemistry from cramped apothecary backrooms across Sweden without holding a university chair. Long after his early death in Köping on May 21, 1786, his manuscripts confirmed independent priority in isolating oxygen alongside chlorine and half a dozen fundamental acids and metallic compounds.",
-        faqs: [
-          {
-            question: "Why did Joseph Priestley receive earlier credit for oxygen than Carl Wilhelm Scheele?",
-            answer: "Scheele isolated oxygen between 1771 and 1773, yet publishing delays held back his Chemical Treatise on Air and Fire until 1777, three years after Priestley published in 1774."
-          },
-          {
-            question: "Why is there variation between December 9 and December 19 for Scheele's birth date?",
-            answer: "Eighteenth-century calendar discrepancies between Old Style Julian and Gregorian reckonings across Swedish Pomerania led early biographers to cite either December 9 or December 19, 1742."
-          },
-          {
-            question: "Which chemical elements and compounds did Carl Wilhelm Scheele help discover?",
-            answer: "Scheele independently isolated oxygen and chlorine while identifying compounds leading to manganese alongside barium with molybdenum and tungsten as well as citric alongside tartaric and lactic acids."
-          }
-        ]
       }
     },
     {
@@ -2603,20 +2043,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Born into Moscow nobility on December 9, 1842, Peter Kropotkin traded court rank for Siberian geological fieldwork and four decades of exiled political writing. Long after his 1921 burial at Novodevichy Cemetery in Moscow, Mutual Aid alongside his essays on decentralized communities kept his reputation alive across both evolutionary biology debates and political thought.",
-        faqs: [
-          {
-            question: "How did Peter Kropotkin escape Russian custody in 1876?",
-            answer: "After transfer out of Peter and Paul Fortress into the Nicholas Military Hospital for illness, Kropotkin dashed out an open courtyard gate on June 30, 1876 on a violin signal into a waiting getaway carriage."
-          },
-          {
-            question: "What core scientific argument did Peter Kropotkin advance in Mutual Aid?",
-            answer: "Based on Siberian animal studies and medieval guild history, Kropotkin argued in Mutual Aid (1902) that intra-species cooperation drove evolutionary survival more reliably than cutthroat competition."
-          },
-          {
-            question: "How did Peter Kropotkin view the Bolshevik government after returning to Russia in 1917?",
-            answer: "Though protected from arrest by personal reputation, Kropotkin criticized Bolshevik censorship alongside state centralization and Red Terror executions in private letters to Lenin until his death in 1921."
-          }
-        ]
       }
     },
     {
@@ -2666,20 +2092,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Born in Brooklyn on December 9, 1886, Clarence Birdseye turned winter fishing observations in Labrador into a multi-plate freezing method that launched commercial retail frozen foods in Springfield, Massachusetts in 1930. Long after his death in 1956, nearly every modern supermarket freezer aisle still rests upon the rapid crystal-control physics he engineered.",
-        faqs: [
-          {
-            question: "What inspired Clarence Birdseye to invent commercial flash-freezing?",
-            answer: "While fur trading in Labrador between 1912 and 1917, Birdseye noticed that fish caught through ice and frozen instantly in minus-forty-degree air kept fresh flavor and firm texture upon thawing."
-          },
-          {
-            question: "Why does fast freezing preserve food better than slow freezing?",
-            answer: "Rapid freezing creates microscopic ice crystals that leave delicate cell walls intact, whereas slow freezing forms large jagged crystals that puncture cells and cause mushy leaks."
-          },
-          {
-            question: "When and where did Birds Eye frozen foods first launch in retail grocery stores?",
-            answer: "After General Foods acquired Birdseye's patents in 1929, Birds Eye launched commercially on March 6, 1930 inside grocery stores in Springfield, Massachusetts."
-          }
-        ]
       }
     },
     {
@@ -2729,20 +2141,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Born in New York on December 9, 1906, Rear Admiral Grace Hopper bridged wartime electromechanical calculators and modern human-readable programming via A-0 and FLOW-MATIC. Long after her burial at Arlington National Cemetery in 1992 and posthumous Presidential Medal of Freedom in 2016, billions of banking and enterprise transactions still execute logic descendant from COBOL standards she helped pioneer.",
-        faqs: [
-          {
-            question: "Did Grace Hopper personally coin the phrase computer bug?",
-            answer: "Engineers including Thomas Edison already used bug for mechanical glitches, yet Grace Hopper popularized the software sense after Mark II operators taped an actual trapped moth into their 1947 Harvard logbook."
-          },
-          {
-            question: "How did Grace Hopper contribute to the creation of COBOL?",
-            answer: "She built the early A-0 compiler in 1952 and led development of FLOW-MATIC, the English-word business programming language whose syntax directly shaped COBOL in 1959."
-          },
-          {
-            question: "Why did Grace Hopper carry short pieces of wire during lectures?",
-            answer: "Each roughly eleven-point-eight-inch wire demonstrated visually how far electricity travels in one nanosecond, helping audiences grasp hardware speed limits."
-          }
-        ]
       }
     },
     {
@@ -2792,20 +2190,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Born as Issur Danielovitch in Amsterdam, New York on December 9, 1916, Kirk Douglas built one of postwar cinema's sharpest dramatic careers while founding Bryna Productions to break studio control. His 1960 decision to credit blacklisted writer Dalton Trumbo on Spartacus remains a defining civic stand in American film history ahead of his 2020 passing at age 103.",
-        faqs: [
-          {
-            question: "How did Kirk Douglas help end the Hollywood blacklist in 1960?",
-            answer: "As producer and star of Spartacus, Douglas insisted on giving screenwriter Dalton Trumbo full onscreen credit instead of using a pseudonym, breaking the studio blacklist barrier."
-          },
-          {
-            question: "What was Kirk Douglas's birth name and family background?",
-            answer: "He was born Issur Danielovitch in Amsterdam, New York to impoverished Russian Jewish immigrants Herschel and Bryna Danielovitch before legally taking the name Kirk Douglas."
-          },
-          {
-            question: "Which films earned Kirk Douglas his Academy Award nominations?",
-            answer: "He received Best Actor Oscar nominations for Champion (1949) alongside The Bad and the Beautiful (1952) and Lust for Life (1956) before receiving an Honorary Oscar in 1996."
-          }
-        ]
       }
     }
   ],
@@ -2857,20 +2241,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Dame Judi Dench was born in York on December 9, 1934 before building an unmatched bridge between British classical repertory theater and international film stardom. Even after severe macular degeneration halted stage and film appearances by 2026, her eight Olivier Awards alongside an Oscar and seven James Bond films anchored one of modern Britain's foremost dramatic careers.",
-        faqs: [
-          {
-            question: "Which film earned Judi Dench her Academy Award?",
-            answer: "Dench won the Best Supporting Actress Oscar for portraying Queen Elizabeth I in Shakespeare in Love (1998), appearing onscreen for roughly eight minutes."
-          },
-          {
-            question: "How many James Bond films featured Judi Dench as M?",
-            answer: "She portrayed MI6 chief M across seven official Bond films beginning with GoldenEye (1995) and concluding with Skyfall (2012), plus a video cameo in Spectre."
-          },
-          {
-            question: "Why did Judi Dench stop acting on stage and in films in the mid 2020s?",
-            answer: "Progressive age-related macular degeneration, first diagnosed in 2012, severely deteriorated her vision by 2026 so she could no longer read scripts or navigate film sets."
-          }
-        ]
       }
     },
     {
@@ -2920,20 +2290,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "John Malkovich was born in Christopher, Illinois on December 9, 1953, helping transform American ensemble acting through Steppenwolf Theatre before building an international film career defined by Dangerous Liaisons and Being John Malkovich. Across decades balancing Broadway drama alongside independent film production plus recent 2020s features like Opus, he remained one of Hollywood's most distinctive character actors.",
-        faqs: [
-          {
-            question: "Which theater company did John Malkovich co-found in 1976?",
-            answer: "Malkovich co-founded the Steppenwolf Theatre Company in the Chicago suburbs alongside Gary Sinise with Terry Kinney and Jeff Perry."
-          },
-          {
-            question: "Which films earned John Malkovich Academy Award nominations?",
-            answer: "He received Best Supporting Actor Oscar nominations for Places in the Heart (1984) and In the Line of Fire (1993)."
-          },
-          {
-            question: "What was John Malkovich's initial reaction to Being John Malkovich?",
-            answer: "Malkovich first suggested another actor play the titular role before director Spike Jonze and writer Charlie Kaufman persuaded him to satirize himself in the 1999 feature."
-          }
-        ]
       }
     },
     {
@@ -2983,20 +2339,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Kirsten Gillibrand was born in Albany on December 9, 1966 before climbing past an upset upstate House victory in 2006 to become one of New York's longest-serving modern Senators after her 2009 appointment. After winning re-election in 2024 and leading Senate Democratic campaign strategy through 2026, she remains central to national debates on military justice alongside first-responder healthcare and family policy.",
-        faqs: [
-          {
-            question: "How did Kirsten Gillibrand first enter the United States Senate in 2009?",
-            answer: "New York Governor David Paterson appointed Gillibrand in January 2009 to replace Hillary Clinton after Clinton became Secretary of State."
-          },
-          {
-            question: "Which major legislative causes has Kirsten Gillibrand championed in the Senate?",
-            answer: "She led efforts to repeal Don't Ask, Don't Tell while expanding health care for September 11 responders alongside reforming military sexual assault prosecutions and passing the PACT Act."
-          },
-          {
-            question: "What leadership roles did Kirsten Gillibrand assume entering the 2025 Senate term?",
-            answer: "Following her 2024 re-election, she became Chair of the Democratic Senatorial Campaign Committee for 2026 and Ranking Member of the Senate Special Committee on Aging."
-          }
-        ]
       }
     },
     {
@@ -3046,20 +2388,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Hikaru Nakamura was born in Hirakata, Japan on December 9, 1987 before growing up in New York under stepfather Sunil Weeramantry, evolving from a record-breaking fifteen-year-old Grandmaster into a five-time United States Champion and World Fischer Random winner. His career-peak 2816 classical rating in 2025 alongside millions of online viewers through the 2026 Candidates cycle reshaped modern professional chess.",
-        faqs: [
-          {
-            question: "Who taught Hikaru Nakamura to play chess as a child?",
-            answer: "His stepfather Sunil Weeramantry, a Sri Lankan-born FIDE Master and scholastic chess coach, taught Nakamura and his brother Asuka in White Plains, New York starting at age seven."
-          },
-          {
-            question: "How many times has Hikaru Nakamura won the U.S. Chess Championship?",
-            answer: "Nakamura has won the United States Chess Championship five times, capturing titles in 2005 and 2009 alongside victories in 2012 plus 2015 and 2019."
-          },
-          {
-            question: "What major FIDE world championship title did Hikaru Nakamura win in 2022?",
-            answer: "In October 2022 in Reykjavik, Iceland, Nakamura defeated Ian Nepomniachtchi in tiebreaks to win the FIDE World Fischer Random (Chess960) Chess Championship."
-          }
-        ]
       }
     },
     {
@@ -3109,20 +2437,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Choi Min-ho was born in Incheon on December 9, 1991 before turning a street scouting encounter into nearly twenty years at the center of Korean pop music with SHINee alongside dramatic film plus theater and solo recording work. His voluntary Marine Corps service alongside solo releases like Call Back and 2026's Make It Hot reflected a disciplined career spanning stage and screen alike.",
-        faqs: [
-          {
-            question: "What was Choi Min-ho's childhood athletic ambition before joining SHINee?",
-            answer: "Son of football manager Choi Yun-kyum, Min-ho originally wanted to become a professional soccer player before SM Entertainment scouts recruited him in 2006."
-          },
-          {
-            question: "Where did Choi Min-ho complete his mandatory South Korean military service?",
-            answer: "He voluntarily enlisted in the Republic of Korea Marine Corps in April 2019 and served until his honorable discharge in November 2020."
-          },
-          {
-            question: "What stage play and solo albums marked Choi Min-ho's mid 2020s career?",
-            answer: "He made his theater debut in Waiting for Waiting for Godot in 2024 while releasing solo studio album Call Back (2024) alongside single album Tempo (2025) and mini-album Make It Hot (2026)."
-          }
-        ]
       }
     },
     {
@@ -3172,20 +2486,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "McKayla Maroney was born in Aliso Viejo, California on December 9, 1995 before pairing two World vault titles plus Fierce Five Olympic team gold in London with fearless public testimony before the U.S. Senate in 2021. Whether remembered for her soaring 16.233 team-final Amanar vault or her demand for institutional accountability, she reshaped modern American gymnastics on and off the podium.",
-        faqs: [
-          {
-            question: "Which Olympic medals did McKayla Maroney win at London 2012?",
-            answer: "Maroney won a team gold medal as part of the American Fierce Five and an individual silver medal on the vault at the 2012 Summer Olympics."
-          },
-          {
-            question: "How did McKayla Maroney follow up her London vault silver in 2013?",
-            answer: "She returned at the 2013 World Championships in Antwerp, Belgium and defended her individual World vault title ahead of teammate Simone Biles."
-          },
-          {
-            question: "Why did McKayla Maroney testify before the U.S. Senate in 2021?",
-            answer: "In September 2021 she testified before the Senate Judiciary Committee alongside fellow gymnasts to condemn the FBI's mishandling and fourteen-month delay investigating Larry Nassar."
-          }
-        ]
       }
     }
   ],
@@ -3237,20 +2537,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Anthony van Dyck died in London on December 9, 1641, months before the English Civil War shattered King Charles I's court. By uniting Rubens's Antwerp vigor with Titian's Venetian warmth inside Blackfriars studio portraits, the Flemish master fixed the visual style later echoed by Thomas Gainsborough alongside Joshua Reynolds and John Singer Sargent.",
-        faqs: [
-          {
-            question: "What royal title did King Charles I grant Anthony van Dyck in 1632?",
-            answer: "Charles I appointed van Dyck Principal Painter in Ordinary and knighted him in July 1632, granting him a royal pension and a Blackfriars studio in London."
-          },
-          {
-            question: "Where was Anthony van Dyck buried after his death on December 9, 1641?",
-            answer: "He was buried inside Old St. Paul's Cathedral in London, though his tomb was destroyed twenty-five years later in the Great Fire of 1666."
-          },
-          {
-            question: "Why did Anthony van Dyck paint King Charles I in three positions?",
-            answer: "His 1635 triple portrait showed the king in profile and full face so Italian sculptor Gian Lorenzo Bernini in Rome could carve a marble portrait bust without meeting Charles."
-          }
-        ]
       }
     },
     {
@@ -3300,20 +2586,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Natsume Sōseki died in Tokyo on December 9, 1916, leaving Light and Darkness unfinished beside an unmatched body of Meiji prose. Whether read through the comic irreverence of I Am a Cat and Botchan or the quiet moral weight of Kokoro, his novels captured the private cost of Japan's rapid transformation into a modern nation.",
-        faqs: [
-          {
-            question: "What caused Natsume Sōseki's death on December 9, 1916?",
-            answer: "He died in Tokyo at age forty-nine from severe internal bleeding caused by chronic stomach ulcers that had plagued him since 1910."
-          },
-          {
-            question: "Which novel was Natsume Sōseki writing when he died?",
-            answer: "He was serializing Light and Darkness (Meian) in the Asahi Shimbun newspaper, leaving the novel unfinished at chapter 188."
-          },
-          {
-            question: "Why did Natsume Sōseki leave Tokyo Imperial University in 1907?",
-            answer: "He resigned his prestigious university teaching chair to accept a full-time post as literary editor and serialized novelist for the newspaper Asahi Shimbun."
-          }
-        ]
       }
     },
     {
@@ -3363,20 +2635,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Begum Rokeya died in Kolkata on December 9, 1932 on the fifty-second anniversary of her birth, leaving her unfinished manuscript Rights of Women beside her writing desk. Through the lasting classrooms of Sakhawat Memorial Girls' School and the sharp wit of Sultana's Dream, she laid foundational stones for women's literacy and civic equality across Bengal and Bangladesh.",
-        faqs: [
-          {
-            question: "What is Begum Rokeya's Sultana's Dream about?",
-            answer: "Published in 1905 in English, Sultana's Dream is a feminist utopian tale set in Ladyland, where women run a peaceful society powered by science and solar energy while men stay indoors."
-          },
-          {
-            question: "Who funded the first Sakhawat Memorial Girls' School?",
-            answer: "Rokeya's late husband Syed Sakhawat Hossain bequeathed ten thousand rupees before his death in 1909 specifically to establish a school for Muslim girls."
-          },
-          {
-            question: "How is December 9 commemorated in Bangladesh today?",
-            answer: "Bangladesh observes December 9 annually as Rokeya Day, honoring her double birth and death anniversary alongside presenting the Begum Rokeya Padak award for women's advancement."
-          }
-        ]
       }
     },
     {
@@ -3426,20 +2684,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Ralph Bunche died in New York on December 9, 1971 after twenty-five years shaping United Nations diplomacy and peacekeeping doctrine. Honored beside UN headquarters at Ralph Bunche Park, the scholar who turned colonial studies into global mediation broke racial barriers inside American academia and international statecraft alike.",
-        faqs: [
-          {
-            question: "Why did Ralph Bunche win the 1950 Nobel Peace Prize?",
-            answer: "He received the 1950 Nobel Peace Prize for successfully mediating the 1949 armistice agreements on Rhodes between Israel and Egypt alongside Lebanon plus Jordan and Syria."
-          },
-          {
-            question: "What academic milestone did Ralph Bunche achieve at Harvard in 1934?",
-            answer: "With his doctoral dissertation comparing French colonial administration in Togoland and Dahomey, Bunche became the first African American to earn a Ph.D. in political science."
-          },
-          {
-            question: "Why did Ralph Bunche decline a senior U.S. State Department post under Harry Truman?",
-            answer: "He declined appointment as Assistant Secretary of State in 1949 because Jim Crow racial segregation remained widespread across Washington, D.C., choosing instead to serve at the United Nations in New York."
-          }
-        ]
       }
     },
     {
@@ -3489,20 +2733,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Mary Leakey died in Nairobi on December 9, 1996, leaving a field record unmatched in twentieth-century paleoanthropology. From Rusinga Island's Proconsul skull and Olduvai's 1959 Zinjanthropus to the 3.6-million-year-old upright footprints at Laetoli, her quiet archaeological precision proved humanity's earliest bipedal steps began across East African savannas.",
-        faqs: [
-          {
-            question: "What major fossil did Mary Leakey discover at Olduvai Gorge on July 17, 1959?",
-            answer: "She uncovered the 1.75-million-year-old skull of Zinjanthropus boisei, now classified as Paranthropus boisei, drawing major global funding to East African human origins research."
-          },
-          {
-            question: "Why were Mary Leakey's 1978 Laetoli footprint discoveries scientifically decisive?",
-            answer: "Dated roughly 3.6 million years old in volcanic ash, the Laetoli trails proved early hominins walked upright on two legs long before brain expansion or stone toolmaking."
-          },
-          {
-            question: "Did Mary Leakey hold a formal university degree before leading Olduvai excavations?",
-            answer: "No; she was expelled twice from convent schools as a teenager and never earned an undergraduate degree, though universities including Oxford and Yale later awarded her honorary doctorates."
-          }
-        ]
       }
     },
     {
@@ -3552,20 +2782,6 @@ export const December9Data: DayData = {
           }
         ],
         conclusion: "Nikki Giovanni died in Blacksburg on December 9, 2024 at age eighty-one, closing a fifty-six-year literary life begun with self-published Black Arts Movement chapbooks. Survived by her wife Virginia C. Fowler alongside her son Thomas and granddaughter Kai, the Knoxville-born poet left fierce poems alongside children's books and a Virginia Tech convocation speech etched into modern American memory.",
-        faqs: [
-          {
-            question: "What were Nikki Giovanni's breakout 1968 poetry collections?",
-            answer: "Unable to find a commercial publisher at age twenty-five, Giovanni self-published Black Feeling, Black Talk alongside Black Judgement in 1968, turning both into Black Arts Movement bestsellers."
-          },
-          {
-            question: "How long did Nikki Giovanni teach at Virginia Tech?",
-            answer: "She joined the Virginia Tech faculty in Blacksburg in 1987 and taught creative writing and literature there for thirty-five years until retiring as University Distinguished Professor Emerita in 2022."
-          },
-          {
-            question: "What caused Nikki Giovanni's death on December 9, 2024?",
-            answer: "Giovanni died at age eighty-one in Blacksburg, Virginia due to complications from lung cancer."
-          }
-        ]
       }
     }
   ],

@@ -62,20 +62,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The Belavezha Accords ended nearly seven decades of Soviet rule without triggering the continent-wide civil war many foreign observers feared in late 1991, establishing fifteen internationally recognized sovereign republics across Moscow's former domain. Yet disputed post-Soviet frontiers, severe economic dislocation during the 1990s, and competing claims over Black Sea fleets and security alignment shaped Eurasian politics for decades afterward.",
-        faqs: [
-          {
-            question: "Who signed the Belavezha Accords on December 8, 1991?",
-            answer: "The agreement was signed by Russian President Boris Yeltsin and State Secretary Gennady Burbulis, Ukrainian President Leonid Kravchuk and Prime Minister Vitold Fokin, and Belarusian Supreme Council Chairman Stanislav Shushkevich alongside Prime Minister Vyacheslav Kebich."
-          },
-          {
-            question: "Where were the Belavezha Accords signed?",
-            answer: "Delegates negotiated and signed the documents at the Viskuli state hunting residence inside Belovezhskaya Pushcha, a forest reserve in western Belarus near the Polish border."
-          },
-          {
-            question: "What organization replaced the Soviet Union under the December 8 agreement?",
-            answer: "The treaty created the Commonwealth of Independent States (CIS), initially uniting Russia alongside Ukraine and Belarus before expanding to eleven former Soviet republics through the Alma-Ata Protocol on December 21, 1991."
-          }
-        ]
       }
     },
     {
@@ -127,20 +113,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The December 8, 2023 veto deepened diplomatic friction between Washington and much of the Global South while exposing the limits of Security Council consensus during acute warfare. Subsequent General Assembly votes and narrowed Security Council resolutions in late 2023 and early 2024 struggled to enforce durable pauses as fighting and humanitarian devastation continued across Gaza.",
-        faqs: [
-          {
-            question: "How did the UN Security Council vote on the December 8, 2023 Gaza ceasefire resolution?",
-            answer: "Thirteen council members voted in favor, the United Kingdom abstained, and the United States cast the sole vote against, using its permanent veto power to block adoption."
-          },
-          {
-            question: "Why did UN Secretary-General António Guterres invoke Article 99 before the vote?",
-            answer: "Guterres invoked Article 99 on December 6, 2023 to warn the Security Council that Gaza's humanitarian system faced imminent collapse, forcing an emergency council session."
-          },
-          {
-            question: "What reason did the United States give for vetoing the December 8 resolution?",
-            answer: "U.S. Deputy Ambassador Robert Wood stated that the draft failed to condemn Hamas for the October 7 attacks and called for an unconditional ceasefire without tying it to hostage releases."
-          }
-        ]
       },
       text: "Envoys from the United States veto a United Nations Security Council resolution backed by thirteen member states that demands an immediate ceasefire across war-torn Gaza."
     },
@@ -193,20 +165,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The Medicare Modernization Act signed on December 8, 2003 extended federal insurance protections to outpatient prescription medicines for more than forty million seniors and transformed how private insurers competed for older American patients. Its market-based design and disputes over drug pricing anchored congressional healthcare policy for the next two decades.",
-        faqs: [
-          {
-            question: "What major program did the Medicare Modernization Act create on December 8, 2003?",
-            answer: "The law created Medicare Part D, a voluntary outpatient prescription drug benefit delivered through federally subsidized private insurance plans, alongside Medicare Advantage and Health Savings Accounts."
-          },
-          {
-            question: "Why was the House vote on the 2003 Medicare bill unusually controversial?",
-            answer: "House Republican leaders kept the November 22, 2003 roll-call vote open for nearly three hours overnight to flip a 218 to 216 defeat into a 220 to 215 passage, and later disclosures revealed higher internal cost estimates had been withheld from Congress."
-          },
-          {
-            question: "When did Medicare Part D prescription drug coverage begin?",
-            answer: "Full Medicare Part D benefits went into effect nationwide on January 1, 2006, following a transitional prescription discount card program."
-          }
-        ]
       },
       text: "President George W. Bush signs the Medicare Modernization Act at Constitution Hall in Washington to add outpatient prescription drug coverage for American seniors."
     },
@@ -257,20 +215,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The SAARC Charter signed on December 8, 1985 gave South Asia its first dedicated institutional table for regional diplomacy alongside technical research centers and trade accords. Yet the charter's unanimity requirement and lasting geopolitical friction between its largest members limited its capacity to build an integrated economic community.",
-        faqs: [
-          {
-            question: "Which seven countries signed the SAARC Charter on December 8, 1985?",
-            answer: "The seven founding nations were Bangladesh alongside Bhutan, India alongside the Maldives, Nepal alongside Pakistan, plus Sri Lanka; Afghanistan later joined as the eighth member in 2007."
-          },
-          {
-            question: "Why did the SAARC Charter exclude bilateral political disputes?",
-            answer: "Founding governments restricted deliberations to non-controversial economic and technical cooperation alongside cultural exchanges, and required unanimous decisions so mutual suspicions, especially between India and smaller neighbors or Pakistan, would not halt talks."
-          },
-          {
-            question: "Where was the permanent SAARC Secretariat established after the Dhaka summit?",
-            answer: "Member states opened the permanent SAARC Secretariat in Kathmandu, Nepal, in January 1987 to coordinate technical committees and regional centers."
-          }
-        ]
       },
       text: "Heads of state from seven South Asian nations sign the SAARC Charter in Dhaka to establish a regional organization for trade alongside agricultural and diplomatic cooperation."
     },
@@ -321,20 +265,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The December 8, 1974 referendum permanently ended the Greek monarchy after 142 years of royal rule since independence and gave the Third Hellenic Republic unambiguous democratic legitimacy. Freed from constitutional conflict over the crown, Greece consolidated civilian governance and entered European integration as one of southern Europe's most durable post-dictatorship democracies.",
-        faqs: [
-          {
-            question: "What was the final percentage in the December 8, 1974 Greek referendum?",
-            answer: "Voters chose a republic by 69.18 percent (3,245,111 votes) while 30.82 percent (1,445,875 votes) favored restoring the constitutional monarchy on a 75.58 percent turnout."
-          },
-          {
-            question: "Was King Constantine II allowed to return to Greece to campaign before the vote?",
-            answer: "No. Prime Minister Konstantinos Karamanlis barred Constantine II from returning in person, though the former monarch addressed Greek citizens via television and radio broadcasts from London."
-          },
-          {
-            question: "Who became the first regular president of the Third Hellenic Republic after the referendum?",
-            answer: "After parliament adopted the new democratic constitution in June 1975, lawmakers elected scholar and jurist Konstantinos Tsatsos as president."
-          }
-        ]
       },
       text: "Voters across Greece reject the constitutional monarchy by nearly seventy percent in a national referendum that ends royal rule and creates the Third Hellenic Republic."
     },
@@ -385,20 +315,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The founding of the American Federation of Labor on December 8, 1886 shifted United States labor organizing away from sweeping reform movements toward durable craft contracts and collective bargaining. Although internal disputes over industrial unionism later split the movement during the 1930s, the federation built at Druids' Hall remained the structural backbone of American unionism through its 1955 merger into the AFL-CIO.",
-        faqs: [
-          {
-            question: "Who was elected the first president of the American Federation of Labor on December 8, 1886?",
-            answer: "Delegates elected Samuel Gompers of the Cigar Makers' International Union as president and Peter J. McGuire of the United Brotherhood of Carpenters as secretary."
-          },
-          {
-            question: "Where did delegates meet to establish the American Federation of Labor?",
-            answer: "Forty-two delegates representing twenty-five labor organizations convened at Druids' Hall on South Fourth Street in Columbus, Ohio, between December 8 and December 10, 1886."
-          },
-          {
-            question: "How did the AFL differ from the Knights of Labor?",
-            answer: "Unlike the Knights of Labor, which grouped skilled and unskilled workers into mixed assemblies pursuing broad social reform, the AFL united autonomous skilled craft unions focused on higher wages and shorter hours through collective bargaining."
-          }
-        ]
       },
       text: "Trade unionists led by Samuel Gompers establish the American Federation of Labor in Columbus, Ohio, as craft unions unite under one permanent national council."
     }
@@ -450,20 +366,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The December 8, 1609 opening of the Biblioteca Ambrosiana transformed European library access by proving that a major urban research archive could remain open to the general reading public rather than gated behind monastic walls or royal courts. Its wall-shelved reading hall and combined library-museum complex left a lasting architectural and scholarly blueprint across Italy and northern Europe.",
-        faqs: [
-          {
-            question: "Why was the opening of the Biblioteca Ambrosiana on December 8, 1609 historic?",
-            answer: "It was one of Europe's earliest public research libraries, granting free reading room access to any literate visitor rather than restricting books to clergy or private aristocratic patrons."
-          },
-          {
-            question: "Who founded the Biblioteca Ambrosiana and served as its first prefect?",
-            answer: "Archbishop of Milan Cardinal Federico Borromeo founded and endowed the library, appointing Milanese scholar Antonio Olgiati as its first chief librarian and prefect."
-          },
-          {
-            question: "What famous Renaissance manuscript collection is housed at the Ambrosiana?",
-            answer: "The library preserves Leonardo da Vinci's Codex Atlanticus, donated in 1637, alongside the fifth-century illuminated Ambrosian Iliad and medieval manuscripts from Bobbio Abbey."
-          }
-        ]
       },
       text: "Cardinal Federico Borromeo opens the Biblioteca Ambrosiana reading room in Milan and gives scholars public access to one of Europe's earliest reference libraries."
     },
@@ -513,20 +415,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The December 8, 1952 broadcast of Lucy Is Enceinte broke prime-time television's ban on depicting real-life pregnancy and demonstrated that domestic realism could draw larger audiences than cautious studio evasion. By pairing comic timing with genuine emotion during the Tropicana finale, I Love Lucy permanently expanded what American family comedies could portray on screen.",
-        faqs: [
-          {
-            question: "Why was the December 8, 1952 episode of I Love Lucy titled Lucy Is Enceinte?",
-            answer: "CBS censors allowed the pregnancy storyline but barred characters from saying the word pregnant on air, so writers used the French word enceinte in the episode title."
-          },
-          {
-            question: "Who wrote and produced the I Love Lucy pregnancy storyline?",
-            answer: "Creator and head writer Jess Oppenheimer collaborated with writers Madelyn Pugh and Bob Carroll Jr., alongside stars Lucille Ball and Desi Arnaz, to win approval from CBS and Philip Morris."
-          },
-          {
-            question: "How did Lucille Ball's real delivery coincide with the television storyline?",
-            answer: "Lucille Ball gave birth to Desi Arnaz Jr. by cesarean section on January 19, 1953, the same evening CBS aired Lucy Goes to the Hospital to more than forty-four million viewers."
-          }
-        ]
       },
       text: "Prime-time sitcom I Love Lucy broadcasts Lucy Is Enceinte on CBS as television censors allow an actor's real pregnancy inside a network storyline for the first time."
     },
@@ -576,20 +464,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The first All-African Peoples Conference opened on December 8, 1958 and shifted Pan-Africanism from diaspora congresses into an active continental liberation alliance centered in independent Accra. By connecting future leaders such as Patrice Lumumba, Kenneth Kaunda, and Frantz Fanon inside one strategic forum, the summit accelerated decolonization across Africa and laid political foundations for the Organisation of African Unity.",
-        faqs: [
-          {
-            question: "Who organized and chaired the December 8, 1958 All-African Peoples Conference?",
-            answer: "Ghanaian Prime Minister Kwame Nkrumah hosted the conference with organizational planning by George Padmore, while Kenyan nationalist and trade unionist Tom Mboya served as chairman."
-          },
-          {
-            question: "How did the December 1958 conference differ from the April 1958 Accra summit?",
-            answer: "The April 1958 summit included only eight independent African governments, whereas the December 8 conference assembled over three hundred nationalist, union, and liberation delegates from twenty-eight colonized and independent territories."
-          },
-          {
-            question: "What immediate impact did the Accra conference have on leaders like Patrice Lumumba?",
-            answer: "Inspired by Accra's resolutions, Lumumba returned to the Belgian Congo and launched mass independence rallies in late December 1958, helping propel Congo toward independence in June 1960."
-          }
-        ]
       },
       text: "Prime Minister Kwame Nkrumah opens the first All-African Peoples' Conference in Accra where delegates from across Africa organize joint anti-colonial liberation goals."
     },
@@ -639,20 +513,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The December 8, 1967 commissioning of INS Kalvari transformed India from a surface-only coastal force into a three-dimensional navy capable of undersea deterrence across the Indian Ocean. Over nearly six subsequent decades, that initial Foxtrot crew established the technical doctrine and training schools supporting India's modern conventional and nuclear-powered submarine fleet.",
-        faqs: [
-          {
-            question: "Why does the Indian Navy observe December 8 as Submarine Day?",
-            answer: "December 8 marks the 1967 commissioning of INS Kalvari, the Indian Navy's first submarine, at Riga in the Soviet Union."
-          },
-          {
-            question: "Who commanded INS Kalvari when it was commissioned in 1967?",
-            answer: "Commander K. S. Subramanian read out the commissioning warrant in Riga and commanded the submarine during its seventy-nine-day voyage home to Visakhapatnam."
-          },
-          {
-            question: "What class of submarine was the original INS Kalvari?",
-            answer: "INS Kalvari (S23) was a Soviet-built Project 641 Foxtrot-class diesel-electric attack submarine that served the Indian Navy until 1996."
-          }
-        ]
       },
       text: "Sailors of the Indian Navy commission diesel submarine INS Kalvari at Riga and bring India's first undersea combat vessel into active naval fleet service abroad."
     },
@@ -702,20 +562,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The Cuzco Declaration signed on December 8, 2004 marked South America's boldest modern effort to unite all twelve sovereign nations inside one continental political community. Although ideological polarization later fractured its successor organization UNASUR, the Cuzco framework established lasting mechanisms for cross-border infrastructure and regional crisis mediation.",
-        faqs: [
-          {
-            question: "Which twelve countries signed the Cuzco Declaration on December 8, 2004?",
-            answer: "The declaration was signed by Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Guyana, Paraguay, Peru, Suriname, Uruguay, and Venezuela."
-          },
-          {
-            question: "What organization grew directly out of the Cuzco Declaration?",
-            answer: "The South American Community of Nations launched in Cuzco was renamed in 2007 and formally institutionalized in 2008 as the Union of South American Nations (UNASUR)."
-          },
-          {
-            question: "Why was Cuzco chosen for the December 8, 2004 South American summit?",
-            answer: "Peruvian hosts selected Cuzco ahead of the 180th anniversary of the December 9, 1824 Battle of Ayacucho to invoke continental solidarity against colonial division."
-          }
-        ]
       },
       text: "Twelve South American governments sign the Cuzco Declaration in Peru to launch the continent's first unified political community across the Andes and Atlantic."
     },
@@ -765,20 +611,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Margaret Keenan's December 8, 2020 vaccination in Coventry initiated the first civilian public rollout of an mRNA vaccine in medical history and marked the turning point toward reopening pandemic-shuttered societies. The vial preserved in London's Science Museum stands as tangible proof of how rapid vaccine science moved from laboratory trials into neighborhood hospital clinics within eleven months.",
-        faqs: [
-          {
-            question: "Who administered the first approved COVID-19 vaccine to Margaret Keenan?",
-            answer: "NHS nurse and matron May Parsons administered the Pfizer-BioNTech injection at 6:31 a.m. GMT on December 8, 2020 at University Hospital in Coventry, England."
-          },
-          {
-            question: "Why was the United Kingdom first in the West to begin public vaccinations?",
-            answer: "Britain's Medicines and Healthcare products Regulatory Agency granted temporary emergency authorization to the Pfizer-BioNTech vaccine on December 2, 2020, six days ahead of the Coventry launch."
-          },
-          {
-            question: "What happened to the vial and syringe used for Margaret Keenan's first shot?",
-            answer: "London's Science Museum acquired both the empty Pfizer vaccine vial and syringe from University Hospital Coventry to preserve them in its permanent medical history collection."
-          }
-        ]
       },
       text: "Ninety-year-old patient Margaret Keenan receives an approved Pfizer vaccine in Coventry and becomes the first person inoculated outside clinical vaccine trials globally."
     }
@@ -831,20 +663,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The Battle of Canhe Slope proved how mobile steppe tactics and winter logistics could dismantle a larger conventional army. By breaking Later Yan power on December 8, 395, Tuoba Gui secured the survival of Northern Wei and laid the military foundation for northern China's reunification.",
-        faqs: [
-          {
-            question: "Where is Canhe Slope located today?",
-            answer: "Historians place Canhe Slope in present-day Liangcheng County in central Inner Mongolia, near the Daihai basin south of Hohhot."
-          },
-          {
-            question: "Why did Northern Wei avoid battle until December 8, 395?",
-            answer: "Tuoba Gui knew Later Yan outmatched him in open siege and infantry strength, so he starved the expedition of supplies and waited for winter frost to freeze river crossings before striking during the retreat."
-          },
-          {
-            question: "What happened to Later Yan after the defeat at Canhe Slope?",
-            answer: "Later Yan lost its core field army, suffered the death of Emperor Murong Chui in 396, and saw its capital Zhongshan fall to Northern Wei forces in 398."
-          }
-        ]
       }
     },
     {
@@ -894,20 +712,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The Battle of the Falkland Islands demonstrated the decisive reach of fast battlecruisers armed with long-range guns. On December 8, 1914, Sturdee's victory restored Royal Navy mastery across the Southern Hemisphere and closed Germany's overseas cruiser campaign.",
-        faqs: [
-          {
-            question: "Which four German warships sank at the Battle of the Falkland Islands?",
-            answer: "British warships sank the armored cruisers SMS Scharnhorst and SMS Gneisenau along with the light cruisers SMS Nürnberg and SMS Leipzig on December 8, 1914."
-          },
-          {
-            question: "Did any German ship survive the December 8 battle?",
-            answer: "Only the light cruiser SMS Dresden escaped in the dusk, though Royal Navy cruisers cornered and destroyed it off Chile in March 1915."
-          },
-          {
-            question: "Why did the British dispatch HMS Invincible and HMS Inflexible so far south?",
-            answer: "The Admiralty sent both fast battlecruisers immediately after the Battle of Coronel on November 1, 1914, because their speed and twelve-inch guns outmatched von Spee's armored cruisers."
-          }
-        ]
       }
     },
     {
@@ -957,20 +761,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "December 8, 1941 merged domestic political resolution in Washington with simultaneous combat fronts spanning Malaya, Hong Kong, and central Pacific outposts. That single day ended American neutrality and reshaped the course of World War II.",
-        faqs: [
-          {
-            question: "Who cast the only vote against declaring war on Japan on December 8, 1941?",
-            answer: "Republican Representative Jeannette Rankin of Montana, a lifelong pacifist who had also voted against entering World War I in 1917, cast the lone dissenting vote."
-          },
-          {
-            question: "Why did Japanese landings in Malaya happen on December 8 when Pearl Harbor was December 7?",
-            answer: "Kota Bharu in Malaya lies west of the International Date Line, so midnight local time on December 8 occurred just over an hour before the morning attack on Hawaii on December 7."
-          },
-          {
-            question: "Which major islands and territories came under Japanese attack on December 8?",
-            answer: "Japanese forces attacked British Malaya, Hong Kong, the Philippines, Guam, and Wake Island across the western and central Pacific."
-          }
-        ]
       }
     },
     {
@@ -1020,20 +810,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Operation Python demonstrated the lethal precision of fast missile boats operating under cover of darkness. On December 8, 1971, INS Vinash crippled Karachi's fuel reserves and secured decisive Indian naval control over Arabian Sea lanes.",
-        faqs: [
-          {
-            question: "Which Indian warship fired the missiles during Operation Python?",
-            answer: "The Osa-class missile boat INS Vinash fired four P-15 Styx anti-ship missiles, escorted offshore by frigates INS Talwar and INS Trishul."
-          },
-          {
-            question: "What targets were hit in Karachi on December 8, 1971?",
-            answer: "The missiles destroyed fuel tanks at the Keamari Oil Farm, severely damaged the Pakistani fleet tanker PNS Dacca, and sank or damaged nearby anchored merchant vessels."
-          },
-          {
-            question: "Why did India launch Operation Python right after Operation Trident?",
-            answer: "Indian commanders sought to strike remaining fuel depots and exploit disrupted Pakistani coastal defenses before enemy warships could regroup outside Karachi."
-          }
-        ]
       }
     },
     {
@@ -1083,20 +859,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The intensified assault on Tora Bora on December 8, 2001 demonstrated the devastating reach of guided airpower paired with small special operations teams. Yet unsealed mountain passes allowed al-Qaeda's senior leader to escape, altering security policy for the next decade.",
-        faqs: [
-          {
-            question: "Who fought alongside coalition special forces at Tora Bora?",
-            answer: "Roughly two thousand Afghan Eastern Alliance militia fighters led by regional commanders such as Hazrat Ali and Mohammed Zaman carried out the main ground advance."
-          },
-          {
-            question: "Why was December 8, 2001 a peak day in the Battle of Tora Bora?",
-            answer: "One day after Kandahar fell, coalition warplanes dramatically increased heavy bombing runs while Afghan ground forces pressed upward into al-Qaeda's central cave valley."
-          },
-          {
-            question: "Did Osama bin Laden get captured during the Tora Bora fighting?",
-            answer: "No. Despite heavy bombardment that killed hundreds of militants, bin Laden and key aides escaped south through unguarded mountain trails into Pakistan by mid-December."
-          }
-        ]
       }
     },
     {
@@ -1146,20 +908,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "December 8, 2024 closed fifty-four years of Assad family governance in a single morning without a protracted siege of Damascus. The rapid military collapse redrew Middle Eastern geopolitics overnight and opened an uncertain chapter of Syrian reconstruction.",
-        faqs: [
-          {
-            question: "How long had the Assad family ruled Syria before December 8, 2024?",
-            answer: "Hafez al-Assad seized power in November 1970 and ruled until his death in 2000, when his son Bashar al-Assad succeeded him, totaling fifty-four years."
-          },
-          {
-            question: "Where did Bashar al-Assad flee when Damascus fell?",
-            answer: "Assad flew out of Damascus early on December 8, 2024, and Russian officials confirmed later that day that he and his family had been granted asylum in Moscow."
-          },
-          {
-            question: "Which cities fell to opposition forces right before Damascus?",
-            answer: "Opposition columns captured Aleppo, Hama, and Homs along the M5 highway in late November and early December while southern factions rose across Daraa and Suwayda."
-          }
-        ]
       }
     }
   ],
@@ -1211,20 +959,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The theatrical arrival of Day the World Ended on December 8, 1955 gave independent filmmakers a durable commercial model. Through swift scheduling and clever double-bill packaging, Roger Corman helped turn Cold War sci-fi into a profitable fixture of American youth culture.",
-        faqs: [
-          {
-            question: "Which film played alongside Day the World Ended on December 8, 1955?",
-            answer: "American Releasing Corporation paired Day the World Ended as a double feature with the coastal monster film The Phantom from 10,000 Leagues."
-          },
-          {
-            question: "How quickly did Roger Corman shoot Day the World Ended?",
-            answer: "Corman completed filming in roughly ten days in Los Angeles and Bronson Canyon on an estimated budget near sixty-five thousand dollars."
-          },
-          {
-            question: "Who played the mutated creature in the film?",
-            answer: "Makeup artist and creature designer Paul Blaisdell built the costume himself and wore the heavy rubber suit on set."
-          }
-        ]
       }
     },
     {
@@ -1274,20 +1008,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The Los Angeles premiere of Sophie's Choice on December 8, 1982 introduced audiences to a devastating literary adaptation anchored by extraordinary craft. Meryl Streep's fearless performance turned Pakula's postwar Brooklyn drama into a lasting touchstone of dramatic cinema.",
-        faqs: [
-          {
-            question: "Who starred alongside Meryl Streep in Sophie's Choice?",
-            answer: "Stage star Kevin Kline appeared as Nathan Landau in his first feature film, while Peter MacNicol played young writer Stingo."
-          },
-          {
-            question: "How many Academy Award nominations did Sophie's Choice receive?",
-            answer: "The film received five Oscar nominations, winning Best Actress for Meryl Streep alongside nominations for screenplay, cinematography, costume design, and original score."
-          },
-          {
-            question: "Where were the European flashback scenes filmed?",
-            answer: "Alan J. Pakula shot the wartime European and Auschwitz-era sequences on location in Yugoslavia before completing Brooklyn interiors in New York."
-          }
-        ]
       }
     },
     {
@@ -1337,20 +1057,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The New York premiere of 12 Monkeys on December 8, 1995 marked a rare meeting between uncompromising directorial vision and wide box office appeal. Through bold casting and tragic puzzle storytelling, Terry Gilliam delivered a modern science-fiction classic.",
-        faqs: [
-          {
-            question: "Which classic film inspired the plot of 12 Monkeys?",
-            answer: "Screenwriters David and Janet Peoples based the core time-travel premise and fatalistic airport memory on Chris Marker's 1962 French photo-film La Jetée."
-          },
-          {
-            question: "Where were the future scenes of 12 Monkeys filmed?",
-            answer: "Production crews shot the subterranean future sequences inside abandoned power plants, factories, and Eastern State Penitentiary in Philadelphia and Baltimore."
-          },
-          {
-            question: "What awards did Brad Pitt receive for playing Jeffrey Goines?",
-            answer: "Brad Pitt won the Golden Globe Award for Best Supporting Actor and earned his very first Academy Award nomination for the role."
-          }
-        ]
       }
     },
     {
@@ -1400,20 +1106,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The ABC debut of Prep & Landing on December 8, 2009 proved feature-quality computer animation could thrive on network holiday television. By turning Christmas Eve prep into sharp spy comedy with heart, Disney created a fresh seasonal favorite.",
-        faqs: [
-          {
-            question: "Who voiced the two main elf partners in Prep & Landing?",
-            answer: "Dave Foley voiced veteran elf Wayne, while Derek Richardson voiced enthusiastic rookie partner Lanny and Sarah Chalke voiced coordinator Magee."
-          },
-          {
-            question: "How did Prep & Landing perform in the ratings on December 8, 2009?",
-            answer: "Airing on ABC right after A Charlie Brown Christmas, the special attracted over twelve million viewers and won strong reviews across family audiences."
-          },
-          {
-            question: "Did Prep & Landing win Primetime Emmy Awards?",
-            answer: "Yes. At the 2010 Creative Arts Emmys, the special won Outstanding Animated Program alongside two Individual Achievement in Animation awards."
-          }
-        ]
       }
     },
     {
@@ -1463,20 +1155,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The December 8, 2019 launch of 2 Days & 1 Night Season 4 successfully rebuilt South Korea's premier weekend travel variety show. Led by Kim Jong-min and five engaging newcomers under producer Bang Geul-yi, the premiere restored public trust and sparked years of top-rated Sunday broadcasts.",
-        faqs: [
-          {
-            question: "Who were the six original cast members in the December 8, 2019 Season 4 premiere?",
-            answer: "The Season 4 launch lineup featured returning veteran Kim Jong-min alongside Yeon Jung-hoon, Moon Se-yoon, Kim Seon-ho, DinDin, and Ravi."
-          },
-          {
-            question: "Who directed the Season 4 reboot of 2 Days & 1 Night?",
-            answer: "Producing director Bang Geul-yi led the 2019 revival, becoming the first female main PD in the program's history."
-          },
-          {
-            question: "How strong were the ratings for the Season 4 premiere episode?",
-            answer: "According to Nielsen Korea, the December 8, 2019 premiere reached 12.5 percent in its first part and 15.7 percent in its second part, topping its Sunday evening timeslot."
-          }
-        ]
       }
     }
   ],
@@ -1528,20 +1206,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The Bisbee Massacre of December 8, 1883 exposed both the vulnerability of frontier mining camps without banks and the fierce civic backlash against outlaw gangs. Within four months of that chaotic robbery, Cochise County courts and townspeople ended one of the Southwest's deadliest bandit crews.",
-        faqs: [
-          {
-            question: "Why did the robbers find less cash than expected at the Bisbee store?",
-            answer: "The Copper Queen Mine payroll cash delivery from Tombstone was delayed that Saturday, leaving far less money inside the Castaneda and Goldwater safe."
-          },
-          {
-            question: "What happened to the five men convicted of the Bisbee shootings?",
-            answer: "Daniel Dowd, Comer Sample, Daniel Kelly, William Delaney, and James Howard were convicted of murder and legally hanged together in Tombstone on March 28, 1884."
-          },
-          {
-            question: "Who was Joe Goldwater of the Castaneda and Goldwater store?",
-            answer: "Joe Goldwater was an Arizona merchant whose brother Michael founded the family business dynasty that later produced U.S. Senator Barry Goldwater."
-          }
-        ]
       }
     },
     {
@@ -1591,20 +1255,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The execution of Donald DeMag on December 8, 1954 closed a 176-year span of capital punishment in Vermont. Within twenty years of that night in Windsor, legal reforms and prison closures turned Vermont permanently away from state executions.",
-        faqs: [
-          {
-            question: "Why was Donald DeMag executed on December 8, 1954?",
-            answer: "DeMag was convicted of first-degree murder for the death of retired teacher Elizabeth Weatherup during an August 1952 escape from Windsor State Prison."
-          },
-          {
-            question: "Who was executed shortly before Donald DeMag in Vermont?",
-            answer: "Co-defendant Francis Blair, who escaped Windsor Prison alongside DeMag in 1952, was executed on February 8, 1954."
-          },
-          {
-            question: "When did Vermont officially abolish the death penalty?",
-            answer: "Vermont abolished the death penalty for standard murder in 1965 and removed remaining capital statutes permanently after federal court rulings in the 1970s."
-          }
-        ]
       }
     },
     {
@@ -1654,20 +1304,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The disappearance of Trevor Deely on December 8, 2000 turned ordinary closed-circuit footage on a rainy Dublin street into a haunting national riddle. Despite decades of canal searches, forensic digs, and digital video enhancements, Irish investigators still seek the one witness who saw him pass Haddington Road.",
-        faqs: [
-          {
-            question: "Where was Trevor Deely seen for the last confirmed time?",
-            answer: "Closed-circuit footage captured Trevor Deely at 4:14 a.m. on December 8, 2000 walking past a Bank of Ireland ATM on Haddington Road in Dublin."
-          },
-          {
-            question: "Why did Trevor Deely stop by his workplace after 3:30 a.m.?",
-            answer: "Trevor stopped at Bank of Ireland Asset Management on Wilton Terrace to escape heavy storm rain, check his morning work shift, drink tea, and borrow an umbrella during a taxi strike."
-          },
-          {
-            question: "Who is the man in black seen on CCTV near Trevor Deely's office?",
-            answer: "An Garda Síochána released enhanced footage in 2017 of an unidentified man in dark clothing who spoke with Trevor outside the rear office gate, though his identity remains unknown."
-          }
-        ]
       }
     },
     {
@@ -1717,20 +1353,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Emmanuel Nwude's bail release in Awka on December 8, 2016 added a fresh chapter to one of Nigeria's most closely watched legal careers. Years after orchestrating the $242 million bogus airport fraud, Nwude remained entangled in property appeals and criminal proceedings across multiple Nigerian courts.",
-        faqs: [
-          {
-            question: "What crime made Emmanuel Nwude internationally famous?",
-            answer: "Between 1995 and 1998, Nwude defrauded Brazilian bank director Nelson Sakaguchi of $242 million by posing as Nigeria's central bank governor to sell a non-existent Abuja airport."
-          },
-          {
-            question: "Why was Emmanuel Nwude held in Awka Prison before December 8, 2016?",
-            answer: "Police arrested Nwude in August 2016 over a violent communal land dispute between Ukpo and Abagana in Anambra State, leading to murder and conspiracy charges."
-          },
-          {
-            question: "Did Nwude face separate legal disputes in Lagos at the same time?",
-            answer: "Yes. He fought prolonged appeals in Lagos courts over properties forfeited from his 2005 fraud conviction and faced separate charges related to disputed Victoria Island assets."
-          }
-        ]
       }
     },
     {
@@ -1780,20 +1402,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The December 8, 2022 tarmac exchange in Abu Dhabi freed Brittney Griner from a Russian penal colony after ten tense months of war-shadowed diplomacy. That transfer of Viktor Bout resolved an urgent humanitarian crisis while reigniting global scrutiny of asymmetric prisoner swaps.",
-        faqs: [
-          {
-            question: "Where did the prisoner swap between Brittney Griner and Viktor Bout take place?",
-            answer: "The exchange occurred on December 8, 2022 at Al Bateen Executive Airport in Abu Dhabi, with mediation support from the United Arab Emirates."
-          },
-          {
-            question: "Why was Brittney Griner serving a nine-year prison sentence in Russia?",
-            answer: "Russian customs detained her at Sheremetyevo Airport on February 17, 2022 after finding vape cartridges containing cannabis oil in her luggage, leading to a drug smuggling conviction."
-          },
-          {
-            question: "Which detained American was left behind in the December 8, 2022 exchange?",
-            answer: "Former U.S. Marine Paul Whelan remained imprisoned in Russia until a wider multi-country prisoner exchange freed him and journalist Evan Gershkovich in August 2024."
-          }
-        ]
       }
     }
   ],
@@ -1845,20 +1453,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Beethoven's December 8, 1813 charity concert united Vienna's finest musicians around a wartime humanitarian appeal while unveiling a symphonic masterpiece. Two centuries later, the rhythmic vitality of the Seventh Symphony still thrills concert audiences long after the cannon flashes of Wellington's Victory faded.",
-        faqs: [
-          {
-            question: "Which battle prompted the December 8, 1813 Vienna charity concert?",
-            answer: "The concert raised funds for Austrian and Bavarian soldiers wounded fighting Napoleon's retreating army at the Battle of Hanau in October 1813."
-          },
-          {
-            question: "Which movement of Beethoven's Seventh Symphony was encored at the premiere?",
-            answer: "Audience applause compelled Beethoven to repeat the second movement, the famous A-minor Allegretto, immediately during the premiere."
-          },
-          {
-            question: "What other Beethoven piece premiered on December 8, 1813?",
-            answer: "Beethoven also premiered Wellington's Victory, Op. 91, a theatrical orchestral battle piece featuring percussion effects and rival composers in the ensemble."
-          }
-        ]
       }
     },
     {
@@ -1908,20 +1502,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The release of Hotel California on December 8, 1976 transformed the Eagles from country-rock hitmakers into towering chroniclers of late-seventies American excess. With crystalline vocal harmonies and unforgettable guitar arrangements, the album earned a permanent place at the center of classic rock.",
-        faqs: [
-          {
-            question: "Which new guitarist joined the Eagles before Hotel California?",
-            answer: "Former James Gang star Joe Walsh replaced Bernie Leadon ahead of the 1976 sessions, adding sharper hard-rock guitar tones and co-writing Life in the Fast Lane."
-          },
-          {
-            question: "What famous building appears on the Hotel California album cover?",
-            answer: "Photographer David Alexander and art director John Kosh captured the pink stucco facade of the Beverly Hills Hotel at sunset for the cover."
-          },
-          {
-            question: "How many copies has Hotel California sold worldwide?",
-            answer: "Hotel California has sold over forty-two million copies globally and holds twenty-eight-times Platinum certification from the RIAA in the United States."
-          }
-        ]
       }
     },
     {
@@ -1971,20 +1551,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The December 8, 1986 release of Hot, Cool & Vicious marked a turning point for women in hip-hop. By pairing confident female storytelling with unforgettable dance-floor hooks, Salt-N-Pepa proved female rap artists could command global platinum success.",
-        faqs: [
-          {
-            question: "Who produced Hot, Cool & Vicious for Salt-N-Pepa?",
-            answer: "Producer and manager Hurby Luv Bug Azor produced the album after recruiting Cheryl James and Sandra Denton while they worked together at Sears in Queens."
-          },
-          {
-            question: "Why was Push It added to later pressings of Hot, Cool & Vicious?",
-            answer: "Push It originally appeared as a B-side to the single Tramp, and after DJ Cameron Paul's remix became a massive crossover radio hit, Next Plateau reissued the album with Push It included."
-          },
-          {
-            question: "What sales record did Hot, Cool & Vicious achieve?",
-            answer: "It became the first album by a female rap act to earn both Gold and Platinum certification from the RIAA in the United States."
-          }
-        ]
       }
     },
     {
@@ -2034,20 +1600,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The December 8, 2005 debut of AKB48 before just seven paying customers remains one of pop music's greatest underdog stories. Through daily local performances and interactive fan culture, Yasushi Akimoto's Akihabara experiment reshaped the commercial blueprint of modern Asian pop.",
-        faqs: [
-          {
-            question: "How many paying fans attended AKB48's very first concert on December 8, 2005?",
-            answer: "Only seven paying spectators attended the opening show at the AKB48 Theater in Akihabara, alongside invited press, family members, and staff."
-          },
-          {
-            question: "What does the name AKB48 stand for?",
-            answer: "AKB stands for Tokyo's Akihabara district where the group's home theater sits, while 48 originally referenced both the planned ensemble size and co-founder Kotaro Shiba's surname."
-          },
-          {
-            question: "Where is the AKB48 Theater located?",
-            answer: "The venue sits on the eighth floor of the Don Quijote retail building on Chuo-dori avenue in Tokyo's Akihabara district."
-          }
-        ]
       }
     },
     {
@@ -2097,20 +1649,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The wider UK arrival of See Clear Now on December 8, 2008 spotlighted Wiley's bold gamble to bring East London grime flows into glossy pop radio. Though polarizing among purists, the album helped open mainstream British charts for an entire generation of homegrown MCs.",
-        faqs: [
-          {
-            question: "Which producers collaborated with Wiley on See Clear Now?",
-            answer: "Mark Ronson produced Cash in My Pocket with Daniel Merriweather, Bless Beats produced Wearing My Rolex, and Hot Chip members contributed tracks including Summertime."
-          },
-          {
-            question: "How high did Wearing My Rolex chart in the United Kingdom?",
-            answer: "Released ahead of the album in May 2008, Wearing My Rolex reached number two on the official UK Singles Chart."
-          },
-          {
-            question: "Why did See Clear Now have dates in both November and December 2008?",
-            answer: "Asylum Records initially released the album digitally on November 10, 2008 before wider UK physical retail distributions arrived on December 8, 2008."
-          }
-        ]
       }
     }
   ],
@@ -2162,20 +1700,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The 1940 NFL Championship Game on December 8 transformed tactical football history inside ninety minutes of ruthless execution. Powered by Sid Luckman's T-formation precision and relentless defense, the Chicago Bears turned a personal grudge into a permanent 73 to 0 league record.",
-        faqs: [
-          {
-            question: "What motivated the Chicago Bears so fiercely before the December 8, 1940 game?",
-            answer: "After Washington won a tight November 17 meeting, Redskins owner George Preston Marshall publicly insulted the Bears as crybabies and quitters, which George Halas posted inside Chicago's locker room."
-          },
-          {
-            question: "How many interceptions did the Bears return for touchdowns?",
-            answer: "Chicago intercepted eight passes overall and returned three for touchdowns during the third quarter alone."
-          },
-          {
-            question: "Has any NFL team ever broken the 73-point victory margin?",
-            answer: "No. Chicago's 73 to 0 victory remains both the widest winning margin and the highest single-game team total in a postseason NFL game."
-          }
-        ]
       }
     },
     {
@@ -2225,20 +1749,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "The Soviet Union's 1 to 0 victory over Yugoslavia on December 8, 1956 at the Melbourne Cricket Ground marked the emergence of a major international football force. Backed by Anatoly Ilyin's timely header and Lev Yashin's commanding goalkeeping, Moscow claimed Olympic gold and launched a golden era.",
-        faqs: [
-          {
-            question: "Who scored the only goal in the 1956 Olympic football gold medal final?",
-            answer: "Spartak Moscow forward Anatoly Ilyin scored with a close-range header in the forty-eighth minute to give the Soviet Union a 1 to 0 win over Yugoslavia."
-          },
-          {
-            question: "Why did Lev Yashin stand out during the Melbourne final?",
-            answer: "Goalkeeper Lev Yashin commanded the penalty area against intense second-half Yugoslav pressure, keeping a clean sheet in his signature all-black uniform."
-          },
-          {
-            question: "Which stadium hosted the December 8, 1956 Olympic football final?",
-            answer: "The gold medal match took place at the Melbourne Cricket Ground in Melbourne, Australia before roughly eighty-six thousand spectators."
-          }
-        ]
       }
     },
     {
@@ -2288,20 +1798,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "December 8, 1961 showcased Wilt Chamberlain at peak physical dominance with 78 points and 43 rebounds inside Philadelphia Arena. Paired against Elgin Baylor's 63 points in a 151 to 147 triple-overtime Lakers victory, the game defined the mythic pace and star brilliance of early NBA history.",
-        faqs: [
-          {
-            question: "What was the final score when Wilt Chamberlain scored 78 points?",
-            answer: "The Los Angeles Lakers defeated the Philadelphia Warriors 151 to 147 in triple overtime on December 8, 1961."
-          },
-          {
-            question: "Whose NBA single-game scoring record did Chamberlain break that night?",
-            answer: "Chamberlain broke Elgin Baylor's existing record of 71 points set in November 1960, while Baylor scored 63 points in the very same game."
-          },
-          {
-            question: "How long did Wilt Chamberlain's 78-point record stand?",
-            answer: "It stood less than three months until Chamberlain scored 100 points against the New York Knicks on March 2, 1962."
-          }
-        ]
       }
     },
     {
@@ -2351,20 +1847,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Floyd Mayweather Jr.'s tenth-round stoppage of Ricky Hatton on December 8, 2007 delivered rare drama matching months of transatlantic hype. By absorbing early brawling storms and springing a decisive left check hook, Mayweather preserved his unbeaten streak and delivered one of his signature knockouts.",
-        faqs: [
-          {
-            question: "What were Floyd Mayweather and Ricky Hatton's records entering December 8, 2007?",
-            answer: "Mayweather entered the ring undefeated at 38-0 while British challenger Ricky Hatton entered unbeaten at 43-0."
-          },
-          {
-            question: "How did Floyd Mayweather finish Ricky Hatton in round ten?",
-            answer: "Mayweather pivoted off the ropes and landed a devastating left check hook that sent Hatton crashing into the turnbuckle before a follow-up combination prompted referee Joe Cortez to stop the fight at 1:35 of round ten."
-          },
-          {
-            question: "Where did the Mayweather versus Hatton fight take place?",
-            answer: "The championship bout took place before a sellout crowd at the MGM Grand Garden Arena in Las Vegas, Nevada."
-          }
-        ]
       }
     },
     {
@@ -2414,20 +1896,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Pat Cummins's five-wicket showcase on December 8, 2021 announced a bold new era for Australian cricket. By bowling England out for 147 on the opening day of his Test captaincy debut at the Gabba, Cummins turned preseason skepticism into instant Ashes command.",
-        faqs: [
-          {
-            question: "What bowling figures did Pat Cummins achieve on December 8, 2021?",
-            answer: "Pat Cummins recorded figures of 5 wickets for 38 runs from 13.1 overs in England's first innings of 147 all out."
-          },
-          {
-            question: "What happened on the very first ball of the 2021 Ashes at the Gabba?",
-            answer: "Australian left-arm fast bowler Mitchell Starc bowled English opener Rory Burns around his legs with the opening delivery of the series."
-          },
-          {
-            question: "Why did play end early on Day 1 of the Brisbane Ashes Test?",
-            answer: "Heavy afternoon rain and thunderstorms arrived during the tea interval, washing out the entire final session before Australia batted."
-          }
-        ]
       }
     }
   ],
@@ -2479,20 +1947,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Born at Linlithgow Palace on December 8, 1542, Mary Stuart wore Scotland's crown within a week of birth and briefly ruled as Queen of France before civil war ended her Scottish reign. Though Queen Elizabeth I ordered her execution at Fotheringhay in 1587, Mary's son James united the Scottish and English thrones sixteen years later.",
-        faqs: [
-          {
-            question: "How old was Mary, Queen of Scots when she became monarch?",
-            answer: "She inherited the Scottish throne at six days old on December 14, 1542 following the death of her father King James V."
-          },
-          {
-            question: "Why was Mary, Queen of Scots executed in England in 1587?",
-            answer: "After nineteen years in English confinement, she was convicted of treason for approving ciphered letters connected to the 1586 Babington Plot against Queen Elizabeth I."
-          },
-          {
-            question: "Who succeeded Queen Elizabeth I on the English throne in 1603?",
-            answer: "Mary's son King James VI of Scotland became King James I of England, uniting both crowns."
-          }
-        ]
       }
     },
     {
@@ -2542,20 +1996,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Born in Westborough, Massachusetts on December 8, 1765, Eli Whitney engineered two pillars of nineteenth-century American economy across opposite regions. His 1793 cotton gin fueled Southern cotton agriculture while his New Haven armory accelerated precision American metalworking before his death in January 1825.",
-        faqs: [
-          {
-            question: "Where did Eli Whitney invent the cotton gin in 1793?",
-            answer: "He designed the working prototype in spring 1793 while staying at Catharine Littlefield Greene's Mulberry Grove plantation near Savannah, Georgia."
-          },
-          {
-            question: "Why did Eli Whitney earn little money directly from his cotton gin?",
-            answer: "Local blacksmiths widely copied his simple machine, and protracted infringement lawsuits in Southern courts consumed most of his partnership's revenue."
-          },
-          {
-            question: "What did historians later discover about Eli Whitney's interchangeable musket parts?",
-            answer: "Close inspection of surviving locks showed early Whitney muskets still relied on hand fitting, while full interchangeability developed later at federal armories like Springfield."
-          }
-        ]
       }
     },
     {
@@ -2605,20 +2045,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Born in Hämeenlinna on December 8, 1865, Jean Sibelius translated Finnish epic poetry and northern forest austerity into symphonic music heard worldwide. Through Finlandia's 1899 defiance under Russian censorship alongside his final thirty quiet years at Ainola, his scores established Finland's lasting cultural stature without needing an Eighth Symphony.",
-        faqs: [
-          {
-            question: "Why was Jean Sibelius's Finlandia written in 1899?",
-            answer: "It originated as the finale to music composed for Helsinki's November 1899 Press Celebrations protesting Russian imperial censorship in Finland."
-          },
-          {
-            question: "What happened to Jean Sibelius's Eighth Symphony?",
-            answer: "After years of delays during the 1930s, the self-critical composer burned his Eighth Symphony drafts inside Ainola's stove in the mid-1940s."
-          },
-          {
-            question: "Where did Jean Sibelius live and compose from 1904 onward?",
-            answer: "He lived at Ainola, a wooden villa built near Lake Tuusula in Järvenpää, Finland, where he died in September 1957."
-          }
-        ]
       }
     },
     {
@@ -2668,20 +2094,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Born in Guanajuato on December 8, 1886, Diego Rivera transformed twentieth-century public painting by reviving fresco techniques for post-revolutionary walls and industrial factories alike. Through Mexico City's National Palace alongside Edsel Ford's Detroit Industry Murals, his vivid visual chronicles outlived political censorship in New York.",
-        faqs: [
-          {
-            question: "Why was Diego Rivera's 1933 Rockefeller Center mural destroyed?",
-            answer: "Nelson Rockefeller ordered the fresco demolished in February 1934 after Rivera refused to remove a portrait of Soviet leader Vladimir Lenin from Man at the Crossroads."
-          },
-          {
-            question: "Which major American museum houses Diego Rivera's Detroit Industry Murals?",
-            answer: "Commissioned by Edsel Ford, his twenty-seven Detroit Industry fresco panels remain installed at the Detroit Institute of Arts."
-          },
-          {
-            question: "Where did Diego Rivera recreate his destroyed Rockefeller mural?",
-            answer: "He repainted the mural inside Mexico City's Palacio de Bellas Artes in 1934 under the title Man, Controller of the Universe."
-          }
-        ]
       }
     },
     {
@@ -2731,20 +2143,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Born in Udaipur on December 8, 1900, Uday Shankar traded London painting studios for international concert halls after dancing alongside Anna Pavlova in 1923. Through his Paris troupe, the Himalayan Almora Culture Centre, and the 1948 film Kalpana, he modernized Indian stage choreography for global audiences.",
-        faqs: [
-          {
-            question: "How did Uday Shankar enter professional dance after studying painting?",
-            answer: "While studying art in London in 1923, he was recruited by Russian ballerina Anna Pavlova to choreograph and perform Indian-themed ballets for her company."
-          },
-          {
-            question: "What was the Uday Shankar India Culture Centre in Almora?",
-            answer: "Founded in 1938 in the Himalayan foothills, it gathered classical masters including Ustad Allauddin Khan and Shankaran Nambudiri to train modern Indian dancers."
-          },
-          {
-            question: "What pioneering dance film did Uday Shankar release in 1948?",
-            answer: "He wrote and directed Kalpana while starring in the 1948 film, creating an experimental cinema milestone built around choreographed sequences and social commentary."
-          }
-        ]
       }
     },
     {
@@ -2794,20 +2192,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Born in Harlem on December 8, 1925, Sammy Davis Jr. rose out of vaudeville backstages to conquer Broadway in Mr. Wonderful and Golden Boy while topping pop charts with 'The Candy Man.' Alongside Rat Pack peers in Las Vegas, he expanded both American variety entertainment and civil rights access across postwar showrooms.",
-        faqs: [
-          {
-            question: "What was Sammy Davis Jr.'s only number-one hit on the US Billboard Hot 100?",
-            answer: "His 1972 recording of 'The Candy Man,' originally written for Willy Wonka & the Chocolate Factory, spent three weeks at number one."
-          },
-          {
-            question: "How did Sammy Davis Jr. lose his left eye in 1954?",
-            answer: "He lost his eye in a near-fatal automobile collision near San Bernardino, California on November 19, 1954 while driving back to Los Angeles."
-          },
-          {
-            question: "Which Broadway musicals earned Sammy Davis Jr. starring acclaim?",
-            answer: "He led the 1956 hit Mr. Wonderful and earned a 1965 Tony Award nomination starring in Clifford Odets's Golden Boy."
-          }
-        ]
       }
     }
   ],
@@ -2859,20 +2243,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Sharmila Tagore remains a towering bridge between Satyajit Ray's realist Bengali cinema and the golden decades of popular Hindi filmmaking. Through National Film Awards alongside public board leadership and recent screen returns in Gulmohar, she has sustained artistic independence across seven decades of Indian cinema.",
-        faqs: [
-          {
-            question: "Which film marked Sharmila Tagore's acting debut?",
-            answer: "She made her screen debut at age fourteen as Aparna in Satyajit Ray's 1959 Bengali classic Apur Sansar opposite Soumitra Chatterjee."
-          },
-          {
-            question: "Which films earned Sharmila Tagore National Film Awards?",
-            answer: "She won the National Film Award for Best Actress for Mausam (1975) and Best Supporting Actress for Abar Aranye (2002)."
-          },
-          {
-            question: "Who did Sharmila Tagore marry in 1968?",
-            answer: "She married Indian cricket captain and former Nawab of Pataudi Mansoor Ali Khan Pataudi in December 1968."
-          }
-        ]
       }
     },
     {
@@ -2922,20 +2292,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Kim Basinger turned teenage stage fright in Athens, Georgia into a lasting screen career spanning New York fashion covers alongside Tim Burton's Gotham City and 1950s Los Angeles noir. Her 1998 Academy Award for L.A. Confidential remains the defining crown of an unyielding Hollywood second act.",
-        faqs: [
-          {
-            question: "Which film won Kim Basinger the Academy Award?",
-            answer: "She won the Oscar for Best Supporting Actress at the 70th Academy Awards in 1998 for playing Lynn Bracken in L.A. Confidential."
-          },
-          {
-            question: "What character did Kim Basinger play in Tim Burton's 1989 Batman?",
-            answer: "She played Gotham Globe photojournalist Vicki Vale opposite Michael Keaton as Batman and Jack Nicholson as the Joker."
-          },
-          {
-            question: "How did Kim Basinger begin her entertainment career before acting?",
-            answer: "After winning Athens Junior Miss, she worked in New York for the Ford Modeling Agency as a major print cover model and Breck Girl."
-          }
-        ]
       }
     },
     {
@@ -2985,20 +2341,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Teri Hatcher turned a spontaneous 1985 audition detour from De Anza College into four decades of crisp television comedy and voice acting. Across 1990s Daily Planet newsrooms alongside Wisteria Lane and Coraline, her career proves how smart comic timing outlasts changing studio trends.",
-        faqs: [
-          {
-            question: "Which two hit TV series made Teri Hatcher famous?",
-            answer: "She starred as Lois Lane in Lois & Clark: The New Adventures of Superman (1993 to 1997) and as Susan Mayer in Desperate Housewives (2004 to 2012)."
-          },
-          {
-            question: "What major award did Teri Hatcher win for Desperate Housewives?",
-            answer: "She won the 2005 Golden Globe Award for Best Actress in a Television Series Musical or Comedy and earned three Screen Actors Guild Awards."
-          },
-          {
-            question: "What dual voice role did Teri Hatcher play in Coraline?",
-            answer: "In the 2009 stop-motion film Coraline, she voiced both Coraline's real mother Mel Jones and the sinister Other Mother."
-          }
-        ]
       }
     },
     {
@@ -3048,20 +2390,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Cristian Castro forged an independent musical voice far beyond his famous Televisa upbringing in Mexico City. Through timeless radio hits including 'No Podrás,' 'Por Amarte Así,' and 'Azul,' plus acclaimed tributes to José José, he remains a central voice in modern Latin romantic pop.",
-        faqs: [
-          {
-            question: "Who are Cristian Castro's famous parents in Mexican entertainment?",
-            answer: "He is the son of renowned Mexican telenovela actress and host Verónica Castro and comedian Manuel 'El Loco' Valdés."
-          },
-          {
-            question: "Which album launched Cristian Castro's pop career in 1992?",
-            answer: "His debut album Agua Nueva (1992) launched his career worldwide behind the hit single 'No Podrás.'"
-          },
-          {
-            question: "What are Cristian Castro's biggest hit songs?",
-            answer: "His signature hits include 'No Podrás' (1992), 'Nunca Voy a Olvidarte' (1993), 'Por Amarte Así' (1999), and 'Azul' (2001)."
-          }
-        ]
       }
     },
     {
@@ -3111,20 +2439,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "From a childhood split between Port of Spain and South Jamaica, Queens, Nicki Minaj built one of modern music's most decorated rap careers. Through Pink Friday, 'Super Bass,' and her record-setting 2023 birthday release Pink Friday 2, she permanently widened commercial boundaries for women across global hip-hop.",
-        faqs: [
-          {
-            question: "Where was Nicki Minaj born before moving to New York?",
-            answer: "Born Onika Tanya Maraj, she was born in Port of Spain, Trinidad and Tobago on December 8, 1982 before moving to Queens, New York at age five."
-          },
-          {
-            question: "Which album did Nicki Minaj release on her birthday in December 2023?",
-            answer: "She released her fifth studio album Pink Friday 2 on December 8, 2023, debuting at number one on the Billboard 200."
-          },
-          {
-            question: "What label signed Nicki Minaj after her 2009 mixtape Beam Me Up Scotty?",
-            answer: "Lil Wayne signed her to Young Money Entertainment in 2009 alongside a joint distribution deal with Republic Records."
-          }
-        ]
       }
     },
     {
@@ -3174,20 +2488,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Raheem Sterling rose out of Kingston neighborhoods and Wembley concrete cages to capture four Premier League titles with Manchester City and eighty-two England caps. Through bold late-career moves to Feyenoord and lasting youth foundation work, his influence reaches well beyond touchlines.",
-        faqs: [
-          {
-            question: "How many Premier League titles did Raheem Sterling win with Manchester City?",
-            answer: "He won four Premier League titles with Manchester City between 2018 and 2022 under manager Pep Guardiola, scoring 131 goals for the club."
-          },
-          {
-            question: "Which club did Raheem Sterling join in February 2026?",
-            answer: "After leaving Chelsea by mutual consent in January 2026, Sterling signed for Dutch Eredivisie club Feyenoord managed by Robin van Persie."
-          },
-          {
-            question: "How many appearances did Raheem Sterling make for England?",
-            answer: "Sterling won 82 senior international caps and scored 20 goals for England between 2012 and 2022, starring at Euro 2020."
-          }
-        ]
       }
     }
   ],
@@ -3242,20 +2542,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "George Boole died in County Cork on December 8, 1864, decades before electrical engineers constructed programmable electronic computers. By translating human logic into binary algebra inside The Laws of Thought and inspiring Claude Shannon's 1937 switching circuit breakthrough, a self-taught Lincoln schoolmaster supplied the mathematical grammar powering modern information technology, honored today in the Boole Library at University College Cork.",
-        faqs: [
-          {
-            question: "What was George Boole's most famous 1854 mathematical work?",
-            answer: "He published An Investigation of the Laws of Thought in 1854, establishing the algebraic system of logic now called Boolean algebra."
-          },
-          {
-            question: "How did George Boole die on December 8, 1864?",
-            answer: "He died of pneumonia in County Cork, Ireland at age forty-nine after walking three miles through heavy rain to deliver a university lecture."
-          },
-          {
-            question: "Who connected George Boole's logic to electronic computing circuits?",
-            answer: "In his 1937 MIT master's thesis, Claude Shannon proved Boolean algebra could govern electrical relay switches, launching digital circuit design."
-          }
-        ]
       }
     },
     {
@@ -3308,20 +2594,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Muhammad Husayn Haykal died in Cairo on December 8, 1956 after transforming modern Arabic prose and serving at the center of Egypt's constitutional politics. Through Zaynab's Dakahlia village fields alongside the editorial desk of Al-Siyasa and the Egyptian Senate podium, his career linked rural realism with modern public debate.",
-        faqs: [
-          {
-            question: "Why is Muhammad Husayn Haykal's novel Zaynab considered historically important?",
-            answer: "Published in 1913 and 1914 under the pen name 'An Egyptian Peasant,' Zaynab is widely recognized as the first modern Arabic and Egyptian novel."
-          },
-          {
-            question: "Which major Egyptian newspaper did Haykal edit starting in 1922?",
-            answer: "He edited Al-Siyasa, the influential daily newspaper and cultural weekly of Egypt's Liberal Constitutionalist Party."
-          },
-          {
-            question: "What senior political offices did Muhammad Husayn Haykal hold in Egypt?",
-            answer: "He served as Minister of Education and later President of the Egyptian Senate between 1945 and 1950."
-          }
-        ]
       }
     },
     {
@@ -3371,20 +2643,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "Golda Meir died in Jerusalem on December 8, 1978 after guiding Israel through early kibbutz labor councils, 1948 statehood diplomacy, and the 1973 Yom Kippur War. Remembered for blunt public resolve alongside sharp wartime accountability debates, her premiership remains a central chapter in modern Middle Eastern political history.",
-        faqs: [
-          {
-            question: "When did Golda Meir serve as Prime Minister of Israel?",
-            answer: "She served as Israel's fourth Prime Minister between March 1969 and June 1974, becoming the nation's first female head of government."
-          },
-          {
-            question: "Where did Golda Meir grow up before moving to Palestine?",
-            answer: "Born in Kiev in 1898, she moved with her family to Milwaukee, Wisconsin in 1906, where she attended school and worked as a public schoolteacher."
-          },
-          {
-            question: "What led to Golda Meir's resignation in 1974?",
-            answer: "Heavy Israeli casualties and intelligence failures surrounding the October 1973 Yom Kippur War sparked fierce public outcry that prompted her resignation in April 1974."
-          }
-        ]
       }
     },
     {
@@ -3434,20 +2692,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "John Lennon was fatally shot outside New York's Dakota apartment building on December 8, 1980 just weeks after launching his Double Fantasy comeback. Across Liverpool's Cavern Club alongside Abbey Road and Central Park's Strawberry Fields, his melodies and plainspoken lyrics remain woven into modern popular music.",
-        faqs: [
-          {
-            question: "What was John Lennon's final album released weeks before his death?",
-            answer: "He released Double Fantasy in November 1980 in collaboration with Yoko Ono, featuring the hit single '(Just Like) Starting Over.'"
-          },
-          {
-            question: "Where was John Lennon fatally shot on December 8, 1980?",
-            answer: "He was shot outside the entrance of his home at The Dakota apartment building on Manhattan's Upper West Side in New York City."
-          },
-          {
-            question: "Which solo album produced John Lennon's famous 1971 peace anthem?",
-            answer: "His 1971 album Imagine introduced its title ballad, written and recorded at his Tittenhurst Park studio in England and New York."
-          }
-        ]
       }
     },
     {
@@ -3497,20 +2741,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "John Glenn died in Columbus, Ohio on December 8, 2016 after ninety-five years spanning Pacific and Korean combat cockpits alongside Friendship 7's three Earth orbits and four terms in the United States Senate. His return to orbit aboard Space Shuttle Discovery at seventy-seven closed an unmatched chapter in American aviation and civic life.",
-        faqs: [
-          {
-            question: "When did John Glenn become the first American to orbit Earth?",
-            answer: "On February 20, 1962, Glenn completed three orbits around Earth in four hours and fifty-five minutes aboard Mercury capsule Friendship 7."
-          },
-          {
-            question: "How long did John Glenn serve in the United States Senate?",
-            answer: "Representing Ohio as a Democrat, he served four consecutive Senate terms starting in December 1974 until retiring in January 1999."
-          },
-          {
-            question: "Why did John Glenn return to space at age seventy-seven in 1998?",
-            answer: "He flew aboard Space Shuttle Discovery on STS-95 in October 1998 as a payload specialist participating in NASA medical research on aging."
-          }
-        ]
       }
     },
     {
@@ -3560,20 +2790,6 @@ export const December8Data: DayData = {
           }
         ],
         conclusion: "General Bipin Rawat died in the Nilgiri Hills on December 8, 2021 while serving as India's inaugural Chief of Defence Staff. Over four decades spanning Himalayan battalions alongside UN peacekeeping in Congo and tri-service defense reform, his tenure reshaped India's modern military structure.",
-        faqs: [
-          {
-            question: "What historic military role did General Bipin Rawat assume on January 1, 2020?",
-            answer: "He became India's inaugural Chief of Defence Staff, tasked with integrating operational command alongside shared logistics and defense procurement across India's Army alongside the Navy and Air Force."
-          },
-          {
-            question: "How did General Bipin Rawat die on December 8, 2021?",
-            answer: "He died when an Indian Air Force Mi-17V5 helicopter crashed in misty terrain near Coonoor, Tamil Nadu while flying toward the Defence Services Staff College at Wellington."
-          },
-          {
-            question: "Which infantry regiment did Bipin Rawat join upon graduating from IMA Dehradun?",
-            answer: "After winning the Sword of Honour in December 1978, he was commissioned into the 5th Battalion, 11 Gorkha Rifles."
-          }
-        ]
       }
     }
   ],

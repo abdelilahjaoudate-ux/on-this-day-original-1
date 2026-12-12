@@ -6,6 +6,8 @@ export interface ArticleEntry {
   slug: string;
   article: ArticleContent;
   imageUrl?: string;
+  ownImageUrl?: string;
+  isPortrait?: boolean;
   category: string;
 }
 
@@ -56,10 +58,13 @@ export function collectDayArticleEntries(dayData: DayData | null | undefined): A
       const slug = ev?.article?.urlSlug ? normalizeSlug(ev.article.urlSlug) : '';
       if (!slug || seenSlugs.has(slug) || !ev.article) continue;
       seenSlugs.add(slug);
+      const ownImg = extractEventImage(ev);
       entries.push({
         slug,
         article: ev.article,
-        imageUrl: extractEventImage(ev) || dayFallbackImage,
+        imageUrl: ownImg || dayFallbackImage,
+        ownImageUrl: ownImg,
+        isPortrait: false,
         category,
       });
     }
@@ -71,10 +76,13 @@ export function collectDayArticleEntries(dayData: DayData | null | undefined): A
       const slug = person?.article?.urlSlug ? normalizeSlug(person.article.urlSlug) : '';
       if (!slug || seenSlugs.has(slug) || !person.article) continue;
       seenSlugs.add(slug);
+      const ownImg = extractPersonImage(person);
       entries.push({
         slug,
         article: person.article,
-        imageUrl: extractPersonImage(person) || dayFallbackImage,
+        imageUrl: ownImg || dayFallbackImage,
+        ownImageUrl: ownImg,
+        isPortrait: true,
         category,
       });
     }
@@ -87,13 +95,6 @@ export function collectDayArticleEntries(dayData: DayData | null | undefined): A
   pushEventList(dayData.crimes, 'Crimes');
   pushEventList(dayData.music, 'Music');
   pushEventList(dayData.sport, 'Sport');
-  pushEventList(dayData.moreEvents, 'General');
-  pushEventList(dayData.moreFirstTimeEver, 'First Time Ever');
-  pushEventList(dayData.moreWar, 'War');
-  pushEventList(dayData.moreFilm, 'Film & TV');
-  pushEventList(dayData.moreCrimes, 'Crimes');
-  pushEventList(dayData.moreMusic, 'Music');
-  pushEventList(dayData.moreSport, 'Sport');
   pushEventList(dayData.recordsBroken, 'Records Broken');
   pushEventList(dayData.sidebar?.inventionArchive, 'Inventions');
   pushEventList(dayData.sidebar?.historicalRecords, 'Historical Records');

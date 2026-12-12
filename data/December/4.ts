@@ -61,20 +61,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When Cardinal Morone closed the final sitting at Trento on December 4, 1563, Catholic bishops had resolved institutional disputes that lingered across three pontificates. By pairing firm doctrinal definitions with strict rules on episcopal residence and seminary training, the council rebuilt parish discipline across Europe and shaped Roman Catholic governance until the twentieth century.",
-        faqs: [
-          {
-            question: "How long did the Council of Trent meet before closing on December 4, 1563?",
-            answer: "The council met intermittently across eighteen years between December 13, 1545 and December 4, 1563, completing twenty-five formal sessions across three separate periods."
-          },
-          {
-            question: "Which buildings in Trento hosted the council's final meetings?",
-            answer: "Working general congregations took place inside the Church of Santa Maria Maggiore, whereas formal solemn sessions including the December 4 closing convened inside the Cathedral of San Vigilius."
-          },
-          {
-            question: "Who led the final diplomatic breakthrough that enabled the council to conclude?",
-            answer: "Papal legate Cardinal Giovanni Morone negotiated compromises with Emperor Ferdinand I and French delegates in 1563 after taking over leadership after Cardinal Ercole Gonzaga died."
-          }
-        ]
       }
     },
     {
@@ -128,20 +114,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "George Washington's parting at Fraunces Tavern on December 4, 1783 dissolved the active fellowship of the Continental Army's high command weeks before his formal resignation in Annapolis. Samuel Fraunces later served as chief steward of Washington's presidential household, while the preserved Long Room remains one of lower Manhattan's surviving historic Revolutionary sites.",
-        faqs: [
-          {
-            question: "Who preserved the main eyewitness account of Washington's farewell on December 4, 1783?",
-            answer: "Colonel Benjamin Tallmadge, a Continental cavalry officer and former intelligence chief, wrote down the detailed account of the Long Room gathering and toast in his personal memoirs."
-          },
-          {
-            question: "Why did Washington leave New York City right after Fraunces Tavern?",
-            answer: "He traveled south to Annapolis, Maryland, where the Confederation Congress was meeting, to settle military accounts and formally resign his commission as commander-in-chief on December 23, 1783."
-          },
-          {
-            question: "Who stepped forward first to embrace Washington after his toast?",
-            answer: "Major General Henry Knox, Washington's artillery commander and close confidant, stood nearest to him and was the first officer to clasp his hand and embrace him."
-          }
-        ]
       }
     },
     {
@@ -193,20 +165,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When Lord William Bentinck signed Regulation XVII in Calcutta on December 4, 1829, British Indian courts abandoned passive supervision of widow immolations in favor of direct criminal prosecution. Upheld by the Privy Council in July 1832 after intense debate between Dharma Sabha petitioners and Rammohun Roy's reform allies, the law ended official toleration for sati across British India.",
-        faqs: [
-          {
-            question: "What penalties did Bengal Regulation XVII of December 4, 1829 impose?",
-            answer: "The law declared sati illegal across the Bengal Presidency and made anyone who aided, abetted, or coerced a widow toward a funeral pyre liable for prosecution on charges of culpable homicide."
-          },
-          {
-            question: "How did Rammohun Roy support the movement against sati?",
-            answer: "Rammohun Roy published Bengali and English treatises proving from ancient Sanskrit scriptures like the Manusmriti that widow burning was neither mandatory nor favored in foundational Hindu law."
-          },
-          {
-            question: "What happened when orthodox groups appealed the ban to London?",
-            answer: "The Dharma Sabha petitioned Britain's Privy Council to overturn Regulation XVII, but the council dismissed the appeal in July 1832 and upheld the prohibition."
-          }
-        ]
       }
     },
     {
@@ -259,20 +217,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Ratified inside the Great Hall of the People on December 4, 1982, China's fourth constitution dismantled Cultural Revolution governance and erected the statutory architecture that anchored decades of economic expansion. Amended five times since its passage, the charter continues to define state institutions and gives China its yearly National Constitution Day.",
-        faqs: [
-          {
-            question: "What was the vote count when China adopted its current constitution on December 4, 1982?",
-            answer: "Out of 3,040 deputies attending the Fifth Session of the Fifth National People's Congress in Beijing, 3,037 voted in favor with three abstentions and zero votes against."
-          },
-          {
-            question: "Who led the committee responsible for drafting the 1982 Chinese Constitution?",
-            answer: "Veteran Communist Party leader Peng Zhen presided over operational drafting as Vice Chairman of the Constitutional Revision Committee across more than two years of work."
-          },
-          {
-            question: "Why is December 4 commemorated as National Constitution Day in China?",
-            answer: "China's National People's Congress designated December 4 as National Constitution Day in 2014 to mark the December 4, 1982 adoption of the country's active constitution."
-          }
-        ]
       }
     },
     {
@@ -324,20 +268,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Although the December 4, 2005 demonstration passed peacefully without arrests, its sheer scale stiffened opposition resolve inside the Legislative Council seventeen days later. By voting down Donald Tsang's reform package on December 21, pro-democracy lawmakers blocked incremental committee expansion and prolonged Hong Kong's standoff over universal suffrage into the next decade.",
-        faqs: [
-          {
-            question: "Why did Hong Kong residents march on December 4, 2005?",
-            answer: "Protesters opposed Chief Executive Donald Tsang's constitutional reform package because it expanded indirect voting committees without establishing any clear date or roadmap toward universal suffrage."
-          },
-          {
-            question: "Which prominent former government official unexpectedly joined the December 4 march?",
-            answer: "Former Chief Secretary Anson Chan, Hong Kong's retired top civil servant, walked in a public protest march for the first time and urged officials to listen to voters."
-          },
-          {
-            question: "What happened to Donald Tsang's reform package after the December 4 protest?",
-            answer: "On December 21, 2005, twenty-four pro-democracy legislators voted against the government's two reform motions, blocking the forty-vote two-thirds majority required for passage."
-          }
-        ]
       }
     },
     {
@@ -388,20 +318,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Signed inside Salt Lake City's Capitol on December 4, 2017, Proclamations 9681 and 9682 stripped monument status from nearly two million acres across Bears Ears and Grand Staircase-Escalante. Even after President Joe Biden restored both monuments' full borders in October 2021, those unprecedented reductions left persistent legal questions over executive authority under the Antiquities Act.",
-        faqs: [
-          {
-            question: "Which two national monuments did President Trump shrink on December 4, 2017?",
-            answer: "President Trump signed proclamations reducing Bears Ears National Monument by roughly eighty-five percent and cutting Grand Staircase-Escalante National Monument nearly in half across southern Utah."
-          },
-          {
-            question: "What federal law formed the center of the legal fight over the December 4 proclamations?",
-            answer: "Lawsuits centered on the Antiquities Act of 1906, with tribal and conservation plaintiffs arguing the statute authorizes presidents to establish monuments but not to shrink or abolish them."
-          },
-          {
-            question: "What happened to the boundaries of Bears Ears and Grand Staircase-Escalante in 2021?",
-            answer: "On October 8, 2021, President Joe Biden signed new proclamations restoring both Utah monuments to their original pre-December 2017 footprints."
-          }
-        ]
       }
     }
   ],
@@ -453,20 +369,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Elected unanimously on December 4, 1154 inside Old St. Peter's Basilica, Pope Adrian IV carried an English village upbringing onto Europe's highest ecclesiastical seat. Though his five-year reign ended at Anagni in September 1159 amid imperial conflict, Nicholas Breakspear stands permanently alone as England's sole pontiff.",
-        faqs: [
-          {
-            question: "When was Nicholas Breakspear elected Pope Adrian IV?",
-            answer: "Cardinals unanimously elected Nicholas Breakspear on December 4, 1154 at Old St. Peter's Basilica in Rome, one day after the death of Pope Anastasius IV."
-          },
-          {
-            question: "What diplomatic work earned Breakspear fame before his papal election?",
-            answer: "Serving as papal legate across Scandinavia between 1152 and 1154, he organized Norway's independent archdiocese at Nidaros in Trondheim and strengthened Nordic ties with Rome."
-          },
-          {
-            question: "Has any other English cardinal been elected pope since 1154?",
-            answer: "No. Nicholas Breakspear remains the first and only English-born pope in the history of the Catholic Church."
-          }
-        ]
       }
     },
     {
@@ -516,20 +418,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When W. S. Bourne printed the inaugural issue of The Observer on December 4, 1791, his risky Sunday experiment nearly collapsed under sixteen hundred pounds of debt within three years. Saved by nineteenth-century proprietors like William Innell Clement at 169 Strand and integrated into Guardian Media Group in 1993, the London title remains the oldest surviving Sunday newspaper in print.",
-        faqs: [
-          {
-            question: "Who founded The Observer on December 4, 1791?",
-            answer: "Irish entrepreneur W. S. Bourne founded The Observer in London, borrowing capital to launch a Sunday broadsheet promising independent weekly news coverage."
-          },
-          {
-            question: "How did The Observer survive its early financial crisis in 1794?",
-            answer: "Facing roughly 1,600 pounds in debt, Bourne received financial help from his brother and accepted subsidies from Prime Minister William Pitt's government in exchange for supportive wartime reporting."
-          },
-          {
-            question: "Which nineteenth-century proprietor modernized The Observer into a commercial force?",
-            answer: "William Innell Clement bought the newspaper in 1814 and moved operations to 169 Strand, introducing breaking late-Saturday dispatches alongside woodcut news illustrations."
-          }
-        ]
       }
     },
     {
@@ -579,20 +467,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When seven Cornell undergraduates voted on December 4, 1906 inside Ithaca to establish Alpha Phi Alpha, they replaced an informal study club with a lasting national brotherhood. Incorporated in January 1908 after expanding onto Howard University's campus in December 1907, the organization anchored African American collegiate advocacy across the twentieth century and continues globally today.",
-        faqs: [
-          {
-            question: "Who were the Seven Jewels who founded Alpha Phi Alpha on December 4, 1906?",
-            answer: "The seven Cornell University founders were Henry Arthur Callis alongside Charles Henry Chapman and Eugene Kinckle Jones, joined by George Biddle Kelley, Nathaniel Allison Murray, Robert Harold Ogle as well as Vertner Woodson Tandy."
-          },
-          {
-            question: "Why did early leader C. C. Poindexter leave before the December 4 vote?",
-            answer: "Poindexter wanted the group to remain a social and literary study club rather than adopting Greek letters and permanent fraternity structure, so he resigned before the remaining seven voted to form Alpha Phi Alpha."
-          },
-          {
-            question: "Where did Alpha Phi Alpha establish its first chapters outside Cornell?",
-            answer: "Fraternity leaders established Beta Chapter at Howard University on December 20, 1907 and Gamma Chapter at Virginia Union University ten days later."
-          }
-        ]
       }
     },
     {
@@ -642,20 +516,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When James McLamore and David Edgerton unlocked the counter at 3090 NW 36th Street on December 4, 1954, their Miami drive-in operated as a struggling Jacksonville franchise plagued by faulty electric broilers. Inventing horizontal gas flame broiling while launching the thirty-seven-cent Whopper in 1957 enabled the partners to scale 274 locations before selling to Pillsbury in 1967, building one of global fast food's largest chains.",
-        faqs: [
-          {
-            question: "Where did the first Miami Burger King open on December 4, 1954?",
-            answer: "James McLamore and David Edgerton opened their inaugural Miami location at 3090 NW 36th Street near Miami International Airport, initially operating as an Insta-Burger King franchise."
-          },
-          {
-            question: "Why did McLamore and Edgerton invent the flame broiler?",
-            answer: "The electric vertical Insta-Broiler suffered chronic grease flare-ups and broken heating elements, prompting Edgerton to design a horizontal gas-fired chain conveyor broiler."
-          },
-          {
-            question: "When was the Whopper introduced and how much did it cost?",
-            answer: "James McLamore introduced the Whopper in 1957 at thirty-seven cents after noticing customers flocking to a local competitor's oversized hamburgers."
-          }
-        ]
       }
     },
     {
@@ -705,20 +565,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Handed down unanimously on December 4, 2000, Bush v. Palm Beach County Canvassing Board marked the first time the United States Supreme Court stepped directly into an active presidential vote tally. By vacating Florida's November 21 recount extension over Article II and federal safe-harbor doubts, the nine justices briefly preserved unanimous consensus days before Bush v. Gore fractured the Court and sealed the 2000 election.",
-        faqs: [
-          {
-            question: "How did the U.S. Supreme Court rule in Bush v. Palm Beach County Canvassing Board on December 4, 2000?",
-            answer: "In a unanimous 9-to-0 per curiam opinion, the Court vacated the Florida Supreme Court's November 21 decision extending recount deadlines and sent the case back to Tallahassee for clarification."
-          },
-          {
-            question: "What constitutional issue troubled the justices in the December 4 ruling?",
-            answer: "Justices questioned whether Florida judges had improperly used the state constitution to alter rules enacted by the Florida Legislature, potentially violating Article II, Section 1, Clause 2 of the U.S. Constitution."
-          },
-          {
-            question: "How did the December 4 decision relate to Bush v. Gore?",
-            answer: "The December 4 ruling was the Court's first intervention and avoided a final merits decision, whereas Bush v. Gore on December 12 halted statewide hand recounts and effectively decided the election."
-          }
-        ]
       }
     },
     {
@@ -768,20 +614,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When Space Shuttle Endeavour lifted off Launch Pad 39A on December 4, 1998, NASA launched more than a 12.8-ton aluminum cylinder inside its payload bay. By successfully berthing the U.S.-built Unity node onto Russia's Zarya block two days later, mission STS-88 inaugurated physical assembly of the International Space Station and initiated an era of continuous multinational spaceflight.",
-        faqs: [
-          {
-            question: "What was the first American-built module of the International Space Station?",
-            answer: "The Unity connecting module (Node 1), launched aboard Space Shuttle Endeavour on December 4, 1998 during mission STS-88, was the first U.S.-built component of the International Space Station."
-          },
-          {
-            question: "How did the STS-88 crew attach Unity to the Russian Zarya module?",
-            answer: "Mission Specialist Nancy Currie used the shuttle's Canadarm robotic arm on December 6, 1998 to grapple Zarya and berth it onto Unity, followed by three spacewalks by Jerry Ross and James Newman to connect forty external power and data cables."
-          },
-          {
-            question: "Who commanded Space Shuttle Endeavour during STS-88 in December 1998?",
-            answer: "NASA astronaut Robert D. Cabana commanded the six-person STS-88 crew, joined by Pilot Frederick Sturckow alongside Mission Specialists Nancy Currie and Jerry Ross as well as James Newman and Russian cosmonaut Sergei Krikalev."
-          }
-        ]
       }
     }
   ],
@@ -833,20 +665,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Combat across the frozen ridges north of Lund ended shortly after sunset on December 4, 1676 with Swedish troops holding a devastated field littered with nearly half of both armies. By riding back to rescue his embattled infantry after scattering the Danish left wing, King Charles XI preserved Swedish control over Scania and established an administrative resolve that reshaped Sweden's standing military system for generations.",
-        faqs: [
-          {
-            question: "Why is the Battle of Lund recorded on both December 4 and December 14, 1676?",
-            answer: "Sweden still followed the Julian calendar in 1676, placing the battle on December 4 Old Style, whereas countries using the Gregorian calendar recorded the same date as December 14."
-          },
-          {
-            question: "How did Swedish troops manage to surprise the Danish camp?",
-            answer: "During an early December freeze, Swedish officers Rutger von Ascheberg and Erik Dahlbergh tested the ice on the Kävlingeån river, enabling Charles XI to march his army across before dawn."
-          },
-          {
-            question: "How heavy were casualties at the Battle of Lund?",
-            answer: "Out of roughly 21,000 combined soldiers engaged, historical estimates indicate Denmark lost 8,000 to 9,000 men and Sweden lost 3,000 to 4,000, roughly half of both armies."
-          }
-        ]
       }
     },
     {
@@ -896,20 +714,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When Tomás de Morla and Fernando de la Vera signed Madrid's capitulation at Chamartín on December 4, 1808, French guns atop the Buen Retiro confirmed Napoleon's swift tactical mastery across central Spain. Yet the emperor's Chamartín Decrees and military occupation failed to subdue the broader population, locking France inside a punishing six-year Peninsular War that drained imperial troops until 1814.",
-        faqs: [
-          {
-            question: "How did French troops force Madrid to surrender on December 4, 1808?",
-            answer: "French artillery secretly deployed thirty guns opposite the Buen Retiro on Madrid's eastern edge, breaching the perimeter and placing the city directly under fire."
-          },
-          {
-            question: "Who signed the Capitulation of Madrid for Spain?",
-            answer: "Spanish military commander Tomás de Morla and civil governor Fernando de la Vera negotiated and signed the surrender with Marshal Louis-Alexandre Berthier at Chamartín."
-          },
-          {
-            question: "What were the Chamartín Decrees issued the same day?",
-            answer: "On December 4, 1808, Napoleon issued decrees abolishing Spanish feudal rights alongside the Inquisition while eliminating internal customs barriers and shrinking monastic houses."
-          }
-        ]
       }
     },
     {
@@ -959,20 +763,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When Union horsemen and infantry burned the Brier Creek spans outside Waynesboro on December 4, 1864, Judson Kilpatrick erased late November setbacks and pushed Joseph Wheeler firmly out of Sherman's path. Securing the northern flank cleared the last active Confederate cavalry barrier between Georgia's interior and Savannah, which fell to Union control less than three weeks later.",
-        faqs: [
-          {
-            question: "Who commanded the opposing forces at the Battle of Waynesboro on December 4, 1864?",
-            answer: "Union forces were led by cavalry Brigadier General Judson Kilpatrick reinforced by infantry under Absalom Baird, while Confederate cavalry was commanded by Major General Joseph Wheeler."
-          },
-          {
-            question: "Why was Waynesboro strategically important during Sherman's March to the Sea?",
-            answer: "Positioned south of Augusta and northwest of Savannah, Waynesboro sat along key rail bridges over Brier Creek; fighting there shielded Sherman's flank while masking whether Union troops targeted Augusta or Savannah."
-          },
-          {
-            question: "What were the casualties and outcome of the Battle of Waynesboro?",
-            answer: "Union troops won the engagement after suffering roughly 190 casualties compared with about 250 Confederate losses, burning the Brier Creek bridges before rejoining Sherman's march toward Savannah."
-          }
-        ]
       }
     },
     {
@@ -1022,20 +812,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When Indian missile boats turned south away from burning Keamari oil tanks early on December 5 after launching Operation Trident on December 4, 1971, naval combat across South Asia entered the missile age. Sinking multiple Pakistani warships without losing a single Indian sailor crippled West Pakistan's main port logistics and earned December 4 permanent commemoration as Indian Navy Day.",
-        faqs: [
-          {
-            question: "Which Indian warships participated directly in Operation Trident on December 4, 1971?",
-            answer: "The strike group comprised Vidyut-class missile boats INS Nipat alongside INS Nirghat and INS Veer escorted by anti-submarine corvettes INS Kiltan and INS Katchall plus fleet tanker INS Poshak."
-          },
-          {
-            question: "What Pakistani vessels and facilities were hit during Operation Trident?",
-            answer: "Indian Styx missiles sank destroyer PNS Khaibar as well as minesweeper PNS Muhafiz while destroying ammunition carrier MV Venus Challenger; missiles also severely damaged destroyer PNS Shah Jahan and ignited Keamari oil storage tanks."
-          },
-          {
-            question: "Why does India celebrate Navy Day on December 4?",
-            answer: "India observes Navy Day each December 4 to commemorate the start of Operation Trident in 1971, honoring the missile boat strike on Karachi harbor completed without Indian casualties."
-          }
-        ]
       }
     },
     {
@@ -1085,20 +861,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Unanimous ministerial approval in Brussels on December 4, 2012 transformed Turkey's Article 4 security appeal into an active multinational Patriot defense shield covering Adana alongside Kahramanmaraş and Gaziantep. By committing six allied batteries strictly to territorial defense without enforcing an offensive no-fly zone, NATO reinforced Turkish deterrence along the Syrian frontier while containing direct alliance entanglement.",
-        faqs: [
-          {
-            question: "Which countries provided Patriot missile batteries to Turkey after December 4, 2012?",
-            answer: "Germany alongside the Netherlands and the United States each pledged two Patriot air-defense batteries, deploying six total units across southern Turkey under NATO command."
-          },
-          {
-            question: "Why did NATO emphasize that the Patriot deployment was strictly defensive?",
-            answer: "Alliance leaders clarified that the missiles would solely intercept aircraft or ballistic missiles entering Turkish airspace and would not enforce a no-fly zone or strike targets inside Syria."
-          },
-          {
-            question: "Where in southern Turkey were the NATO Patriot batteries stationed?",
-            answer: "Allied crews deployed batteries around three strategic southern Turkish cities near the Syrian border: Adana alongside Kahramanmaraş and Gaziantep."
-          }
-        ]
       }
     },
     {
@@ -1148,20 +910,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Israel's ground push into Shuja'iyya on December 4, 2023 committed armored and infantry brigades to three grueling weeks of close-range street warfare along Gaza City's eastern boundary. Although the 36th Division dismantled major battalion infrastructure and killed top field commanders before withdrawing on December 26, heavy military casualties alongside tragic friendly-fire losses and severe destruction foreshadowed months of recurring raids across northern Gaza.",
-        faqs: [
-          {
-            question: "Which Israeli military units led the ground offensive into Shuja'iyya on December 4, 2023?",
-            answer: "The offensive was spearheaded by the IDF 36th Division, prominently featuring infantry from the Golani Brigade alongside tanks and combat engineers of the 188th Armored Brigade."
-          },
-          {
-            question: "What happened during the December 13 ambush in Shuja'iyya?",
-            answer: "During house-to-house clearing in the central quarter, Hamas fighters ambushed Golani troops and follow-on rescue teams using concealed explosives and close-range fire, killing ten Israeli soldiers including senior commanders."
-          },
-          {
-            question: "How long did the initial Shuja'iyya ground battle last?",
-            answer: "Heavy urban fighting lasted from December 4 until December 26, 2023, when Israeli forces drew down from the neighborhood, though renewed operations later returned to Shuja'iyya in June 2024."
-          }
-        ]
       }
     }
   ],
@@ -1213,20 +961,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When audiences filed out of Grauman's Egyptian Theatre after the December 4, 1923 premiere of The Ten Commandments, Cecil B. DeMille had proved that grand biblical spectacle combined with cutting-edge optical effects could command unprecedented box-office returns. Financial triumph secured DeMille's lifelong authority inside Hollywood while buried plaster ruins along California's coast waited decades for archaeological recovery.",
-        faqs: [
-          {
-            question: "Where did Cecil B. DeMille's 1923 silent film The Ten Commandments premiere?",
-            answer: "The silent epic held its world premiere on December 4, 1923 at Grauman's Egyptian Theatre on Hollywood Boulevard in Los Angeles, complete with a live stage prologue."
-          },
-          {
-            question: "Where were the ancient Egyptian sets for the 1923 film constructed?",
-            answer: "DeMille's crew built the massive temple walls and plaster sphinxes along California's Guadalupe-Nipomo Dunes, burying the sets beneath sand after filming ended."
-          },
-          {
-            question: "How did the 1923 film use color cinematography?",
-            answer: "Although the modern story used standard black-and-white and tinted nitrate film, major scenes in the biblical Exodus prologue employed early two-color Technicolor Process 2."
-          }
-        ]
       }
     },
     {
@@ -1276,20 +1010,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When A Boy Named Charlie Brown closed its Radio City Music Hall debut on December 4, 1969 with an understated walk back toward Lucy's football, Charles Schulz and Bill Melendez proved quiet character humor belonged on giant cinema screens. Commercial success launched three additional Peanuts theatrical features over the next decade while fixing Vince Guaraldi's score and Charlie Brown's misspelled beagle firmly inside American pop culture.",
-        faqs: [
-          {
-            question: "Who voiced Charlie Brown in the 1969 theatrical film?",
-            answer: "Teenage actor Peter Robbins voiced Charlie Brown for the sixth and final time in A Boy Named Charlie Brown before aging out of the character's voice."
-          },
-          {
-            question: "Which word caused Charlie Brown to lose the National Spelling Bee?",
-            answer: "In an ironic twist referencing his pet dog Snoopy, Charlie Brown lost the championship round after misspelling 'beagle' as B-E-A-G-E-L."
-          },
-          {
-            question: "Who composed the music for A Boy Named Charlie Brown?",
-            answer: "Jazz pianist Vince Guaraldi composed instrumental score themes alongside orchestral conductor John Scott Trotter, while songwriter Rod McKuen wrote the vocal title songs."
-          }
-        ]
       }
     },
     {
@@ -1339,20 +1059,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When On Golden Pond opened in New York theaters on December 4, 1981, audiences witnessed Henry Fonda and Katharine Hepburn share cinema frames for the first and final time. Fueled by deeply personal family reconciliation and radiant Squam Lake photography, the quiet lakeside drama captured three Academy Awards and delivered Henry Fonda his unforgettable crowning screen victory.",
-        faqs: [
-          {
-            question: "Where was On Golden Pond filmed in 1980?",
-            answer: "Although Ernest Thompson's play drew inspiration from Maine's Great Pond, director Mark Rydell filmed the 1981 motion picture on location at Squam Lake near Holderness, New Hampshire."
-          },
-          {
-            question: "How many Academy Awards did On Golden Pond win?",
-            answer: "Out of ten nominations at the 54th Academy Awards, the film won three Oscars: Best Actor for Henry Fonda alongside Best Actress for Katharine Hepburn as well as Best Adapted Screenplay for Ernest Thompson."
-          },
-          {
-            question: "Why was On Golden Pond personally significant for Henry and Jane Fonda?",
-            answer: "Jane Fonda bought the film rights to reunite onscreen with her estranged, ailing father Henry Fonda, whose portrayal of Norman Thayer became his final film role and lone competitive Oscar victory."
-          }
-        ]
       }
     },
     {
@@ -1402,20 +1108,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Broadcast of The National Anthem on December 4, 2011 announced Black Mirror to television audiences without futuristic gadgets or gentle buildup, turning contemporary smartphone virality straight onto Downing Street. Initial shock grew rapidly into international Emmy recognition and Netflix expansion, anchoring Charlie Brooker's dark glass metaphor permanently inside modern television culture.",
-        faqs: [
-          {
-            question: "What was the title and plot of the very first Black Mirror episode?",
-            answer: "Broadcast on December 4, 2011, 'The National Anthem' starred Rory Kinnear as a fictional British Prime Minister blackmailed on social media into performing an obscene live broadcast act to free a kidnapped princess."
-          },
-          {
-            question: "Who created and produced Black Mirror for Channel 4?",
-            answer: "Writer Charlie Brooker created the series alongside executive producer Annabel Jones under production company Zeppotron, with Otto Bathurst directing the opening episode."
-          },
-          {
-            question: "How did Black Mirror evolve after its Channel 4 debut?",
-            answer: "After winning the 2012 International Emmy for Best TV Movie or Mini-Series and airing a second British season plus a 2014 special, the anthology moved onto Netflix in 2016 for worldwide seasons."
-          }
-        ]
       }
     },
     {
@@ -1465,20 +1157,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When Showtime aired the first episode of George & Tammy on December 4, 2022, Jessica Chastain and Michael Shannon turned years of vocal preparation into an unvarnished portrait of Nashville ambition and heartache. Anchored by Georgette Jones's family memoir and live on-set singing, the six-part miniseries earned Emmy nominations alongside Chastain's Screen Actors Guild trophy while honoring country music's most celebrated duet partnership.",
-        faqs: [
-          {
-            question: "What source material inspired the 2022 Showtime series George and Tammy?",
-            answer: "Creator Abe Sylvia adapted the six-episode miniseries largely from The Three of Us: Growing Up with Tammy and George, the 2011 memoir written by daughter Georgette Jones."
-          },
-          {
-            question: "Did Jessica Chastain and Michael Shannon perform their own singing in George and Tammy?",
-            answer: "Yes, both actors underwent intensive training in Nashville with vocal coach Ron Browning and sang their musical numbers live on set during filming."
-          },
-          {
-            question: "Which major awards recognized George and Tammy after its December 2022 premiere?",
-            answer: "Jessica Chastain won the Screen Actors Guild Award for Best Actress in a Limited Series, and both Chastain and Michael Shannon earned Primetime Emmy nominations."
-          }
-        ]
       }
     }
   ],
@@ -1530,20 +1208,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Tweed's quiet walk past careless guards on December 4, 1875 briefly revived Tammany Hall legend yet ended eleven months later when Spanish port officers recognized him through Thomas Nast's ink caricature in Vigo. Returned in naval custody to Ludlow Street Jail, the deposed city boss died behind bars in 1878, closing nineteenth-century America's loudest municipal corruption saga.",
-        faqs: [
-          {
-            question: "How did William 'Boss' Tweed escape custody on December 4, 1875?",
-            answer: "During a supervised carriage outing granted by Ludlow Street Jail guards, Tweed walked upstairs inside his Madison Avenue mansion and slipped away unobserved while escorts waited downstairs."
-          },
-          {
-            question: "How was Boss Tweed finally caught in Spain in 1876?",
-            answer: "Authorities in the port of Vigo, Spain recognized Tweed's distinctive heavy features from a Thomas Nast political cartoon printed in Harper's Weekly and arrested him."
-          },
-          {
-            question: "What happened to William Tweed after he was returned to New York?",
-            answer: "Brought back aboard USS Franklin in November 1876, Tweed was returned to Ludlow Street Jail, where he died of pneumonia on April 12, 1878 at age fifty-five."
-          }
-        ]
       }
     },
     {
@@ -1593,20 +1257,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When Boeing 737-200 Flight 653 plummeted into Tanjung Kupang swampland on December 4, 1977 after fatal cockpit gunfire, Malaysia suffered an aviation tragedy unmatched anywhere in the nation's history. Tightening airport screening permanently afterward could not resolve the mystery of who entered Captain Ganjoor's cockpit over Batu Arang, leaving one hundred victims commemorated jointly in Johor Bahru.",
-        faqs: [
-          {
-            question: "How many people died in the Malaysian Airline System Flight 653 crash?",
-            answer: "All one hundred people aboard the Boeing 737-200 (ninety-three passengers alongside seven crew members) were killed when the jet crashed at Tanjung Kupang on December 4, 1977."
-          },
-          {
-            question: "What did the cockpit voice recorder reveal about Flight 653?",
-            answer: "Investigators heard hijackers seizing control near Kuala Lumpur before gunfire inside the cockpit incapacitated Captain G. K. Ganjoor and First Officer Kamarulzaman Jalil, causing an uncontrolled dive."
-          },
-          {
-            question: "Were the hijackers of Flight 653 ever officially identified?",
-            answer: "No. Despite persistent intelligence suspicion pointing toward the Japanese Red Army, no organization claimed responsibility and official Malaysian inquiries never confirmed the hijackers' identities."
-          }
-        ]
       }
     },
     {
@@ -1656,20 +1306,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When Donald Eugene Webb gunned down Saxonburg Police Chief Gregory Adams on December 4, 1980, neither Butler County deputies nor FBI headquarters imagined the fugitive would vanish less than twenty miles from his Massachusetts hometown. Uncovering his secret closet shelter and backyard grave in Dartmouth in July 2017 ended an agonizing thirty-six-year cold case for Adams's surviving family.",
-        faqs: [
-          {
-            question: "Where did Donald Eugene Webb hide after shooting Police Chief Gregory Adams in 1980?",
-            answer: "Despite twenty-five years on the FBI Ten Most Wanted list, Webb hid in southeastern Massachusetts inside a secret closet room built in his wife Lillian Webb's home in Dartmouth."
-          },
-          {
-            question: "How did law enforcement finally solve the Donald Eugene Webb manhunt in 2017?",
-            answer: "After cold-case leads prompted a civil lawsuit by Chief Adams's widow, investigators uncovered Webb's hidden room in Dartmouth before Lillian Webb led police toward his buried backyard remains under immunity."
-          },
-          {
-            question: "When did Donald Eugene Webb actually die?",
-            answer: "Forensic investigation and family confirmation established that Webb died on December 30, 1999 at age sixty-eight after suffering multiple strokes while still in hiding."
-          }
-        ]
       }
     },
     {
@@ -1719,20 +1355,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Guilty verdicts returned on December 4, 2019 stripped away Mark Sievers's carefully staged Connecticut alibi and confirmed his role directing his wife's 2015 hammer slaying in Bonita Springs. Followed weeks later by a death sentence affirmed unanimously by the Florida Supreme Court in 2022, the verdict ended one of Southwest Florida's most closely watched criminal trials.",
-        faqs: [
-          {
-            question: "What motivated Mark Sievers to plot the murder of Dr. Teresa Sievers?",
-            answer: "Prosecutors presented testimony from co-conspirator Curtis Wayne Wright Jr. proving Sievers wanted to collect over four million dollars in life insurance payouts and prevent a divorce that threatened custody of his children."
-          },
-          {
-            question: "What happened to Mark Sievers's accomplices Curtis Wayne Wright Jr. and Jimmy Ray Rodgers?",
-            answer: "Curtis Wayne Wright Jr. pleaded guilty to second-degree murder and received a twenty-five-year sentence for testifying, while Jimmy Ray Rodgers was convicted and sentenced to life in prison."
-          },
-          {
-            question: "What sentence did Mark Sievers receive after his December 4, 2019 conviction?",
-            answer: "Following a unanimous twelve-to-zero jury penalty recommendation, Judge Bruce Kyle sentenced Mark Sievers to death on January 3, 2020, a ruling later upheld by the Florida Supreme Court in 2022."
-          }
-        ]
       }
     },
     {
@@ -1782,20 +1404,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Brian Thompson's fatal ambush along West 54th Street on December 4, 2024 exposed glaring vulnerabilities around corporate executive security while bringing long-simmering frustration over American insurance practices into sharp public focus. Captured five days later in Altoona, Pennsylvania, Luigi Mangione pleaded guilty to federal stalking resulting in death in August 2026 while awaiting federal sentencing and state double jeopardy rulings.",
-        faqs: [
-          {
-            question: "What happened to UnitedHealthcare CEO Brian Thompson on December 4, 2024?",
-            answer: "At 6:44 a.m., a masked shooter ambushed Brian Thompson along West 54th Street outside the New York Hilton Midtown before fleeing by bicycle into Central Park; Thompson died shortly afterward at a Manhattan hospital."
-          },
-          {
-            question: "Where and how was suspect Luigi Mangione arrested?",
-            answer: "Five days after the shooting, on December 9, 2024, police arrested twenty-six-year-old Luigi Mangione inside a McDonald's in Altoona, Pennsylvania after an employee recognized him from NYPD surveillance images."
-          },
-          {
-            question: "What happened in Luigi Mangione's criminal prosecutions?",
-            answer: "After a judge dismissed federal death-penalty counts in January 2026, Mangione pleaded guilty in August 2026 in Manhattan federal court to interstate stalking resulting in death, pausing his state trial over double jeopardy motions."
-          }
-        ]
       }
     }
   ],
@@ -1847,20 +1455,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Duke Ellington's arrival at Harlem's Cotton Club on December 4, 1927 turned a working Broadway pit band into an unmistakable American musical institution within months. Backed by remote radio hookups and an extraordinary lineup of brass and reed soloists, Ellington gained both national recognition and the financial freedom to build one of jazz history's longest-running composing workshops.",
-        faqs: [
-          {
-            question: "Why did Duke Ellington get the Cotton Club job on December 4, 1927?",
-            answer: "After former Cotton Club director Andy Preer died in May 1927 and King Oliver declined management's pay offer, revue songwriter Jimmy McHugh recommended auditioning Duke Ellington's band."
-          },
-          {
-            question: "How did Cotton Club broadcasts make Duke Ellington famous nationwide?",
-            answer: "Remote wire connections first carried live sets over New York radio station WHN before network broadcasts beamed Ellington's arrangements into homes across the United States."
-          },
-          {
-            question: "Which key musicians played in Duke Ellington's opening Cotton Club band?",
-            answer: "Core players included trumpeter Bubber Miley alongside trombonist Joe 'Tricky Sam' Nanton, baritone saxophonist Harry Carney with bassist Wellman Braud, plus banjoist Fred Guy and drummer Sonny Greer."
-          }
-        ]
       }
     },
     {
@@ -1910,20 +1504,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "What began as a routine Tuesday afternoon session for Carl Perkins inside 706 Union Avenue became rock and roll's best-known unplanned reunion on December 4, 1956. Protected by Jack Clement's continuous tape reel and Bob Johnson's newspaper photograph, those casual hymns and guitar jams preserved a fleeting moment right before Sun Records' four brightest alumni scattered onto separate global careers.",
-        faqs: [
-          {
-            question: "Who were the four musicians in the Million Dollar Quartet on December 4, 1956?",
-            answer: "The gathering at Sun Studio in Memphis brought together Elvis Presley and Carl Perkins alongside Jerry Lee Lewis plus Johnny Cash around one upright piano."
-          },
-          {
-            question: "Why was Elvis Presley at Sun Studio if he had already signed with RCA Victor?",
-            answer: "Presley dropped by 706 Union Avenue casually to visit former producer Sam Phillips while Carl Perkins was recording with Jerry Lee Lewis on piano."
-          },
-          {
-            question: "Why were the Million Dollar Quartet recordings kept unreleased for decades?",
-            answer: "Strict exclusive contract restrictions separating RCA Victor star Elvis Presley from Sun Records artists prevented Sam Phillips from issuing the spontaneous tapes commercially until archival licensing deals in the 1980s."
-          }
-        ]
       }
     },
     {
@@ -1973,20 +1553,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Atop Billboard's Hot 100 on December 4, 1965, The Byrds proved that electric twelve-string rock could carry philosophical folk weight straight onto commercial AM radio. After seventy-eight demanding takes at Columbia Studios, the Los Angeles quintet secured their second chart-topping anthem of 1965 and shaped the sound of California rock for years ahead.",
-        faqs: [
-          {
-            question: "Who originally wrote the music for Turn! Turn! Turn!?",
-            answer: "Folk musician Pete Seeger composed the melody in the late 1950s while adapting lyrics almost verbatim from Chapter 3 of the biblical Book of Ecclesiastes."
-          },
-          {
-            question: "How many studio takes did The Byrds need to record Turn! Turn! Turn!?",
-            answer: "Producer Terry Melcher pushed the band through seventy-eight takes at Columbia Studios in Hollywood in September 1965 before capturing the master single."
-          },
-          {
-            question: "How long did Turn! Turn! Turn! stay at number one on the Billboard Hot 100?",
-            answer: "After hitting number one on December 4, 1965, The Byrds held the top spot for three consecutive weeks."
-          }
-        ]
       }
     },
     {
@@ -2036,20 +1602,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When Epic Records dispatched 'Ain't It Funny' to United States radio on December 4, 2001, few programmers expected a Latin-pop album cut to ignite a historic remix revolution weeks later. By abandoning the original instrumentation for Irv Gotti and Ja Rule's stripped-back 'Murder Remix', Jennifer Lopez locked down six weeks atop the Hot 100 and reshaped how major pop labels approached hip-hop collaborations.",
-        faqs: [
-          {
-            question: "What happened with Ain't It Funny on December 4, 2001?",
-            answer: "On December 4, 2001, Epic Records officially serviced the original Latin-pop version of Jennifer Lopez's 'Ain't It Funny' to United States radio before pivoting weeks later toward the Ja Rule remix."
-          },
-          {
-            question: "How is the Murder Remix different from the original Ain't It Funny?",
-            answer: "Produced by Irv Gotti and 7 Aurelius, the 'Murder Remix' features entirely different lyrics and melody set over a sample of Craig Mack's 'Flava in Ya Ear' alongside verses by Ja Rule and Caddillac Tah."
-          },
-          {
-            question: "How well did Ain't It Funny (Murder Remix) perform on Billboard charts?",
-            answer: "Released in January 2002, the 'Murder Remix' spent six consecutive weeks at number one on the Billboard Hot 100 starting March 9, 2002 and propelled J to tha L-O! The Remixes to number one on the Billboard 200."
-          }
-        ]
       }
     },
     {
@@ -2099,20 +1651,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "KBS2's live broadcast on December 4, 2020 moved Enhypen off survival-show rehearsal sets onto South Korea's flagship Friday music showcase. Anchored by record-setting first-week sales for Border: Day One and rapid international fan mobilization, their 'Given-Taken' stage launched a swift rise toward global arena touring.",
-        faqs: [
-          {
-            question: "What song did Enhypen perform for their Music Bank broadcast debut on December 4, 2020?",
-            answer: "Enhypen performed their debut lead single 'Given-Taken' off their first mini-album Border: Day One during the live December 4, 2020 broadcast on KBS Music Bank."
-          },
-          {
-            question: "How was the seven-member group Enhypen formed before their December 2020 debut?",
-            answer: "The seven members (Jungwon with Heeseung, Jay with Jake, plus Sunghoon alongside Sunoo and Ni-ki) were selected in September 2020 through the televised survival competition I-Land under Belift Lab."
-          },
-          {
-            question: "How successful was Enhypen's debut album Border: Day One?",
-            answer: "Released on November 30, 2020, Border: Day One sold 280,873 copies in its first week on the Hanteo Chart, setting the highest first-week sales record among 2020 rookie K-pop debuts."
-          }
-        ]
       }
     }
   ],
@@ -2168,20 +1706,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "When Ambrose O'Brien signed the founding charter of Le Club de Hockey Canadien on December 4, 1909, he created an enduring professional counterweight for Montreal's French-speaking public inside a new rival league. Transferred to George Kennedy's Club Athlétique Canadien eleven months later and incorporated into the National Hockey League in 1917, the club remains the oldest continuously operating franchise in professional hockey.",
-        faqs: [
-          {
-            question: "Who founded the Montreal Canadiens on December 4, 1909?",
-            answer: "Ontario mining and railway financier John Ambrose O'Brien founded Le Club de Hockey Canadien on December 4, 1909 at Montreal's Windsor Hotel as a charter franchise of the National Hockey Association."
-          },
-          {
-            question: "Who assembled and coached the Montreal Canadiens' first roster?",
-            answer: "Jack Laviolette served simultaneously as the franchise's first general manager, head coach, and captain, recruiting francophone stars such as Édouard 'Newsy' Lalonde, Didier Pitre, and Joseph Cattarinich."
-          },
-          {
-            question: "How did George Kennedy take ownership of the Montreal Canadiens in 1910?",
-            answer: "Sports promoter George Kennedy, founder of the Club Athlétique Canadien, challenged O'Brien's use of the Canadiens name and bought the franchise with local partners in November 1910 for $7,500."
-          }
-        ]
       }
     },
     {
@@ -2235,20 +1759,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Tiny Thompson's 1 to 0 victory over the Toronto Maple Leafs at Detroit Olympia on December 4, 1938 lifted him past George Hainsworth as the first NHL goaltender to record seventy-five shutouts. Played in just his second start after leaving Boston for Detroit, the game capped a decade of elite goaltending and yielded a lifetime total of eighty-one shutouts that earned Thompson a place in the Hockey Hall of Fame in 1959.",
-        faqs: [
-          {
-            question: "Which team did Tiny Thompson shut out on December 4, 1938 for his 75th NHL shutout?",
-            answer: "Playing in his second game for the Detroit Red Wings, Tiny Thompson shut out the Toronto Maple Leafs 1 to 0 at Detroit Olympia."
-          },
-          {
-            question: "Who scored the lone goal in Detroit's 1 to 0 win on December 4, 1938?",
-            answer: "Detroit forward Modere 'Mud' Bruneteau scored the game-winning goal at 14:33 of the third period off a rebound past Toronto goaltender Turk Broda."
-          },
-          {
-            question: "How many career shutouts did Tiny Thompson finish with in the NHL?",
-            answer: "Thompson retired after the 1939 to 1940 season with 81 career regular-season NHL shutouts, a record that stood until Terry Sawchuk passed him in the 1950s."
-          }
-        ]
       }
     },
     {
@@ -2302,20 +1812,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Floyd Patterson's fourth-round knockout of Tom McNeeley on December 4, 1961 at Maple Leaf Gardens closed the champion's final successful defense of the world heavyweight title. Overmatched yet remarkably stubborn across nearly a dozen trips to the canvas, McNeeley fell before Patterson finally yielded to public pressure to face Sonny Liston ten months later in Chicago.",
-        faqs: [
-          {
-            question: "How many times did Tom McNeeley go down against Floyd Patterson on December 4, 1961?",
-            answer: "Depending on whether slips were counted by referee Jersey Joe Walcott, accounts tally roughly eight to eleven total trips to the canvas by McNeeley before the fourth-round stoppage at 2:51."
-          },
-          {
-            question: "Who fought on the same closed-circuit broadcast card as Patterson vs. McNeeley?",
-            answer: "Top challenger Sonny Liston fought Albert Westphal in Philadelphia on the same closed-circuit card, winning by knockout in 1:58 of the first round."
-          },
-          {
-            question: "Why didn't Floyd Patterson fight Sonny Liston before fighting Tom McNeeley?",
-            answer: "Patterson's manager, Cus D'Amato, refused to match Patterson against Liston due to Liston's ties to organized crime figures, though Patterson overruled D'Amato and fought Liston in 1962."
-          }
-        ]
       }
     },
     {
@@ -2369,20 +1865,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Kobe Bryant's off-balance banked three-pointer at the buzzer on December 4, 2009 delivered a 108 to 107 victory over Dwyane Wade's Miami Heat and pushed the Los Angeles Lakers to eight straight wins. Anchored by thirty-three points from Bryant and Derek Fisher's late three-pointer four seconds earlier, the comeback sustained a championship season that ended with the Lakers beating Boston in the 2010 NBA Finals.",
-        faqs: [
-          {
-            question: "What was the final score when Kobe Bryant hit his buzzer-beater against Miami on December 4, 2009?",
-            answer: "The Los Angeles Lakers defeated the Miami Heat 108 to 107 at Staples Center after Kobe Bryant banked in a contested three-pointer as time expired."
-          },
-          {
-            question: "Who guarded Kobe Bryant on the game-winning shot?",
-            answer: "Miami Heat star Dwyane Wade contested the shot closely after hitting one of two free throws with 3.2 seconds left to put Miami ahead 107 to 105."
-          },
-          {
-            question: "How many points did Kobe Bryant and Dwyane Wade score in the December 4, 2009 game?",
-            answer: "Kobe Bryant scored 33 points with 7 rebounds and 3 assists, while Dwyane Wade recorded 26 points and 9 assists for Miami."
-          }
-        ]
       }
     },
     {
@@ -2436,20 +1918,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Eric Berry's ninety-nine-yard interception return on a failed Atlanta two-point conversion gave the Kansas City Chiefs a 29 to 28 road win on December 4, 2016 and produced the NFL's first game-winning defensive two-point score. Enabled by the league's 2015 conversion rule change, Berry's hometown performance capped a two-year recovery from Hodgkin's lymphoma and helped propel Kansas City to the 2016 AFC West title.",
-        faqs: [
-          {
-            question: "What made Eric Berry's play on December 4, 2016 the first of its kind in NFL history?",
-            answer: "His 99-yard return of an intercepted two-point conversion pass put the Chiefs ahead 29 to 28 with 4:32 left, marking the first game-winning defensive two-point conversion since the NFL changed its rule in 2015."
-          },
-          {
-            question: "What else did Eric Berry do during the December 4, 2016 game in Atlanta?",
-            answer: "In the first half, Berry also intercepted Matt Ryan and returned it 37 yards for a touchdown before handing the football to his mother in the stands in his first game in Atlanta after beating Hodgkin's lymphoma."
-          },
-          {
-            question: "Who threw the passes that Eric Berry intercepted on December 4, 2016?",
-            answer: "Atlanta Falcons quarterback Matt Ryan threw both the first-half interception returned 37 yards for a touchdown and the fourth-quarter two-point attempt that Berry returned 99 yards."
-          }
-        ]
       }
     }
   ],
@@ -2501,20 +1969,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Born in Ecclefechan on December 4, 1795, Thomas Carlyle bridged Scottish moral rigor with European Romantic prose to reshape nineteenth-century historical narrative. Remembered for Sartor Resartus and The French Revolution, his home at Cheyne Row stands preserved today as a center of Victorian literary memory.",
-        faqs: [
-          {
-            question: "What happened to Thomas Carlyle's first manuscript of The French Revolution?",
-            answer: "In March 1835, while philosopher John Stuart Mill was reading the only copy of Volume I, a housemaid mistook the pages for waste paper and burned them, forcing Carlyle to rewrite the volume from scratch."
-          },
-          {
-            question: "What is Thomas Carlyle's book Sartor Resartus about?",
-            answer: "Published serially in 1833 and 1834, Sartor Resartus poses as a commentary on a fictional German professor's 'philosophy of clothes' to blend satire, autobiography, and spiritual philosophy."
-          },
-          {
-            question: "Where was Thomas Carlyle buried after his death in 1881?",
-            answer: "Although offered burial inside Westminster Abbey, Carlyle declined and was buried beside his parents in his birthplace of Ecclefechan, Scotland."
-          }
-        ]
       }
     },
     {
@@ -2564,20 +2018,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Born in Moscow on December 4, 1866 Old Style, Wassily Kandinsky led painting beyond literal depiction into pure abstract composition. Through Der Blaue Reiter in Munich and his decade teaching at the Bauhaus, his theoretical writings and canvases permanently expanded modern visual language.",
-        faqs: [
-          {
-            question: "Why are both December 4 and December 16 listed for Wassily Kandinsky's birth date?",
-            answer: "Imperial Russia used the Julian calendar in 1866, making his birth date December 4 Old Style, which equals December 16 in the modern Gregorian calendar."
-          },
-          {
-            question: "What was Der Blaue Reiter founded by Wassily Kandinsky?",
-            answer: "Der Blaue Reiter (The Blue Rider) was an influential expressionist art group and exhibition almanac co-founded in Munich in 1911 by Kandinsky and Franz Marc."
-          },
-          {
-            question: "Which famous German design school did Kandinsky teach at from 1922 to 1933?",
-            answer: "Kandinsky taught color theory and analytical drawing at the Bauhaus in Weimar and Dessau until the Nazi regime forced the school to close in 1933."
-          }
-        ]
       }
     },
     {
@@ -2627,20 +2067,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Born in Jhelum on December 4, 1919, Inder Kumar Gujral guided Indian diplomacy through Cold War Moscow postings toward the 1996 Ganga Water Sharing Treaty and the prime ministership. His five-point Gujral Doctrine left a lasting benchmark in South Asian foreign policy for trust-building among neighboring states.",
-        faqs: [
-          {
-            question: "What is the main principle of the Gujral Doctrine in Indian foreign policy?",
-            answer: "Formulated in 1996, the Gujral Doctrine stated that as South Asia's largest nation, India should grant unilateral concessions to neighbors like Bangladesh, Nepal, Bhutan, Sri Lanka, and the Maldives without insisting on strict reciprocity."
-          },
-          {
-            question: "Why did Inder Kumar Gujral leave the Information and Broadcasting Ministry in 1975?",
-            answer: "He resisted orders to impose rigid press censorship during India's 1975 Emergency, leading to his transfer and subsequent appointment as Ambassador to the Soviet Union."
-          },
-          {
-            question: "When did Inder Kumar Gujral serve as Prime Minister of India?",
-            answer: "Gujral served as India's twelfth Prime Minister from April 21, 1997 until March 19, 1998 at the head of the United Front coalition."
-          }
-        ]
       }
     },
     {
@@ -2690,20 +2116,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Born in Winnipeg on December 4, 1921, Deanna Durbin turned a sudden MGM dismissal into a defining triumph for Universal Pictures through Three Smart Girls and its successors. Retiring voluntarily at twenty-seven to spend sixty quiet years near Paris, she kept her screen legacy untouched by comeback disappointments.",
-        faqs: [
-          {
-            question: "How did Deanna Durbin save Universal Pictures from bankruptcy?",
-            answer: "Her 1936 feature debut Three Smart Girls earned over two million dollars against a modest budget, generating the emergency cash flow that kept Universal out of liquidation."
-          },
-          {
-            question: "Which major award did Deanna Durbin receive in 1939?",
-            answer: "She shared a special Academy Juvenile Award (alongside Mickey Rooney) at the eleventh Academy Awards ceremony for bringing youth onto the screen."
-          },
-          {
-            question: "Why did Deanna Durbin disappear from Hollywood after 1948?",
-            answer: "Weary of repetitive studio scripts, she retired at twenty-seven following For the Love of Mary, married French director Charles Henri David in 1950, and lived privately in France."
-          }
-        ]
       }
     },
     {
@@ -2753,20 +2165,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Born in Edinburgh on December 4, 1930, Ronnie Corbett carried cabaret discipline and quiet verbal wit onto BBC One across sixteen seasons of The Two Ronnies. Remembered equally for 'Four Candles' and his meandering armchair tales, he left a cherished standard for British family comedy.",
-        faqs: [
-          {
-            question: "Which sketch from The Two Ronnies became Ronnie Corbett's most famous double act?",
-            answer: "The 1976 'Four Candles' hardware shop sketch, in which Ronnie Corbett plays an increasingly bewildered shopkeeper trying to decode Ronnie Barker's homophone shopping list."
-          },
-          {
-            question: "How did Ronnie Corbett and Ronnie Barker first rise to national television fame together?",
-            answer: "Both appeared together in 1966 on David Frost's BBC satire The Frost Report, memorably standing alongside John Cleese in the famous British class-system height sketch."
-          },
-          {
-            question: "What BBC sitcom did Ronnie Corbett star in during the 1980s?",
-            answer: "From 1981 to 1988, Corbett starred as middle-aged librarian Timothy Lumsden in the hit BBC situation comedy Sorry!."
-          }
-        ]
       }
     },
     {
@@ -2816,20 +2214,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Born in Inglewood on December 4, 1944, Dennis Wilson pushed his brothers to turn California surf culture into pop history before maturing into a soulful songwriter in his own right. Remembered for 'Forever' and his acclaimed 1977 solo album Pacific Ocean Blue, his legacy grew steadily following his tragic December 1983 death in Marina del Rey.",
-        faqs: [
-          {
-            question: "How did Dennis Wilson inspire The Beach Boys' surf music identity?",
-            answer: "As the only actual surfer in the band, Dennis suggested in 1961 that his brothers write a song about surfing, sparking their debut single 'Surfin'' and launching their California image."
-          },
-          {
-            question: "What was the title of Dennis Wilson's acclaimed 1977 solo album?",
-            answer: "Released in August 1977, his solo debut album was titled Pacific Ocean Blue, featuring tracks such as 'River Song' and 'Thoughts of You'."
-          },
-          {
-            question: "How did Dennis Wilson die in December 1983?",
-            answer: "He drowned at age thirty-nine on December 28, 1983 while diving in cold water off a friend's boat in Marina del Rey, California, and was later buried at sea."
-          }
-        ]
       }
     }
   ],
@@ -2881,20 +2265,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Born in Los Angeles on December 4, 1949, Jeff Bridges transformed a second-generation Hollywood start into one of American cinema's most versatile careers. Across The Last Picture Show, The Big Lebowski, and his Oscar-winning turn in Crazy Heart, his relaxed command on screen kept audiences returning across seven decades.",
-        faqs: [
-          {
-            question: "Which movie won Jeff Bridges his Academy Award for Best Actor?",
-            answer: "Jeff Bridges won the Best Actor Oscar at the 82nd Academy Awards in March 2010 for playing washed-up country musician Otis 'Bad' Blake in the 2009 drama Crazy Heart."
-          },
-          {
-            question: "What role made Jeff Bridges a cult comedy icon in 1998?",
-            answer: "He starred as unemployed Los Angeles bowler Jeffrey 'The Dude' Lebowski in Joel and Ethan Coen's neo-noir comedy The Big Lebowski."
-          },
-          {
-            question: "How many Academy Award nominations has Jeff Bridges received?",
-            answer: "Bridges has received seven Academy Award nominations spanning The Last Picture Show (1971), Thunderbolt and Lightfoot (1974), Starman (1984), The Contender (2000), Crazy Heart (2009), True Grit (2010), and Hell or High Water (2016)."
-          }
-        ]
       }
     },
     {
@@ -2944,20 +2314,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Born in Luhansk on December 4, 1963, Sergey Bubka turned sprint speed and technical precision under Vitaly Petrov into thirty-five pole vault world records. Across his historic 6.00-meter clearance in Paris and six consecutive World Championship titles, his height benchmarks stood unbroken for more than two decades.",
-        faqs: [
-          {
-            question: "How many times did Sergey Bubka break the pole vault world record?",
-            answer: "Bubka set thirty-five world records during his career, comprising seventeen outdoor records and eighteen indoor records."
-          },
-          {
-            question: "When and where did Sergey Bubka first clear six meters?",
-            answer: "He became the first pole vaulter in history to clear 6.00 meters on July 13, 1985 at Stade Jean Bouin in Paris, France."
-          },
-          {
-            question: "How long did Sergey Bubka's outdoor world record of 6.14 meters stand?",
-            answer: "Set on July 31, 1994 in Sestriere, Italy, his 6.14-meter outdoor world record stood for twenty-six years until Armand Duplantis cleared 6.15 meters in 2020."
-          }
-        ]
       }
     },
     {
@@ -3007,20 +2363,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Born in Brooklyn on December 4, 1964, Marisa Tomei proved far more versatile than any single comic breakout could contain. Earning three Academy Award nominations while keeping ties to New York theater and modern franchise cinema, she turned streetwise precision into a durable acting hallmark.",
-        faqs: [
-          {
-            question: "What role earned Marisa Tomei her Academy Award in 1993?",
-            answer: "She won the Academy Award for Best Supporting Actress for playing Brooklyn automotive expert Mona Lisa Vito in the 1992 courtroom comedy My Cousin Vinny."
-          },
-          {
-            question: "Which films brought Marisa Tomei her second and third Oscar nominations?",
-            answer: "Tomei received additional Best Supporting Actress Oscar nominations for Todd Field's In the Bedroom (2001) and Darren Aronofsky's The Wrestler (2008)."
-          },
-          {
-            question: "Which Marvel character did Marisa Tomei play starting in 2016?",
-            answer: "She portrayed Aunt May Parker opposite Tom Holland across Captain America: Civil War and three Spider-Man feature films ending with Spider-Man: No Way Home."
-          }
-        ]
       }
     },
     {
@@ -3070,20 +2412,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Born Shawn Carter in Brooklyn on December 4, 1969, Jay-Z turned early label rejections into independent ownership through Roc-A-Fella Records and Roc Nation. With twenty-five Grammy Awards, fourteen number-one solo albums, and a pioneering business portfolio, he permanently expanded what a hip-hop artist could build.",
-        faqs: [
-          {
-            question: "Why did Jay-Z co-found Roc-A-Fella Records in 1995?",
-            answer: "After major labels declined to sign him, Jay-Z joined Damon Dash and Kareem 'Biggs' Burke to start Roc-A-Fella Records so they could release and control his 1996 debut album Reasonable Doubt."
-          },
-          {
-            question: "Which milestone made Jay-Z enter Forbes history in June 2019?",
-            answer: "In June 2019, Forbes magazine formally recognized Jay-Z as hip-hop's first billionaire based on stakes in Roc Nation, Armand de Brignac, D'Ussé, Tidal, real estate, and his music catalog."
-          },
-          {
-            question: "Which two music halls of fame inducted Jay-Z in 2017 and 2021?",
-            answer: "He became the first rapper inducted into the Songwriters Hall of Fame in 2017 and entered the Rock and Roll Hall of Fame in 2021."
-          }
-        ]
       }
     },
     {
@@ -3133,20 +2461,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Born in Inglewood on December 4, 1973, Tyra Banks followed a twenty-five-show Paris debut with historic GQ and Sports Illustrated covers before transforming television reality competition. Through America's Next Top Model and two Daytime Emmy honors, she built lasting influence behind the camera as well as in front of it.",
-        faqs: [
-          {
-            question: "What magazine cover barriers did Tyra Banks break in 1996 and 1997?",
-            answer: "She became the first African American woman featured on the cover of GQ in 1996 and the first to appear solo on the Sports Illustrated Swimsuit Issue cover in 1997."
-          },
-          {
-            question: "When did Tyra Banks launch America's Next Top Model?",
-            answer: "Banks created, executive produced, and began hosting America's Next Top Model in May 2003 on UPN, anchoring twenty-two cycles through 2015 and returning for Cycle 24."
-          },
-          {
-            question: "How many Daytime Emmy Awards did The Tyra Banks Show win?",
-            answer: "The Tyra Banks Show won two consecutive Daytime Emmy Awards for Outstanding Talk Show Informative in 2008 and 2009."
-          }
-        ]
       }
     },
     {
@@ -3196,20 +2510,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Born Kim Seok-jin in Anyang on December 4, 1992, Jin transformed an unexpected street scouting into a defining vocal career with BTS and on international solo charts. Following The Astronaut, military service, and solo mini-albums Happy and Echo, he remained a central voice in modern Korean pop.",
-        faqs: [
-          {
-            question: "How was Jin of BTS originally discovered by Big Hit Entertainment?",
-            answer: "While studying film and acting at Konkuk University, Jin was spotted on the street by a Big Hit Entertainment casting agent as he got off a bus and invited to audition."
-          },
-          {
-            question: "Which band co-wrote Jin's 2022 solo single The Astronaut?",
-            answer: "British rock band Coldplay co-wrote The Astronaut with Jin, and he performed the song live alongside them in Buenos Aires in October 2022."
-          },
-          {
-            question: "What were Jin's first major solo musical releases after completing military service in 2024?",
-            answer: "After his June 2024 discharge, Jin released his debut solo mini-album Happy in November 2024 followed by his second EP Echo in 2025."
-          }
-        ]
       }
     }
   ],
@@ -3261,20 +2561,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Dying in Nishapur on December 4, 1131, Omar Khayyam united mathematical rigor with poetic curiosity across eleven centuries of human memory. Solving cubic equations in Samarkand and anchoring the Jalali solar calendar in Isfahan proved just as durable as the Rubáiyát.",
-        faqs: [
-          {
-            question: "What was Omar Khayyam's major contribution to mathematics?",
-            answer: "In his Treatise on Demonstration of Problems of Algebra, Khayyam classified cubic equations systematically and found geometric solutions using intersecting conic sections such as parabolas and circles."
-          },
-          {
-            question: "How accurate was the Jalali calendar overseen by Omar Khayyam?",
-            answer: "Adopted in 1079 under Seljuk Sultan Malik-Shah I, the Jalali solar calendar measured the solar year closely enough to lose only about one day every three thousand seven hundred years."
-          },
-          {
-            question: "Who introduced Omar Khayyam's Rubáiyát poetry to English readers?",
-            answer: "English poet Edward FitzGerald popularized Khayyam's quatrains in the West through his free 1859 translation Rubáiyát of Omar Khayyám."
-          }
-        ]
       }
     },
     {
@@ -3324,20 +2610,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Dying at Hardwick Hall on December 4, 1679, Thomas Hobbes anchored modern Western political philosophy in human psychology rather than mystic inheritance. Through Leviathan, his picture of the social contract forced every later theorist from John Locke onward to answer how security and liberty coexist.",
-        faqs: [
-          {
-            question: "What central argument did Thomas Hobbes present in Leviathan (1651)?",
-            answer: "Hobbes argued that human beings escape the dangerous disorder of a stateless 'state of nature' by forming a social contract that transfers power to a strong, undivided sovereign authority capable of preserving peace."
-          },
-          {
-            question: "Why did Thomas Hobbes spend eleven years in Paris starting in 1640?",
-            answer: "Fearing arrest by Parliament over his royalist-leaning writings before the English Civil War, Hobbes fled to Paris, where he mixed with French philosophers and tutored the future King Charles II."
-          },
-          {
-            question: "Where did Thomas Hobbes live during most of his adult career and final years?",
-            answer: "Apart from his years in continental exile, Hobbes spent most of his adult life in service to the Cavendish family at Chatsworth and Hardwick Hall in Derbyshire."
-          }
-        ]
       }
     },
     {
@@ -3387,20 +2659,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Dying in New York on December 4, 1967, Bert Lahr carried the physical craft of American vaudeville from noisy burlesque halls straight into cinema legend and Broadway drama. Forever cherished as the Cowardly Lion in The Wizard of Oz and admired for Waiting for Godot, he left a comic standard built on genuine vulnerability.",
-        faqs: [
-          {
-            question: "What made filming the Cowardly Lion physically grueling for Bert Lahr?",
-            answer: "Lahr spent hours under intense Technicolor lighting inside a heavy costume made from real lion pelts, with glued facial prosthetics that prevented solid meals during shooting."
-          },
-          {
-            question: "Which famous avant-garde play did Bert Lahr star in on Broadway in 1956?",
-            answer: "Lahr earned wide critical acclaim portraying Estragon in the original 1956 Broadway premiere of Samuel Beckett's Waiting for Godot."
-          },
-          {
-            question: "Which 1964 Broadway musical won Bert Lahr a Tony Award?",
-            answer: "He won the 1964 Tony Award for Best Actor in a Musical for his starring performance in Foxy."
-          }
-        ]
       }
     },
     {
@@ -3450,20 +2708,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Dying in Aldeburgh on December 4, 1976, Benjamin Britten gave twentieth-century English opera its strongest modern repertory through Peter Grimes and Billy Budd while proving pacifist conviction could move vast audiences in the War Requiem. Today Snape Maltings and The Red House preserve the coastal creative world he shaped with Peter Pears.",
-        faqs: [
-          {
-            question: "Which 1945 opera established Benjamin Britten's international fame?",
-            answer: "Peter Grimes, premiered at Sadler's Wells in London in June 1945 with Peter Pears in the title role, restored English opera to the world stage."
-          },
-          {
-            question: "How does Britten's War Requiem combine liturgy with poetry?",
-            answer: "Composed for the 1962 consecration of Coventry Cathedral, the War Requiem alternates Latin Mass prayers for the dead with World War I anti-war poems by Wilfred Owen."
-          },
-          {
-            question: "What historic title did Benjamin Britten receive shortly before his death in 1976?",
-            answer: "Created Baron Britten of Aldeburgh in June 1976, he became the first composer ever granted a life peerage in the British House of Lords."
-          }
-        ]
       }
     },
     {
@@ -3513,20 +2757,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Dying in São Paulo on December 4, 2011 on the afternoon Corinthians lifted Brazil's league trophy, Sócrates left a sporting legacy woven deeply into democratic struggle. Remembered for captaining Brazil's 1982 World Cup side and co-founding Corinthians Democracy, he showed athletes could challenge dictatorship directly from the pitch.",
-        faqs: [
-          {
-            question: "Why was Brazilian footballer Sócrates nicknamed 'O Doutor'?",
-            answer: "He earned the nickname 'O Doutor' (The Doctor) because he studied medicine at the Faculty of Medicine of Ribeirão Preto and graduated as a qualified physician while playing professional football."
-          },
-          {
-            question: "How did Corinthians Democracy operate during the early 1980s?",
-            answer: "Spearheaded by Sócrates and teammates including Wladimir and Casagrande, Corinthians gave players, coaches, and staff equal votes on club schedules and rules while printing pro-democracy slogans on match jerseys."
-          },
-          {
-            question: "What happened at Corinthians on the very day Sócrates died in December 2011?",
-            answer: "Hours after Sócrates passed away on December 4, 2011, Corinthians clinched the Brazilian national championship title and dedicated the trophy to him with raised-fist salutes."
-          }
-        ]
       }
     },
     {
@@ -3576,20 +2806,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Dying in Los Angeles on December 4, 2015, Robert Loggia spent six decades proving how deeply a character actor could anchor American film and television. Whether trading threats with Al Pacino in Scarface or dancing beside Tom Hanks in Big, his unmistakable rasp made even brief appearances unforgettable.",
-        faqs: [
-          {
-            question: "Which movie earned Robert Loggia an Academy Award nomination?",
-            answer: "Loggia received a Best Supporting Actor Oscar nomination for playing tough private investigator Sam Ransom in the 1985 thriller Jagged Edge."
-          },
-          {
-            question: "What joyful scene made Robert Loggia famous to family audiences in 1988?",
-            answer: "As toy executive MacMillan in Big, Loggia danced beside Tom Hanks on FAO Schwarz's giant floor piano playing 'Heart and Soul' and 'Chopsticks.'"
-          },
-          {
-            question: "Which recurring role did Robert Loggia play on The Sopranos in 2004?",
-            answer: "He portrayed aggressive older mob capo Michele 'Feech' La Manna during the fifth season of HBO's The Sopranos."
-          }
-        ]
       }
     }
   ],
@@ -3641,20 +2857,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Dying in Nishapur on December 4, 1131, Omar Khayyam united mathematical rigor with poetic curiosity across eleven centuries of human memory. Solving cubic equations in Samarkand and anchoring the Jalali solar calendar in Isfahan proved just as durable as the Rubáiyát.",
-        faqs: [
-          {
-            question: "What was Omar Khayyam's major contribution to mathematics?",
-            answer: "In his Treatise on Demonstration of Problems of Algebra, Khayyam classified cubic equations systematically and found geometric solutions using intersecting conic sections such as parabolas and circles."
-          },
-          {
-            question: "How accurate was the Jalali calendar overseen by Omar Khayyam?",
-            answer: "Adopted in 1079 under Seljuk Sultan Malik-Shah I, the Jalali solar calendar measured the solar year closely enough to lose only about one day every three thousand seven hundred years."
-          },
-          {
-            question: "Who introduced Omar Khayyam's Rubáiyát poetry to English readers?",
-            answer: "English poet Edward FitzGerald popularized Khayyam's quatrains in the West through his free 1859 translation Rubáiyát of Omar Khayyám."
-          }
-        ]
       }
     },
     {
@@ -3704,20 +2906,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Dying at Hardwick Hall on December 4, 1679, Thomas Hobbes anchored modern Western political philosophy in human psychology rather than mystic inheritance. Through Leviathan, his picture of the social contract forced every later theorist from John Locke onward to answer how security and liberty coexist.",
-        faqs: [
-          {
-            question: "What central argument did Thomas Hobbes present in Leviathan (1651)?",
-            answer: "Hobbes argued that human beings escape the dangerous disorder of a stateless 'state of nature' by forming a social contract that transfers power to a strong, undivided sovereign authority capable of preserving peace."
-          },
-          {
-            question: "Why did Thomas Hobbes spend eleven years in Paris starting in 1640?",
-            answer: "Fearing arrest by Parliament over his royalist-leaning writings before the English Civil War, Hobbes fled to Paris, where he mixed with French philosophers and tutored the future King Charles II."
-          },
-          {
-            question: "Where did Thomas Hobbes live during most of his adult career and final years?",
-            answer: "Apart from his years in continental exile, Hobbes spent most of his adult life in service to the Cavendish family at Chatsworth and Hardwick Hall in Derbyshire."
-          }
-        ]
       }
     },
     {
@@ -3767,20 +2955,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Dying in New York on December 4, 1967, Bert Lahr carried the physical craft of American vaudeville from noisy burlesque halls straight into cinema legend and Broadway drama. Forever cherished as the Cowardly Lion in The Wizard of Oz and admired for Waiting for Godot, he left a comic standard built on genuine vulnerability.",
-        faqs: [
-          {
-            question: "What made filming the Cowardly Lion physically grueling for Bert Lahr?",
-            answer: "Lahr spent hours under intense Technicolor lighting inside a heavy costume made from real lion pelts, with glued facial prosthetics that prevented solid meals during shooting."
-          },
-          {
-            question: "Which famous avant-garde play did Bert Lahr star in on Broadway in 1956?",
-            answer: "Lahr earned wide critical acclaim portraying Estragon in the original 1956 Broadway premiere of Samuel Beckett's Waiting for Godot."
-          },
-          {
-            question: "Which 1964 Broadway musical won Bert Lahr a Tony Award?",
-            answer: "He won the 1964 Tony Award for Best Actor in a Musical for his starring performance in Foxy."
-          }
-        ]
       }
     },
     {
@@ -3830,20 +3004,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Dying in Aldeburgh on December 4, 1976, Benjamin Britten gave twentieth-century English opera its strongest modern repertory through Peter Grimes and Billy Budd while proving pacifist conviction could move vast audiences in the War Requiem. Today Snape Maltings and The Red House preserve the coastal creative world he shaped with Peter Pears.",
-        faqs: [
-          {
-            question: "Which 1945 opera established Benjamin Britten's international fame?",
-            answer: "Peter Grimes, premiered at Sadler's Wells in London in June 1945 with Peter Pears in the title role, restored English opera to the world stage."
-          },
-          {
-            question: "How does Britten's War Requiem combine liturgy with poetry?",
-            answer: "Composed for the 1962 consecration of Coventry Cathedral, the War Requiem alternates Latin Mass prayers for the dead with World War I anti-war poems by Wilfred Owen."
-          },
-          {
-            question: "What historic title did Benjamin Britten receive shortly before his death in 1976?",
-            answer: "Created Baron Britten of Aldeburgh in June 1976, he became the first composer ever granted a life peerage in the British House of Lords."
-          }
-        ]
       }
     },
     {
@@ -3893,20 +3053,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Dying in São Paulo on December 4, 2011 on the afternoon Corinthians lifted Brazil's league trophy, Sócrates left a sporting legacy woven deeply into democratic struggle. Remembered for captaining Brazil's 1982 World Cup side and co-founding Corinthians Democracy, he showed athletes could challenge dictatorship directly from the pitch.",
-        faqs: [
-          {
-            question: "Why was Brazilian footballer Sócrates nicknamed 'O Doutor'?",
-            answer: "He earned the nickname 'O Doutor' (The Doctor) because he studied medicine at the Faculty of Medicine of Ribeirão Preto and graduated as a qualified physician while playing professional football."
-          },
-          {
-            question: "How did Corinthians Democracy operate during the early 1980s?",
-            answer: "Spearheaded by Sócrates and teammates including Wladimir and Casagrande, Corinthians gave players, coaches, and staff equal votes on club schedules and rules while printing pro-democracy slogans on match jerseys."
-          },
-          {
-            question: "What happened at Corinthians on the very day Sócrates died in December 2011?",
-            answer: "Hours after Sócrates passed away on December 4, 2011, Corinthians clinched the Brazilian national championship title and dedicated the trophy to him with raised-fist salutes."
-          }
-        ]
       }
     },
     {
@@ -3956,20 +3102,6 @@ export const December4Data: DayData = {
           }
         ],
         conclusion: "Dying in Los Angeles on December 4, 2015, Robert Loggia spent six decades proving how deeply a character actor could anchor American film and television. Whether trading threats with Al Pacino in Scarface or dancing beside Tom Hanks in Big, his unmistakable rasp made even brief appearances unforgettable.",
-        faqs: [
-          {
-            question: "Which movie earned Robert Loggia an Academy Award nomination?",
-            answer: "Loggia received a Best Supporting Actor Oscar nomination for playing tough private investigator Sam Ransom in the 1985 thriller Jagged Edge."
-          },
-          {
-            question: "What joyful scene made Robert Loggia famous to family audiences in 1988?",
-            answer: "As toy executive MacMillan in Big, Loggia danced beside Tom Hanks on FAO Schwarz's giant floor piano playing 'Heart and Soul' and 'Chopsticks.'"
-          },
-          {
-            question: "Which recurring role did Robert Loggia play on The Sopranos in 2004?",
-            answer: "He portrayed aggressive older mob capo Michele 'Feech' La Manna during the fifth season of HBO's The Sopranos."
-          }
-        ]
       }
     }
   ],

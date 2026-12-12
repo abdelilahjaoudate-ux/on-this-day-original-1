@@ -2,7 +2,7 @@ import { DayData, ArticleContent, HistoricalEvent } from "../types";
 import { DEFAULT_HISTORY_DATA } from "./sharedConstants";
 import { loadDayDataAsync } from "./dayDataLoader";
 import { generateHighQualityFallbackArticle, ensureArticleWordCount, getWordCount } from "./articleGenerator";
-import { normalizeDayDataImages, normalizeEventsListImages } from "./imageUtils";
+import { normalizeDayDataImages } from "./imageUtils";
 
 const dataCache: Record<string, DayData> = {};
 
@@ -172,16 +172,6 @@ export const fetchHistoryData = async (day: string, month: string): Promise<DayD
     date: `${month} ${day}`,
     headline: `${month} ${day} Historical Archive`,
   };
-};
-
-export const fetchMoreEvents = async (day: string, month: string, category: string = "General"): Promise<HistoricalEvent[]> => {
-  const normalizedCategory = category.toLowerCase().replace(/ & /g, '_').replace(/ /g, '_');
-  const cacheKey = `more_events_${normalizedCategory}_${month}_${day}`.toLowerCase();
-
-  const persistent = await getFromPersistentCache(cacheKey);
-  if (persistent) return normalizeEventsListImages(persistent) || [];
-
-  return [];
 };
 
 export const fetchFullArticle = async (

@@ -25,7 +25,6 @@ const Header: React.FC<HeaderProps> = ({
 
   const [selectedDay, setSelectedDay] = useState<string>(normalizedDay);
   const [selectedMonth, setSelectedMonth] = useState<string>(normalizedMonth);
-  const [selectedYear, setSelectedYear] = useState<string>('All Years');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   React.useEffect(() => {
@@ -50,8 +49,6 @@ const Header: React.FC<HeaderProps> = ({
     e.preventDefault();
     onSearch(selectedDay, selectedMonth);
   };
-
-  const years = ['All Years', ...Array.from({ length: 127 }, (_, i) => (2026 - i).toString())];
 
   return (
     <header className="flex flex-col font-sans shrink-0">
@@ -221,11 +218,12 @@ const Header: React.FC<HeaderProps> = ({
              
              <form onSubmit={handleSearch} className="w-full h-auto md:h-[64px] bg-[#23292f]/95 backdrop-blur-sm rounded-[6px] md:rounded-[4px] shadow-2xl flex flex-col md:flex-row items-stretch md:items-center overflow-hidden border border-white/20 transition-colors">
 
-                {/* Day, Month & Year Selects Row (Single horizontal row on mobile, inline flex items on desktop) */}
-                <div className="grid grid-cols-[78px_1fr_1fr] md:contents border-b md:border-b-0 border-white/15">
+                {/* Day & Month Selects Row */}
+                <div className="grid grid-cols-[90px_1fr] md:contents border-b md:border-b-0 border-white/15">
                   {/* Day Select */}
                   <div className="md:flex-[1] h-[46px] md:h-full flex items-center justify-center border-r border-white/15 hover:bg-[#2b3239] cursor-pointer transition-colors relative">
                       <select 
+                          aria-label="Select Day"
                           value={selectedDay}
                           onChange={(e) => setSelectedDay(e.target.value)}
                           className="w-full h-full bg-transparent text-[13.5px] md:text-[15px] text-white/90 appearance-none cursor-pointer focus:outline-none pl-3 pr-6 md:px-4 font-black uppercase tracking-tight"
@@ -238,27 +236,14 @@ const Header: React.FC<HeaderProps> = ({
                   </div>
 
                   {/* Month Select */}
-                  <div className="md:flex-[1.5] h-[46px] md:h-full flex items-center justify-center border-r border-white/15 hover:bg-[#2b3239] cursor-pointer transition-colors relative">
+                  <div className="md:flex-[2] h-[46px] md:h-full flex items-center justify-center hover:bg-[#2b3239] cursor-pointer transition-colors relative">
                       <select 
+                          aria-label="Select Month"
                           value={selectedMonth}
                           onChange={(e) => handleMonthChange(e.target.value)}
                           className="w-full h-full bg-transparent text-[13.5px] md:text-[15px] text-white/90 appearance-none cursor-pointer focus:outline-none pl-3 pr-6 md:px-4 font-black uppercase tracking-tight truncate"
                       >
                           {AVAILABLE_MONTHS.map(m => <option key={m} value={m} className="bg-[#23292f] text-white">{m}</option>)}
-                      </select>
-                      <div className="absolute right-2.5 md:right-3 pointer-events-none text-white/70">
-                          <svg className="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7"></path></svg>
-                      </div>
-                  </div>
-
-                  {/* Year Select (Visual only - search relies on Day and Month) */}
-                  <div className="md:flex-[1.5] h-[46px] md:h-full flex items-center justify-center hover:bg-[#2b3239] cursor-pointer transition-colors relative">
-                      <select 
-                          value={selectedYear}
-                          onChange={(e) => setSelectedYear(e.target.value)}
-                          className="w-full h-full bg-transparent text-[13.5px] md:text-[15px] text-white/90 appearance-none cursor-pointer focus:outline-none pl-3 pr-6 md:px-4 font-black uppercase tracking-tight truncate"
-                      >
-                          {years.map(y => <option key={y} value={y} className="bg-[#23292f] text-white">{y}</option>)}
                       </select>
                       <div className="absolute right-2.5 md:right-3 pointer-events-none text-white/70">
                           <svg className="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7"></path></svg>

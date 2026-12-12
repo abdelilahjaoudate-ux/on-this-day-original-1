@@ -42,11 +42,6 @@ export interface ArticleSection {
   content: string[];
 }
 
-export interface FAQItem {
-  question: string;
-  answer: string;
-}
-
 export interface ArticleContent {
   title: string;
   seoTitle?: string;
@@ -58,9 +53,6 @@ export interface ArticleContent {
   paragraphs?: string[]; // Backward compatibility
   metaDescription?: string;
   urlSlug?: string;
-  faqs?: FAQItem[];
-  internalLinks?: string[];
-  externalSources?: string[];
 }
 
 export interface SavedArticle extends ArticleContent {
@@ -85,13 +77,6 @@ export interface DayData {
   date: string;
   headline: string;
   events: HistoricalEvent[];
-  moreEvents?: HistoricalEvent[];
-  moreFirstTimeEver?: HistoricalEvent[];
-  moreFilm?: HistoricalEvent[];
-  moreMusic?: HistoricalEvent[];
-  moreSport?: HistoricalEvent[];
-  moreWar?: HistoricalEvent[];
-  moreCrimes?: HistoricalEvent[];
   birthdays: HistoricalPerson[];
   celebrities: HistoricalPerson[];
   deaths: HistoricalPerson[];

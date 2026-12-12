@@ -2,12 +2,11 @@ import path from "path";
 import { statSync } from "fs";
 import { DayData, ArticleContent } from "../types";
 import { DECEMBER_DATA } from "../constants";
-import { parseRoute, buildDayPath, buildArchivePath, buildArticlePath } from "./router";
+import { parseRoute, buildDayPath, buildArticlePath } from "./router";
 import {
   buildDaySeoPayload,
   buildArticleSeoPayload,
   extractDayFeaturedImage,
-  cleanPlainText,
 } from "./seo";
 import { normalizeDayDataImages } from "./imageUtils";
 import { findArticleEntryBySlug } from "./articleLookup";
@@ -45,117 +44,6 @@ function serializeInlineJson(value: unknown): string {
     .replace(/\u2029/g, "\\u2029");
 }
 
-function buildNavLinksHtml(): string {
-  const availableNavLinks = Object.keys(DECEMBER_DATA)
-    .sort((a, b) => Number(a) - Number(b))
-    .map((d) => `<a href="/december/${d}">December ${d} in History</a>`)
-    .join(" | ");
-
-  return `<nav aria-label="Historical Calendar Navigation"><a href="/">Today in History</a> | ${availableNavLinks} | <a href="/about">About Us</a> | <a href="/contact">Contact Us</a> | <a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-use">Terms of Use</a> | <a href="/disclaimer">Disclaimer</a></nav>`;
-}
-
-function buildDaySemanticHtml(
-  dayData: DayData | null,
-  month: string,
-  day: string,
-  title: string,
-  description: string,
-  archiveCategory?: string
-): string {
-  const safeHeading = escapeHtml(
-    dayData?.headline && dayData.date !== "Unknown"
-      ? `${dayData.date} in History: ${dayData.headline}`
-      : title
-  );
-  const safeDesc = escapeHtml(description);
-
-  const renderEvents = (heading: string, list: DayData["events"] | undefined) => {
-    if (!list || list.length === 0) return "";
-    const items = list
-      .map((ev) => {
-        const slug = ev.article?.urlSlug;
-        const link = slug
-          ? ` <a href="${buildArticlePath(month, day, slug)}">Read full article</a>`
-          : "";
-        return `<li><strong>${escapeHtml(ev.year)}</strong>: ${escapeHtml(cleanPlainText(ev.text))}${link}</li>`;
-      })
-      .join("");
-    return `<section><h2>${escapeHtml(heading)}</h2><ul>${items}</ul></section>`;
-  };
-
-  const renderPeople = (heading: string, list: DayData["birthdays"] | undefined) => {
-    if (!list || list.length === 0) return "";
-    const items = list
-      .map((p) => {
-        const slug = p.article?.urlSlug;
-        const link = slug
-          ? ` <a href="${buildArticlePath(month, day, slug)}">Biography</a>`
-          : "";
-        return `<li><strong>${escapeHtml(p.name)}</strong>${p.year ? ` (${escapeHtml(p.year)})` : ""}: ${escapeHtml(cleanPlainText(p.description))}${link}</li>`;
-      })
-      .join("");
-    return `<section><h2>${escapeHtml(heading)}</h2><ul>${items}</ul></section>`;
-  };
-
-  if (archiveCategory && dayData) {
-    const categoryMap: Record<string, DayData["events"] | undefined> = {
-      General: dayData.moreEvents || dayData.events,
-      "First Time Ever": dayData.moreFirstTimeEver || dayData.firstTimeEver,
-      War: dayData.moreWar || dayData.war,
-      "Film & TV": dayData.moreFilm || dayData.film,
-      Crimes: dayData.moreCrimes || dayData.crimes,
-      Music: dayData.moreMusic || dayData.music,
-      Sport: dayData.moreSport || dayData.sport,
-    };
-    const list = categoryMap[archiveCategory] || dayData.events;
-    return `<main class="max-w-[1400px] mx-auto px-4 py-8 text-gray-900 dark:text-gray-100"><header><h1>${escapeHtml(`${dayData.date} ${archiveCategory} History`)}</h1><p>${safeDesc}</p></header>${renderEvents(`${archiveCategory} Events on ${dayData.date}`, list)}${buildNavLinksHtml()}</main>`;
-  }
-
-  if (!dayData) {
-    return `<main class="max-w-[1400px] mx-auto px-4 py-8 text-gray-900 dark:text-gray-100"><h1>${safeHeading}</h1><p>${safeDesc}</p>${buildNavLinksHtml()}</main>`;
-  }
-
-  return `<main class="max-w-[1400px] mx-auto px-4 py-8 text-gray-900 dark:text-gray-100"><header><h1>${safeHeading}</h1><p>${safeDesc}</p></header>${renderEvents("Major Historical Events", dayData.events)}${renderEvents("First Time Ever", dayData.firstTimeEver)}${renderEvents("Military & War History", dayData.war)}${renderEvents("Film & Television", dayData.film)}${renderEvents("Crimes & Trials", dayData.crimes)}${renderEvents("Music History", dayData.music)}${renderEvents("Sports History", dayData.sport)}${renderPeople("Famous Birthdays", dayData.birthdays)}${renderPeople("Celebrity Birthdays", dayData.celebrities)}${renderPeople("Famous Deaths", dayData.deaths)}${buildNavLinksHtml()}</main>`;
-}
-
-function buildArticleSemanticHtml(
-  article: ArticleContent,
-  month: string,
-  day: string
-): string {
-  const safeTitle = escapeHtml(article.title);
-  const introParagraphs = (article.introduction || "")
-    .split(/\n\s*\n/)
-    .filter(Boolean)
-    .map((p) => `<p>${escapeHtml(p)}</p>`)
-    .join("");
-  const sectionsHtml = (article.sections || [])
-    .map(
-      (s) =>
-        `<section><h2>${escapeHtml(s.heading)}</h2>${(s.content || [])
-          .map((p) => `<p>${escapeHtml(p)}</p>`)
-          .join("")}</section>`
-    )
-    .join("");
-  const conclusionHtml = article.conclusion
-    ? `<p>${escapeHtml(article.conclusion)}</p>`
-    : "";
-  const faqsHtml = (article.faqs || []).length
-    ? `<section><h2>Frequently Asked Questions</h2>${(article.faqs || [])
-        .map(
-          (f) =>
-            `<div><h3>${escapeHtml(f.question)}</h3><p>${escapeHtml(f.answer)}</p></div>`
-        )
-        .join("")}</section>`
-    : "";
-
-  return `<main class="max-w-[950px] mx-auto px-4 py-8 text-gray-900 dark:text-gray-100"><article><h1>${safeTitle}</h1>${introParagraphs}${sectionsHtml}${conclusionHtml}${faqsHtml}</article><nav aria-label="Breadcrumb"><a href="/">Today in History</a> | <a href="${buildDayPath(month, day)}">${escapeHtml(month)} ${escapeHtml(day)} in History</a> | <a href="/about">About Us</a> | <a href="/contact">Contact Us</a></nav></main>`;
-}
-
-function buildLegalSemanticHtml(page: string, title: string, description: string): string {
-  return `<main class="max-w-[950px] mx-auto px-4 py-8 text-gray-900 dark:text-gray-100"><article><h1>${escapeHtml(title)}</h1><p>${escapeHtml(description)}</p><p>On This Day Archive documents verified historical events, birthdays, deaths, world firsts, and cultural milestones for educational reference.</p></article>${buildNavLinksHtml()}</main>`;
-}
-
 export interface InjectRouteMetadataOptions {
   /**
    * When true (used for static prerendered pages on CDN/Cloudflare Pages),
@@ -174,7 +62,7 @@ export function injectRouteMetadata(
   const parsed = parseRoute(reqPath);
   let statusCode = 200;
   let robotsDirective =
-    "index, follow, max-image-preview:none, max-snippet:-1, max-video-preview:-1";
+    "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
   let ogType = "website";
   let title = "Today in History: On This Day Events, Birthdays & Deaths";
   let description =
@@ -189,7 +77,6 @@ export function injectRouteMetadata(
   let articleForPayload: { month: string; day: string; slug: string; article: ArticleContent } | null = null;
   let initialMonth = "December";
   let initialDay = "1";
-  let semanticBodyHtml = "";
   let jsonLdObj: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -207,7 +94,6 @@ export function injectRouteMetadata(
       "The requested page could not be found. Explore verified daily historical timelines, biographies, and cultural milestones on On This Day Archive.";
     imageAlt = title;
     canonicalPath = parsed.path;
-    semanticBodyHtml = `<main class="max-w-[900px] mx-auto px-4 py-14 text-gray-900 dark:text-gray-100"><h1>Page Not Found</h1><p>${escapeHtml(description)}</p>${buildNavLinksHtml()}</main>`;
     jsonLdObj = {
       "@context": "https://schema.org",
       "@type": "WebPage",
@@ -251,7 +137,6 @@ export function injectRouteMetadata(
     }
     imageAlt = title;
     canonicalPath = `/${parsed.page}`;
-    semanticBodyHtml = buildLegalSemanticHtml(parsed.page, title, description);
     jsonLdObj = {
       "@context": "https://schema.org",
       "@type": "WebPage",
@@ -269,7 +154,7 @@ export function injectRouteMetadata(
       ogType = "article";
       canonicalPath = buildArticlePath(parsed.month, parsed.day, entry.slug);
       const canonicalUrl = `${origin}${canonicalPath}`;
-      const bestImage = entry.imageUrl || extractDayFeaturedImage(dayData) || imageUrl;
+      const bestImage = entry.ownImageUrl || imageUrl;
       imageUrl = bestImage;
       const lastmod = getSingleDayLastmod(parsed.month, parsed.day);
       const seo = buildArticleSeoPayload(
@@ -302,7 +187,6 @@ export function injectRouteMetadata(
       }
       articleMetaTags = ogArticleParts.join("\n    ");
       jsonLdObj = seo.jsonLd;
-      semanticBodyHtml = buildArticleSemanticHtml(entry.article, parsed.month, parsed.day);
       if (options?.compactArticlePayload) {
         articleForPayload = {
           month: parsed.month,
@@ -321,7 +205,6 @@ export function injectRouteMetadata(
         "The requested historical article could not be found. Browse verified daily history events on On This Day Archive.";
       imageAlt = title;
       canonicalPath = reqPath;
-      semanticBodyHtml = `<main class="max-w-[900px] mx-auto px-4 py-14 text-gray-900 dark:text-gray-100"><h1>Article Not Found</h1><p>${escapeHtml(description)}</p><nav><a href="/">Today in History</a> | <a href="${buildDayPath(parsed.month, parsed.day)}">${escapeHtml(parsed.month)} ${escapeHtml(parsed.day)}</a></nav></main>`;
     }
   } else {
     initialMonth = parsed.month;
@@ -329,10 +212,8 @@ export function injectRouteMetadata(
     const dayData = getServerDayData(parsed.month, parsed.day);
     dayDataForPayload = dayData;
     const lastmod = getSingleDayLastmod(parsed.month, parsed.day);
-    const archiveCategory = parsed.type === "archive" ? parsed.category : undefined;
     const seo = buildDaySeoPayload(dayData, parsed.month, parsed.day, origin, {
       isHome: parsed.type === "home",
-      archiveCategory,
       lastmod,
     });
     title = seo.title;
@@ -341,18 +222,8 @@ export function injectRouteMetadata(
     if (seo.imageUrl) imageUrl = seo.imageUrl;
     if (seo.imageAlt) imageAlt = seo.imageAlt;
     jsonLdObj = seo.jsonLd;
-    semanticBodyHtml = buildDaySemanticHtml(
-      dayData,
-      parsed.month,
-      parsed.day,
-      title,
-      description,
-      archiveCategory
-    );
 
-    if (parsed.type === "archive") {
-      canonicalPath = buildArchivePath(parsed.month, parsed.day, parsed.category);
-    } else if (parsed.type === "home") {
+    if (parsed.type === "home") {
       canonicalPath = "/";
     } else {
       canonicalPath = buildDayPath(parsed.month, parsed.day);
@@ -369,7 +240,6 @@ export function injectRouteMetadata(
   const safeImg = escapeHtml(imageUrl);
   const safeImgAlt = escapeHtml(imageAlt);
   const safeJsonLd = JSON.stringify(jsonLdObj).replace(/<\/script/gi, "<\\/script");
-  const noscriptBlock = `<noscript>${semanticBodyHtml}</noscript>`;
 
   const preloadTag =
     (dayDataForPayload || articleForPayload) && imageUrl && statusCode === 200
@@ -419,7 +289,6 @@ export function injectRouteMetadata(
       /<!--SSR_ROOT_START-->[\s\S]*?<!--SSR_ROOT_END-->/i,
       `<!--SSR_ROOT_START--><!--SSR_ROOT_END-->`
     )
-    .replace(/<noscript>[\s\S]*?<\/noscript>|<!--SSR_NOSCRIPT_PLACEHOLDER-->/i, noscriptBlock)
     .replace(
       /<!--SSR_INITIAL_DATA_START-->[\s\S]*?<!--SSR_INITIAL_DATA_END-->|<!--SSR_INITIAL_DATA-->/i,
       `<!--SSR_INITIAL_DATA_START-->${initialDataScript}<!--SSR_INITIAL_DATA_END-->`

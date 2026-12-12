@@ -10,25 +10,20 @@ interface TodayInHistoryProps {
   day: string;
   month: string;
   events: HistoricalEvent[];
-  moreEvents?: HistoricalEvent[];
-  isLoadingMore?: boolean;
   onReadMore: (e: HistoricalEvent) => void;
-  onMoreClick?: () => void;
 }
 
 const TodayInHistory: React.FC<TodayInHistoryProps> = ({ 
   day, 
   month, 
   events, 
-  moreEvents = [], 
-  isLoadingMore = false, 
-  onReadMore, 
-  onMoreClick 
+  onReadMore
 }) => {
   const shortMonth = month.substring(0, 3);
   
   const renderEvent = (event: HistoricalEvent, index: number, isFirst: boolean) => {
     const parsed = extractFeaturedImageFromEvent(event);
+    const hasRealArticle = Boolean(event.article && event.article.urlSlug);
     const shouldRenderFeaturedImage = isFirst && parsed.hasExplicitImage;
     const spacingClass = isFirst
       ? shouldRenderFeaturedImage
@@ -43,13 +38,13 @@ const TodayInHistory: React.FC<TodayInHistoryProps> = ({
         <SmartEventRowWithReadMore
           year={event.year}
           text={parsed.cleanText}
-          onReadMore={() => onReadMore(event)}
-          readMoreHref={event.article?.urlSlug ? buildArticlePath(month, day, event.article.urlSlug) : undefined}
+          onReadMore={hasRealArticle ? () => onReadMore(event) : undefined}
+          readMoreHref={hasRealArticle ? buildArticlePath(month, day, event.article!.urlSlug!) : undefined}
         />
         {shouldRenderFeaturedImage && (
           <FeaturedEventImage
             event={event}
-            onClick={() => onReadMore(event)}
+            onClick={hasRealArticle ? () => onReadMore(event) : undefined}
           />
         )}
       </div>

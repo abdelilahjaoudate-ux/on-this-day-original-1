@@ -52,20 +52,7 @@ export function generateHighQualityFallbackArticle(
     metaDescription: `Factual historical records of ${textClause} on ${month} ${day}, ${year}.`,
     introduction: `On the date of ${month} ${day}, ${year}, the following historical event occurred: ${text}. This record represents a documented occurrence in the history of the year ${year}.`,
     sections,
-    conclusion: `This event is recorded as an authentic occurrence on ${month} ${day}, ${year}.`,
-    faqs: [
-      {
-        question: `What happened on ${month} ${day}, ${year}?`,
-        answer: `${text}`
-      }
-    ],
-    internalLinks: [
-      `Historical Events of ${year}`,
-      `Chronological Archives of ${month}`
-    ],
-    externalSources: [
-      `Official Historical Registry for ${year}`
-    ]
+    conclusion: `This event is recorded as an authentic occurrence on ${month} ${day}, ${year}.`
   };
 
   return article;

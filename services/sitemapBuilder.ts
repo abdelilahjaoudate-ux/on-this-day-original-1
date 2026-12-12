@@ -1,5 +1,5 @@
 import { DayData } from '../types';
-import { buildDayPath, buildArchivePath, buildArticlePath } from './router';
+import { buildDayPath, buildArticlePath } from './router';
 import { collectDayArticleEntries } from './articleLookup';
 
 export interface SitemapMonthDataset {
@@ -87,24 +87,6 @@ export function buildDaysSitemapXml(
       blocks.push(
         `  <url>\n    <loc>${escapeXml(`${cleanOrigin}${buildDayPath(month, day)}`)}</loc>\n    <lastmod>${escapeXml(dayLastmod)}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>`
       );
-
-      const archivePairs: Array<[string, unknown[] | undefined]> = [
-        ['General', dayData.moreEvents],
-        ['First Time Ever', dayData.moreFirstTimeEver],
-        ['War', dayData.moreWar],
-        ['Film & TV', dayData.moreFilm],
-        ['Crimes', dayData.moreCrimes],
-        ['Music', dayData.moreMusic],
-        ['Sport', dayData.moreSport],
-      ];
-
-      for (const [category, list] of archivePairs) {
-        if (list && list.length > 0) {
-          blocks.push(
-            `  <url>\n    <loc>${escapeXml(`${cleanOrigin}${buildArchivePath(month, day, category)}`)}</loc>\n    <lastmod>${escapeXml(dayLastmod)}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.7</priority>\n  </url>`
-          );
-        }
-      }
     }
   }
 

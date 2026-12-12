@@ -63,7 +63,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, onBack, onNavigateLegal }
               </h1>
             </header>
             <p>
-              On This Day Archive started with a simple goal: making historical timelines genuinely enjoyable to read without burying readers in dry textbook jargon. Every calendar page brings together world-changing events, everyday cultural moments, music releases, sports upsets, and the lives of people born or remembered on that date.
+              On This Day Archive started with a simple goal: making historical timelines genuinely enjoyable to read without burying readers in dry textbook jargon. Each daily edition brings together world-changing events, everyday cultural moments, music releases, sports upsets, and the lives of people born or remembered on that date. New calendar editions are researched and published day by day as the archive expands throughout the year.
             </p>
             <h2 className="text-xl font-black text-gray-900 dark:text-white pt-2">
               How We Research &amp; Verify Dates
@@ -132,7 +132,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, onBack, onNavigateLegal }
               </h1>
             </header>
             <p className="text-sm text-gray-500 dark:text-gray-400">
-              Last Updated: November 2026
+              Last Updated: December 2026
             </p>
             <p>
               On This Day Archive respects visitor privacy and is committed to protecting personal information collected while browsing our historical archives.
@@ -169,7 +169,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, onBack, onNavigateLegal }
               </h1>
             </header>
             <p className="text-sm text-gray-500 dark:text-gray-400">
-              Last Updated: November 2026
+              Last Updated: December 2026
             </p>
             <p>
               By accessing and using On This Day Archive, you agree to comply with these Terms of Use and all applicable laws governing educational and informational web resources.
@@ -206,7 +206,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, onBack, onNavigateLegal }
               </h1>
             </header>
             <p className="text-sm text-gray-500 dark:text-gray-400">
-              Last Updated: November 2026
+              Last Updated: December 2026
             </p>
             <h2 className="text-xl font-black text-gray-900 dark:text-white pt-2">
               Image Sources &amp; Open Licenses

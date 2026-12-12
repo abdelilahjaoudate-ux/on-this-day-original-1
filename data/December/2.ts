@@ -60,20 +60,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Tsar Alexander pulled surviving Russian formations eastward across Hungary toward Poland, leaving Emperor Francis II no practical choice except signing the Treaty of Pressburg on December 26, 1805. That settlement stripped Austria of Venetia along with Istria and Dalmatia in favor of Napoleon's Kingdom of Italy while transferring Tyrol to Bavaria. Napoleon soon organized western German states into the Confederation of the Rhine in July 1806, compelling Francis II to dissolve the thousand-year-old Holy Roman Empire weeks later.",
-        faqs: [
-          {
-            question: "Why is the Battle of Austerlitz called the Battle of the Three Emperors?",
-            answer: "The engagement brought together three European monarchs whose forces fought near Slavkov u Brna: Emperor Napoleon I of France, Tsar Alexander I of Russia, and Holy Roman Emperor Francis II."
-          },
-          {
-            question: "How did Marshal Davout help Napoleon win on December 2, 1805?",
-            answer: "Marshal Louis-Nicolas Davout marched III Corps roughly seventy miles from Vienna in two days, arriving along the Goldbach stream in time to hold Telnitz and Sokolnitz against nearly half the allied army."
-          },
-          {
-            question: "Were twenty thousand Russian soldiers really drowned at Satschan pond?",
-            answer: "No. Napoleon's wartime bulletin greatly inflated the drowning toll; draining the shallow ponds later turned up roughly 150 horses, abandoned guns, and only a small number of bodies."
-          }
-        ]
       }
     },
     {
@@ -123,20 +109,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "United States minister Henry Middleton settled the Pacific boundary dispute in Saint Petersburg through the Russo-American Treaty of April 17, 1824, fixing Russian coastal claims north of fifty-four degrees forty minutes latitude while opening northern coastal waters to American trading and fishing vessels for ten years. On December 2, 1845, President James K. Polk revived Monroe's message to oppose European interference over Texas and Oregon. Secretary of State William H. Seward invoked those same December 1823 principles in the 1860s against French troops backing Maximilian in Mexico, cementing the Monroe Doctrine before Theodore Roosevelt's 1904 corollary reshaped its reach across the Western Hemisphere.",
-        faqs: [
-          {
-            question: "Who drafted the core ideas inside the Monroe Doctrine of December 2, 1823?",
-            answer: "Secretary of State John Quincy Adams shaped both the non-colonization clause aimed at Russia and the decision to issue the warning unilaterally rather than jointly with Great Britain."
-          },
-          {
-            question: "Why did Great Britain propose a joint statement against European intervention in 1823?",
-            answer: "British Foreign Secretary George Canning sought to prevent France and Spain from restoring colonial rule in Latin America, which would have closed profitable new markets to British trade."
-          },
-          {
-            question: "Did the Monroe Doctrine demand the end of existing European colonies in the Americas?",
-            answer: "No. President James Monroe explicitly stated that the United States would not interfere with existing European colonies or dependencies already established in the Western Hemisphere."
-          }
-        ]
       }
     },
     {
@@ -186,20 +158,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Nearly three-quarters of the eighty-two men aboard Granma died, went to prison, or scattered within days of reaching Playa Las Coloradas, yet the December 2 landing anchored the armed movement that overturned Batista's dictatorship in 1959. Cuba's government later preserved the sixty-foot cruiser inside a glass pavilion at Havana's Museum of the Revolution, named its Communist Party newspaper after the boat, and established Granma Province around Bayamo and the Niquero landing shore during Cuba's 1976 administrative reorganization.",
-        faqs: [
-          {
-            question: "How did the yacht Granma get its unusual name?",
-            answer: "American businessman Robert Schuyler Erickson originally named the 1943 Wheeler-built cruiser Granma as an affectionate nickname for his second wife, Hazel, before selling the storm-damaged boat in Mexico."
-          },
-          {
-            question: "Why did Fidel Castro miss the November 30 uprising in Santiago de Cuba?",
-            answer: "Severe overcrowding, heavy Gulf storms, mechanical trouble, and a night rescue delay after a navigator fell overboard slowed the voyage from Tuxpan, keeping Granma at sea until December 2."
-          },
-          {
-            question: "How many Granma expedition members actually survived to reach the Sierra Maestra?",
-            answer: "While official revolutionary tradition famously spoke of twelve survivors, independent historians verify that between seventeen and twenty-two of the eighty-two fighters eventually regrouped in the mountains."
-          }
-        ]
       }
     },
     {
@@ -250,20 +208,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Originally written as a five-year transitional charter in 1971, the Provisional Constitution guided federal governance for twenty-five years until the Supreme Council made it permanent in 1996 and confirmed Abu Dhabi as permanent capital. Every December 2 still marks National Day across all seven emirates around the preserved Union House site in Jumeirah, celebrating the 1971 compact that built one of the Arab world's longest-standing federations.",
-        faqs: [
-          {
-            question: "Which six emirates originally signed the union agreement on December 2, 1971?",
-            answer: "Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, and Fujairah signed the founding declaration at Union House in Dubai on December 2, 1971."
-          },
-          {
-            question: "Why did Ras Al Khaimah join the United Arab Emirates two months later?",
-            answer: "Sheikh Saqr bin Mohammad Al Qasimi initially held out following Iranian troop landings on the Tunb islands on November 30, 1971, before signing the union accord on February 10, 1972."
-          },
-          {
-            question: "When did Bahrain and Qatar leave the proposed Gulf federation talks?",
-            answer: "After nine-state constitutional talks deadlocked over representation and capital location, Bahrain declared separate independence on August 15, 1971, and Qatar followed on September 3, 1971."
-          }
-        ]
       }
     },
     {
@@ -313,20 +257,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Royal Air Force aircraft flew hundreds of strike and reconnaissance missions over eastern Syria across the next three years alongside coalition allies until Islamic State lost its final territorial pocket at Baghouz in March 2019. Inside Parliament, Labour's December 2 rupture deepened mistrust between Corbyn's leadership team and moderate MPs, spilling into mass shadow cabinet resignations six months later after Britain's June 2016 European Union referendum.",
-        faqs: [
-          {
-            question: "What was the exact House of Commons vote count on December 2, 2015?",
-            answer: "Lawmakers approved the government motion authorizing airstrikes in Syria by 397 votes to 223, producing a majority of 174 after more than ten hours of debate."
-          },
-          {
-            question: "How many Labour MPs voted in favor of Syria airstrikes against Jeremy Corbyn?",
-            answer: "Under a free vote of conscience, 66 Labour MPs voted in favor of airstrikes alongside the Conservative government, while 153 Labour MPs voted against."
-          },
-          {
-            question: "What targets did the Royal Air Force hit immediately after the vote?",
-            answer: "Within hours of the result, Tornado GR4 jets from RAF Akrotiri in Cyprus bombed six targets inside the Islamic State-controlled Omar oilfield in eastern Syria."
-          }
-        ]
       }
     },
     {
@@ -376,20 +306,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Medical researchers and health ministries treated the December 2 adoption of Recommendation 5.1 as formal United Nations backing for expanding clinical trials and regulated medical programs, helping accelerate national reforms across Morocco alongside Thailand and Germany over following years. Pharmacists and drug regulators welcomed removing the Schedule IV label that had equated medical cannabis with heroin since 1961. Conversely, the decisive defeat of every CBD and extract amendment left global hemp commerce subject to divergent domestic standards while exposing sharp international divisions over adult-use legalization and international drug treaty compliance.",
-        faqs: [
-          {
-            question: "Did the December 2, 2020 UN vote legalize recreational cannabis internationally?",
-            answer: "No. Removing cannabis from Schedule IV recognized its medical utility, while keeping cannabis under Schedule I maintained all international treaty bans on recreational production and trade."
-          },
-          {
-            question: "What was the exact vote count on WHO Recommendation 5.1 in Vienna?",
-            answer: "The fifty-three-member Commission on Narcotic Drugs adopted Recommendation 5.1 by 27 votes in favor, 25 votes against, and 1 abstention cast by Ukraine."
-          },
-          {
-            question: "What happened to the WHO proposal on low-THC CBD products on the same day?",
-            answer: "Recommendation 5.5, which proposed exempting CBD preparations containing no more than 0.2 percent THC from international drug controls, was defeated by 43 votes against to 6 in favor with 4 abstentions."
-          }
-        ]
       }
     }
   ],
@@ -441,20 +357,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Alabama's December 2, 1865 vote sits inside constitutional history both as an essential link in reaching Seward's twenty-seven-state threshold and as stark evidence of white southern resistance to equal citizenship. Federal certification on December 18 ended chattel slavery nationwide, yet the Montgomery proviso foreshadowed the fierce struggle over civil rights that compelled Congress to draft the Fourteenth and Fifteenth Amendments and pass a fresh unconditional Alabama ratification in 1868.",
-        faqs: [
-          {
-            question: "Was Alabama actually the 27th state to ratify the Thirteenth Amendment?",
-            answer: "No. On Secretary of State William H. Seward's official December 18, 1865 proclamation, Alabama ranked twenty-fifth, followed by North Carolina as twenty-sixth on December 4 and Georgia as the decisive twenty-seventh state on December 6."
-          },
-          {
-            question: "What controversial restriction did Alabama attach to its 1865 ratification?",
-            answer: "Alabama lawmakers added a proviso stating that ratification did not grant the United States Congress power to legislate over the political status of freedmen inside Alabama."
-          },
-          {
-            question: "Why did Alabama ratify the Thirteenth Amendment a second time in 1868?",
-            answer: "During Congressional Reconstruction in July 1868, a newly elected biracial state legislature passed an unconditional ratification to replace the qualified 1865 resolution."
-          }
-        ]
       }
     },
     {
@@ -504,20 +406,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Mansfield's refusal in December 1962 to validate Saigon's official optimism opened the first major congressional breach inside American Vietnam policy. Although his warnings failed to stop Buddhist street protests, the November 1963 coup against Diệm, or massive American ground deployments under Lyndon Johnson, the Senate Majority Leader maintained his anti-escalation position for thirteen consecutive years until Congress terminated Indochina war funding in the mid-1970s. In later decades, historians credited Mansfield's December 1962 Saigon visit as the opening warning bell inside the Democratic Party's leadership.",
-        faqs: [
-          {
-            question: "Which senators accompanied Mike Mansfield on the December 1962 trip to Saigon?",
-            answer: "The bipartisan four-member delegation consisted of Democratic Senate Majority Leader Mike Mansfield alongside Claiborne Pell of Rhode Island, J. Caleb Boggs of Delaware, and Benjamin A. Smith II of Massachusetts."
-          },
-          {
-            question: "Why did Mike Mansfield's criticism carry unusual influence in Washington?",
-            answer: "Mansfield was a former Far Eastern history professor who had strongly supported President Ngo Dinh Diem in the mid-1950s, making his reversal impossible to dismiss as partisan hostility."
-          },
-          {
-            question: "What did Mansfield tell President Kennedy in his December 18, 1962 report?",
-            answer: "He warned that roughly two billion dollars in aid had left South Vietnam back at the beginning of the beginning and advised Kennedy to reduce rather than expand U.S. commitments."
-          }
-        ]
       }
     },
     {
@@ -567,20 +455,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Deadlock between Bhutto and President Ghulam Ishaq Khan, backed by restless military commanders, broke into open confrontation within twenty months of her inauguration. On August 6, 1990, the president invoked Article 58(2)(b) to dismiss her first government on corruption charges, initiating a turbulent decade in which Bhutto and Nawaz Sharif alternated in office twice before General Pervez Musharraf seized power in October 1999. Her December 1988 oath nevertheless permanently broke the gender barrier at the highest level of Pakistani parliamentary politics.",
-        faqs: [
-          {
-            question: "How old was Benazir Bhutto when she took office on December 2, 1988?",
-            answer: "Born on June 21, 1953, Benazir Bhutto was thirty-five years old when she was sworn in as Prime Minister of Pakistan in Islamabad."
-          },
-          {
-            question: "Which party helped the Pakistan Peoples Party secure a parliamentary majority?",
-            answer: "Because the PPP won a plurality rather than an outright majority in November 1988, Bhutto formed a coalition with the Mohajir Qaumi Movement (later Muttahida Qaumi Movement) and independent lawmakers."
-          },
-          {
-            question: "What constitutional power ended Bhutto's first term in 1990?",
-            answer: "President Ghulam Ishaq Khan used Article 58(2)(b) of Pakistan's constitution, introduced under military rule, to dissolve the National Assembly and dismiss her government on August 6, 1990."
-          }
-        ]
       }
     },
     {
@@ -630,20 +504,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "The swift diplomatic recognition extended by Poland and Canada on December 2 stripped away Washington's hope of salvaging Gorbachev's union treaty and accelerated peaceful Soviet dissolution. Three weeks later, on December 25, 1991, the United States formally recognized independent Ukraine on the same evening Mikhail Gorbachev resigned from the Kremlin presidency and lowered the Soviet flag forever. Decades later, Ukrainians still cite those December 2 cables from Warsaw and Ottawa as decisive international backing at the birth of modern Ukrainian statehood.",
-        faqs: [
-          {
-            question: "Which two countries first recognized Ukraine's independence on December 2, 1991?",
-            answer: "Poland became the first country in the world to extend recognition early on December 2, followed hours later by Canada as the first Western nation outside Eastern Europe."
-          },
-          {
-            question: "What percentage of Ukrainian voters approved independence in the December 1 referendum?",
-            answer: "Official returns showed 90.32 percent of total ballots cast (roughly 92.3 percent of valid ballots) supporting independence, with majorities in every Ukrainian region including Crimea."
-          },
-          {
-            question: "How quickly did the United States recognize Ukraine after Poland and Canada?",
-            answer: "President George H.W. Bush's administration delayed for three weeks until December 25, 1991, the evening Soviet President Mikhail Gorbachev resigned."
-          }
-        ]
       }
     },
     {
@@ -693,20 +553,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Enron's status as America's largest corporate failure lasted barely seven months until telecommunications giant WorldCom filed a 107-billion-dollar Chapter 11 case in July 2002. Kenneth Lay died of heart disease in July 2006 before sentencing, vacating his criminal conviction under federal precedent, while Jeffrey Skilling served more than twelve years in prison as court trustees recovered over twenty-one billion dollars for defrauded creditors. Today, Enron remains the defining textbook case of corporate financial engineering run completely unchecked by regulators and outside auditors across modern American capital markets.",
-        faqs: [
-          {
-            question: "Why did Enron file for bankruptcy in New York instead of Houston?",
-            answer: "Enron filed in the Southern District of New York because a subsidiary was incorporated in New York and Manhattan courts offered deep experience overseeing massive corporate restructurings."
-          },
-          {
-            question: "How large were Enron's reported assets on December 2, 2001?",
-            answer: "Enron listed 63.4 billion dollars in consolidated assets in its Chapter 11 petition, making it the largest U.S. corporate bankruptcy until WorldCom failed in July 2002."
-          },
-          {
-            question: "What federal law passed directly in response to the Enron accounting scandal?",
-            answer: "Congress passed the Sarbanes-Oxley Act in July 2002, tightening federal oversight of corporate audits and holding senior executives accountable for financial disclosures."
-          }
-        ]
       }
     },
     {
@@ -756,20 +602,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Cameroon's triumph in Lusail stood out as one of Qatar 2022's defining upsets even though the team departed immediately after the group stage. Brazil recovered briefly to defeat South Korea 4-1 in the round of sixteen before falling on penalties to Croatia in the quarterfinals, while Morocco went on to become the first African semifinalist in World Cup history days later. Aboubakar returned home as a national hero whose header erased decades of World Cup frustration against Brazil.",
-        faqs: [
-          {
-            question: "Why did Vincent Aboubakar receive a red card right after scoring against Brazil?",
-            answer: "Aboubakar had already been booked in the eighty-first minute, so removing his shirt in celebration triggered a mandatory second yellow card and automatic red card from referee Ismail Elfath."
-          },
-          {
-            question: "Did Cameroon advance to the knockout stage after beating Brazil 1-0?",
-            answer: "No. Switzerland's simultaneous 3-2 victory over Serbia lifted the Swiss to six points alongside Brazil, leaving Cameroon third in Group G with four points."
-          },
-          {
-            question: "Who played in goal for Cameroon against Brazil on December 2, 2022?",
-            answer: "Reserve goalkeeper Devis Epassy started in place of departed starter André Onana and earned Player of the Match honors after making seven saves for a clean sheet."
-          }
-        ]
       }
     }
   ],
@@ -821,20 +653,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "After crushing parliamentary checks through military force, Louis-Napoleon Bonaparte promulgated an authoritarian constitution on January 14, 1852, concentrating legislative initiative and ministerial appointments in the presidency. One year to the day after the December 2 coup, following a second national plebiscite in November 1852, he formally proclaimed the Second French Empire and assumed the title Emperor Napoleon III on December 2, 1852, ruling France until his capture at Sedan during the Franco-Prussian War in 1870.",
-        faqs: [
-          {
-            question: "Why did Louis-Napoleon Bonaparte choose December 2, 1851, for his coup?",
-            answer: "December 2 held immense Bonapartist symbolism as the anniversary of both Napoleon I's 1804 imperial coronation at Notre-Dame and his victory at the Battle of Austerlitz in 1805."
-          },
-          {
-            question: "Why could Louis-Napoleon Bonaparte not run for reelection legally in 1852?",
-            answer: "Article 45 of the 1848 Second Republic constitution barred any incumbent president from serving consecutive terms, and an assembly bill to amend that restriction failed to reach a three-quarters majority in July 1851."
-          },
-          {
-            question: "Who was Alphonse Baudin during the Paris resistance?",
-            answer: "Jean-Baptiste Alphonse Baudin was a republican deputy shot and killed by government troops on December 3, 1851, while defending a barricade on the Rue Sainte-Marguerite in eastern Paris."
-          }
-        ]
       }
     },
     {
@@ -884,20 +702,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Roberts occupied the summit on December 3 and secured the Shutargardan Pass days later before heavy winter snows halted further mountain operations until spring. News of the defeat at Peiwar Kotal alongside the earlier fall of Ali Masjid shattered Emir Sher Ali Khan's authority in Kabul; he fled north toward Afghan Turkestan later in December seeking promised Russian military aid that never arrived, dying near Mazar-i-Sharif in February 1879 while his son Yakub Khan opened peace talks that produced the Treaty of Gandamak in May.",
-        faqs: [
-          {
-            question: "Why did General Frederick Roberts avoid a frontal attack at Peiwar Kotal?",
-            answer: "The main Peiwar Kotal pass sat atop steep forested cliffs defended by entrenched Afghan artillery and stone breastworks, making a direct uphill assault prohibitively costly for his small field force."
-          },
-          {
-            question: "Which regiments led the dawn assault on the Spingawi Kotal?",
-            answer: "The 5th Gurkha Rifles and the 72nd Highlanders spearheaded the December 2 dawn attack over the Spingawi stockades after an eight-hour night march through the mountain gorge."
-          },
-          {
-            question: "What strategic impact did the Battle of Peiwar Kotal have on Afghanistan?",
-            answer: "The victory opened the mountain route toward the Shutargardan Pass and Kabul while breaking Emir Sher Ali Khan's rule, prompting his flight north later in December 1878."
-          }
-        ]
       }
     },
     {
@@ -947,20 +751,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Del Pilar's stand at Tirad Pass failed to halt the American advance permanently, yet those five hours allowed Emilio Aguinaldo to evade capture for another sixteen months until American scouts and Macabebe auxiliaries seized him in Palanan, Isabela, on March 23, 1901. In 1955 the Philippine Congress formally renamed the town of Concepción as Gregorio del Pilar in tribute to the battle, while Filipino historians continue to honor December 2 as a defining rearguard stand of the Philippine-American War.",
-        faqs: [
-          {
-            question: "Why is the Battle of Tirad Pass often compared to Thermopylae?",
-            answer: "Just sixty Filipino defenders held a steep, narrow mountain pass for hours against roughly five hundred pursuing American soldiers until an outflanking trail guided by a local villager exposed their position from above."
-          },
-          {
-            question: "How many Filipino soldiers survived the Battle of Tirad Pass?",
-            answer: "Out of sixty men commanded by General Gregorio del Pilar, fifty-two including del Pilar were killed on December 2, 1899, while only eight escaped eastward to warn Emilio Aguinaldo."
-          },
-          {
-            question: "Did Emilio Aguinaldo escape after Tirad Pass fell?",
-            answer: "Yes. The delaying action gave Aguinaldo enough time to retreat eastward through Cervantes into the Cordillera mountains, evading capture until March 1901 in Palanan."
-          }
-        ]
       }
     },
     {
@@ -1010,20 +800,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Global Cold War diplomacy eventually outgrew the 1954 framework after President Richard Nixon's 1972 visit to Beijing and Washington's strategic pivot toward normalizing ties with the People's Republic of China. Under Article X, which allowed either party to withdraw upon one year's notice, President Jimmy Carter formally notified Taipei of termination on January 1, 1979, ending the pact on January 1, 1980, just months after Congress passed the Taiwan Relations Act of April 1979 to sustain defensive arms sales and informal security ties.",
-        faqs: [
-          {
-            question: "Did the 1954 Sino-American Mutual Defense Treaty explicitly protect Jinmen and Matsu?",
-            answer: "No. Article VI explicitly covered only Taiwan and the Pescadores (Penghu), leaving offshore islands like Jinmen and Matsu dependent on later mutual agreement or congressional authorization such as the 1955 Formosa Resolution."
-          },
-          {
-            question: "How did the United States prevent Chiang Kai-shek from attacking mainland China?",
-            answer: "Through a companion exchange of notes finalized on December 10, 1954, the Republic of China agreed not to launch major offensive military operations from Taiwan or offshore islands without prior mutual agreement with Washington."
-          },
-          {
-            question: "When and why did the Sino-American Mutual Defense Treaty end?",
-            answer: "Following diplomatic recognition of Beijing in 1979, the Carter administration gave the required one-year notice under Article X, terminating the treaty on January 1, 1980, while the Taiwan Relations Act preserved informal security support."
-          }
-        ]
       }
     },
     {
@@ -1073,20 +849,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "All thirty thousand surge personnel returned home by September 2012, leaving behind a shrinking NATO advisory force that formally ended major combat operations in December 2014. Although Washington spent billions training local regiments after Gates's December 2, 2009 deployment orders, the Afghan National Defense and Security Forces collapsed rapidly in August 2021 as United States forces completed their final withdrawal from Kabul, returning the Taliban to national power nearly two decades after the 2001 invasion.",
-        faqs: [
-          {
-            question: "Which military units received the first deployment orders on December 2, 2009?",
-            answer: "Defense Secretary Robert Gates ordered an initial wave of over sixteen thousand personnel, led by fifteen hundred Marines from Camp Lejeune arriving before Christmas, followed by more Camp Lejeune Marines and a 10th Mountain Division brigade from Fort Drum."
-          },
-          {
-            question: "Why did lawmakers criticize the Afghanistan strategy during December 2, 2009 hearings?",
-            answer: "Republican senators such as John McCain worried that announcing a July 2011 drawdown start date would signal impatience to the Taliban, while several Democrats opposed committing tens of billions more dollars to the war."
-          },
-          {
-            question: "How long did the thirty-thousand-troop Afghanistan surge remain deployed?",
-            answer: "Withdrawals began in July 2011 as planned, with ten thousand troops leaving by late 2011 and the final surge brigades departing Afghanistan in September 2012."
-          }
-        ]
       }
     },
     {
@@ -1136,20 +898,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Ali Abdullah Saleh's rupture on December 2, 2017, ended in his death two days later and eliminated the single organized domestic rival capable of challenging Houthi authority inside northern Yemen. After crushing Saleh's loyalist networks across Sanaa, the Houthi movement consolidated undisputed military and administrative control over the capital and most of northern Yemen's population centers, reshaping the civil war into a protracted territorial stalemate.",
-        faqs: [
-          {
-            question: "What triggered the December 2, 2017 fighting between Saleh and the Houthis?",
-            answer: "Days of deadly clashes after Houthi gunmen entered the Saleh-guarded Al-Saleh Mosque in Sanaa led former President Ali Abdullah Saleh to break the alliance on television and invite dialogue with the Saudi-led coalition."
-          },
-          {
-            question: "How did the Saudi-led coalition respond to Saleh's December 2 speech?",
-            answer: "The Saudi-led coalition welcomed Saleh's call to turn a new page and launched airstrikes against Houthi positions around Sanaa to support his loyalist fighters."
-          },
-          {
-            question: "What happened to Ali Abdullah Saleh after the Battle of Sanaa began?",
-            answer: "As Houthi forces overran his compounds in Sanaa on December 4, 2017, Saleh tried to flee toward his home district of Sanhan and was killed in an ambush along the road."
-          }
-        ]
       }
     }
   ],
@@ -1201,20 +949,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Eric Morecambe and Ernie Wise went on to dominate British Christmas television ratings throughout the 1970s after moving to the BBC in 1968, never losing the playful musical parody spirit refined during their December 2, 1963 taping with The Beatles. The surviving Elstree footage stands among the rarest early television records showing Lennon and his bandmates matching professional comedy timing before their international cinema debut in A Hard Day's Night.",
-        faqs: [
-          {
-            question: "Which songs did The Beatles perform on The Morecambe and Wise Show?",
-            answer: "The Beatles performed three original hits, This Boy, All My Loving, and I Want to Hold Your Hand, before closing alongside Eric Morecambe and Ernie Wise on Moonlight Bay."
-          },
-          {
-            question: "When did The Beatles' December 2, 1963 Morecambe and Wise episode air on television?",
-            answer: "Although ATV taped the episode on December 2, 1963, at Elstree Studios, the ITV network broadcast it four months later on April 18, 1964."
-          },
-          {
-            question: "Was any audio from the December 2, 1963 taping officially released?",
-            answer: "Yes. The lighthearted finale performance of Moonlight Bay alongside spoken comedy banter from the broadcast was officially released on The Beatles Anthology 1 in 1995."
-          }
-        ]
       }
     },
     {
@@ -1264,20 +998,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Good Will Hunting transformed Matt Damon and Ben Affleck overnight from struggling character actors into bankable Hollywood stars and respected writer-producers who later built independent production ventures together. After Robin Williams died in August 2014, Boston residents turned the Public Garden park bench featured in the film into an impromptu chalk memorial honoring the quiet empathy he brought to Sean Maguire.",
-        faqs: [
-          {
-            question: "Where did Good Will Hunting hold its Los Angeles premiere on December 2, 1997?",
-            answer: "Miramax held the official Los Angeles premiere of Good Will Hunting at the Mann Bruin Theater in Westwood on December 2, 1997, three days before its December 5 limited release."
-          },
-          {
-            question: "Why did Matt Damon and Ben Affleck leave Castle Rock for Miramax?",
-            answer: "Although Castle Rock purchased their script in 1994, executives resisted casting Damon and Affleck in the starring roles, prompting the writers to move the project to Miramax with Gus Van Sant directing."
-          },
-          {
-            question: "Which Academy Awards did Good Will Hunting win?",
-            answer: "From nine nominations at the 70th Oscars in March 1998, Good Will Hunting won Best Original Screenplay for Matt Damon and Ben Affleck and Best Supporting Actor for Robin Williams."
-          }
-        ]
       }
     },
     {
@@ -1327,20 +1047,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Tin Man's December 2, 2007 premiere proved that a basic cable genre network could command broadcast-sized audiences with original fantasy event programming. Widely issued on DVD and Blu-ray in early 2008, the three-part series remains a defining achievement of the Sci Fi Channel era right before the network rebranded as Syfy in 2009.",
-        faqs: [
-          {
-            question: "Who starred in the 2007 Sci Fi Channel miniseries Tin Man?",
-            answer: "Zooey Deschanel starred as DG alongside Neal McDonough as Wyatt Cain, Alan Cumming as Glitch, Raoul Trujillo as Raw, Kathleen Robertson as Azkadellia, and Richard Dreyfuss as Mystic Man."
-          },
-          {
-            question: "How many viewers watched the December 2, 2007 premiere of Tin Man?",
-            answer: "The opening two-hour installment drew roughly 6.3 to 6.4 million viewers, setting a network viewership record for the Sci Fi Channel and finishing as the top cable miniseries of 2007."
-          },
-          {
-            question: "Did Tin Man win any Emmy Awards?",
-            answer: "Yes. Out of nine Primetime Emmy nominations in 2008, Tin Man won Outstanding Costumes for a Miniseries, Movie, or a Special for Part One."
-          }
-        ]
       }
     },
     {
@@ -1390,20 +1096,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Girlfriends' Guide to Divorce ended its five-season run on July 19, 2018, having proved that Bravo could sustain scripted comedy-drama alongside its powerhouse reality slate. Streaming platforms subsequently carried all forty-five episodes to international viewers, preserving Lisa Edelstein's turn as Abby McCarthy as the bridge that carried Bravo into original scripted storytelling.",
-        faqs: [
-          {
-            question: "Why was Girlfriends' Guide to Divorce historic for the Bravo network?",
-            answer: "Premiering on December 2, 2014, Girlfriends' Guide to Divorce was Bravo's very first original scripted television series after years of focusing almost entirely on reality programming."
-          },
-          {
-            question: "Who created Girlfriends' Guide to Divorce and who starred in it?",
-            answer: "Marti Noxon developed the series loosely from Vicki Iovine's books, with Lisa Edelstein starring as Abby McCarthy alongside Paul Adelstein, Necar Zadegan, Beau Garrett, and Alanna Ubach."
-          },
-          {
-            question: "How many seasons did Girlfriends' Guide to Divorce run?",
-            answer: "The comedy-drama ran for five seasons and forty-five episodes on Bravo, concluding with its series finale on July 19, 2018."
-          }
-        ]
       }
     },
     {
@@ -1453,20 +1145,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Five Nights at Freddy's 2 closed out 2025 as one of Blumhouse's top commercial releases and ranked among the year's highest-grossing horror titles worldwide. Its December 2 Hollywood premiere and decisive theatrical opening confirmed that video game adaptations rooted in practical creature effects and loyal youth fandoms could thrive on the big screen without simultaneous streaming support.",
-        faqs: [
-          {
-            question: "Where did Five Nights at Freddy's 2 premiere on December 2, 2025?",
-            answer: "Universal Pictures and Blumhouse held the world premiere of Five Nights at Freddy's 2 at the TCL Chinese Theatre in Hollywood on December 2, 2025, ahead of its December 5 theatrical opening."
-          },
-          {
-            question: "Who returned to star in Five Nights at Freddy's 2?",
-            answer: "Josh Hutcherson, Matthew Lillard, Elizabeth Lail, and Piper Rubio returned under director Emma Tammi, joined by newcomers Mckenna Grace, Skeet Ulrich, and Wayne Knight."
-          },
-          {
-            question: "How much did Five Nights at Freddy's 2 earn at the box office?",
-            answer: "The sequel opened to roughly $109 million worldwide and finished its theatrical run with approximately $127.7 million domestically and $239.5 million globally."
-          }
-        ]
       }
     }
   ],
@@ -1517,20 +1195,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Brown's body traveled northward by train to his family farm in North Elba, New York, where he was buried on December 8, 1859, beside a large boulder near Lake Placid. Within eighteen months of the Charles Town hanging, Union regiments marched south singing \"John Brown's Body,\" confirming how deeply the raid and execution accelerated the political rupture that culminated in the American Civil War.",
-        faqs: [
-          {
-            question: "Why was John Brown tried in Virginia rather than federal court?",
-            answer: "Although Brown raided a federal armory at Harpers Ferry, Virginia Governor Henry A. Wise insisted on prosecuting him immediately under state law for treason against Virginia as well as murder and slave insurrection."
-          },
-          {
-            question: "What did John Brown write in his final note on December 2, 1859?",
-            answer: "Just before walking to the gallows, Brown handed jailer John Avis a note stating his certainty that the crimes of the guilty land would never be purged away except with blood."
-          },
-          {
-            question: "Which future Civil War figures witnessed John Brown's execution?",
-            answer: "Virginia Military Institute professor Thomas J. Jackson commanded cadet security at the scaffold, while actor John Wilkes Booth watched in a borrowed Richmond Grays militia uniform."
-          }
-        ]
       }
     },
     {
@@ -1576,20 +1240,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Police recovery of her vehicle and Collier's swift surrender in Las Vegas ended the immediate danger within days of the December 2, 1969 abduction. Birdsong remained an active performer with The Supremes on major singles such as \"Stoned Love\" and \"Up the Ladder to the Roof,\" later sharing her account of the freeway escape in television retrospectives on Motown history.",
-        faqs: [
-          {
-            question: "Who kidnapped Cindy Birdsong on December 2, 1969?",
-            answer: "Charles Collier, a maintenance worker employed at Birdsong's Fountain Avenue apartment building in Hollywood, waited inside with a knife and forced her into her car."
-          },
-          {
-            question: "How did Cindy Birdsong escape her kidnapper?",
-            answer: "While Collier drove along a Los Angeles freeway, Birdsong unlocked the passenger door and jumped from the moving vehicle, suffering bruises and knife wounds before motorists rescued her."
-          },
-          {
-            question: "What happened to Charles Collier after the kidnapping?",
-            answer: "Collier fled California and surrendered to police in Las Vegas four days later on December 6, 1969, receiving a sentence of five years to life in prison in April 1970."
-          }
-        ]
       }
     },
     {
@@ -1635,20 +1285,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Police charges were resolved after promoters and management covered the full repair bill, leaving The Who's remaining two dates of the 1973 North American tour intact. Years later, Townshend recalled the Montreal cells as a sobering turning point that showed how dangerously Moon's hotel antics had spiraled beyond harmless rock mischief.",
-        faqs: [
-          {
-            question: "Which hotel did The Who damage in Montreal on December 2, 1973?",
-            answer: "Members of The Who and fourteen crew members wrecked a suite at the Hotel Bonaventure in downtown Montreal after playing a concert at the Montreal Forum."
-          },
-          {
-            question: "Was Roger Daltrey involved in smashing the Montreal hotel suite?",
-            answer: "No. Roger Daltrey had gone to sleep in a separate room, though Montreal police woke and jailed him overnight alongside his three bandmates and the touring crew."
-          },
-          {
-            question: "How much did the Montreal damage and bail cost?",
-            answer: "Estimates placed the property damage at roughly six thousand dollars, and concert promoters paid six thousand dollars in cash bail the next afternoon so the band could reach their Boston show."
-          }
-        ]
       }
     },
     {
@@ -1694,20 +1330,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Oakland officials overhauled fire inspection tracking, launched dedicated interdepartmental nuisance-abatement teams, and allocated emergency grants to bring underground Bay Area artist spaces up to code. Across California and the United States, municipal code agencies cited the December 2, 2016 Ghost Ship tragedy as a harsh warning against allowing uninspected warehouse venues to operate outside basic life-safety standards.",
-        faqs: [
-          {
-            question: "What caused the December 2, 2016 Ghost Ship warehouse fire in Oakland?",
-            answer: "Federal ATF investigators traced the fire to the rear first floor and listed the exact cause as undetermined, pointing toward an overloaded makeshift electrical system running through extension cords."
-          },
-          {
-            question: "Why did so many concertgoers die inside the Ghost Ship warehouse?",
-            answer: "The unpermitted building lacked fire sprinklers or functioning emergency exits, trapping guests on the second floor when smoke overwhelmed a narrow makeshift stairway made of wooden pallets."
-          },
-          {
-            question: "What were the outcomes of the Ghost Ship criminal trials?",
-            answer: "In 2019 a jury acquitted assistant Max Harris and deadlocked on master tenant Derick Almena, who pleaded guilty to thirty-six manslaughter counts in 2021 and served his remaining time on home confinement."
-          }
-        ]
       }
     },
     {
@@ -1753,20 +1375,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Keith Smith remained incarcerated in Maryland state prison following his life sentence, with his conviction upheld against post-trial challenges. The case stood among Baltimore's starkest examples of how automated license-plate readers and cellular geolocation data can overturn a widely publicized false narrative.",
-        faqs: [
-          {
-            question: "What hoax did Keith Smith invent to hide his wife's murder?",
-            answer: "Keith Smith told police and national news media in December 2018 that an East Baltimore panhandler fatally stabbed his wife Jacquelyn after she gave a woman ten dollars from her car window."
-          },
-          {
-            question: "How did prosecutors prove where Jacquelyn Smith was actually killed?",
-            answer: "Electronic license-plate readers and cell phone tower logs, paired with daughter Valeria Smith's testimony, showed Keith Smith drove to Druid Hill Park and stabbed Jacquelyn while she slept inside the car."
-          },
-          {
-            question: "What sentence did Keith Smith receive after the December 2021 trial?",
-            answer: "After jurors convicted him of first-degree murder on December 9, 2021, Keith Smith was sentenced to life in prison by Baltimore City Circuit Court Judge Jennifer B. Schiffer in February 2022."
-          }
-        ]
       }
     }
   ],
@@ -1814,20 +1422,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "John Stewart later noted that royalty checks from \"Daydream Believer\" sustained his independent songwriting career for years, while Anne Murray took a warm country-pop revival back into the Billboard top twenty in 1980. Decades after December 2, 1967, both the cheerful single and the adventurous Moog-laced album remain cornerstones of late-1960s studio pop.",
-        faqs: [
-          {
-            question: "Which Monkees album and single topped Billboard charts on December 2, 1967?",
-            answer: "On December 2, 1967, single 'Daydream Believer' reached number one on the Billboard Hot 100 on the exact same chart date that album 'Pisces, Aquarius, Capricorn & Jones Ltd.' hit number one on the Billboard 200."
-          },
-          {
-            question: "Who wrote and sang Daydream Believer?",
-            answer: "Former Kingston Trio member John Stewart wrote 'Daydream Believer,' Chip Douglas produced the recording, and Monkees vocalist Davy Jones sang the lead vocal."
-          },
-          {
-            question: "Why was Pisces, Aquarius, Capricorn & Jones Ltd. technically notable?",
-            answer: "The November 1967 release featured one of the earliest appearances of the Moog synthesizer on a mainstream pop album, played by Micky Dolenz and electronic musician Paul Beaver."
-          }
-        ]
       }
     },
     {
@@ -1873,20 +1467,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Commercial success on December 2, 1972 marked the high-water mark of Motown's psychedelic soul movement and gave The Temptations one of the longest number-one singles of the 1970s. The Grammy Hall of Fame later inducted the recording, confirming how decisively the arrangement reshaped expectations for rhythm-and-blues singles on pop radio.",
-        faqs: [
-          {
-            question: "Who recorded Papa Was a Rollin' Stone before The Temptations?",
-            answer: "Norman Whitfield and Barrett Strong first recorded the song with Motown group The Undisputed Truth, whose original single came out in May 1972 before The Temptations' hit version."
-          },
-          {
-            question: "Which Temptations members sang lead on Papa Was a Rollin' Stone?",
-            answer: "Lead vocals rotated among Dennis Edwards and Richard Street alongside Damon Harris and deep bass singer Melvin Franklin above an extended orchestral arrangement."
-          },
-          {
-            question: "How many Grammy Awards did Papa Was a Rollin' Stone win in 1973?",
-            answer: "The recording won three Grammy Awards in 1973, taking Best R&B Vocal Performance for the group alongside Best R&B Song for its writers plus Best R&B Instrumental Performance for the B-side."
-          }
-        ]
       }
     },
     {
@@ -1932,20 +1512,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "MTV's December 2, 1983 premiere elevated music videos into a major narrative art form while cementing Thriller as an unmatched global pop phenomenon. Every major visual album rollout over the next four decades drew lessons from how Jackson and Landis fused cinema with choreography and cable television on that single broadcast night.",
-        faqs: [
-          {
-            question: "Who directed Michael Jackson's Thriller music video?",
-            answer: "Film director John Landis, known for An American Werewolf in London, directed and co-wrote the fourteen-minute Thriller short film with Michael Jackson."
-          },
-          {
-            question: "How did Michael Jackson fund the Thriller video without full label backing?",
-            answer: "Jackson's team packaged the video with a behind-the-scenes documentary and sold cable and home video rights to MTV and Showtime alongside distributor Vestron Video."
-          },
-          {
-            question: "Who created the makeup and zombie dance in Thriller?",
-            answer: "Special effects artist Rick Baker designed the werewolf and zombie makeup, while Michael Peters co-choreographed the famous zombie dance routine with Jackson."
-          }
-        ]
       }
     },
     {
@@ -1991,20 +1557,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Bootleg recordings and archival recollections turned the December 2, 2000 Metro performance into one of Chicago rock's most celebrated club nights. Even after later lineup revivals carried The Smashing Pumpkins name into new decades, fans continued to treat that four-hour farewell as the authentic end of the band's first golden era.",
-        faqs: [
-          {
-            question: "How long did The Smashing Pumpkins play at their December 2, 2000 farewell show?",
-            answer: "The concert at Chicago's Metro nightclub lasted roughly four to four and a half hours and included thirty-eight songs spanning the band's twelve-year career."
-          },
-          {
-            question: "Why did The Smashing Pumpkins choose Metro in Chicago for their final concert?",
-            answer: "Metro was the exact venue where the classic lineup featuring Jimmy Chamberlin played its very first show together on October 5, 1988."
-          },
-          {
-            question: "What special gift did fans receive at the December 2, 2000 show?",
-            answer: "Attendees were given limited-edition copies of a live CD titled 'Live at Cabaret Metro 10-5-88,' featuring artwork by guitarist James Iha."
-          }
-        ]
       }
     },
     {
@@ -2050,20 +1602,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Victory on the December 2, 2006 chart against Britain and Ireland's biggest rock institutions confirmed Westlife as one of the dominant vocal groups of the 2000s. Across more than two decades on stage, The Love Album stood out as the quartet's only full-length studio covers record to reach number one.",
-        faqs: [
-          {
-            question: "How many copies did Westlife's The Love Album sell in its first UK week?",
-            answer: "The Love Album sold 219,662 copies during its opening week in the United Kingdom to top the UK Albums Chart for the week ending December 2, 2006."
-          },
-          {
-            question: "Which major rock releases did Westlife beat to number one that week?",
-            answer: "Westlife outsold high-profile November 2006 releases by Oasis (Stop the Clocks) as well as The Beatles (Love) and U2 (U218 Singles) in the same chart week."
-          },
-          {
-            question: "What was the lead single from Westlife's The Love Album?",
-            answer: "The lead single was a cover of Bette Midler's 'The Rose,' which debuted at number one on the UK Singles Chart as Westlife's fourteenth chart-topping single."
-          }
-        ]
       }
     }
   ],
@@ -2111,20 +1649,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "London's December 2, 1907 contest permanently broadened the geography of championship prizefighting beyond American arenas. By knocking out Gunner Moir at the National Sporting Club, Tommy Burns opened an international era for the heavyweight title that soon stretched across continents.",
-        faqs: [
-          {
-            question: "Where did Tommy Burns fight Gunner Moir on December 2, 1907?",
-            answer: "They fought at the National Sporting Club in Covent Garden, London, marking the first world heavyweight championship bout staged outside the United States."
-          },
-          {
-            question: "How did Tommy Burns defeat Gunner Moir?",
-            answer: "Despite giving up significant weight to the British champion, Tommy Burns wore Moir down with inside punching and knocked him out in the tenth round."
-          },
-          {
-            question: "Who refereed the Tommy Burns versus Gunner Moir title fight?",
-            answer: "Prominent British boxing official Eugene Corri served as referee for the scheduled twenty-round contest in London."
-          }
-        ]
       }
     },
     {
@@ -2170,20 +1694,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Decades of high-powered college offenses have failed to match what voters sealed on December 2, 1975. Subsequent champions occasionally entered their final seasons chasing history, yet Archie Griffin remains college football's sole two-time Heisman Trophy winner.",
-        faqs: [
-          {
-            question: "Who finished behind Archie Griffin in the 1975 Heisman Trophy voting?",
-            answer: "California running back Chuck Muncie placed second with 730 points and Southern California tailback Ricky Bell finished third with 708 points. Pittsburgh star Tony Dorsett took fourth place with 616 points."
-          },
-          {
-            question: "What NCAA rushing streak did Archie Griffin set at Ohio State?",
-            answer: "Griffin rushed for 100 or more yards in 31 consecutive regular-season games between 1973 and 1975 while accumulating 5,589 career regular-season rushing yards."
-          },
-          {
-            question: "Has any other college football player won two Heisman Trophies?",
-            answer: "No. Since December 2, 1975, Archie Griffin remains the only player in college football history to win the Heisman Trophy twice."
-          }
-        ]
       }
     },
     {
@@ -2229,20 +1739,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Half a lifetime later, the December 2, 1985 showdown remains vivid in pro football memory as one of the finest regular-season spectacles ever broadcast on Monday Night Football. Chicago's 1985 squad earned an honored place among NFL champions, yet Miami's Orange Bowl victory kept 1972 perfection intact.",
-        faqs: [
-          {
-            question: "What was the final score when the Miami Dolphins beat the 1985 Chicago Bears?",
-            answer: "The Miami Dolphins defeated the Chicago Bears 38 to 24 on December 2, 1985, handing Chicago its only loss of a 15-1 regular season."
-          },
-          {
-            question: "Who played quarterback for Chicago against Miami on December 2, 1985?",
-            answer: "With starter Jim McMahon sidelined by a shoulder injury, backup Steve Fuller started at quarterback for the Bears and scored two rushing touchdowns in defeat."
-          },
-          {
-            question: "How did Dan Marino beat Buddy Ryan's 46 Defense?",
-            answer: "Dan Marino used quick-release passes to wide receivers Nat Moore and Mark Clayton alongside Mark Duper to throw for 270 yards and three touchdowns, building a 31 to 10 halftime lead."
-          }
-        ]
       }
     },
     {
@@ -2288,20 +1784,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "December 2, 2008 marked the evening Cristiano Ronaldo stepped onto football's summit as the world's premier individual player. What began with forty-two goals in Manchester United red launched an era of record-breaking scoring across top European leagues and international competition.",
-        faqs: [
-          {
-            question: "How many points did Cristiano Ronaldo score to win the 2008 Ballon d'Or?",
-            answer: "Cristiano Ronaldo won the 2008 Ballon d'Or with 446 points out of 480 possible, appearing on every voting journalist's ballot."
-          },
-          {
-            question: "Who placed second and third in the 2008 Ballon d'Or voting?",
-            answer: "Barcelona forward Lionel Messi finished second with 281 points, while Liverpool and Spain striker Fernando Torres took third with 179 points."
-          },
-          {
-            question: "Who were the earlier Manchester United Ballon d'Or winners before Ronaldo?",
-            answer: "Ronaldo became the fourth Manchester United winner following Denis Law in 1964 along with Bobby Charlton in 1966 and George Best in 1968."
-          }
-        ]
       }
     },
     {
@@ -2347,20 +1829,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Seven voting points separated Lionel Messi from Virgil van Dijk on December 2, 2019, yet the evening forged sports history at Théâtre du Châtelet. That sixth Ballon d'Or solidified Messi's standing as the most decorated individual winner in European football history.",
-        faqs: [
-          {
-            question: "How close was the 2019 Ballon d'Or vote between Lionel Messi and Virgil van Dijk?",
-            answer: "Lionel Messi won with 686 points, defeating second-place Liverpool defender Virgil van Dijk (679 points) by just seven points."
-          },
-          {
-            question: "Who finished third and fourth in the 2019 Ballon d'Or standings?",
-            answer: "Juventus forward Cristiano Ronaldo placed third with 476 points, followed by Liverpool attacker Sadio Mané in fourth place with 347 points."
-          },
-          {
-            question: "Who won the Ballon d'Or Féminin at the December 2, 2019 ceremony?",
-            answer: "United States forward Megan Rapinoe won the 2019 Ballon d'Or Féminin after guiding the U.S. team to victory at the 2019 Women's World Cup in France."
-          }
-        ]
       }
     }
   ],
@@ -2408,20 +1876,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Pedro II spent his final two years in modest French exile in Paris, dying of pneumonia on December 5, 1891, three days after his sixty-sixth birthday. Brazilian authorities repatriated his remains in 1939 with state honors and interred him inside the Imperial Mausoleum at the Cathedral of Petrópolis.",
-        faqs: [
-          {
-            question: "How old was Pedro II when he became Emperor of Brazil?",
-            answer: "Pedro II inherited the Brazilian throne at age five in April 1831 after his father abdicated, and parliament declared him of legal age to rule personally in July 1840 at fourteen."
-          },
-          {
-            question: "What happened when Emperor Pedro II met Alexander Graham Bell in 1876?",
-            answer: "At the 1876 Centennial Exhibition in Philadelphia, Pedro II tested Alexander Graham Bell's experimental telephone, helping draw international press and scientific attention to the invention."
-          },
-          {
-            question: "Why was Emperor Pedro II overthrown in November 1889?",
-            answer: "Uncompensated abolition under the 1888 Golden Law alienated powerful coffee planters while republican army officers gained influence, culminating in Marshal Deodoro da Fonseca's November 15, 1889 coup."
-          }
-        ]
       }
     },
     {
@@ -2467,20 +1921,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Seurat's infant son succumbed to the same illness roughly two weeks later, ending his family line abruptly. Even so, his systematic treatment of color and flattened architectural form directly inspired Fauvist and Cubist innovators. A Sunday Afternoon on the Island of La Grande Jatte today anchors the Art Institute of Chicago.",
-        faqs: [
-          {
-            question: "What artistic technique did Georges Seurat invent?",
-            answer: "Seurat developed Divisionism, commonly called Pointillism, applying tiny dots of pure unmixed pigment side by side so the viewer's eye blends colors optically at a distance."
-          },
-          {
-            question: "Why did Seurat help start the Salon des Indépendants in 1884?",
-            answer: "After the conservative Paris Salon rejected his painting Bathers at Asnières in 1884, Seurat co-founded the jury-free Salon des Indépendants with fellow artists to exhibit innovative work freely."
-          },
-          {
-            question: "How old was Georges Seurat when he died?",
-            answer: "Georges Seurat died at age thirty-one in Paris on March 29, 1891, after falling suddenly ill while preparing exhibits for the Salon des Indépendants."
-          }
-        ]
       }
     },
     {
@@ -2526,20 +1966,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Today, Dix's Dresden triptych Der Krieg hangs permanently in the Galerie Neue Meister in Dresden as one of twentieth-century Europe's foremost visual indictments of modern industrial warfare. His Weimar portraits remain unmatched historical records of German urban life between two world wars.",
-        faqs: [
-          {
-            question: "Which art movement was Otto Dix associated with during the Weimar Republic?",
-            answer: "Otto Dix was a leading figure of Neue Sachlichkeit, or New Objectivity, using sharp, unsentimental realism to depict Weimar Germany and the aftermath of World War I."
-          },
-          {
-            question: "What happened to Otto Dix's career after the Nazis took power in 1933?",
-            answer: "The Nazi government fired Dix from the Dresden Academy of Fine Arts in 1933 and removed hundreds of his works from museums, featuring them in the 1937 Degenerate Art exhibition."
-          },
-          {
-            question: "What are Otto Dix's two major works titled Der Krieg?",
-            answer: "He published a famous 1924 portfolio of fifty anti-war etchings titled Der Krieg and painted a monumental four-panel altarpiece triptych with the same title between 1929 and 1932."
-          }
-        ]
       }
     },
     {
@@ -2585,20 +2011,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Callas's ashes were scattered into the Aegean Sea off Greece in 1979 in keeping with her wishes. Almost half a century after her death in Paris, her studio albums and live La Scala broadcasts still define dramatic standards for bel canto and verismo soprano singing worldwide.",
-        faqs: [
-          {
-            question: "Who trained Maria Callas at the Athens Conservatory?",
-            answer: "Spanish coloratura soprano Elvira de Hidalgo served as Maria Callas's primary voice teacher in Athens, instilling the bel canto agility that defined her career."
-          },
-          {
-            question: "What famous musical feat did Maria Callas accomplish in Venice in 1949?",
-            answer: "At Teatro La Fenice in January 1949, Callas substituted on short notice in Bellini's agile bel canto opera I Puritani during the very week she was singing Wagner's heavy Die Walküre."
-          },
-          {
-            question: "When and where was Maria Callas's final staged opera performance?",
-            answer: "Maria Callas sang her final staged opera performance in Puccini's Tosca at the Royal Opera House, Covent Garden, in London in July 1965."
-          }
-        ]
       }
     },
     {
@@ -2644,20 +2056,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Arlington National Cemetery received Alexander Haig with full military honors, closing a distinctive Cold War career uniting field soldiering and crisis management. Historians continue to credit his steadying hand during the August 1974 presidential transition even while debating his brisk style at the State Department.",
-        faqs: [
-          {
-            question: "What military decoration did Alexander Haig win in Vietnam?",
-            answer: "Lieutenant Colonel Alexander Haig received the Distinguished Service Cross for valor while commanding a 1st Infantry Division battalion during the March 1967 Battle of Ap Gu."
-          },
-          {
-            question: "What role did Alexander Haig play during the end of the Watergate crisis?",
-            answer: "As White House Chief of Staff between May 1973 and September 1974, Haig maintained day-to-day administration and helped guide President Richard Nixon toward an orderly resignation."
-          },
-          {
-            question: "Why did Alexander Haig's March 30, 1981 press statement draw controversy?",
-            answer: "Hours after the shooting of President Ronald Reagan, Haig told reporters that he was in control at the White House while waiting for Vice President George H. W. Bush, drawing criticism over constitutional succession."
-          }
-        ]
       }
     },
     {
@@ -2703,20 +2101,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Weeks before Reid's death in December 2021, Clark County officials formally renamed Las Vegas's main commercial airfield Harry Reid International Airport. His thirty-year Senate career remains central to understanding modern congressional polarization alongside the major legislative acts of the Obama era.",
-        faqs: [
-          {
-            question: "How did Harry Reid pay his way through George Washington University Law School?",
-            answer: "Harry Reid worked night shifts as a United States Capitol Police officer in Washington, D.C. while completing his law degree in 1964."
-          },
-          {
-            question: "What did Harry Reid do as chairman of the Nevada Gaming Commission?",
-            answer: "Governor Mike O'Callaghan appointed Reid for a term lasting between 1977 and 1981, during which Reid worked with federal investigators to purge organized crime influence from Las Vegas casinos despite receiving death threats."
-          },
-          {
-            question: "What major Senate rule change did Harry Reid enact in November 2013?",
-            answer: "As Senate Majority Leader in November 2013, Reid invoked the nuclear option to eliminate the sixty-vote filibuster requirement for most executive branch and lower federal court nominees."
-          }
-        ]
       }
     }
   ],
@@ -2764,20 +2148,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Over three decades in film and television, Lucy Liu turned early supporting parts into lasting creative authority both in front of and behind the camera. Her dual trajectory as a mainstream box-office draw and working visual artist helped open wider doors for Asian American performers across Hollywood.",
-        faqs: [
-          {
-            question: "Which university did Lucy Liu graduate from?",
-            answer: "After graduating from Stuyvesant High School and briefly attending New York University, Lucy Liu graduated from the University of Michigan with a bachelor's degree in Asian languages and cultures."
-          },
-          {
-            question: "What television role first made Lucy Liu famous?",
-            answer: "Liu rose to national prominence in 1998 as fearless corporate lawyer Ling Woo on Ally McBeal, earning a Primetime Emmy Award nomination."
-          },
-          {
-            question: "Who did Lucy Liu portray in the CBS series Elementary?",
-            answer: "Across seven seasons between 2012 and 2019, Liu played Dr. Joan Watson opposite Jonny Lee Miller's Sherlock Holmes and also directed several episodes of the series."
-          }
-        ]
       }
     },
     {
@@ -2823,20 +2193,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Seles concluded her career with fifty-three WTA singles trophies and nine major championships, eight won before she turned twenty. Her two-handed baseline aggression left a permanent imprint on how subsequent generations of women's champions strike the ball.",
-        faqs: [
-          {
-            question: "How old was Monica Seles when she won her first Grand Slam title?",
-            answer: "Monica Seles was sixteen years and six months old when she defeated Steffi Graf in the 1990 French Open final, becoming the youngest singles champion in Roland Garros history."
-          },
-          {
-            question: "How many Grand Slam singles titles did Monica Seles win?",
-            answer: "She won nine Grand Slam singles titles in total: four Australian Opens alongside three French Opens and two US Opens between 1990 and 1996."
-          },
-          {
-            question: "What happened to Monica Seles in Hamburg in 1993?",
-            answer: "On April 30, 1993, a spectator stabbed Seles in the upper back during a match changeover in Hamburg, forcing her out of professional tennis for over two years."
-          }
-        ]
       }
     },
     {
@@ -2882,20 +2238,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Across millions of records sold in English alongside Spanish and Portuguese, Nelly Furtado stands as one of Canada's most versatile pop songwriters. Her fluid shifts between acoustic folk roots and club electronics set an adventurous blueprint for independent-minded chart artists.",
-        faqs: [
-          {
-            question: "What song won Nelly Furtado her first Grammy Award?",
-            answer: "Her breakout 2000 single I'm Like a Bird from the album Whoa, Nelly! won the Grammy Award for Best Female Pop Vocal Performance in February 2002."
-          },
-          {
-            question: "Who produced Nelly Furtado's hit 2006 album Loose?",
-            answer: "Virginia hitmaker Timbaland served as executive producer on Loose, producing number-one singles Promiscuous and Say It Right."
-          },
-          {
-            question: "Did Nelly Furtado win a Latin Grammy Award?",
-            answer: "Yes. Her first Spanish-language album Mi Plan (2009) won the Latin Grammy Award for Best Female Pop Vocal Album in 2010."
-          }
-        ]
       }
     },
     {
@@ -2941,20 +2283,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "With more than one hundred million records sold worldwide and six number-one albums on the Billboard 200, Britney Spears reshaped modern pop performance and celebrity culture. Her successful courtroom push to end her thirteen-year conservatorship also sparked broader legal reforms in California.",
-        faqs: [
-          {
-            question: "Which Britney Spears song won a Grammy Award?",
-            answer: "Her 2004 dance-pop single Toxic from the album In the Zone won the Grammy Award for Best Dance Recording at the 47th Annual Grammy Awards in 2005."
-          },
-          {
-            question: "How long did Britney Spears's Las Vegas residency run?",
-            answer: "Britney: Piece of Me ran at Planet Hollywood in Las Vegas between December 2013 and December 2017, totaling over 240 performances."
-          },
-          {
-            question: "When did Britney Spears's court conservatorship officially end?",
-            answer: "A Los Angeles Superior Court judge officially terminated Britney Spears's nearly fourteen-year conservatorship on November 12, 2021."
-          }
-        ]
       }
     },
     {
@@ -3000,20 +2328,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "With more than five hundred career touchdown passes and four NFL Most Valuable Player trophies, Aaron Rodgers secured future Pro Football Hall of Fame credentials years before leaving Green Bay. His rare mix of pocket mobility and low interception rates set modern efficiency benchmarks for NFL quarterbacks.",
-        faqs: [
-          {
-            question: "How many NFL MVP awards has Aaron Rodgers won?",
-            answer: "Aaron Rodgers won four Associated Press NFL Most Valuable Player awards with Green Bay, earning honors in 2011 and 2014 before adding back-to-back trophies in 2020 and 2021."
-          },
-          {
-            question: "Which college did Aaron Rodgers play for before transferring to Cal?",
-            answer: "Out of high school in Chico, California, Rodgers played the 2002 season at Butte College before transferring to the University of California, Berkeley."
-          },
-          {
-            question: "What happened in Aaron Rodgers's 2023 debut with the New York Jets?",
-            answer: "On September 11, 2023, Rodgers suffered a season-ending torn left Achilles tendon just four offensive snaps into his first regular-season game for the New York Jets."
-          }
-        ]
       }
     },
     {
@@ -3059,20 +2373,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "From Berklee recording labs onto international stadium stages, Charlie Puth built a lasting reputation around ear-trained melody and studio craft. His transparent online song-building clips also influenced how younger pop producers share recording techniques with global listeners.",
-        faqs: [
-          {
-            question: "Which college did Charlie Puth graduate from in 2013?",
-            answer: "Charlie Puth graduated from Berklee College of Music in Boston in 2013 with a degree in music production and engineering."
-          },
-          {
-            question: "How long did Charlie Puth's See You Again stay at number one on the Billboard Hot 100?",
-            answer: "His 2015 Furious 7 tribute collaboration with Wiz Khalifa spent twelve non-consecutive weeks at number one on the US Billboard Hot 100 and earned three Grammy nominations."
-          },
-          {
-            question: "Which Charlie Puth album earned a Best Engineered Album Grammy nomination?",
-            answer: "His self-produced 2018 sophomore album Voicenotes, featuring Attention and How Long, earned a Grammy nomination for Best Engineered Album, Non-Classical."
-          }
-        ]
       }
     }
   ],
@@ -3120,20 +2420,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Hernán Cortés died far from the American viceroyalty he had helped establish, still embroiled in disputes with crown bureaucrats. His conquest destroyed the Mexica state and reshaped Atlantic trade, yet his declining political standing showed how swiftly the Spanish monarchy subordinated private conquerors to royal administration.",
-        faqs: [
-          {
-            question: "Where and how did Hernán Cortés die on December 2, 1547?",
-            answer: "Cortés died of pleurisy and dysentery at age sixty-two in Castilleja de la Cuesta, a town immediately west of Seville, while preparing to return to Mexico."
-          },
-          {
-            question: "Why did Hernán Cortés scuttle his ships on the Mexican coast in 1519?",
-            answer: "He grounded and dismantled his fleet near Veracruz to prevent loyalists of Cuban governor Diego Velázquez from sailing back and deserting the expedition."
-          },
-          {
-            question: "Where are Hernán Cortés's remains buried today?",
-            answer: "After initial burial near Seville and several later transfers in New Spain, his remains were sealed inside a wall niche at the Iglesia de Jesús Nazareno in Mexico City."
-          }
-        ]
       }
     },
     {
@@ -3179,20 +2465,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Jenny von Westphalen died sixteen months before her husband, mourned by Friedrich Engels at Highgate Cemetery as an irreplaceable judge of character and strategy. The later rediscovery of her Frankfurter Zeitung reviews finally restored public credit to a writer whose cultural essays stood alongside her decades of underground editorial labor.",
-        faqs: [
-          {
-            question: "What did Jenny von Westphalen write for the Frankfurter Zeitung?",
-            answer: "Between 1875 and 1877, she published anonymous London cultural letters and theater reviews, most famously analyzing Henry Irving's 1877 Lyceum staging of Richard III."
-          },
-          {
-            question: "Why did Karl Marx miss Jenny von Westphalen's funeral in December 1881?",
-            answer: "Karl Marx was severely ill with pleurisy and bronchitis at the time of her burial at Highgate Cemetery, leaving Friedrich Engels to speak at the graveside."
-          },
-          {
-            question: "How did Jenny von Westphalen assist Karl Marx's published works?",
-            answer: "Because Marx's handwriting was hard for printers to read, she transcribed his dense drafts cleanly and read proofs alongside managing his political correspondence."
-          }
-        ]
       }
     },
     {
@@ -3238,20 +2510,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Edmond Rostand died at the height of Allied victory celebrations, leaving Villa Arnaga in Cambo-les-Bains to become a national literary museum dedicated to his work. Though twentieth-century theater moved steadily toward modernist prose, Cyrano de Bergerac remained continuously in repertory worldwide across both live stage productions and screen adaptations.",
-        faqs: [
-          {
-            question: "What caused Edmond Rostand's death in Paris on December 2, 1918?",
-            answer: "Rostand died at age fifty from Spanish influenza complicated by his longstanding respiratory weakness after traveling northward out of the Basque Country into Paris for Armistice celebrations."
-          },
-          {
-            question: "Who played the original title role in Rostand's Cyrano de Bergerac?",
-            answer: "French stage star Constant Coquelin, known as Coquelin aîné, originated Cyrano at the Théâtre de la Porte Saint-Martin on December 28, 1897."
-          },
-          {
-            question: "Where is Villa Arnaga and why did Edmond Rostand build it?",
-            answer: "Villa Arnaga stands in Cambo-les-Bains in southwestern France; Rostand built the estate between 1903 and 1906 for cleaner mountain air while recovering from pleurisy."
-          }
-        ]
       }
     },
     {
@@ -3297,20 +2555,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Philip Larkin died in the Yorkshire port city he had quietly made his home for three decades, having declined Britain's highest official poetry honor a year earlier. His manuscripts and letters now rest at the Hull History Centre, anchoring critical study of both his celebrated stanzas and his complex private archive.",
-        faqs: [
-          {
-            question: "Why did Philip Larkin decline the British Poet Laureateship in 1984?",
-            answer: "Larkin refused the honor after John Betjeman's death because he felt his poetic output had dried up and wished to avoid royal public duties."
-          },
-          {
-            question: "What was Philip Larkin's lifelong career outside writing poetry?",
-            answer: "Larkin served as a professional academic librarian, spending thirty years from 1955 until his death as head librarian at the University of Hull."
-          },
-          {
-            question: "What were Philip Larkin's three major mature poetry collections?",
-            answer: "His signature mature volumes were The Whitsun Weddings in 1964 and High Windows in 1974, building upon his breakthrough 1955 collection The Less Deceived."
-          }
-        ]
       }
     },
     {
@@ -3356,20 +2600,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Aaron Copland died in New York's Hudson Valley having bridged avant-garde Paris training and everyday American musical memory. Through his Tanglewood mentorship and the philanthropic Aaron Copland Fund for Music created by his estate, his support for emerging composers continued long after his final podium appearance.",
-        faqs: [
-          {
-            question: "Which composition earned Aaron Copland the 1945 Pulitzer Prize for Music?",
-            answer: "Copland won the 1945 Pulitzer Prize for Appalachian Spring, originally composed as a thirteen-instrument chamber ballet score for Martha Graham."
-          },
-          {
-            question: "Why was Aaron Copland's Lincoln Portrait pulled from a 1953 concert?",
-            answer: "Cold War political pressure during the Red Scare led organizers to drop the piece from Dwight D. Eisenhower's inaugural concert before Copland testified to Congress later that year."
-          },
-          {
-            question: "Which film score won Aaron Copland an Academy Award?",
-            answer: "Copland won the Oscar for Best Original Score for William Wyler's 1949 period drama The Heiress, starring Olivia de Havilland."
-          }
-        ]
       }
     },
     {
@@ -3415,20 +2645,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Valéry Giscard d'Estaing died nearly four decades after leaving the Élysée Palace, having modernized French social legislation while helping launch the Rambouillet summit tradition and the monetary framework behind the euro. Today the Musée d'Orsay in Paris formally bears his name in honor of the museum project he championed as president.",
-        faqs: [
-          {
-            question: "What major social laws passed during Valéry Giscard d'Estaing's presidency?",
-            answer: "His administration lowered the French voting age to eighteen in 1974 while enacting mutual-consent divorce and the 1975 Loi Veil decriminalizing abortion."
-          },
-          {
-            question: "How did Giscard d'Estaing contribute to the creation of the euro and the G7?",
-            answer: "He launched the 1975 Rambouillet summit that evolved into the G7 and partnered with Helmut Schmidt in 1979 to build the European Monetary System."
-          },
-          {
-            question: "What museum in Paris was named after Valéry Giscard d'Estaing?",
-            answer: "After his death in 2020, France officially renamed the Musée d'Orsay and Musée de l'Orangerie public establishment in his honor for initiating the station's conversion."
-          }
-        ]
       }
     }
   ],
@@ -3476,20 +2692,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Hernán Cortés died far from the American viceroyalty he had helped establish, still embroiled in disputes with crown bureaucrats. His conquest destroyed the Mexica state and reshaped Atlantic trade, yet his declining political standing showed how swiftly the Spanish monarchy subordinated private conquerors to royal administration.",
-        faqs: [
-          {
-            question: "Where and how did Hernán Cortés die on December 2, 1547?",
-            answer: "Cortés died of pleurisy and dysentery at age sixty-two in Castilleja de la Cuesta, a town immediately west of Seville, while preparing to return to Mexico."
-          },
-          {
-            question: "Why did Hernán Cortés scuttle his ships on the Mexican coast in 1519?",
-            answer: "He grounded and dismantled his fleet near Veracruz to prevent loyalists of Cuban governor Diego Velázquez from sailing back and deserting the expedition."
-          },
-          {
-            question: "Where are Hernán Cortés's remains buried today?",
-            answer: "After initial burial near Seville and several later transfers in New Spain, his remains were sealed inside a wall niche at the Iglesia de Jesús Nazareno in Mexico City."
-          }
-        ]
       }
     },
     {
@@ -3535,20 +2737,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Jenny von Westphalen died sixteen months before her husband, mourned by Friedrich Engels at Highgate Cemetery as an irreplaceable judge of character and strategy. The later rediscovery of her Frankfurter Zeitung reviews finally restored public credit to a writer whose cultural essays stood alongside her decades of underground editorial labor.",
-        faqs: [
-          {
-            question: "What did Jenny von Westphalen write for the Frankfurter Zeitung?",
-            answer: "Between 1875 and 1877, she published anonymous London cultural letters and theater reviews, most famously analyzing Henry Irving's 1877 Lyceum staging of Richard III."
-          },
-          {
-            question: "Why did Karl Marx miss Jenny von Westphalen's funeral in December 1881?",
-            answer: "Karl Marx was severely ill with pleurisy and bronchitis at the time of her burial at Highgate Cemetery, leaving Friedrich Engels to speak at the graveside."
-          },
-          {
-            question: "How did Jenny von Westphalen assist Karl Marx's published works?",
-            answer: "Because Marx's handwriting was hard for printers to read, she transcribed his dense drafts cleanly and read proofs alongside managing his political correspondence."
-          }
-        ]
       }
     },
     {
@@ -3594,20 +2782,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Edmond Rostand died at the height of Allied victory celebrations, leaving Villa Arnaga in Cambo-les-Bains to become a national literary museum dedicated to his work. Though twentieth-century theater moved steadily toward modernist prose, Cyrano de Bergerac remained continuously in repertory worldwide across both live stage productions and screen adaptations.",
-        faqs: [
-          {
-            question: "What caused Edmond Rostand's death in Paris on December 2, 1918?",
-            answer: "Rostand died at age fifty from Spanish influenza complicated by his longstanding respiratory weakness after traveling northward out of the Basque Country into Paris for Armistice celebrations."
-          },
-          {
-            question: "Who played the original title role in Rostand's Cyrano de Bergerac?",
-            answer: "French stage star Constant Coquelin, known as Coquelin aîné, originated Cyrano at the Théâtre de la Porte Saint-Martin on December 28, 1897."
-          },
-          {
-            question: "Where is Villa Arnaga and why did Edmond Rostand build it?",
-            answer: "Villa Arnaga stands in Cambo-les-Bains in southwestern France; Rostand built the estate between 1903 and 1906 for cleaner mountain air while recovering from pleurisy."
-          }
-        ]
       }
     },
     {
@@ -3653,20 +2827,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Philip Larkin died in the Yorkshire port city he had quietly made his home for three decades, having declined Britain's highest official poetry honor a year earlier. His manuscripts and letters now rest at the Hull History Centre, anchoring critical study of both his celebrated stanzas and his complex private archive.",
-        faqs: [
-          {
-            question: "Why did Philip Larkin decline the British Poet Laureateship in 1984?",
-            answer: "Larkin refused the honor after John Betjeman's death because he felt his poetic output had dried up and wished to avoid royal public duties."
-          },
-          {
-            question: "What was Philip Larkin's lifelong career outside writing poetry?",
-            answer: "Larkin served as a professional academic librarian, spending thirty years from 1955 until his death as head librarian at the University of Hull."
-          },
-          {
-            question: "What were Philip Larkin's three major mature poetry collections?",
-            answer: "His signature mature volumes were The Whitsun Weddings in 1964 and High Windows in 1974, building upon his breakthrough 1955 collection The Less Deceived."
-          }
-        ]
       }
     },
     {
@@ -3712,20 +2872,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Aaron Copland died in New York's Hudson Valley having bridged avant-garde Paris training and everyday American musical memory. Through his Tanglewood mentorship and the philanthropic Aaron Copland Fund for Music created by his estate, his support for emerging composers continued long after his final podium appearance.",
-        faqs: [
-          {
-            question: "Which composition earned Aaron Copland the 1945 Pulitzer Prize for Music?",
-            answer: "Copland won the 1945 Pulitzer Prize for Appalachian Spring, originally composed as a thirteen-instrument chamber ballet score for Martha Graham."
-          },
-          {
-            question: "Why was Aaron Copland's Lincoln Portrait pulled from a 1953 concert?",
-            answer: "Cold War political pressure during the Red Scare led organizers to drop the piece from Dwight D. Eisenhower's inaugural concert before Copland testified to Congress later that year."
-          },
-          {
-            question: "Which film score won Aaron Copland an Academy Award?",
-            answer: "Copland won the Oscar for Best Original Score for William Wyler's 1949 period drama The Heiress, starring Olivia de Havilland."
-          }
-        ]
       }
     },
     {
@@ -3771,20 +2917,6 @@ export const December2Data: DayData = {
           }
         ],
         conclusion: "Valéry Giscard d'Estaing died nearly four decades after leaving the Élysée Palace, having modernized French social legislation while helping launch the Rambouillet summit tradition and the monetary framework behind the euro. Today the Musée d'Orsay in Paris formally bears his name in honor of the museum project he championed as president.",
-        faqs: [
-          {
-            question: "What major social laws passed during Valéry Giscard d'Estaing's presidency?",
-            answer: "His administration lowered the French voting age to eighteen in 1974 while enacting mutual-consent divorce and the 1975 Loi Veil decriminalizing abortion."
-          },
-          {
-            question: "How did Giscard d'Estaing contribute to the creation of the euro and the G7?",
-            answer: "He launched the 1975 Rambouillet summit that evolved into the G7 and partnered with Helmut Schmidt in 1979 to build the European Monetary System."
-          },
-          {
-            question: "What museum in Paris was named after Valéry Giscard d'Estaing?",
-            answer: "After his death in 2020, France officially renamed the Musée d'Orsay and Musée de l'Orangerie public establishment in his honor for initiating the station's conversion."
-          }
-        ]
       }
     }
   ],

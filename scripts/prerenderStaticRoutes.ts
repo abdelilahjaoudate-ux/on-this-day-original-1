@@ -3,23 +3,12 @@ import path from "path";
 import { DECEMBER_DATA } from "../constants";
 import {
   buildDayPath,
-  buildArchivePath,
   buildArticlePath,
   buildLegalPath,
   LegalPageSlug,
 } from "../services/router";
 import { collectDayArticleEntries } from "../services/articleLookup";
 import { injectRouteMetadata } from "../services/ssrHtml";
-
-const ARCHIVE_CATEGORIES = [
-  "General",
-  "First Time Ever",
-  "War",
-  "Film & TV",
-  "Crimes",
-  "Music",
-  "Sport",
-];
 
 const LEGAL_PAGES: LegalPageSlug[] = [
   "about",
@@ -79,7 +68,7 @@ async function main() {
     renderedCount++;
   }
 
-  // 4. Day pages, archive category pages, and all article pages
+  // 4. Day pages and all article pages
   const sortedDays = Object.keys(DECEMBER_DATA).sort((a, b) => Number(a) - Number(b));
   for (const day of sortedDays) {
     const dayData = DECEMBER_DATA[day];
@@ -92,16 +81,6 @@ async function main() {
         compactArticlePayload: true,
       });
       await writeRouteHtml(distDir, dayPath, html);
-      renderedCount++;
-    }
-
-    // Archive category pages: /december/:day/:category -> dist/december/:day/:category.html
-    for (const category of ARCHIVE_CATEGORIES) {
-      const catPath = buildArchivePath("December", day, category);
-      const { html } = injectRouteMetadata(templateHtml, catPath, origin, {
-        compactArticlePayload: true,
-      });
-      await writeRouteHtml(distDir, catPath, html);
       renderedCount++;
     }
 

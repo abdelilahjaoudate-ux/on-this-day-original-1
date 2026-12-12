@@ -10,24 +10,9 @@ export type LegalPageSlug = 'about' | 'contact' | 'privacy-policy' | 'terms-of-u
 export type ParsedRoute =
   | { type: 'home'; month: string; day: string }
   | { type: 'day'; month: string; day: string }
-  | { type: 'archive'; month: string; day: string; category: string }
   | { type: 'article'; month: string; day: string; slug: string }
   | { type: 'legal'; page: LegalPageSlug }
   | { type: 'not-found'; path: string };
-
-const CATEGORY_TO_SLUG: Record<string, string> = {
-  General: 'general',
-  'First Time Ever': 'first-time-ever',
-  War: 'war',
-  'Film & TV': 'film-tv',
-  Crimes: 'crimes',
-  Music: 'music',
-  Sport: 'sport',
-};
-
-const SLUG_TO_CATEGORY: Record<string, string> = Object.fromEntries(
-  Object.entries(CATEGORY_TO_SLUG).map(([cat, slug]) => [slug, cat])
-);
 
 const LEGAL_SLUGS: Set<string> = new Set([
   'about',
@@ -50,10 +35,6 @@ export function normalizeDay(rawDay: string, month: string): string | null {
   const availableDays = AVAILABLE_ARCHIVE_DAYS[month] || [];
   const candidate = String(num);
   return availableDays.includes(candidate) ? candidate : null;
-}
-
-export function getCategorySlug(category: string): string {
-  return CATEGORY_TO_SLUG[category] || 'general';
 }
 
 export function getTodayRouteDate(): { month: string; day: string } {
@@ -87,9 +68,6 @@ export function parseRoute(pathname: string): ParsedRoute {
         if (segments.length === 2) {
           return { type: 'day', month, day };
         }
-        if (segments.length === 3 && SLUG_TO_CATEGORY[segments[2]]) {
-          return { type: 'archive', month, day, category: SLUG_TO_CATEGORY[segments[2]] };
-        }
         if (segments.length === 4 && segments[2] === 'article' && segments[3]) {
           return { type: 'article', month, day, slug: segments[3] };
         }
@@ -102,10 +80,6 @@ export function parseRoute(pathname: string): ParsedRoute {
 
 export function buildDayPath(month: string, day: string): string {
   return `/${month.toLowerCase()}/${day}`;
-}
-
-export function buildArchivePath(month: string, day: string, category: string): string {
-  return `/${month.toLowerCase()}/${day}/${getCategorySlug(category)}`;
 }
 
 export function buildArticlePath(month: string, day: string, slug: string): string {

@@ -42,20 +42,6 @@ const christinaRossettiArticle: ArticleContent = {
     }
   ],
   conclusion: "Christina Rossetti's manuscripts and collected editions remained in continuous print across the twentieth century through Oxford University Press and Macmillan archives, cementing her standing as a foremost technical master of English meter and devotional lyric.",
-  faqs: [
-    {
-      question: "When and where was Christina Rossetti born?",
-      answer: "Christina Rossetti was born on December 5, 1830, at 38 Charlotte Street in London, a street later renamed Hallam Street."
-    },
-    {
-      question: "How was Christina Rossetti connected to the Pre-Raphaelite Brotherhood?",
-      answer: "Her brother Dante Gabriel Rossetti co-founded the Pre-Raphaelite Brotherhood in 1848. Christina sat as a model for several of his early paintings and published seven poems under the pen name Ellen Alleyne in the group's 1850 journal The Germ."
-    },
-    {
-      question: "When was In the Bleak Midwinter first published?",
-      answer: "Rossetti first published the poem in the January 1872 issue of Scribner's Monthly under the title A Christmas Carol before composers Gustav Holst and Harold Darke later set it to music."
-    }
-  ]
 };
 
 const waltDisneyArticle: ArticleContent = {
@@ -100,20 +86,6 @@ const waltDisneyArticle: ArticleContent = {
     }
   ],
   conclusion: "Today, Walt Disney's Burbank studios, global animation archives, and theme resorts across multiple continents operate within the entertainment conglomerate built atop the partnership he and Roy formed in 1923.",
-  faqs: [
-    {
-      question: "How many Academy Awards did Walt Disney win in his lifetime?",
-      answer: "Walt Disney won 22 competitive Academy Awards out of 59 nominations and received four Honorary Academy Awards, giving him a record 26 Oscars."
-    },
-    {
-      question: "Why did Walt Disney enter television with ABC in 1954?",
-      answer: "Bankers were reluctant to finance Disneyland on its own, so Disney partnered with the ABC television network, exchanging a weekly television program for investment funds and promotion for the park."
-    },
-    {
-      question: "Who completed Walt Disney World after Walt Disney died in 1966?",
-      answer: "His brother and business partner Roy O. Disney delayed his retirement to oversee construction of the Orlando resort and renamed it Walt Disney World before it opened in October 1971."
-    }
-  ]
 };
 
 const wernerHeisenbergArticle: ArticleContent = {
@@ -158,20 +130,6 @@ const wernerHeisenbergArticle: ArticleContent = {
     }
   ],
   conclusion: "Heisenberg's matrix mechanics and uncertainty relations remain foundational pillars of modern solid-state electronics and subatomic physics taught in universities worldwide.",
-  faqs: [
-    {
-      question: "Where did Werner Heisenberg develop the first mathematical form of quantum mechanics?",
-      answer: "Heisenberg formulated the core equations in June 1925 while recovering from hay fever on the North Sea island of Helgoland, before Max Born and Pascual Jordan helped formalize them as matrix mechanics in Göttingen."
-    },
-    {
-      question: "What does Heisenberg's uncertainty principle state?",
-      answer: "Published in 1927, the uncertainty principle proves that fundamental physical limits prevent simultaneously knowing both the exact position and the exact momentum of a subatomic particle with unlimited precision."
-    },
-    {
-      question: "Did Nazi Germany build an atomic bomb under Werner Heisenberg?",
-      answer: "No. Germany's wartime Uranverein project focused on experimental heavy-water reactors and never achieved a self-sustaining chain reaction or an atomic weapon before Allied forces captured its scientists in 1945."
-    }
-  ]
 };
 
 const bhumibolAdulyadejArticle: ArticleContent = {
@@ -216,20 +174,6 @@ const bhumibolAdulyadejArticle: ArticleContent = {
     }
   ],
   conclusion: "Across seven decades spanning post-war poverty to rapid industrialization, King Bhumibol Adulyadej reshaped Thailand's constitutional monarchy into the central institution of modern Thai civic identity, with his December 5 birthday still observed nationally as Father's Day.",
-  faqs: [
-    {
-      question: "Why was King Bhumibol Adulyadej born in the United States?",
-      answer: "His father, Prince Mahidol of Songkhla, was studying medicine and public health at Harvard University when Bhumibol was born at Mount Auburn Hospital in Cambridge, Massachusetts, on December 5, 1927."
-    },
-    {
-      question: "How long did King Bhumibol Adulyadej reign as King Rama IX?",
-      answer: "King Bhumibol ascended the throne on June 9, 1946, and ruled until his death on October 13, 2016, a reign of seventy years and 126 days that stands as the longest in Thai history."
-    },
-    {
-      question: "What role did King Bhumibol play during Thailand's 1992 Black May crisis?",
-      answer: "On May 20, 1992, he summoned military leader Suchinda Kraprayoon and protest leader Chamlong Srimuang to a televised audience, ending deadly street clashes and prompting Suchinda's resignation days later."
-    }
-  ]
 };
 
 const littleRichardArticle: ArticleContent = {
@@ -274,20 +218,6 @@ const littleRichardArticle: ArticleContent = {
     }
   ],
   conclusion: "Across Macon church choirs and the Library of Congress recording vault, Little Richard reshaped rock singing, piano rhythm, and American performance culture for every generation that followed.",
-  faqs: [
-    {
-      question: "Where and when was Tutti Frutti recorded by Little Richard?",
-      answer: "Little Richard recorded Tutti Frutti on September 14, 1955, at Cosimo Matassa's J&M Recording Studio in New Orleans with producer Bumps Blackwell and lyricist Dorothy LaBostrie."
-    },
-    {
-      question: "Why did Little Richard leave rock and roll in October 1957?",
-      answer: "While touring Australia in 1957, a terrifying airplane engine malfunction convinced him to renounce secular rock music, leading him to enroll at Oakwood College in Alabama to study theology and preach."
-    },
-    {
-      question: "Which famous musicians worked with or drew directly from Little Richard?",
-      answer: "The Beatles, including Paul McCartney, opened for him in Britain in 1962, Jimi Hendrix played guitar in his mid-1960s backing band, and artists such as Otis Redding and Elton John credited his piano and vocal style."
-    }
-  ]
 };
 
 const joanDidionArticle: ArticleContent = {
@@ -332,20 +262,6 @@ const joanDidionArticle: ArticleContent = {
     }
   ],
   conclusion: "Today, California valley diaries alongside the Library of America's collected edition of her works anchor Joan Didion's reputation as a touchstone of literary journalism in English.",
-  faqs: [
-    {
-      question: "How did Joan Didion get her first major break in magazine journalism?",
-      answer: "As a senior at the University of California, Berkeley, in 1955, Didion won Vogue magazine's Prix de Paris essay contest, earning a staff position at Vogue in New York."
-    },
-    {
-      question: "What earned Joan Didion the 2005 National Book Award?",
-      answer: "She won the 2005 National Book Award for Nonfiction for The Year of Magical Thinking, her memoir tracing the year following the sudden death of her husband John Gregory Dunne."
-    },
-    {
-      question: "Which books made Joan Didion a central voice of New Journalism?",
-      answer: "Her essay collections Slouching Towards Bethlehem (1968) and The White Album (1979) established her reputation for concise, observational reporting on California culture and American politics."
-    }
-  ]
 };
 
 const joseCarrerasArticle: ArticleContent = {
@@ -390,20 +306,6 @@ const joseCarrerasArticle: ArticleContent = {
     }
   ],
   conclusion: "Born in Barcelona on December 5, 1946, José Carreras carried Catalan lyricism onto the stages of La Scala and the Metropolitan Opera before turning survival from leukemia into lasting philanthropy and historic Three Tenors concerts.",
-  faqs: [
-    {
-      question: "Who helped launch José Carreras's international opera career in 1970?",
-      answer: "Spanish soprano Montserrat Caballé championed the young tenor after singing beside him in Norma at Barcelona's Gran Teatre del Liceu in 1970, immediately casting him as her co-star in Lucrezia Borgia."
-    },
-    {
-      question: "How did The Three Tenors concert in Rome begin in July 1990?",
-      answer: "Organized to welcome José Carreras back after surviving leukemia and raise funds for his leukemia foundation, the concert united Carreras, Plácido Domingo, and Luciano Pavarotti at the Baths of Caracalla on the eve of the 1990 World Cup final."
-    },
-    {
-      question: "What charitable organization did José Carreras establish after his recovery?",
-      answer: "In 1988 he founded the José Carreras International Leukaemia Foundation in Barcelona to fund clinical hematology research and operate bone marrow donor registries."
-    }
-  ]
 };
 
 const johnRzeznikArticle: ArticleContent = {
@@ -448,20 +350,6 @@ const johnRzeznikArticle: ArticleContent = {
     }
   ],
   conclusion: "Born in Buffalo on December 5, 1965, John Rzeznik turned teenage grief and punk club determination into multi-platinum craftsmanship with the Goo Goo Dolls, authoring timeless radio standards 'Name,' 'Slide,' and 'Iris.'",
-  faqs: [
-    {
-      question: "How did John Rzeznik write the Goo Goo Dolls hit Iris?",
-      answer: "Rzeznik composed Iris in 1998 after watching a rough cut of the film City of Angels, reflecting on how a character gave up immortality for human love before recording the song in alternate guitar tuning with orchestral strings."
-    },
-    {
-      question: "Which song gave John Rzeznik and the Goo Goo Dolls their first mainstream breakthrough?",
-      answer: "The 1995 acoustic rock single Name from their fifth album A Boy Named Goo broke the band onto national pop and modern rock radio, pushing the album double platinum."
-    },
-    {
-      question: "What songwriting award did John Rzeznik receive in 2008?",
-      answer: "In June 2008, the Songwriters Hall of Fame honored Rzeznik with the Hal David Starlight Award celebrating young songwriters making a lasting impact on popular music."
-    }
-  ]
 };
 
 const margaretChoArticle: ArticleContent = {
@@ -506,20 +394,6 @@ const margaretChoArticle: ArticleContent = {
     }
   ],
   conclusion: "Born in San Francisco on December 5, 1968, Margaret Cho broke historic network ground on All-American Girl before pioneering independent concert filmmaking with I'm the One That I Want and carving out an influential multi-decade career across stand-up, television, and activism.",
-  faqs: [
-    {
-      question: "Why was Margaret Cho's 1994 sitcom All-American Girl historically significant?",
-      answer: "Premiering on ABC in September 1994, All-American Girl became the first primetime American broadcast network situation comedy centered on an Asian American family."
-    },
-    {
-      question: "How did Margaret Cho rebuild her career after All-American Girl was canceled?",
-      answer: "She wrote and performed the autobiographical Off-Broadway stage show I'm the One That I Want in 1999 and released it independently as a concert film in 2000, launching a string of self-produced specials."
-    },
-    {
-      question: "Which television role earned Margaret Cho a Primetime Emmy nomination in 2012?",
-      answer: "Cho received a Primetime Emmy Award nomination for Outstanding Guest Actress in a Comedy Series for portraying Kim Jong-il in guest appearances on NBC's 30 Rock."
-    }
-  ]
 };
 
 const ronnieOSullivanArticle: ArticleContent = {
@@ -564,20 +438,6 @@ const ronnieOSullivanArticle: ArticleContent = {
     }
   ],
   conclusion: "Born in Wordsley on December 5, 1975, Ronnie O'Sullivan transformed a prodigy's teenage debut into snooker's richest trophy cabinet, uniting his five-minute 147 maximum break with seven Crucible world crowns and twenty-three Triple Crown titles.",
-  faqs: [
-    {
-      question: "How fast was Ronnie O'Sullivan's record-setting 147 maximum break?",
-      answer: "O'Sullivan compiled the fastest official 147 break in professional snooker history in 5 minutes and 8 seconds against Mick Price at the 1997 World Snooker Championship in Sheffield."
-    },
-    {
-      question: "How many World Snooker Championships and Triple Crown titles has Ronnie O'Sullivan won?",
-      answer: "O'Sullivan has won seven World Snooker Championships (2001, 2004, 2008, 2012, 2013, 2020, 2022), eight Masters titles, and eight UK Championships, giving him a record 23 Triple Crown trophies."
-    },
-    {
-      question: "How old was Ronnie O'Sullivan when he won his first ranking tournament?",
-      answer: "He won the 1993 UK Championship at 17 years and 358 days old by defeating Stephen Hendry in the final, remaining the youngest ranking-event winner in snooker history."
-    }
-  ]
 };
 
 const frankieMunizArticle: ArticleContent = {
@@ -622,20 +482,6 @@ const frankieMunizArticle: ArticleContent = {
     }
   ],
   conclusion: "Born in New Jersey on December 5, 1985, Frankie Muniz conquered television comedy in Malcolm in the Middle and family cinemas before trading Hollywood comfort for full-time professional NASCAR competition and an acclaimed return to his breakout role.",
-  faqs: [
-    {
-      question: "How old was Frankie Muniz when Malcolm in the Middle premiered?",
-      answer: "Premiering on Fox in January 2000, Malcolm in the Middle debuted shortly after Muniz turned fourteen, earning him an Emmy nomination at fifteen and two Golden Globe nominations."
-    },
-    {
-      question: "Why did Frankie Muniz step back from full-time acting after 2006?",
-      answer: "Following the series finale of Malcolm in the Middle in 2006, Muniz pursued professional auto racing, competing in Formula BMW USA and the Atlantic Championship before later joining ARCA and NASCAR."
-    },
-    {
-      question: "What NASCAR series did Frankie Muniz join as a full-time driver?",
-      answer: "After finishing fourth in the 2023 ARCA Menards Series standings, Muniz moved into full-time competition in the NASCAR Craftsman Truck Series beginning in 2025."
-    }
-  ]
 };
 
 const conanGrayArticle: ArticleContent = {
@@ -680,20 +526,6 @@ const conanGrayArticle: ArticleContent = {
     }
   ],
   conclusion: "Born in California on December 5, 1998, Conan Gray carried small-town Texas bedroom honesty onto global charts through Kid Krow and 'Heather,' maturing into a confident arena performer across Superache, Found Heaven, and Wishbone.",
-  faqs: [
-    {
-      question: "How did Conan Gray get his start before signing with Republic Records?",
-      answer: "Starting at age fourteen in Georgetown, Texas, Gray built a large audience posting art vlogs and original acoustic songs on YouTube before his self-released 2017 single Idle Town went viral."
-    },
-    {
-      question: "Who produced Conan Gray's breakout 2020 album Kid Krow?",
-      answer: "Kid Krow was largely produced and co-written with Dan Nigro, debuting at number five on the Billboard 200 and featuring the multi-platinum hit Heather."
-    },
-    {
-      question: "Which producers collaborated with Conan Gray on Found Heaven in 2024?",
-      answer: "For his 1980s synth-pop third studio album Found Heaven, Gray worked with hitmakers Max Martin, Greg Kurstin, and Shawn Everett."
-    }
-  ]
 };
 
 const wolfgangAmadeusMozartArticle: ArticleContent = {
@@ -738,20 +570,6 @@ const wolfgangAmadeusMozartArticle: ArticleContent = {
     }
   ],
   conclusion: "Dying in Vienna on December 5, 1791 at thirty-five, Wolfgang Amadeus Mozart left behind Don Giovanni, The Marriage of Figaro, The Magic Flute, and the Requiem—an output whose technical clarity and emotional insight still define Western classical music.",
-  faqs: [
-    {
-      question: "How old was Wolfgang Amadeus Mozart when he died on December 5, 1791?",
-      answer: "Mozart died in Vienna at age thirty-five, less than two months after the wildly successful premiere of his opera The Magic Flute."
-    },
-    {
-      question: "Who finished Mozart's incomplete Requiem Mass after his death?",
-      answer: "Mozart's pupil and copyist Franz Xaver Süssmayr completed the orchestration and remaining movements after Mozart died having finished the Kyrie and drafted sections through the Lacrimosa."
-    },
-    {
-      question: "Was Mozart buried in a pauper's grave out of neglect?",
-      answer: "No. His burial in an unmarked common grave at Vienna's St. Marx Cemetery followed standard middle-class custom established under Emperor Joseph II's 1784 public health burial regulations."
-    }
-  ]
 };
 
 const alexandreDumasArticle: ArticleContent = {
@@ -796,20 +614,6 @@ const alexandreDumasArticle: ArticleContent = {
     }
   ],
   conclusion: "Dying near Dieppe on December 5, 1870, Alexandre Dumas turned his heroic father's memory and nineteenth-century feuilleton serials into timeless global adventure through The Three Musketeers and The Count of Monte Cristo.",
-  faqs: [
-    {
-      question: "How did Alexandre Dumas publish The Three Musketeers and The Count of Monte Cristo?",
-      answer: "Both novels appeared initially as daily serialized newspaper installments (feuilletons) in Paris between 1844 and 1846 before being bound into complete multi-volume books."
-    },
-    {
-      question: "Who was Alexandre Dumas's famous father?",
-      answer: "His father was Thomas-Alexandre Dumas, a famed French Revolutionary general born in Saint-Domingue to a French marquis and an enslaved Afro-Caribbean woman, inspiring several swashbuckling episodes in his son's novels."
-    },
-    {
-      question: "Where were Alexandre Dumas's remains moved in 2002?",
-      answer: "Originally buried in his hometown of Villers-Cotterêts in 1870, Dumas was reinterred in the Panthéon in Paris on November 30, 2002."
-    }
-  ]
 };
 
 const claudeMonetArticle: ArticleContent = {
@@ -854,20 +658,6 @@ const claudeMonetArticle: ArticleContent = {
     }
   ],
   conclusion: "Dying in Giverny on December 5, 1926, Claude Monet carried outdoor Impressionism from mocked Parisian studio exhibitions to monumental Water Lilies rooms, permanently freeing painting to pursue pure light and color.",
-  faqs: [
-    {
-      question: "Which Claude Monet painting gave Impressionism its name?",
-      answer: "His 1872 harbor painting Impression, Sunrise, shown at an independent Paris exhibition in April 1874, prompted critic Louis Leroy to coin the label Impressionists in a sarcastic review."
-    },
-    {
-      question: "Where did Claude Monet live and paint his famous Water Lilies series?",
-      answer: "Monet lived from 1883 until his death in 1926 in the Normandy village of Giverny, where he built the lush flower beds and water-lily pond that inspired his Nymphéas canvases."
-    },
-    {
-      question: "Where were Monet's monumental late Water Lilies murals permanently installed?",
-      answer: "Donated to France after World War I at the urging of Georges Clemenceau, the monumental murals opened in two oval galleries at the Musée de l'Orangerie in Paris in 1927."
-    }
-  ]
 };
 
 const robertWatsonWattArticle: ArticleContent = {
@@ -912,20 +702,6 @@ const robertWatsonWattArticle: ArticleContent = {
     }
   ],
   conclusion: "Dying in Inverness on December 5, 1973, Sir Robert Watson-Watt bridged meteorology and military electronics to build Chain Home, giving Britain the vital radar shield that reshaped air defense and modern navigation forever.",
-  faqs: [
-    {
-      question: "What prompted Robert Watson-Watt to propose aircraft radar in 1935?",
-      answer: "When Britain's Air Ministry asked him to assess whether a 'death ray' could destroy enemy aircraft with radio waves, Watson-Watt proved the ray impossible while showing that reflected radio waves could detect approaching planes early."
-    },
-    {
-      question: "Where did the first successful British radar aircraft test take place?",
-      answer: "On February 26, 1935, Watson-Watt and Arnold Wilkins tracked an RAF Heyford bomber using BBC shortwave radio reflections in a field near Daventry, Northamptonshire."
-    },
-    {
-      question: "How did Chain Home radar help the Royal Air Force in 1940?",
-      answer: "Chain Home stations detected Luftwaffe raids crossing the English Channel early enough for Fighter Command to conserve fuel and scramble interceptors at exact altitudes and bearings."
-    }
-  ]
 };
 
 const daveBrubeckArticle: ArticleContent = {
@@ -970,20 +746,6 @@ const daveBrubeckArticle: ArticleContent = {
     }
   ],
   conclusion: "Dying in Connecticut on December 5, 2012, Dave Brubeck carried Darius Milhaud counterpoint and Turkish rhythms onto Time Out, standing up for integration on tour while reshaping jazz time signatures forever.",
-  faqs: [
-    {
-      question: "Why did record executives initially doubt Dave Brubeck's 1959 album Time Out?",
-      answer: "Columbia Records worried listeners would reject an entire album built around non-standard jazz time signatures such as 5/4 and 9/8, yet Time Out became the first jazz LP to sell over one million copies."
-    },
-    {
-      question: "Who composed Take Five on Dave Brubeck's Time Out album?",
-      answer: "Quartet alto saxophonist Paul Desmond composed Take Five around drummer Joe Morello's rolling 5/4 rhythm pattern, with Brubeck anchoring the iconic repeating piano vamp."
-    },
-    {
-      question: "How did Dave Brubeck respond to segregation during university tours?",
-      answer: "During the 1950s and 1960s, Brubeck canceled dozens of booked concerts across the American South whenever promoters insisted that Black bassist Eugene Wright stay off stage."
-    }
-  ]
 };
 
 const nelsonMandelaArticle: ArticleContent = {
@@ -1028,20 +790,6 @@ const nelsonMandelaArticle: ArticleContent = {
     }
   ],
   conclusion: "Dying in Johannesburg on December 5, 2013, Nelson Mandela endured twenty-seven years of imprisonment to unite South Africa through constitutional negotiation, reconciliation, and voluntary handover of presidential power.",
-  faqs: [
-    {
-      question: "How long was Nelson Mandela imprisoned by South Africa's apartheid government?",
-      answer: "Arrested in August 1962 and sentenced to life at the 1964 Rivonia Trial, Nelson Mandela spent twenty-seven years in prison—mostly on Robben Island—before his release on February 11, 1990."
-    },
-    {
-      question: "What speech did Nelson Mandela deliver at the end of the 1964 Rivonia Trial?",
-      answer: "His four-hour courtroom address on April 20, 1964 closed with his famous 'I Am Prepared to Die' declaration affirming his commitment to equal democratic rights for all South Africans."
-    },
-    {
-      question: "When was Nelson Mandela elected President of South Africa?",
-      answer: "Following South Africa's first multiracial democratic election in April 1994, Nelson Mandela was inaugurated as President on May 10, 1994 and stepped down after one term in 1999."
-    }
-  ]
 };
 
 export const December5Data: DayData = {
@@ -1106,20 +854,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "Federal marshals served the Supreme Court's desegregation mandate on Montgomery officials on December 20, 1956, formally closing the 381-day boycott. The next morning, Martin Luther King Jr. boarded an integrated Montgomery bus alongside Ralph Abernathy and white minister Glenn Smiley, ending municipal seating laws after the civil rights movement's first mass urban victory.",
-        faqs: [
-          {
-            question: "Why did the Montgomery Bus Boycott begin specifically on December 5, 1955?",
-            answer: "Organizers chose Monday, December 5, 1955, because Rosa Parks was scheduled to stand trial in Montgomery Municipal Court that morning following her December 1 arrest for refusing to give up her bus seat."
-          },
-          {
-            question: "Who distributed the leaflets calling for the December 5 boycott?",
-            answer: "Women's Political Council president Jo Ann Robinson and two students at Alabama State College mimeographed roughly 35,000 flyers overnight before volunteers distributed them across Black neighborhoods on December 2."
-          },
-          {
-            question: "How did the Montgomery Bus Boycott finally end?",
-            answer: "The boycott ended on December 20, 1956, after the U.S. Supreme Court affirmed the federal court ruling in Browder v. Gayle declaring segregated public bus seating unconstitutional."
-          }
-        ]
       }
     },
     {
@@ -1173,20 +907,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "Arrival off Hispaniola on December 5, 1492 shifted Columbus's Atlantic expedition from brief coastal reconnaissance toward permanent Spanish settlement across the Americas. Though La Navidad perished within months, Santo Domingo evolved directly from that voyage into Spain's imperial springboard for Caribbean plantations and mainland conquest.",
-        faqs: [
-          {
-            question: "Did Columbus land on Hispaniola on December 5 or December 6, 1492?",
-            answer: "According to Bartolomé de las Casas's summary of Columbus's logbook, sailors sighted the mountains of Hispaniola at dusk on December 5, 1492, and entered the harbor of San Nicolás the next morning, December 6."
-          },
-          {
-            question: "What did Indigenous inhabitants call Hispaniola before Columbus arrived?",
-            answer: "The Taíno people used names recorded by Spanish chroniclers as Ayiti, meaning land of high mountains, and Quisqueya before Columbus named it La Isla Española."
-          },
-          {
-            question: "What happened to the first Spanish settlement built after reaching Hispaniola?",
-            answer: "Built from timbers of the wrecked Santa María in late December 1492, Fort La Navidad was destroyed and its thirty-nine men were killed after colonists raided neighboring Taíno communities."
-          }
-        ]
       }
     },
     {
@@ -1240,20 +960,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "Utah's unanimous afternoon vote on December 5, 1933 made the Twenty-first Amendment the only constitutional amendment in United States history to repeal an earlier one. By shifting alcohol regulation from federal prohibition toward state-level licensing and taxation, the repeal rebuilt legal hospitality industries while leaving varied local liquor statutes intact across American counties for generations.",
-        faqs: [
-          {
-            question: "Why were Pennsylvania, Ohio, and Utah all voting on December 5, 1933?",
-            answer: "Thirty-three states had already ratified by late November, so Pennsylvania became the thirty-fourth state, Ohio became the thirty-fifth, and Utah became the decisive thirty-sixth state that same afternoon."
-          },
-          {
-            question: "How was the Twenty-first Amendment ratified differently from all other amendments?",
-            answer: "Congress mandated special popularly elected state ratifying conventions rather than state legislatures under Article V, marking the only time that ratification method has ever been used."
-          },
-          {
-            question: "Did national repeal instantly make alcohol legal in every U.S. state?",
-            answer: "No. Section 2 of the Twenty-first Amendment allowed individual states to keep local or statewide bans, and Mississippi remained officially dry until 1966."
-          }
-        ]
       }
     },
     {
@@ -1307,20 +1013,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When brisk Atlantic breezes finally cleared London's skies on December 9, 1952, the city faced a public health disaster of roughly 4,000 immediate fatalities and up to 12,000 premature deaths across the winter. Public outrage following those five suffocating days drove Parliament to pass the Clean Air Act of 1956, dismantling Britain's centuries-old reliance on open urban coal fires and shaping modern environmental clean air law.",
-        faqs: [
-          {
-            question: "What meteorological condition caused the Great Smog of December 5, 1952?",
-            answer: "A stagnant high-pressure anticyclone trapped cold, moisture-laden surface air beneath a layer of warmer air above London, preventing chimney smoke and sulfur gases from rising."
-          },
-          {
-            question: "How many people died as a result of the 1952 Great Smog of London?",
-            answer: "Contemporary British government reports cited about 4,000 immediate deaths, whereas later epidemiological studies estimate roughly 10,000 to 12,000 premature deaths across winter 1952 and early 1953."
-          },
-          {
-            question: "Which British law resulted directly from the 1952 Great Smog?",
-            answer: "Following the 1954 Beaver Committee report, Parliament passed the Clean Air Act of 1956, banning dark smoke emissions in designated urban smoke control zones and subsidizing cleaner home heating."
-          }
-        ]
       }
     },
     {
@@ -1374,20 +1066,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "Under United Nations mediation near Bonn on December 5, 2001, Afghan factions forged a transitional roadmap that enabled Hamid Karzai's peaceful inauguration in Kabul on December 22. While the pact delivered a new constitution and national elections by 2004, omitting defeated Taliban representatives from the table left political fractures that deepened twenty years of subsequent war.",
-        faqs: [
-          {
-            question: "Which four Afghan groups negotiated the December 5, 2001 Bonn Agreement?",
-            answer: "Delegates represented the Northern Alliance (United Front), the pro-monarchy Rome Group, the Pakistan-based Peshawar Group, and the Iranian-backed Cyprus Group, while the Taliban was excluded."
-          },
-          {
-            question: "Who was selected at Bonn to lead Afghanistan's Interim Authority?",
-            answer: "Delegates named southern Pashtun leader Hamid Karzai as Chairman of the thirty-member Afghan Interim Authority, which formally assumed office in Kabul on December 22, 2001."
-          },
-          {
-            question: "What international security force grew out of Annex I of the Bonn Agreement?",
-            answer: "Annex I requested United Nations authorization for a multinational stabilization force for Kabul, leading directly to the creation of the International Security Assistance Force (ISAF)."
-          }
-        ]
       }
     },
     {
@@ -1440,20 +1118,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Thomas Bach read out the IOC Executive Board's decision in Lausanne on December 5, 2017, international sport crossed into an era of collective national suspensions coupled with vetted neutral participation. Although 168 cleared competitors still raced and skated in PyeongChang as Olympic Athletes from Russia, banning the national flag and anthem over state-run doping reshaped Olympic compliance enforcement for future Games.",
-        faqs: [
-          {
-            question: "Why did the IOC ban Russia from the 2018 PyeongChang Winter Olympics on December 5, 2017?",
-            answer: "The IOC Executive Board suspended the Russian Olympic Committee after the Samuel Schmid Commission confirmed systematic manipulation of anti-doping samples and testing procedures during the 2014 Sochi Games."
-          },
-          {
-            question: "Could clean Russian athletes still compete at the 2018 PyeongChang Games?",
-            answer: "Yes. Vetted Russian athletes with clean drug-testing histories were invited to compete in neutral uniforms under the Olympic Flag using the designation Olympic Athlete from Russia (OAR)."
-          },
-          {
-            question: "Which senior Russian officials received lifetime Olympic bans on December 5, 2017?",
-            answer: "The IOC issued lifetime Olympic bans to Deputy Prime Minister and former Sports Minister Vitaly Mutko alongside former Deputy Sports Minister Yury Nagornykh."
-          }
-        ]
       }
     }
   ],
@@ -1509,20 +1173,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When John Heath and four classmates adjourned their inaugural meeting at Raleigh Tavern on December 5, 1776, they could scarcely have predicted that Cornwallis's invasion would shutter their campus chapter within five years. Because Elisha Parmele carried their Greek-letter charters northward to Yale and Harvard before Virginia fell under siege, Phi Beta Kappa survived the Revolution to define academic excellence and inspire America's entire collegiate Greek system.",
-        faqs: [
-          {
-            question: "Who were the five students who founded Phi Beta Kappa on December 5, 1776?",
-            answer: "John Heath, Thomas Smith, Richard Booker, Armistead Smith, and John Jones met at Raleigh Tavern in Williamsburg, Virginia, to form the society."
-          },
-          {
-            question: "What do the Greek letters Phi Beta Kappa stand for?",
-            answer: "They abbreviate the Greek motto Philosophía Bíou Kybernḗtēs, traditionally translated as love of learning or wisdom is the guide of life."
-          },
-          {
-            question: "Why did Phi Beta Kappa drop its secret fraternity rituals in 1831?",
-            answer: "Public anti-Masonic backlash in New England prompted Harvard chapter members including John Quincy Adams to abandon secrecy, shifting the society toward pure scholarly recognition."
-          }
-        ]
       }
     },
     {
@@ -1575,20 +1225,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "Endurance sailed out of Grytviken on December 5, 1914 without achieving the transcontinental polar crossing Shackleton planned, and his supporting Ross Sea team aboard Aurora lost three lives laying depots on the opposite side of Antarctica. Yet Shackleton's twenty-month struggle across shifting ice floes and freezing South Atlantic swells transformed a failed geographical venture into one of maritime history's finest feats of expedition leadership.",
-        faqs: [
-          {
-            question: "Why did Norwegian whalers warn Shackleton against sailing on December 5, 1914?",
-            answer: "Whaling captains at Grytviken observed unusually heavy pack ice extending far north in the Weddell Sea and urged Shackleton to delay entering the ice until late summer."
-          },
-          {
-            question: "How many people sailed aboard Endurance from South Georgia on December 5, 1914?",
-            answer: "Twenty-eight men sailed aboard Endurance, including expedition leader Ernest Shackleton, captain Frank Worsley, second-in-command Frank Wild, and stowaway Perce Blackborow."
-          },
-          {
-            question: "Did Shackleton succeed in crossing Antarctica overland on the Endurance expedition?",
-            answer: "No. Pack ice trapped Endurance before it could land near Vahsel Bay and crushed the ship in 1915, though Shackleton brought all twenty-eight crewmen back alive."
-          }
-        ]
       }
     },
     {
@@ -1641,20 +1277,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When the National Research Council introduced Marc Garneau, Roberta Bondar, and four colleagues in Ottawa on December 5, 1983, Canada expanded beyond building orbital hardware and began flying its own scientists into space. Five of the six inaugural astronauts went on to orbit Earth, anchoring a permanent national space agency and securing Canadian crew seats on International Space Station and lunar exploration missions.",
-        faqs: [
-          {
-            question: "Who were the six astronauts chosen in Canada's first astronaut group on December 5, 1983?",
-            answer: "The six inaugural Canadian astronauts were Roberta Bondar, Marc Garneau, Steven MacLean, Ken Money, Robert Thirsk, and Bjarni Tryggvason."
-          },
-          {
-            question: "Why did NASA invite Canada to train astronauts in 1983?",
-            answer: "NASA offered payload specialist seats on Space Shuttle flights in recognition of Canada's development and funding of the robotic Canadarm manipulator built by Spar Aerospace."
-          },
-          {
-            question: "Which member of the 1983 group became the first Canadian citizen in space?",
-            answer: "Royal Canadian Navy officer and electrical engineer Marc Garneau became the first Canadian in space aboard Space Shuttle Challenger on October 5, 1984."
-          }
-        ]
       }
     },
     {
@@ -1707,20 +1329,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Utah engineers brought IMP Number 4 online on December 5, 1969, ARPANET graduated from a fragile California lab experiment into a working multi-state packet-switched grid linking four incompatible computer architectures. Every web browser, cloud server, and digital packet crossing fiber-optic cables today operates on engineering principles proved across those first four campus nodes.",
-        faqs: [
-          {
-            question: "Which four institutions formed the original ARPANET completed on December 5, 1969?",
-            answer: "The inaugural four-node network linked UCLA, the Stanford Research Institute (SRI), UC Santa Barbara, and the University of Utah."
-          },
-          {
-            question: "What hardware device routed data packets between those four university computers?",
-            answer: "Each campus used an Interface Message Processor (IMP), built by Bolt Beranek and Newman from modified Honeywell DDP-516 minicomputers."
-          },
-          {
-            question: "Which computer system at the University of Utah joined ARPANET on December 5, 1969?",
-            answer: "The University of Utah's computer science and graphics laboratory connected a Digital Equipment Corporation PDP-10 mainframe via IMP Number 4."
-          }
-        ]
       }
     },
     {
@@ -1773,20 +1381,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When the Civil Partnership Act took effect on December 5, 2005, same-sex couples across every corner of the United Kingdom gained enforceable legal security over homes, pensions, and medical consent for the first time. That statute immediately safeguarded tens of thousands of families after 2005 while clearing the legislative path for equal marriage across Britain within a decade.",
-        faqs: [
-          {
-            question: "Why did most UK couples hold ceremonies around December 19 to 21 if the act began on December 5, 2005?",
-            answer: "British law required couples to give public notice on or after December 5 and complete a mandatory waiting period before signing formal certificates, except in rare terminal-illness waivers."
-          },
-          {
-            question: "Which part of the United Kingdom held the first standard civil partnership ceremonies?",
-            answer: "Northern Ireland hosted the first standard ceremonies on December 19, 2005 in Belfast, followed by Scotland on December 20 and England and Wales on December 21."
-          },
-          {
-            question: "Are civil partnerships in the UK still restricted exclusively to same-sex couples?",
-            answer: "No. Following a 2018 UK Supreme Court ruling, Parliament extended civil partnerships to opposite-sex couples across England and Wales in December 2019, followed by Scotland and Northern Ireland."
-          }
-        ]
       }
     },
     {
@@ -1839,20 +1433,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When the Mouse Genome Sequencing Consortium published its draft assembly in Nature on December 5, 2002, genomics stepped out of single-species cataloging into true evolutionary comparison. By proving that human and mouse chromosomes share vast conserved regulatory regions alongside nearly identical gene sets, the paper turned mouse DNA into an indispensable Rosetta stone for reading human health and disease.",
-        faqs: [
-          {
-            question: "Why did scientists choose the C57BL/6J mouse strain for the 2002 genome draft?",
-            answer: "The inbred C57BL/6J black laboratory mouse strain carried near-identical paired chromosomes, eliminating genetic variation between maternal and paternal DNA that would complicate sequence assembly."
-          },
-          {
-            question: "How closely did the 2002 draft mouse genome match human DNA?",
-            answer: "Roughly eighty percent of mouse genes matched a single human counterpart, and more than ninety percent of both genomes aligned in conserved chromosomal blocks despite seventy-five million years of divergence."
-          },
-          {
-            question: "What unexpected discovery came from comparing mouse and human DNA in December 2002?",
-            answer: "Researchers found roughly five percent of mammalian DNA conserved by evolution rather than two percent, exposing vast non-coding regulatory regions that switch genes on and off."
-          }
-        ]
       }
     }
   ],
@@ -1908,20 +1488,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "Victory at Leuthen on December 5, 1757 preserved Prussia's territorial heartland and convinced British ministers under William Pitt to approve generous wartime subsidies for Berlin. Military theorists across Europe studied Frederick's hidden flank march and angled infantry echelons for generations, while Napoleon Bonaparte later praised Leuthen as a masterpiece of movement, maneuver, and resolution.",
-        faqs: [
-          {
-            question: "How did Frederick the Great defeat a much larger Austrian army at Leuthen?",
-            answer: "Frederick feinted against Austria's northern wing near Borna, concealed his main columns behind low ridges, and marched south to crush the exposed Austrian left flank at Sagschütz using staggered oblique-order infantry attacks."
-          },
-          {
-            question: "Why was the village churchyard of Leuthen so important during the battle?",
-            answer: "Austrian troops fortified the stone-walled Catholic cemetery in Leuthen to halt Prussia's flank advance, forcing Prussian Guard grenadiers into fierce close-range fighting before breaking the Austrian line."
-          },
-          {
-            question: "What were the strategic consequences of the Battle of Leuthen?",
-            answer: "Austria suffered around 22,000 casualties and 116 lost guns, Breslau surrendered back to Prussia on December 20, and Silesia remained under Prussian control for the duration of the Seven Years' War."
-          }
-        ]
       }
     },
     {
@@ -1974,20 +1540,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Japanese troops raised their flag atop 203 Meter Hill on December 5, 1904, indirect artillery directed by hilltop telephone observers proved that modern siege guns could neutralize an entire battlefleet anchored miles away. Within weeks Port Arthur capitulated, cementing Japan's victory in the Russo-Japanese War and foreshadowing the trench, machine-gun, and artillery warfare of World War I.",
-        faqs: [
-          {
-            question: "Why was 203 Meter Hill decisive during the Siege of Port Arthur?",
-            answer: "The 203-meter summit west of Port Arthur offered an unobstructed line of sight into the inner naval harbor, enabling Japanese artillery observers to guide heavy siege shells onto anchored Russian warships."
-          },
-          {
-            question: "Which Russian warship sank on December 5, 1904 after the hill fell?",
-            answer: "Japanese 28-centimeter howitzers directed from the summit struck and sank the Russian battleship Poltava inside Port Arthur harbor on December 5, followed within days by four more battleships and cruisers."
-          },
-          {
-            question: "How heavy were the casualties during the battle for 203 Meter Hill?",
-            answer: "Japanese forces suffered roughly 14,000 casualties and Russian defenders around 6,000 casualties during the weeks of fighting ending on December 5, 1904."
-          }
-        ]
       }
     },
     {
@@ -2039,20 +1591,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Kalinin Front infantry crossed the frozen Volga River on December 5, 1941, the German Wehrmacht suffered its first major strategic defeat of World War II. Moscow's defense held firm, forcing Berlin into an exhausting multi-year continental struggle that ultimately ended inside Germany four years later.",
-        faqs: [
-          {
-            question: "Why did the Kalinin Front attack on December 5, 1941 before the other Soviet fronts?",
-            answer: "General Ivan Konev launched the Kalinin Front's 29th, 30th, and 31st Armies across the Volga River on December 5, one day ahead of Zhukov's main Western Front blow, to strike the German 9th Army flank with tactical surprise."
-          },
-          {
-            question: "What conditions hampered German forces defending near Kalinin and Moscow?",
-            answer: "German Army Group Center had outrun supply lines, lacked winter coats and cold-weather lubricants, and faced temperatures around minus twenty-five degrees Fahrenheit that disabled tank engines and weapons."
-          },
-          {
-            question: "When did Konev's forces recapture the city of Kalinin itself?",
-            answer: "Soviet Kalinin Front divisions fought through German defenses for eleven days after December 5 before liberating the city of Kalinin, modern Tver, on December 16, 1941."
-          }
-        ]
       }
     },
     {
@@ -2105,20 +1643,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Ukraine, Belarus, and Kazakhstan signed the Budapest Memorandum on December 5, 1994, thousands of Soviet strategic nuclear warheads moved peacefully toward dismantlement under international inspection. Thirty years later, Russia's violation of those explicit border pledges reshaped global non-proliferation debates by illustrating how fragile written assurances become without enforceable collective defense.",
-        faqs: [
-          {
-            question: "Which countries signed the Budapest Memorandum on December 5, 1994?",
-            answer: "Ukraine, Belarus, and Kazakhstan signed three separate parallel memoranda with nuclear-armed guarantor powers Russia, the United States, and the United Kingdom, while France and China issued separate statements."
-          },
-          {
-            question: "Why did Ukraine agree to give up its massive inherited nuclear arsenal in 1994?",
-            answer: "Kyiv lacked independent operational launch codes and faced severe economic strain, accepting financial compensation, Nunn-Lugar dismantlement funds, and sovereign border assurances from Washington, Moscow, and London."
-          },
-          {
-            question: "Were the Budapest Memorandum pledges legally binding defense treaties?",
-            answer: "No. American negotiators used the phrase security assurances rather than guarantees so the accords carried political weight and consultation duties without requiring Senate ratification or automatic military intervention."
-          }
-        ]
       }
     },
     {
@@ -2169,20 +1693,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Commodore Frank Bainimarama seized executive authority in Suva on December 5, 2006, Fiji entered eight years of military-backed decree governance before adopting an unsegregated voting charter in 2014. Although Bainimarama maintained power peacefully through elections until 2022, his conviction in 2024 for perverting the course of justice while in office highlighted Fiji's continuing struggle to cement civilian oversight over armed forces.",
-        faqs: [
-          {
-            question: "Why did Frank Bainimarama overthrow Prime Minister Laisenia Qarase on December 5, 2006?",
-            answer: "Bainimarama opposed Qarase's Reconciliation, Tolerance, and Unity Bill offering amnesty to 2000 coup figures, accused the government of corruption and racial favoritism, and resisted efforts to remove him as army chief."
-          },
-          {
-            question: "Was there fighting or bloodshed during the December 5, 2006 coup in Fiji?",
-            answer: "No. Soldiers disarmed police armories on December 4 and set up checkpoints in Suva, allowing Bainimarama to dismiss Qarase peacefully while Qarase urged citizens to avoid violence."
-          },
-          {
-            question: "How long did Frank Bainimarama remain Fiji's leader after the 2006 takeover?",
-            answer: "Bainimarama led Fiji as interim prime minister from January 2007 and then as elected prime minister following 2014 and 2018 elections until losing power peacefully in December 2022."
-          }
-        ]
       }
     },
     {
@@ -2231,20 +1741,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When opposition brigades secured Hama and its adjacent military airbase on December 5, 2024, the Assad government lost both a vital central transport hub and the psychological aura of regime durability. Just seventy-two hours after Hama fell, advancing rebels entered Damascus and forced Bashar al-Assad into exile in Moscow.",
-        faqs: [
-          {
-            question: "Why was the capture of Hama on December 5, 2024 such a major blow to Bashar al-Assad?",
-            answer: "Hama was Syria's fourth-largest city, had never fallen to rebels during the civil war, and guarded the strategic highway crossroads linking Aleppo, Homs, Damascus, and coastal bases."
-          },
-          {
-            question: "Which military installations near Hama fell to opposition forces on December 5?",
-            answer: "Opposition brigades seized Mount Zain al-Abidin just north of the city and captured Hama Military Airport two miles southwest of central Hama alongside Hama Central Prison."
-          },
-          {
-            question: "What happened in Syria in the days immediately after Hama was captured?",
-            answer: "Following Hama's fall on December 5, opposition forces advanced rapidly south to take Homs on December 7 and entered Damascus on December 8, ending Assad family rule."
-          }
-        ]
       }
     }
   ],
@@ -2297,20 +1793,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "After opening nationwide on December 5, 1963, Charade earned lasting critical acclaim as a golden-age romantic thriller and closed Cary Grant's late career with a box-office hit. Universal's missing copyright word at the December premiere preserved Charade as a widely screened public-domain classic for future generations of film viewers.",
-        faqs: [
-          {
-            question: "Why did Universal Pictures censor one word in Charade before December 5, 1963?",
-            answer: "After President John F. Kennedy was assassinated on November 22, 1963, Universal had Audrey Hepburn dub the word eliminate over assassinate in release prints so the thriller's banter would not disturb grieving audiences."
-          },
-          {
-            question: "Why is the 1963 film Charade in the United States public domain?",
-            answer: "Universal Pictures omitted the word Copyright or the circled C symbol from the opening credits under the 1909 Copyright Act, causing the motion picture print to enter the public domain upon its December 1963 release."
-          },
-          {
-            question: "Who wrote the screenplay and musical score for Charade?",
-            answer: "Peter Stone wrote the screenplay based on his magazine story co-authored with Marc Behm, and Henry Mancini composed the Oscar-nominated score."
-          }
-        ]
       }
     },
     {
@@ -2359,20 +1841,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When BBC One finished airing Party Political Broadcast on December 5, 1974, Monty Python's Flying Circus signed off without sentimental speeches after forty-five episodes. Rather than fading away, the troupe immediately pivoted to feature films like Monty Python and the Holy Grail and Life of Brian, cementing British surreal sketch comedy across global television and cinema.",
-        faqs: [
-          {
-            question: "What was the title of the final episode of Monty Python's Flying Circus?",
-            answer: "Series 4, Episode 6 was titled Party Political Broadcast and aired on BBC One on December 5, 1974 as the forty-fifth and final television episode."
-          },
-          {
-            question: "Did John Cleese appear in the final BBC episode on December 5, 1974?",
-            answer: "No. Cleese left the cast after Series 3, although he shared writing credit with Graham Chapman on material used in the final episode and rejoined the troupe for Monty Python and the Holy Grail."
-          },
-          {
-            question: "How many television episodes of Monty Python's Flying Circus were produced?",
-            answer: "The troupe produced forty-five episodes across four series broadcast on BBC One between October 5, 1969 and December 5, 1974."
-          }
-        ]
       }
     },
     {
@@ -2421,20 +1889,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When ABC aired Tuesdays with Morrie on December 5, 1999, Oprah Winfrey's television adaptation proved that quiet, dialogue-driven drama could command huge prime-time network audiences. Jack Lemmon's Emmy-winning turn as Morrie Schwartz preserved his final classic performance while expanding a beloved memoir's reach into television, stage, and university classrooms worldwide.",
-        faqs: [
-          {
-            question: "Who starred in the December 5, 1999 ABC television movie Tuesdays with Morrie?",
-            answer: "Jack Lemmon starred as dying sociology professor Morrie Schwartz and Hank Azaria played his former student and sportswriter Mitch Albom, under executive producer Oprah Winfrey."
-          },
-          {
-            question: "How many Emmy Awards did Tuesdays with Morrie win in 2000?",
-            answer: "The film won four Primetime Emmy Awards in 2000, including Outstanding Made for Television Movie, Lead Actor for Jack Lemmon, Supporting Actor for Hank Azaria, and film editing."
-          },
-          {
-            question: "Who directed the 1999 television adaptation of Tuesdays with Morrie?",
-            answer: "Mick Jackson directed the film from a teleplay written by Thomas Rickman based on Mitch Albom's 1997 nonfiction memoir."
-          }
-        ]
       }
     },
     {
@@ -2482,20 +1936,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When The Golden Compass debuted across British cinemas on December 5, 2007, its computer-generated daemons and armored bears earned Academy Award recognition even as corporate restructuring at New Line Cinema canceled planned sequels. Fifteen years later, television finally completed the trilogy adaptation that Pullman's original big-screen adventure began in 2007.",
-        faqs: [
-          {
-            question: "Why was the 2007 film titled The Golden Compass instead of Northern Lights?",
-            answer: "Philip Pullman's first novel was published in Britain in 1995 as Northern Lights and retitled The Golden Compass in North America, a name New Line Cinema kept for its global 2007 film release."
-          },
-          {
-            question: "Which major award did The Golden Compass win in 2008?",
-            answer: "The film won the Academy Award for Best Visual Effects at the 80th Oscars in February 2008, recognizing its animated animal daemons and armored polar bears."
-          },
-          {
-            question: "Why did New Line Cinema cancel sequels to The Golden Compass?",
-            answer: "Despite grossing 372 million dollars worldwide, soft North American revenue of roughly 70 million dollars combined with pre-sold foreign rights and New Line's 2008 merger into Warner Bros. halted sequel production."
-          }
-        ]
       }
     },
     {
@@ -2544,20 +1984,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Amazon dropped all ten episodes of The Marvelous Mrs. Maisel Season Two on December 5, 2018, the series proved its Emmy-winning debut was no fluke. By pairing vivid Catskills and Parisian production scale with twenty more Emmy nominations, Midge Maisel's sophomore chapter cemented Prime Video's standing in original television comedy.",
-        faqs: [
-          {
-            question: "How many episodes were released in Season Two of The Marvelous Mrs. Maisel on December 5, 2018?",
-            answer: "Amazon Prime Video released all ten Season Two episodes simultaneously on December 5, 2018, opening with the episode titled Simone."
-          },
-          {
-            question: "Which locations stood in for the Catskills resort in Season Two?",
-            answer: "Production crews filmed the Steiner Mountain Resort summer sequences on location at Scott's Oquaga Lake House in Deposit, New York, alongside Paris location shoots."
-          },
-          {
-            question: "Which cast members won Primetime Emmy Awards for Season Two in 2019?",
-            answer: "Alex Borstein won Supporting Actress, Tony Shalhoub won Supporting Actor, and Luke Kirby won Guest Actor in a Comedy Series as part of the season's twenty Emmy nominations."
-          }
-        ]
       }
     }
   ],
@@ -2609,20 +2035,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Guangdong authorities executed Cheung Tze-keung on December 5, 1998, Beijing closed the book on a criminal enterprise that had extracted record ransoms from Hong Kong's richest families. The cross-border prosecution left lasting legal precedent across post-1997 Hong Kong by underscoring how mainland courts could claim jurisdiction over cross-boundary syndicates when crimes spilled into Guangdong.",
-        faqs: [
-          {
-            question: "Why was Hong Kong gangster Cheung Tze-keung executed in mainland China on December 5, 1998?",
-            answer: "Guangdong courts tried and executed Cheung because his gang smuggled explosives and planned operations in mainland China, where capital punishment applies, whereas Hong Kong had abolished the death penalty."
-          },
-          {
-            question: "Which Hong Kong business families were targeted by Cheung Tze-keung?",
-            answer: "Cheung's gang abducted Victor Li, son of billionaire Li Ka-shing, in 1996 and Sun Hung Kai Properties chairman Walter Kwok in 1997, collecting massive cash ransoms in both cases."
-          },
-          {
-            question: "What legal controversy followed Cheung Tze-keung's trial in Guangzhou?",
-            answer: "Hong Kong legal scholars and lawmakers debated whether trying a Hong Kong resident on the mainland for abductions committed in Hong Kong weakened judicial autonomy under One Country, Two Systems."
-          }
-        ]
       }
     },
     {
@@ -2671,20 +2083,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When outlaws stopped Fred Searcy's mail wagon in Jarbidge Canyon on December 5, 1916, a fading frontier era of horse-drawn stage robberies collided head-on with twentieth-century forensic science. State v. Kuhl permanently established palm print identification in United States criminal law, turning an isolated Nevada mining ambush into a lasting courtroom benchmark.",
-        faqs: [
-          {
-            question: "Why is the December 5, 1916 Jarbidge robbery called the last Old West stagecoach holdup?",
-            answer: "Fred Searcy drove a traditional horse-drawn federal mail and payroll wagon through remote mountain country long after automobiles dominated most routes, making the 1916 Jarbidge Canyon ambush the final classic stagecoach robbery in the American West."
-          },
-          {
-            question: "How did forensic evidence catch Ben Kuhl after the Jarbidge robbery?",
-            answer: "Searchers recovered a mail envelope stamped with a bloody palm print that forensic experts matched across multiple ridge points to Ben Kuhl's right palm, yielding America's first palm print murder conviction."
-          },
-          {
-            question: "Was the stolen payroll money from the 1916 Jarbidge robbery ever recovered?",
-            answer: "Besides roughly 182 dollars in silver coins recovered near the Jarbidge River, investigators never found the remaining stolen four-thousand-dollar mine payroll."
-          }
-        ]
       }
     },
     {
@@ -2732,20 +2130,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Dr. Michael Halberstam steered his car into Bernard Welch on December 5, 1980, his dying decision exposed Washington's long-elusive Ghost Burglar and spared future victims across the capital region. Beyond ending Welch's five-year burglary spree with a 143-year prison term, the tragedy yielded Halberstam v. Welch, still taught nationwide as a foundational precedent in American civil liability law.",
-        faqs: [
-          {
-            question: "How was Bernard Welch caught after shooting Dr. Michael Halberstam on December 5, 1980?",
-            answer: "Even after suffering fatal chest wounds inside his Washington home, Dr. Halberstam drove toward Sibley Memorial Hospital, spotted Welch walking along MacArthur Boulevard, and struck him with his car so witnesses detained Welch."
-          },
-          {
-            question: "What was found inside Bernard Welch's Virginia home after his arrest?",
-            answer: "Police discovered millions of dollars in stolen silverware and fine art looted over five years of Washington-area burglaries while Welch posed as an ordinary investor."
-          },
-          {
-            question: "Why is Halberstam v. Welch taught in American law schools?",
-            answer: "Written by Judge Patricia Wald in 1983, the D.C. Circuit ruling held Welch's partner Linda Hamilton civilly liable for the murder and established core standards for civil conspiracy and aiding-and-abetting liability."
-          }
-        ]
       }
     },
     {
@@ -2794,20 +2178,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Judge Jackie Glass handed down a sentence of up to thirty-three years on December 5, 2008, O.J. Simpson finally entered state prison thirteen years after his celebrated Los Angeles acquittal. The Palace Station case ended Simpson's long immunity from criminal custody while leaving him behind Nevada bars for nearly nine years before his 2017 parole.",
-        faqs: [
-          {
-            question: "What sentence did Judge Jackie Glass give O.J. Simpson on December 5, 2008?",
-            answer: "Judge Glass sentenced O.J. Simpson to up to thirty-three years in Nevada state prison, requiring him to serve at least nine years before becoming eligible for parole."
-          },
-          {
-            question: "What incident led to O.J. Simpson's 2008 Las Vegas conviction?",
-            answer: "Simpson led five men, two of them carrying handguns, into a Palace Station hotel room in September 2007 to seize sports memorabilia and personal items from dealers Alfred Beardsley and Bruce Fromong."
-          },
-          {
-            question: "How long did O.J. Simpson actually serve in Nevada prison?",
-            answer: "Simpson served nearly nine years at Lovelock Correctional Center before being granted parole and released on October 1, 2017."
-          }
-        ]
       }
     },
     {
@@ -2856,20 +2226,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Judge Giancarlo Massei convicted Amanda Knox and Raffaele Sollecito in Perugia on December 5, 2009, flawed forensic laboratory work had carried a sensational theory through Italy's trial court. Six years later, Italy's Supreme Court of Cassation overturned the conviction permanently, turning the Perugia proceedings into a widely studied cautionary lesson on crime-scene contamination and confirmation bias.",
-        faqs: [
-          {
-            question: "What prison sentences did Amanda Knox and Raffaele Sollecito receive on December 5, 2009?",
-            answer: "A Perugia court sentenced Amanda Knox to twenty-six years in prison and Raffaele Sollecito to twenty-five years for the 2007 murder of British student Meredith Kercher."
-          },
-          {
-            question: "Why did Italy's highest court overturn the convictions in March 2015?",
-            answer: "Italy's Supreme Court of Cassation cited major flaws and omissions in police forensic collection, noting no reliable DNA or biological evidence linked either defendant to Kercher's bedroom."
-          },
-          {
-            question: "Who remained convicted for Meredith Kercher's murder after the 2015 acquittals?",
-            answer: "Rudy Guede, whose bloody handprints and DNA were matched inside Kercher's locked room, served a reduced sixteen-year sentence after being convicted in a separate fast-track trial."
-          }
-        ]
       }
     }
   ],
@@ -2919,20 +2275,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Beach Boys Concert hit number one on December 5, 1964, electric rock bands proved that concert albums could command the top of the American sales chart. The release remained the Beach Boys' sole number-one Billboard album of the 1960s and stood as the final live document of Brian Wilson touring regularly with his brothers and bandmates.",
-        faqs: [
-          {
-            question: "Why was Beach Boys Concert significant on December 5, 1964?",
-            answer: "Beach Boys Concert reached number one on the US Billboard Top LPs chart on December 5, 1964, becoming the first live rock album ever to top the American album chart."
-          },
-          {
-            question: "Where was Beach Boys Concert recorded?",
-            answer: "The album came primarily from live concerts at Sacramento Memorial Auditorium in California on August 1, 1964 and December 21, 1963, supplemented by studio overdubs at Western Recorders in Hollywood."
-          },
-          {
-            question: "How long did Beach Boys Concert stay at number one?",
-            answer: "After replacing Barbra Streisand's People at the top, Beach Boys Concert held number one for four consecutive weeks through the holiday season into January 1965."
-          }
-        ]
       }
     },
     {
@@ -2979,20 +2321,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When the curtain fell at Liverpool's Empire Theatre on December 5, 1965, the Beatles completed their last hometown concert before closing their touring era altogether in August 1966. Today the Lime Street venue still commemorates the Sunday night Liverpool's most celebrated band played its final home stage.",
-        faqs: [
-          {
-            question: "Were the December 5, 1965 concerts really the Beatles' last shows in Liverpool?",
-            answer: "Yes. After playing two Sunday performances at the Liverpool Empire Theatre on December 5, 1965, the Beatles never performed another live concert in their hometown before retiring from touring in August 1966."
-          },
-          {
-            question: "What songs did the Beatles play at the Liverpool Empire Theatre?",
-            answer: "Both shows featured an eleven-song set including I Feel Fine, Nowhere Man, Help!, Yesterday, We Can Work It Out, Day Tripper, and I'm Down."
-          },
-          {
-            question: "What surprise appearance did Paul McCartney make during the Liverpool shows?",
-            answer: "During the late-evening bill, Paul McCartney joined opening act The Koobas on drums for a cover of Dizzy Miss Lizzy."
-          }
-        ]
       }
     },
     {
@@ -3039,20 +2367,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Band on the Run reached American record stores on December 5, 1973, Paul McCartney turned a perilous trip to Lagos into his finest post-Beatles achievement. The release silenced skeptics of his solo direction and turned Wings into an arena headliner throughout the decade.",
-        faqs: [
-          {
-            question: "Why did only three members of Wings record Band on the Run in Lagos?",
-            answer: "Guitarist Henry McCullough and drummer Denny Seiwell quit Wings just days before the flight to Nigeria, leaving Paul McCartney, Linda McCartney, and Denny Laine to record nearly every part themselves."
-          },
-          {
-            question: "What happened to Paul McCartney's demo tapes during the Lagos sessions?",
-            answer: "While walking in Lagos in September 1973, Paul and Linda McCartney were robbed at knifepoint, losing lyric notebooks and cassette demos so Paul had to reconstruct the songs from memory."
-          },
-          {
-            question: "When was Band on the Run released in the US versus the UK?",
-            answer: "Apple Records released Band on the Run in the United States on December 5, 1973, followed two days later by the United Kingdom release on December 7, 1973."
-          }
-        ]
       }
     },
     {
@@ -3099,20 +2413,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Epic Records issued Renegades on December 5, 2000, Rage Against the Machine closed its studio discography with a ferocious tribute to its musical predecessors. Though Zack de la Rocha's exit prevented any supporting tour, the collection achieved swift platinum sales and stood as the quartet's final full-length studio statement.",
-        faqs: [
-          {
-            question: "Why did Rage Against the Machine release Renegades after breaking up?",
-            answer: "The band finished the covers album with producer Rick Rubin during 2000 before Zack de la Rocha announced his departure in October 2000, roughly seven weeks ahead of the December 5 release date."
-          },
-          {
-            question: "Which artists were covered on Renegades?",
-            answer: "Renegades featured twelve cover tracks including songs originally recorded by Bob Dylan, Bruce Springsteen, Afrika Bambaataa, Cypress Hill, Minor Threat, and the Rolling Stones."
-          },
-          {
-            question: "How well did Renegades sell without a concert tour?",
-            answer: "Renegades peaked at number fourteen on the US Billboard 200 chart and earned RIAA platinum certification on January 12, 2001."
-          }
-        ]
       }
     },
     {
@@ -3158,20 +2458,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Life Goes On opened atop the Billboard Hot 100 on December 5, 2020, BTS proved a predominantly Korean-language ballad could enter the summit of American pop music on week one. Paired with BE topping the Billboard 200 the same week, the achievement permanently widened the linguistic boundaries of mainstream United States charts.",
-        faqs: [
-          {
-            question: "What chart record did BTS set on December 5, 2020?",
-            answer: "On the Billboard chart dated December 5, 2020, Life Goes On became the first primarily Korean-language and predominantly non-English song ever to debut at number one on the Hot 100."
-          },
-          {
-            question: "Who directed the Life Goes On music video?",
-            answer: "BTS member Jeon Jung-kook served as official director for the Life Goes On music video alongside assistant directors from Lumpens."
-          },
-          {
-            question: "Did BTS top another Billboard chart on the same December 5, 2020 tracking week?",
-            answer: "Yes. Their studio album BE debuted simultaneously at number one on the Billboard 200 album chart during the exact same tracking week."
-          }
-        ]
       }
     }
   ],
@@ -3220,20 +2506,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Charley Conerly connected on thirty-six passes at Forbes Field on December 5, 1948, a rookie quarterback demonstrated that sustained short-passing accuracy could transform an NFL offense even in defeat. His performance eclipsed Sammy Baugh's 1940 benchmark and launched a fourteen-year career in New York.",
-        faqs: [
-          {
-            question: "What NFL record did Charley Conerly break on December 5, 1948?",
-            answer: "Charley Conerly completed 36 passes out of 53 attempts against Pittsburgh, breaking Sammy Baugh's previous single-game NFL record of 33 completions."
-          },
-          {
-            question: "Who won the December 5, 1948 game between the Giants and Steelers?",
-            answer: "The Pittsburgh Steelers defeated the New York Giants 38-28 at Forbes Field despite Conerly throwing for 363 yards and three touchdowns."
-          },
-          {
-            question: "Whose single-game NFL completions mark did Conerly surpass?",
-            answer: "Conerly eclipsed Washington Redskins quarterback Sammy Baugh, who had completed 33 passes in a game against Philadelphia in November 1940."
-          }
-        ]
       }
     },
     {
@@ -3279,20 +2551,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Tony Esposito held Boston to a 2-2 tie on December 5, 1968, his first NHL start turned a family rivalry into memorable hockey theater. Although Phil scored both Bruins goals that evening, Tony's thirty-three-save poise foreshadowed a Hall of Fame career that began in earnest the very next season.",
-        faqs: [
-          {
-            question: "What happened when Tony Esposito started against Phil Esposito on December 5, 1968?",
-            answer: "In Tony Esposito's first career NHL start for Montreal at Boston Garden, older brother Phil scored both Boston goals while Tony made 33 saves in a 2-2 tie."
-          },
-          {
-            question: "Was December 5, 1968 Tony Esposito's very first NHL appearance?",
-            answer: "No. December 5, 1968 was his first career NHL start, coming six days after he made his initial brief NHL relief appearance against the Oakland Seals on November 29."
-          },
-          {
-            question: "Who scored the goals for Montreal in the December 5, 1968 tie?",
-            answer: "Canadiens forwards Bobby Rousseau and Yvan Cournoyer scored Montreal's two goals in the 2-2 road draw against Boston."
-          }
-        ]
       }
     },
     {
@@ -3338,20 +2596,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Antonio Langham crossed the goal line at Legion Field on December 5, 1992, Alabama captured the first SEC Championship Game while launching a new postseason model across American college sports. Within two decades, December conference title games became indispensable fixtures leading toward the national championship.",
-        faqs: [
-          {
-            question: "Why was the December 5, 1992 SEC Championship Game historic?",
-            answer: "Played between Alabama and Florida in Birmingham, it was the first postseason conference championship game in top-tier NCAA Division I-A college football history."
-          },
-          {
-            question: "What play decided the 1992 SEC Championship Game?",
-            answer: "With the score tied 21-21 and 3:16 remaining, Alabama cornerback Antonio Langham intercepted Shane Matthews and returned the ball 27 yards for the winning touchdown."
-          },
-          {
-            question: "How did the 1992 season end for Alabama after winning the SEC title?",
-            answer: "Alabama improved to 12-0 and defeated Miami 34-13 in the Sugar Bowl on January 1, 1993 to win the consensus national championship."
-          }
-        ]
       }
     },
     {
@@ -3397,20 +2641,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Viktor Troicki converted championship point against Michaël Llodra on December 5, 2010, Serbia completed a 3-2 rally that etched its name onto the Davis Cup trophy for the first time. Beyond delivering Belgrade its proudest team tennis triumph, the weekend propelled Novak Djokovic into the dominant phase of his Hall of Fame career.",
-        faqs: [
-          {
-            question: "How did Serbia come back to beat France in the 2010 Davis Cup Final?",
-            answer: "Trailing 2-1 after Saturday's doubles loss, Serbia won both Sunday singles matches in straight sets as Novak Djokovic beat Gaël Monfils and Viktor Troicki beat Michaël Llodra."
-          },
-          {
-            question: "Who played the decisive fifth match for Serbia on December 5, 2010?",
-            answer: "Serbian captain Bogdan Obradović substituted Viktor Troicki in for Janko Tipsarević, and Troicki defeated Michaël Llodra 6-2, 6-2, 6-3 to clinch the 3-2 title."
-          },
-          {
-            question: "Where was the 2010 Davis Cup Final played?",
-            answer: "The December 3-5, 2010 final between Serbia and France took place on indoor hard courts at Belgrade Arena in Belgrade, Serbia."
-          }
-        ]
       }
     },
     {
@@ -3456,20 +2686,6 @@ export const December5Data: DayData = {
           }
         ],
         conclusion: "When Klay Thompson walked to the bench for good with over thirteen minutes left on December 5, 2016, he had already delivered sixty points in just twenty-nine minutes against Indiana. His three-quarter barrage set an unmatched shot-clock era efficiency mark and stood as one of the signature displays of Golden State's dynasty.",
-        faqs: [
-          {
-            question: "How many minutes did Klay Thompson play to score 60 points on December 5, 2016?",
-            answer: "Klay Thompson scored 60 points in 29 minutes and 3 seconds across three quarters before sitting out the entire fourth quarter of Golden State's 142-106 win over Indiana."
-          },
-          {
-            question: "What NBA record did Klay Thompson set against the Pacers?",
-            answer: "Elias Sports Bureau confirmed that Thompson became the first player in the NBA's shot-clock era since 1954 to score 60 or more points while playing under 30 minutes."
-          },
-          {
-            question: "What were Klay Thompson's shooting stats during his 60-point game?",
-            answer: "Thompson finished 21-of-33 from the field, 8-of-14 from three-point range, and 10-of-11 from the free-throw line against the Pacers."
-          }
-        ]
       }
     }
   ],

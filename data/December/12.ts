@@ -58,20 +58,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Victory on the foggy plain of Nineveh on December 12, 627 broke Sasanian Persian resistance and ended six centuries of intermittent Roman-Persian rivalry. Though Heraclius reclaimed Jerusalem and Egypt in 628, mutual exhaustion soon reshaped the entire Near East permanently.",
-        faqs: [
-          {
-            question: "Why was the weather crucial at the Battle of Nineveh on December 12, 627?",
-            answer: "Heavy morning fog prevented Sasanian horse archers from firing effectively at long range, enabling Heraclius to force close-quarters cavalry combat where Byzantine lancers held the advantage."
-          },
-          {
-            question: "What happened to Persian commander Rhahzadh during the battle?",
-            answer: "General Rhahzadh rode into the front lines to rally his forces after hours of brutal fighting and was slain in direct combat with Emperor Heraclius's vanguard, collapsing Persian morale."
-          },
-          {
-            question: "How did the Battle of Nineveh affect the long war between Byzantium and Persia?",
-            answer: "Following Heraclius's advance to Khosrow II's palace at Dastagerd, Persian nobles overthrew Khosrow in February 628 and signed a peace treaty returning all conquered territories and the True Cross."
-          }
-        ]
       }
     },
     {
@@ -121,20 +107,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Adoption of the Paris Agreement on December 12, 2015 ended twenty years of rigid rich-versus-poor climate stalemates by bringing 196 parties under one universal reporting and ambition system. Though global emissions still needed steeper cuts to preserve the 1.5-degree threshold, Paris permanently reoriented world energy investment.",
-        faqs: [
-          {
-            question: "What temperature goals did the Paris Agreement set on December 12, 2015?",
-            answer: "Parties agreed to hold global average temperature rise well below 2 degrees Celsius above pre-industrial levels while pursuing efforts to limit warming to 1.5 degrees Celsius."
-          },
-          {
-            question: "How did the Paris Agreement differ from the 1997 Kyoto Protocol?",
-            answer: "Kyoto required cuts only from wealthy industrialized states, whereas Paris requires all participating countries—developed and developing alike—to submit and strengthen domestic climate plans every five years."
-          },
-          {
-            question: "What nearly derailed the final plenary session on December 12, 2015?",
-            answer: "A single drafted verb ('shall' instead of 'should' regarding developed-country emissions targets) risked requiring U.S. Senate ratification, prompting French hosts to correct the text immediately before the final gavel."
-          }
-        ]
       }
     },
     {
@@ -184,20 +156,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Kenya's independence ceremony on December 12, 1963 closed a bitter colonial chapter forged through the Mau Mau uprising and constitutional talks in London. Elevated to a republic exactly one year later, the nation built an enduring East African hub remembered annually on Jamhuri Day.",
-        faqs: [
-          {
-            question: "What two milestones does Kenya celebrate every December 12 on Jamhuri Day?",
-            answer: "Kenya marks both its formal independence from Britain on December 12, 1963, and its transition one year later on December 12, 1964 into a sovereign republic under President Jomo Kenyatta."
-          },
-          {
-            question: "What symbolic feat did climber Kisoi Munyao perform at midnight on December 12, 1963?",
-            answer: "Braving snow and freezing darkness, Kenyan mountaineer Kisoi Munyao planted Kenya's new national flag atop Mount Kenya at the exact moment independence took effect."
-          },
-          {
-            question: "Who represented Britain at Nairobi's December 12, 1963 handover ceremony?",
-            answer: "Prince Philip, Duke of Edinburgh, represented Queen Elizabeth II and presented Kenya's Constitutional Instruments of Independence to Prime Minister Jomo Kenyatta."
-          }
-        ]
       }
     },
     {
@@ -247,20 +205,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "The Supreme Court's December 12, 2000 ruling in Bush v. Gore closed the thirty-six-day post-election deadlock, placing George W. Bush in the White House and sparking nationwide voting-machine reforms that largely retired punch-card ballots.",
-        faqs: [
-          {
-            question: "Why did the Supreme Court rule 7-2 on the constitutional issue yet split 5-4 overall?",
-            answer: "Seven justices agreed that inconsistent manual counting rules across Florida counties violated the Equal Protection Clause, but only five voted to halt recounting completely instead of sending the case back for a uniform statewide count."
-          },
-          {
-            question: "What made December 12, 2000 a critical date in the Court's ruling?",
-            answer: "Under federal election law, states certifying electors at least six days before the December 18 Electoral College vote received safe-harbor protection against congressional challenges, and that six-day deadline fell on December 12."
-          },
-          {
-            question: "How large was George W. Bush's certified margin in Florida when the ruling was issued?",
-            answer: "Florida Secretary of State Katherine Harris had certified Bush as the state's winner on November 26, 2000 by exactly 537 votes out of nearly six million cast."
-          }
-        ]
       }
     },
     {
@@ -310,20 +254,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "King George V's secret Durbar proclamation on December 12, 1911 shifted British India's political gravity inland from Calcutta to Delhi and undid the 1905 Bengal partition. Constructed by Edwin Lutyens and Herbert Baker over twenty years, New Delhi later became the sovereign capital of independent India in 1947.",
-        faqs: [
-          {
-            question: "Why did Britain move India's capital from Calcutta to Delhi in December 1911?",
-            answer: "British leaders sought a centrally located seat tied to India's imperial history while escaping escalating anti-colonial unrest in Calcutta caused by the 1905 Partition of Bengal."
-          },
-          {
-            question: "What second major political announcement accompanied the capital move on December 12, 1911?",
-            answer: "King George V and Viceroy Lord Hardinge announced the reunification of Bengal alongside the separation of Bihar, Orissa, and Assam into distinct provinces."
-          },
-          {
-            question: "When was the newly constructed city of New Delhi officially inaugurated?",
-            answer: "Although George V laid preliminary stones in December 1911, architects Edwin Lutyens and Herbert Baker built New Delhi atop Raisina Hill, and Viceroy Lord Irwin formally inaugurated it in February 1931."
-          }
-        ]
       }
     },
     {
@@ -373,20 +303,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "By ratifying the U.S. Constitution 46 to 23 on December 12, 1787, Pennsylvania delivered the first large-state victory essential to building the federal Union. Meanwhile, the minority's rejected fifteen-point amendment list helped shape the Bill of Rights enacted in 1791.",
-        faqs: [
-          {
-            question: "What was the exact ratification vote count in Pennsylvania on December 12, 1787?",
-            answer: "Pennsylvania's ratifying convention voted 46 in favor and 23 against unconditional ratification, making Pennsylvania the second state after Delaware to approve the Constitution."
-          },
-          {
-            question: "Who led the arguments in favor of ratification during Pennsylvania's convention?",
-            answer: "Supreme Court co-framer and jurist James Wilson led the Federalist floor defense against Anti-Federalist critics Robert Whitehill, William Findley, and John Smilie."
-          },
-          {
-            question: "What long-term impact did the defeated Pennsylvania minority have?",
-            answer: "The fifteen amendments proposed on December 12 by Robert Whitehill and published in the 'Dissent of the Minority' directly influenced state ratification demands and James Madison's drafting of the 1791 Bill of Rights."
-          }
-        ]
       }
     }
   ],
@@ -438,20 +354,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Joseph H. Rainey's swearing-in on December 12, 1870 permanently opened the U.S. House of Representatives to African American lawmakers. Across four terms, Rainey turned that historic breach into legislative advocacy for civil rights, public education, and federal enforcement against Klan violence.",
-        faqs: [
-          {
-            question: "Who was Joseph H. Rainey and why is December 12, 1870 historic?",
-            answer: "Joseph H. Rainey of South Carolina took the oath of office on December 12, 1870, becoming the first African American to serve in the United States House of Representatives."
-          },
-          {
-            question: "How did Joseph Rainey survive the Civil War before entering politics?",
-            answer: "Forced to labor on Confederate fortifications in Charleston, Rainey escaped with his wife to Bermuda in 1862, worked as a respected barber, and returned to South Carolina in 1866 to help draft the state's Reconstruction constitution."
-          },
-          {
-            question: "What additional first did Rainey achieve in the House in 1874?",
-            answer: "In May 1874, Rainey became the first African American ever to serve as Speaker pro tempore and preside over live legislative debate on the floor of the House of Representatives."
-          }
-        ]
       }
     },
     {
@@ -501,20 +403,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Rudolph Dirks's debut of The Katzenjammer Kids on December 12, 1897 forged the modern newspaper comic strip by uniting sequential panels, continuing characters, and speech balloons. Its enduring formula shaped more than a century of American visual humor and graphic storytelling.",
-        faqs: [
-          {
-            question: "What made The Katzenjammer Kids innovative compared to earlier newspaper cartoons?",
-            answer: "Debuting on December 12, 1897, it popularized the lasting combination of recurring characters, multi-panel sequential pacing, and speech balloons rather than single-image gag tables."
-          },
-          {
-            question: "What literary work inspired Rudolph Dirks to create Hans and Fritz?",
-            answer: "Editor Rudolph Block encouraged Dirks to adapt the mischievous boy-prankster tradition of Wilhelm Busch's famous 1865 German illustrated story Max and Moritz."
-          },
-          {
-            question: "Why did two nearly identical versions of the strip run simultaneously after 1912?",
-            answer: "Following a famous copyright lawsuit after Dirks left Hearst for Pulitzer's New York World, Hearst kept the title 'The Katzenjammer Kids' under artist Harold Knerr while Dirks drew the same characters as 'The Captain and the Kids'."
-          }
-        ]
       }
     },
     {
@@ -564,20 +452,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Hugo Junkers's December 12, 1915 flight of the J 1 shattered the wooden-biplane era by proving an internally braced all-metal cantilever monoplane could fly faster and resist harsh weather. Every modern aluminum airliner inherits its clean, wire-free wing structure.",
-        faqs: [
-          {
-            question: "What nickname did engineers give the Junkers J 1 prototype in 1915?",
-            answer: "Engineers and pilots affectionately nicknamed the experimental sheet-iron monoplane the 'Blechesel', meaning 'Tin Donkey', because it was built completely of metal rather than wood and fabric."
-          },
-          {
-            question: "Why didn't Hugo Junkers build the J 1 out of aluminum in 1915?",
-            answer: "Lightweight duralumin aluminum alloys were difficult to weld reliably in 1915, so Junkers built the J 1 out of thin sheet iron and corrugated steel before transitioning to duralumin on later wartime and passenger aircraft."
-          },
-          {
-            question: "How fast did the Junkers J 1 prove compared to wire-braced biplanes?",
-            answer: "During January 1916 speed trials, its clean wire-free cantilever wing pushed the J 1 to 106 mph, outpacing standard wooden biplanes equipped with the exact same 120-horsepower Mercedes engine."
-          }
-        ]
       }
     },
     {
@@ -627,20 +501,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Launched as a ten-pound rideshare box on December 12, 1961, OSCAR 1 proved ordinary volunteer engineers could build and track active orbital spacecraft on a shoestring budget. Its legacy directly birthed AMSAT and modern rideshare CubeSat missions.",
-        faqs: [
-          {
-            question: "What did OSCAR 1 transmit from orbit after launching on December 12, 1961?",
-            answer: "OSCAR 1 transmitted the traditional ham radio greeting 'HI' in Morse code on 144.983 MHz, varying the speed of its dots and dashes according to the satellite's internal temperature."
-          },
-          {
-            question: "How did an amateur group secure a launch aboard a U.S. Air Force rocket?",
-            answer: "Project OSCAR volunteers engineered the ten-pound satellite to replace dead lead ballast inside a Discoverer 36 Thor-Agena rocket, providing free ionospheric tracking data in exchange for a piggyback rideshare."
-          },
-          {
-            question: "How long did OSCAR 1 operate in orbit?",
-            answer: "Its mercury battery beacon transmitted cleanly for twenty-two days through January 3, 1962, gathering over 5,000 tracking reports from 28 countries before reentering Earth's atmosphere on January 31."
-          }
-        ]
       }
     },
     {
@@ -690,20 +550,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Arthur Ashe's December 12, 1968 ascent to the #1 USLTA men's ranking marked a watershed moment in integrated sports. Building on his historic 1968 US Open triumph, Ashe went on to win Wimbledon in 1975 while pioneering player unions and anti-apartheid advocacy.",
-        faqs: [
-          {
-            question: "Why couldn't Arthur Ashe keep the winner's prize money after winning the 1968 US Open?",
-            answer: "Because he was serving on active duty as a U.S. Army lieutenant and remained classified as an amateur, Ashe received only $280 in expense per diem while professional runner-up Tom Okker took the $14,000 purse."
-          },
-          {
-            question: "Who mentored Arthur Ashe during his youth in segregated Virginia?",
-            answer: "He trained first in Richmond under Ron Charity before attending the summer tennis camp of Dr. Robert Walter Johnson in Lynchburg, the same mentor who guided Althea Gibson."
-          },
-          {
-            question: "Which three Grand Slam singles titles did Arthur Ashe ultimately win?",
-            answer: "Ashe won the inaugural Open-era US Open in 1968, the Australian Open in 1970, and Wimbledon in 1975."
-          }
-        ]
       }
     },
     {
@@ -753,20 +599,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Sony's December 12, 2004 debut of the PlayStation Portable in Japan broke Nintendo's fifteen-year handheld monopoly by delivering wide-screen 3D gaming and optical UMD storage in a pocket device, selling over eighty million units worldwide.",
-        faqs: [
-          {
-            question: "Why was Sony's PlayStation Portable launch on December 12, 2004 a historic first?",
-            answer: "It marked Sony's very first dedicated handheld gaming console and the first portable system to rely on miniature 1.8-gigabyte optical Universal Media Discs (UMD) instead of cartridges."
-          },
-          {
-            question: "What did Ken Kutaragi and Sony hope the PSP would become culturally?",
-            answer: "Sony envisioned the PSP as 'the Walkman of the 21st century', combining console-quality 3D gaming with music playback, video movies, and Wi-Fi multiplayer."
-          },
-          {
-            question: "How successful was the PlayStation Portable over its lifetime?",
-            answer: "Following an instant 200,000-unit day-one sellout in Japan, Sony shipped over 80 million PSP units worldwide, making it the best-selling non-Nintendo handheld in gaming history."
-          }
-        ]
       }
     }
   ],
@@ -818,20 +650,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "USS Cairo sank inside twelve minutes on December 12, 1862, proving that inexpensive command-detonated mines could defeat heavily armored steam warships while forcing an operational delay north of Vicksburg. Salvage teams raised the ironclad intact out of Yazoo mud during the mid-1960s, and the gunboat remains preserved at Vicksburg National Military Park as one of America's finest surviving Civil War naval vessels.",
-        faqs: [
-          {
-            question: "Did any sailors die when USS Cairo sank on December 12, 1862?",
-            answer: "No crew members died during the sinking. Although two blasts tore open Cairo's port bow and sank the ironclad in roughly twelve minutes, accompanying Union vessels rescued every officer and sailor safely."
-          },
-          {
-            question: "How did Confederate forces detonate the mines beneath USS Cairo?",
-            answer: "Acting Masters Zera E. McDaniel and Francis M. Ewing sank gunpowder-filled glass demijohns in the river channel and fired them electrically via copper wires connected to batteries hidden along the riverbank."
-          },
-          {
-            question: "Where is the salvaged wreck of USS Cairo located today?",
-            answer: "Historians located the submerged ironclad in 1956, salvage engineers raised it between 1964 and 1965, and the restored vessel and recovered artifacts stand at Vicksburg National Military Park in Mississippi."
-          }
-        ]
       }
     },
     {
@@ -881,20 +699,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Japan closed the USS Panay dispute formally by delivering diplomatic apologies and paying $2,214,007.36 in April 1938 following the December 12, 1937 sinking. Yet newsreel evidence of the unprovoked daylight bombing hardened American public distrust toward Japanese expansion while congressional caution delayed direct U.S. military opposition until 1941.",
-        faqs: [
-          {
-            question: "Who died during the bombing of the USS Panay convoy on December 12, 1937?",
-            answer: "U.S. Navy sailors Charles L. Ensminger and Edgar C. Hulsebus died alongside Italian journalist Sandro Sandri, Standard Oil Captain Carl H. Carlson, and several Chinese crewmen aboard the commercial tankers."
-          },
-          {
-            question: "How did the public learn that Japanese claims of accidental poor visibility were false?",
-            answer: "Newsreel cameramen Norman Alley and Eric Mayell filmed the daylight bombing under clear skies, capturing unmistakable views of large American flags painted across Panay's top awnings."
-          },
-          {
-            question: "How did Japan settle the diplomatic dispute over the USS Panay sinking?",
-            answer: "Foreign Minister Koki Hirota issued official apologies, reassigned the regional naval air commander, and Japan paid $2,214,007.36 in reparations to the United States in April 1938."
-          }
-        ]
       }
     },
     {
@@ -944,20 +748,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Operation Winter Tempest launched on December 12, 1942 and stalled thirty miles south of Stalingrad along the Myshkova River once the Soviet 2nd Guards Army counterattacked and Operation Little Saturn threatened Germany's entire southern flank. That relief failure alongside the Tatsinskaya airfield raid guaranteed Sixth Army's annihilation in February 1943 and shifted strategic initiative across the Eastern Front permanently onto the Red Army.",
-        faqs: [
-          {
-            question: "How close did German relief forces reach Stalingrad during Operation Winter Tempest?",
-            answer: "After crossing the Aksay River and fighting through Verkhne-Kumsky, LVII Panzer Corps reached the Myshkova River on December 19, halting roughly thirty miles (forty-eight kilometers) south of Sixth Army's perimeter."
-          },
-          {
-            question: "Why did General Friedrich Paulus not launch Sixth Army southward toward Hoth?",
-            answer: "Sixth Army lacked fuel to move surviving armor beyond eighteen miles, lacked horses to haul heavy guns through snow, and remained bound by Adolf Hitler's strict order forbidding withdrawal from Stalingrad."
-          },
-          {
-            question: "What ended Operation Winter Tempest permanently late in December 1942?",
-            answer: "Fresh resistance from the Soviet 2nd Guards Army along the Myshkova combined with the Soviet Operation Little Saturn offensive on the Middle Don forced Manstein to pull panzers back on December 23."
-          }
-        ]
       }
     },
     {
@@ -1007,20 +797,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "The December 12, 1979 mutiny shattered constitutional civilian oversight inside South Korea and cleared Chun Doo-hwan's ascent toward eight years of authoritarian military rule. Following democratization, South Korea's Supreme Court finalized mutiny and treason convictions against Chun and Roh Tae-woo in April 1997, establishing a permanent constitutional precedent prohibiting future military coups inside the republic.",
-        faqs: [
-          {
-            question: "What triggered Major General Chun Doo-hwan's coup on December 12, 1979?",
-            answer: "Learning that Army Chief of Staff General Jeong Seung-hwa planned to transfer him out of Seoul, Chun mobilized his secret Hanahoe faction to arrest Jeong without presidential authorization."
-          },
-          {
-            question: "Who resisted the December 12 mutiny inside the South Korean military?",
-            answer: "Capital Garrison Commander Major General Jang Tae-wan, Special Warfare Commander Jeong Byeong-ju, and Military Police Chief Kim Jin-ki tried to mobilize loyal units, while Major Kim Oh-rang and Sergeant Jeong Seon-yeop died defending posts."
-          },
-          {
-            question: "What happened legally to Chun Doo-hwan and Roh Tae-woo decades after the coup?",
-            answer: "In 1996, democratic South Korean courts convicted both former presidents of mutiny and treason; the Supreme Court finalized their sentences in April 1997 prior to an official reconciliation pardon later that December."
-          }
-        ]
       }
     },
     {
@@ -1070,20 +846,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "The December 12, 2013 drone strike outside Rada'a killed twelve to fifteen members of a Yemeni wedding convoy while failing to confirm the capture or death of alleged AQAP commander Shawqi Ali Ahmad al-Badani. Documented in Human Rights Watch's February 2014 investigation alongside Yemen's parliamentary vote days later, the tragedy exposed sharp gaps between Washington's declared civilian-protection rules and covert targeted killings.",
-        faqs: [
-          {
-            question: "Who did U.S. and Yemeni officials claim they were targeting near Rada'a on December 12, 2013?",
-            answer: "Unnamed officials told news agencies the missiles targeted Al-Qaeda in the Arabian Peninsula operative Shawqi Ali Ahmad al-Badani, who reportedly escaped unhurt if he was near the area."
-          },
-          {
-            question: "Why did tribal customs complicate aerial surveillance over the wedding convoy?",
-            answer: "Male civilian guests in rural al-Bayda routinely carry rifles and travel in multi-vehicle pickup processions, making peaceful wedding convoys visually similar to armed militant patrols on high-altitude drone cameras."
-          },
-          {
-            question: "How did Yemeni authorities and international watchdogs respond after the strike?",
-            answer: "Yemen's parliament voted overwhelmingly on December 15, 2013 against drone strikes while local officials paid tribal compensation, and Human Rights Watch issued a February 2014 report questioning compliance with international law."
-          }
-        ]
       }
     },
     {
@@ -1133,20 +895,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "The Lachin Corridor blockade began outside Shusha on December 12, 2022 and hardened at the Hakari Bridge checkpoint during 2023, cutting off Nagorno-Karabakh for nine months in defiance of binding ICJ orders. Azerbaijan's September 2023 military offensive ended local self-rule and triggered the flight of over one hundred thousand ethnic Armenians across the reopened road into Armenia.",
-        faqs: [
-          {
-            question: "Who blocked the Lachin Corridor on December 12, 2022, and what reason did Baku give?",
-            answer: "Azerbaijani demonstrators identifying as environmental activists pitched tents near Shusha claiming to oppose gold and copper mining in Nagorno-Karabakh, though international observers documented clear state backing and security coordination."
-          },
-          {
-            question: "How did international courts rule regarding the blockade of the Lachin Corridor?",
-            answer: "Following European Court of Human Rights interim directives in December 2022, the International Court of Justice issued binding orders in February and July 2023 instructing Azerbaijan to restore unimpeded transit along the corridor in both directions."
-          },
-          {
-            question: "What ultimately ended the nine-month Lachin Corridor crisis in September 2023?",
-            answer: "On September 19, 2023, Azerbaijan launched a twenty-four-hour military offensive that dissolved local Nagorno-Karabakh institutions and prompted over 100,000 ethnic Armenians to flee west into Armenia."
-          }
-        ]
       }
     }
   ],
@@ -1198,20 +946,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Universal's December 12, 1941 theatrical expansion of The Wolf Man propelled Lon Chaney Jr. into permanent Hollywood horror stardom while transforming Curt Siodmak's invented screen rules into worldwide folklore. With Jack Pierce's prosthetics alongside George Waggner's misty studio staging, the wartime release rescued Universal's monster division and defined werewolf cinema for generations worldwide.",
-        faqs: [
-          {
-            question: "Why did The Wolf Man premiere on December 9 before opening widely on December 12, 1941?",
-            answer: "Universal held a quiet Los Angeles opening on December 9, 1941, two days after Pearl Harbor, before launching its wide New York Rialto engagement and UK release on December 12."
-          },
-          {
-            question: "Which classic werewolf traits were invented by screenwriter Curt Siodmak?",
-            answer: "Curt Siodmak originated the silver weapon vulnerability beside the five-pointed pentagram sign on victims, adding the fatal bite transmission rule plus the famous rhyming poem."
-          },
-          {
-            question: "How many times did Lon Chaney Jr. play Lawrence Talbot for Universal?",
-            answer: "Lon Chaney Jr. portrayed Lawrence Talbot across five official Universal features between 1941 and 1948, concluding with Abbott and Costello Meet Frankenstein."
-          }
-        ]
       }
     },
     {
@@ -1261,20 +995,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Scream 2 opened nationwide on December 12, 1997 to a record-setting December box-office debut, proving Wes Craven and Kevin Williamson could sustain both sharp cultural satire and taut suspense under intense production pressure. With over $172 million earned in global ticket sales, the campus sequel secured the Scream franchise's commercial longevity and anchored late-nineties studio horror.",
-        faqs: [
-          {
-            question: "Why did Wes Craven rewrite the ending of Scream 2 during production?",
-            answer: "An early screenplay draft leaked onto internet forums revealing the killers' identities, prompting Kevin Williamson and Wes Craven to rewrite the finale around Mrs. Loomis and Mickey Altieri."
-          },
-          {
-            question: "How much did Scream 2 earn at the box office following its December 12, 1997 release?",
-            answer: "Made for roughly $24 million, Scream 2 set a December opening record with $32.9 million and finished with $101.4 million domestically and $172.4 million worldwide."
-          },
-          {
-            question: "Where were the fictional Windsor College campus scenes filmed for Scream 2?",
-            answer: "Production crews filmed Windsor College scenes at Agnes Scott College in Decatur, Georgia, alongside Southern California shoots at UCLA and Occidental College."
-          }
-        ]
       }
     },
     {
@@ -1324,20 +1044,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Infernal Affairs opened on December 12, 2002 to rescue Hong Kong's domestic box office while elevating police undercover cinema through psychological restraint and star chemistry. Winning seven Hong Kong Film Awards alongside Golden Horse honors and inspiring Martin Scorsese's Oscar-winning The Departed, Andrew Lau and Alan Mak's thriller stands as a towering achievement of modern Asian filmmaking.",
-        faqs: [
-          {
-            question: "What does the original Chinese title Wu Jian Dao signify for Infernal Affairs?",
-            answer: "Wu Jian Dao refers to Avici, the lowest level of Buddhist hell marked by ceaseless suffering, mirroring the permanent identity torment endured by both undercover moles."
-          },
-          {
-            question: "How successful was Infernal Affairs at the 2002 Hong Kong box office?",
-            answer: "The film grossed roughly HK$55.05 million locally, outperforming competing Hollywood blockbusters and becoming Hong Kong's top-earning theatrical release of 2002."
-          },
-          {
-            question: "Which Hollywood film adapted Infernal Affairs into an Academy Award winner?",
-            answer: "Director Martin Scorsese and screenwriter William Monahan adapted the story into The Departed (2006), starring Leonardo DiCaprio and Matt Damon, winning four Oscars including Best Picture."
-          }
-        ]
       }
     },
     {
@@ -1387,20 +1093,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "HBO's December 12, 2021 broadcast of \"All the Bells Say\" shattered Succession's audience records while executing a stunning narrative reversal inside an Italian Tuscan villa. Through Logan Roy's ruthless corporate sale paired with Tom Wambsgans' quiet marital betrayal, Jesse Armstrong earned Emmy glory and set the irreversible trajectory for the acclaimed drama's final act.",
-        faqs: [
-          {
-            question: "How did Logan Roy block his children from stopping the Waystar Royco sale in All the Bells Say?",
-            answer: "Alerted secretly by Tom Wambsgans, Logan telephoned his ex-wife Caroline Collingwood and renegotiated their divorce agreement in London to eliminate the children's supermajority veto power."
-          },
-          {
-            question: "What Emmy Awards did All the Bells Say win at the 74th Primetime Emmys?",
-            answer: "Series creator Jesse Armstrong won Outstanding Writing for a Drama Series for the episode, while Matthew Macfadyen won Outstanding Supporting Actor in a Drama Series."
-          },
-          {
-            question: "How many viewers watched the December 12, 2021 Succession season finale on premiere night?",
-            answer: "Roughly 1.7 million U.S. viewers watched the episode across HBO linear channels and HBO Max on Sunday night, a 47 percent jump over Season Two's finale."
-          }
-        ]
       }
     },
     {
@@ -1450,20 +1142,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Netflix's December 12, 2025 global premiere of Wake Up Dead Man closed out Rian Johnson's two-sequel streaming deal with Benoit Blanc's darkest and most emotionally resonant investigation. Led by Josh O'Connor's humane young priest alongside Daniel Craig's sharp sleuth inside an upstate New York parish, the gothic whodunit earned warm critical acclaim and commanding worldwide holiday viewership.",
-        faqs: [
-          {
-            question: "How long does Wake Up Dead Man wait before introducing Benoit Blanc?",
-            answer: "Writer-director Rian Johnson delays Daniel Craig's entrance as Benoit Blanc until roughly thirty-five to forty minutes into the 144-minute film, opening through Josh O'Connor's perspective."
-          },
-          {
-            question: "When did Wake Up Dead Man screen in theaters prior to its December 12, 2025 Netflix release?",
-            answer: "After debuting at the Toronto International Film Festival on September 6, 2025, Netflix released the mystery in select U.S. theaters on November 26, 2025 before streaming globally on December 12."
-          },
-          {
-            question: "Who portrays the young priest paired alongside Benoit Blanc in Wake Up Dead Man?",
-            answer: "British actor Josh O'Connor stars as Father Jud Duplenticy, a former boxer assigned to Our Lady of Perpetual Fortitude parish who partners with Blanc to solve the church murder."
-          }
-        ]
       }
     }
   ],
@@ -1515,20 +1193,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "The December 12, 1913 arrest of Vincenzo Peruggia in Florence ended a twenty-eight-month international mystery and restored the Mona Lisa undamaged to public museum care inside the Louvre. Ironically, two years of sensational newspaper coverage over the Paris disappearance elevated Leonardo da Vinci's quiet Renaissance portrait into the single most recognizable artwork on Earth.",
-        faqs: [
-          {
-            question: "How did Florentine dealer Alfredo Geri and Uffizi director Giovanni Poggi catch Vincenzo Peruggia?",
-            answer: "After Peruggia contacted Geri offering to return the stolen artwork for a reward, Geri and Poggi verified the Louvre catalog marks inside Peruggia's hotel room before persuading him to leave the painting at the Uffizi while alerting Italian police."
-          },
-          {
-            question: "Where did Vincenzo Peruggia hide the Mona Lisa for more than two years?",
-            answer: "Peruggia hid the portrait inside a false-bottomed wooden trunk inside his modest rented boarding room in Paris until carrying it by train to Florence in late 1913."
-          },
-          {
-            question: "Why was Peruggia's patriotic defense regarding Napoleon historically inaccurate?",
-            answer: "Napoleon never looted the Mona Lisa out of Italy; Leonardo da Vinci carried the painting with him into France around 1516, and King Francis I purchased it directly for the French royal collection."
-          }
-        ]
       }
     },
     {
@@ -1578,20 +1242,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "The December 12, 1969 Piazza Fontana bombing claimed seventeen lives in Milan and opened Italy's turbulent Years of Lead across nearly two decades of political unrest. Although prolonged military intelligence interference and repeated venue transfers prevented final prison sentences against senior plotters, Italy's Supreme Court ultimately confirmed the far-right Ordine Nuovo network's historical responsibility for planning and carrying out the deadly attack.",
-        faqs: [
-          {
-            question: "Who did Italian courts ultimately find responsible for organizing the Piazza Fontana bombing?",
-            answer: "In its May 2005 ruling, Italy's Supreme Court of Cassation confirmed that the Milan bank bombing was carried out by a Veneto cell of the neo-fascist organization Ordine Nuovo, even though procedural hurdles barred fresh convictions."
-          },
-          {
-            question: "What happened to railway worker Giuseppe Pinelli after he was detained in the investigation?",
-            answer: "Detained unlawfully at Milan police headquarters for questioning alongside other anarchists, Giuseppe Pinelli fell fatally from a fourth-floor police office window on December 15, 1969 under disputed circumstances."
-          },
-          {
-            question: "What was Italy's 'strategy of tension' associated with Piazza Fontana?",
-            answer: "Historians use the term to describe covert political violence designed to blame left-wing groups while frightening citizens into accepting authoritarian intervention in Italian politics during the late 1960s and 1970s."
-          }
-        ]
       }
     },
     {
@@ -1641,20 +1291,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "The December 12, 2001 Manhattan grand jury indictment of Samir Ait Mohamed sought to hold an alleged Montreal logistical supporter accountable under American law for the thwarted 1999 Millennium airport plot. Once star witness Ahmed Ressam stopped cooperating in 2003 and recanted prior interviews, the cross-border prosecution collapsed without a New York jury verdict and ended with Mohamed's January 2006 deportation out of Canada back to Algeria.",
-        faqs: [
-          {
-            question: "What charges did the Manhattan grand jury bring against Samir Ait Mohamed on December 12, 2001?",
-            answer: "Prosecutors charged Mohamed with four counts of terrorism conspiracy and providing material support, alleging he offered fraudulent credit cards and offered to supply weapons for Ahmed Ressam's 1999 plot."
-          },
-          {
-            question: "Why was Samir Ait Mohamed never extradited to New York to stand trial?",
-            answer: "The U.S. extradition effort collapsed after convicted bomber Ahmed Ressam stopped cooperating and recanted earlier statements, removing prosecutors' key courtroom witness."
-          },
-          {
-            question: "What ultimately happened to Samir Ait Mohamed in 2006?",
-            answer: "After spending over four years in Canadian custody fighting extradition, Mohamed was deported by Canadian authorities directly to Algeria in January 2006."
-          }
-        ]
       }
     },
     {
@@ -1704,20 +1340,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "The December 12, 2014 convictions of Armani Cummings and Jose Munoz across all fourteen federal counts dismantled the leadership of the Allerton Avenue Crew after six years of entrenched drug trafficking and turf violence across the northeast Bronx. Before Judge Victor Marrero inside Daniel Patrick Moynihan Courthouse, the verdict illustrated clearly how federal RICO prosecutions enabled long-term disruption of entrenched neighborhood criminal enterprises.",
-        faqs: [
-          {
-            question: "Which Bronx areas were controlled by the crew led by Armani Cummings and Jose Munoz?",
-            answer: "According to Manhattan federal trial evidence, the crew controlled narcotics distribution across the Allerton Avenue Cooperatives and nearby Parkside Houses between 2006 and 2012."
-          },
-          {
-            question: "What charges did the federal jury convict Cummings and Munoz of on December 12, 2014?",
-            answer: "The jury found both men guilty on all fourteen counts, encompassing federal racketeering conspiracy alongside narcotics distribution plus armed robbery as well as unlawful firearms possession and murder in aid of racketeering."
-          },
-          {
-            question: "What prison sentences followed the December 2014 racketeering verdicts?",
-            answer: "Because federal murder-in-aid-of-racketeering and stacked firearms statutes carry severe mandatory penalties, Jose Munoz received a 75-year federal prison sentence while Armani Cummings received life imprisonment."
-          }
-        ]
       }
     },
     {
@@ -1767,20 +1389,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Judge William H. Pauley III's December 12, 2018 sentencing of Michael Cohen to three years in federal prison marked a stern judicial reckoning for tax evasion alongside bank fraud and illegal 2016 campaign finance payments. Beyond resulting in Cohen's automatic New York disbarment and federal incarceration at Otisville, the Manhattan prosecution preserved bank records and invoices that later anchored historic 2024 state criminal proceedings.",
-        faqs: [
-          {
-            question: "What crimes formed the basis of Michael Cohen's December 12, 2018 federal sentence?",
-            answer: "Cohen was sentenced to thirty-six months for five counts of tax evasion plus one count of bank fraud alongside two campaign finance violations, running concurrently with a two-month sentence for lying to Congress."
-          },
-          {
-            question: "What phrase did Judge William H. Pauley III use to describe Michael Cohen's offenses?",
-            answer: "Judge Pauley described Cohen's varied offenses as 'a veritable smorgasbord of fraudulent conduct' and remarked that the veteran lawyer had 'lost his moral compass.'"
-          },
-          {
-            question: "Where did Michael Cohen serve his federal prison sentence, and when was he disbarred?",
-            answer: "New York courts disbarred Cohen in late February 2019 before he entered FCI Otisville that May and later transitioned into home confinement during the 2020 pandemic."
-          }
-        ]
       }
     }
   ],
@@ -1832,20 +1440,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Bill Haley & His Comets' December 12, 1955 Decca session inside Manhattan's Pythian Temple transformed Bobby Charles's relaxed Louisiana shuffle into a million-selling early rock classic. Under producer Milt Gabler's steady direction with disciplined swing players, \"See You Later, Alligator\" climbed international pop charts in early 1956 and gifted everyday English conversation one of its brightest playful farewells.",
-        faqs: [
-          {
-            question: "Who originally wrote and recorded the song before Bill Haley covered it on December 12, 1955?",
-            answer: "Louisiana songwriter Bobby Charles (Robert Guidry) wrote the song and originally recorded it as 'Later, Alligator' for Chess Records in Chicago earlier in 1955."
-          },
-          {
-            question: "Where did Bill Haley & His Comets record See You Later, Alligator with Milt Gabler?",
-            answer: "They recorded the track on December 12, 1955 inside Decca Records' studio at the Pythian Temple on West 70th Street in New York City."
-          },
-          {
-            question: "How well did Bill Haley's version perform on the pop charts in 1956?",
-            answer: "Released on January 2, 1956, the single climbed to number six on U.S. Billboard pop charts while reaching number seven in Britain with sales surpassing one million copies."
-          }
-        ]
       }
     },
     {
@@ -1895,20 +1489,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "The Doors' December 12, 1970 concert inside New Orleans' Warehouse ended Jim Morrison's live career abruptly once physical exhaustion and alcohol dependence overwhelmed the charismatic singer onstage. Halting national tour plans immediately afterward preserved creative focus long enough for Manzarek and Krieger alongside Densmore and Morrison to finish L.A. Woman seven months before the vocalist's death in Paris.",
-        faqs: [
-          {
-            question: "What happened onstage during The Doors' December 12, 1970 concert in New Orleans?",
-            answer: "Visible exhaustion and heavy drinking caused Jim Morrison to lose vocal coherence before slumping near John Densmore's drum riser while slamming his microphone stand into the wooden stage floor until Ray Manzarek helped him offstage."
-          },
-          {
-            question: "Did The Doors ever play another live show with Jim Morrison after New Orleans?",
-            answer: "No. Following the December 12, 1970 show at The Warehouse, the band agreed to halt touring permanently, though they continued working together inside their Los Angeles studio."
-          },
-          {
-            question: "Which major album did The Doors complete shortly after retiring from live touring?",
-            answer: "Free from road obligations, the four original members completed L.A. Woman, released in April 1971 shortly before Morrison traveled to Paris."
-          }
-        ]
       }
     },
     {
@@ -1958,20 +1538,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "The Human League's climb to number one in Britain on December 12, 1981 with \"Don't You Want Me\" turned Martin Rushent's gleaming synth-pop production into a five-week Christmas phenomenon selling over 1.4 million copies across British stores. After rebuilding rapidly out of a bitter October 1980 band split in Sheffield, Philip Oakey and Susan Ann Sulley redefined 1980s electronic pop on both sides of the Atlantic Ocean.",
-        faqs: [
-          {
-            question: "Why did Philip Oakey originally oppose releasing Don't You Want Me as a single?",
-            answer: "Oakey feared producer Martin Rushent and Jo Callis had made the arrangement too commercial and lightweight compared with his darker concept, placing it last on Dare until Virgin Records insisted on releasing it."
-          },
-          {
-            question: "Who shared lead vocals alongside Philip Oakey on Don't You Want Me?",
-            answer: "Eighteen-year-old singer Susan Ann Sulley, recruited alongside Joanne Catherall out of a Sheffield nightclub in 1980, sang the defiant female verses answering Oakey's character."
-          },
-          {
-            question: "How long did Don't You Want Me stay at number one on the UK Singles Chart?",
-            answer: "After climbing to the top on December 12, 1981, the single remained at number one for five consecutive weeks, claiming the 1981 UK Christmas Number One title."
-          }
-        ]
       }
     },
     {
@@ -2021,20 +1587,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "The December 12, 2012 \"12-12-12\" benefit concert at Madison Square Garden united rock icons and tri-state emergency responders to raise over $50 million for Hurricane Sandy survivors without deducting administrative overhead. Combining global broadcast scale across network television and streaming platforms with memorable surprises like Paul McCartney fronting Nirvana's surviving bandmates, the marathon showed live music philanthropy at full operational strength.",
-        faqs: [
-          {
-            question: "How much money did the 12-12-12 Concert for Sandy Relief raise at Madison Square Garden?",
-            answer: "The concert raised more than $50 million overall, including roughly $35 million from ticket sales alone, with all proceeds routed through the Robin Hood Relief Fund."
-          },
-          {
-            question: "What historic musical surprise took place during Paul McCartney's finale set?",
-            answer: "Paul McCartney joined surviving Nirvana members Dave Grohl and Krist Novoselic alongside Pat Smear onstage for the first time, debuting their collaborative rock song 'Cut Me Some Slack.'"
-          },
-          {
-            question: "Which storm victims received aid generated by the December 12, 2012 charity concert?",
-            answer: "Proceeds assisted frontline nonprofits serving Hurricane Sandy survivors across severely damaged neighborhoods throughout New York alongside New Jersey and Connecticut."
-          }
-        ]
       }
     },
     {
@@ -2084,20 +1636,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Bad Bunny's December 12, 2020 ascent to number one on the Billboard 200 with El Último Tour del Mundo ended sixty-four years of English-language monopoly atop the U.S. album chart. With 116,000 opening-week equivalent units plus bold genre experimentation across sixteen original Spanish tracks, the Puerto Rican superstar demonstrated an all-Spanish release could claim America's top commercial ranking without any linguistic compromise.",
-        faqs: [
-          {
-            question: "What historic Billboard chart milestone did El Último Tour del Mundo achieve on December 12, 2020?",
-            answer: "It became the first entirely Spanish-language album to reach number one in the 64-year history of the U.S. Billboard 200 album chart."
-          },
-          {
-            question: "How did earlier chart-toppers like Selena's Dreaming of You differ from Bad Bunny's record?",
-            answer: "Selena's 1995 number-one album Dreaming of You included several English-language tracks alongside Spanish songs, whereas Bad Bunny's album featured 100 percent Spanish lyrics."
-          },
-          {
-            question: "How many equivalent album units drove El Último Tour del Mundo to number one?",
-            answer: "The album earned 116,000 equivalent album units in its opening U.S. week, fueled by nearly 148 million on-demand audio streams."
-          }
-        ]
       }
     }
   ],
@@ -2149,20 +1687,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Gale Sayers' six-touchdown explosion on December 12, 1965 turned a rain-soaked Wrigley Field afternoon into a lasting NFL benchmark for open-field brilliance. The Chicago Bears rookie crossed the goal line via rushes plus a screen pass and a punt return on fourteen touches against San Francisco, securing his permanent place beside Ernie Nevers and Dub Jones.",
-        faqs: [
-          {
-            question: "How did Gale Sayers score his six touchdowns against the 49ers on December 12, 1965?",
-            answer: "Sayers scored four rushing touchdowns (covering 21 and 7 alongside 50 and 1 yards) before catching an 80-yard touchdown pass thrown by Rudy Bukich and returning a punt 85 yards."
-          },
-          {
-            question: "Which NFL players shared the single-game six-touchdown record alongside Gale Sayers?",
-            answer: "Before Sayers tied the mark in 1965, Ernie Nevers scored six touchdowns in 1929 and Dub Jones matched it in 1951; Alvin Kamara later tied the record in 2020."
-          },
-          {
-            question: "How many total touches did Gale Sayers need to compile his 336 all-purpose yards?",
-            answer: "Remarkably, Sayers achieved his 336 yards and six touchdowns on just fourteen touches: nine rushes alongside two catches plus three punt or kick returns."
-          }
-        ]
       }
     },
     {
@@ -2212,20 +1736,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "The Los Angeles Lakers' 104-95 victory over Atlanta on December 12, 1971 pushed their winning streak to twenty-one consecutive games, breaking Milwaukee's year-old NBA record. Coach Bill Sharman paired Jerry West alongside Gail Goodrich and Wilt Chamberlain that memorable night, sparking a historic thirty-three-game regular-season run across winter travel that culminated triumphantly in the 1972 NBA championship.",
-        faqs: [
-          {
-            question: "Whose NBA winning-streak record did the Lakers break on December 12, 1971?",
-            answer: "By winning their 21st straight game against Atlanta, Los Angeles broke the previous NBA record of 20 consecutive wins set by the Milwaukee Bucks in 1970-71."
-          },
-          {
-            question: "Who led the Lakers statistically in the 104-95 win over the Atlanta Hawks?",
-            answer: "Gail Goodrich led all scorers with 32 points while Jerry West added 26 points alongside 14 assists as Wilt Chamberlain grabbed 24 rebounds."
-          },
-          {
-            question: "How far did the 1971-72 Lakers ultimately extend their winning streak?",
-            answer: "Following their 21st win on December 12, the Lakers won twelve more straight games to reach 33 consecutive victories before falling to Milwaukee on January 9, 1972."
-          }
-        ]
       }
     },
     {
@@ -2275,20 +1785,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Mario Lemieux's four-goal, six-point showcase on December 12, 1986 propelled the Pittsburgh Penguins to an 8-3 rout over the Toronto Maple Leafs inside Civic Arena. Built upon a natural first-period hat trick plus two crisp assists and six Penguins power-play goals under coach Bob Berry, the twenty-one-year-old center displayed the elite scoring dominance that soon carried Pittsburgh out of division frustration and reshaped NHL history across North America.",
-        faqs: [
-          {
-            question: "Where did the Penguins play their 8-3 victory over Toronto on December 12, 1986?",
-            answer: "Pittsburgh hosted Toronto at Civic Arena on December 12, 1986 before flying north to play the Maple Leafs at Maple Leaf Gardens the next night, December 13."
-          },
-          {
-            question: "How did Mario Lemieux score his six points in the December 12, 1986 game?",
-            answer: "Lemieux scored a hat trick in the first period (two power-play goals alongside one even-strength goal) before adding a fourth goal on a second-period power play while assisting on goals by Craig Simpson and Dan Quinn."
-          },
-          {
-            question: "How effective was Pittsburgh's power play during the 8-3 win over the Maple Leafs?",
-            answer: "Pittsburgh converted six of ten power-play opportunities (60 percent), including three power-play goals by Mario Lemieux and two by Dan Quinn."
-          }
-        ]
       }
     },
     {
@@ -2338,20 +1834,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Mark Ingram Jr.'s twenty-eight-point victory over Toby Gerhart on December 12, 2009 won the closest Heisman Trophy balloting in seventy-five years while ending Alabama's long wait for a recipient. Weeks before rushing for 116 yards to capture the national championship at Pasadena's Rose Bowl, the Crimson Tide running back inaugurated a remarkable golden era of Alabama Heisman excellence.",
-        faqs: [
-          {
-            question: "By how many points did Mark Ingram beat Toby Gerhart for the 2009 Heisman Trophy?",
-            answer: "Mark Ingram scored 1,304 total points (227 first-place votes) against Toby Gerhart's 1,276 points (222 first-place votes), winning by 28 points in the closest Heisman vote ever recorded."
-          },
-          {
-            question: "Why was Mark Ingram's December 12, 2009 win historic for the University of Alabama?",
-            answer: "Despite decades of national championships and Hall of Fame players, Ingram became the first Alabama player ever to win the Heisman Trophy in the award's 75-year history."
-          },
-          {
-            question: "Which Alabama players later joined Mark Ingram as Heisman Trophy winners?",
-            answer: "Running back Derrick Henry won in 2015 before wide receiver DeVonta Smith claimed the award in 2020 and quarterback Bryce Young won in 2021."
-          }
-        ]
       }
     },
     {
@@ -2401,20 +1883,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Lamar Jackson's record-breaking night against the New York Jets on December 12, 2019 lifted him past Michael Vick's thirteen-year-old NFL single-season quarterback rushing mark while securing Baltimore's second consecutive AFC North crown. Jackson paired 1,206 final rushing yards with thirty-six touchdown passes across fourteen regular-season starts under coach John Harbaugh to capture unanimous MVP honors and permanently reshape pro quarterback playcalling.",
-        faqs: [
-          {
-            question: "Whose single-season quarterback rushing record did Lamar Jackson break on December 12, 2019?",
-            answer: "Jackson surpassed Atlanta Falcons quarterback Michael Vick's 2006 record of 1,039 single-season rushing yards during the opening drive against the New York Jets."
-          },
-          {
-            question: "What were Lamar Jackson's statistics during the December 12, 2019 win over the Jets?",
-            answer: "Jackson rushed for 86 yards on 8 carries and threw for 212 yards with five touchdown passes, leading Baltimore to a 42-21 victory and the AFC North title."
-          },
-          {
-            question: "How many rushing yards did Lamar Jackson finish the 2019 regular season with?",
-            answer: "After playing through Week 16 and resting in Week 17, Jackson finished the 2019 regular season with 1,206 rushing yards and won unanimous NFL MVP honors."
-          }
-        ]
       }
     }
   ],
@@ -2466,20 +1934,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Born on December 12, 1821, inside Rouen's municipal hospital grounds, Gustave Flaubert elevated French prose through austere objectivity alongside painstaking stylistic rhythm across Madame Bovary and L'Éducation sentimentale. Even after surviving Second Empire obscenity prosecution in 1857 and sacrificing personal wealth for family solvency, he left a lasting model of artistic discipline verified through posthumous Bouvard et Pécuchet and the rise of Guy de Maupassant.",
-        faqs: [
-          {
-            question: "Why was Gustave Flaubert put on trial in 1857 for Madame Bovary?",
-            answer: "Imperial prosecutor Ernest Pinard charged Flaubert with offending public morality and religion after Madame Bovary appeared serially in La Revue de Paris, though defense counsel Jules Senard won full acquittal on February 7, 1857."
-          },
-          {
-            question: "Where did Gustave Flaubert write most of his major novels?",
-            answer: "After leaving Paris law school in 1844 following a neurological seizure, Flaubert wrote most of his major fiction inside his family's riverside estate at Croisset along the Seine River near Rouen."
-          },
-          {
-            question: "Which younger French writer did Gustave Flaubert directly mentor?",
-            answer: "Flaubert personally mentored Normandy writer Guy de Maupassant during the 1870s, training him to observe everyday details rigorously before allowing him to publish fiction."
-          }
-        ]
       }
     },
     {
@@ -2529,20 +1983,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Born on December 12, 1863, in rural Løten, Edvard Munch channeled early bereavement and restless Nordic introspection into The Scream alongside The Frieze of Life and bold woodcut prints. He survived Berlin gallery bans plus a 1908 mental collapse and Nazi confiscations, spending his final decades painting at Ekely before bequeathing his massive private archive to establish Oslo's Munch Museum, which opened in 1963.",
-        faqs: [
-          {
-            question: "What real-life experience inspired Edvard Munch to paint The Scream?",
-            answer: "Munch recorded walking along a hillside road at Ekeberg overlooking Kristianiafjord at sunset in 1892 when blood-red clouds and sudden exhaustion left him gripping a railing while feeling nature shriek around him."
-          },
-          {
-            question: "Why did Edvard Munch's 1892 Berlin solo exhibition close after only one week?",
-            answer: "Conservative members of the Verein Berliner Künstler voted to shut down his exhibition inside Berlin's Architektenhaus after seven days because his raw brushstrokes defied traditional academic taste, sparking the Berlin Secession."
-          },
-          {
-            question: "What happened to Edvard Munch's vast personal art collection after his death in 1944?",
-            answer: "Under a 1940 will hidden during the Nazi occupation, Munch left roughly 1,100 paintings alongside over 15,000 prints and thousands of drawings to the City of Oslo, creating the Munch Museum."
-          }
-        ]
       }
     },
     {
@@ -2592,20 +2032,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Born on December 12, 1893, in Bucharest as Emanuel Goldenberg, Edward G. Robinson rose out of New York's immigrant tenements through Broadway discipline to anchor Little Caesar plus Double Indemnity and Key Largo. Never nominated for a competitive Oscar despite forty years of acclaimed screen portraits, he completed Soylent Green days before his January 26, 1973 death and received a posthumous Honorary Academy Award two months later.",
-        faqs: [
-          {
-            question: "What was Edward G. Robinson's birth name and where was he born?",
-            answer: "He was born Emanuel Goldenberg on December 12, 1893, in Bucharest, Romania, immigrating to New York City's Lower East Side with his family in 1903."
-          },
-          {
-            question: "Did Edward G. Robinson ever win an Academy Award during his acting career?",
-            answer: "Despite unforgettable roles in Double Indemnity and Little Caesar, Robinson never received a competitive Oscar nomination, though the Academy voted him an Honorary Oscar shortly before his death in January 1973."
-          },
-          {
-            question: "Why did Edward G. Robinson testify before the House Un-American Activities Committee?",
-            answer: "After being graylisted following 1950 allegations over past antifascist charity memberships, Robinson testified voluntarily three times between 1950 and 1952 to affirm he was never a Communist and regain major film work."
-          }
-        ]
       }
     },
     {
@@ -2655,20 +2081,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Born on December 12, 1915, in Hoboken, New Jersey, Frank Sinatra reimagined American vocal phrasing across big-band stages alongside cohesive Capitol concept albums and founding Reprise Records. After reversing severe early-1950s career losses through his Oscar-winning turn in From Here to Eternity, he kept headlining global arenas into his late seventies before dying in Los Angeles on May 14, 1998.",
-        faqs: [
-          {
-            question: "Which film revived Frank Sinatra's career with an Academy Award in 1954?",
-            answer: "Sinatra won the Academy Award for Best Supporting Actor in March 1954 for portraying Private Angelo Maggio in From Here to Eternity, reversing his early-1950s career slump."
-          },
-          {
-            question: "How did Tommy Dorsey influence Frank Sinatra's singing technique?",
-            answer: "During two years with Tommy Dorsey's orchestra between 1940 and 1942, Sinatra studied Dorsey's effortless trombone breath control, learning how to carry long vocal lines without audible pauses."
-          },
-          {
-            question: "Why did Frank Sinatra start Reprise Records in 1960?",
-            answer: "Dissatisfied with corporate studio control over his masters at Columbia and Capitol, Sinatra founded Reprise Records in 1960 so he and fellow artists could own their recordings."
-          }
-        ]
       }
     },
     {
@@ -2718,20 +2130,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Born on December 12, 1923 in Darrington, Washington before growing up partly on South Dakota's Rosebud Indian Reservation, Bob Barker became an American daytime television fixture across Truth or Consequences and thirty-five years hosting The Price Is Right. By retiring in June 2007 with nineteen Daytime Emmys and dedicating his personal fortune through the DJ&T Foundation prior to his 2023 death, he reshaped both broadcast game shows and animal protection.",
-        faqs: [
-          {
-            question: "How many years did Bob Barker host The Price Is Right on CBS?",
-            answer: "Bob Barker anchored CBS's revived daytime edition of The Price Is Right for thirty-five consecutive seasons, debuting on September 4, 1972 and retiring on June 15, 2007."
-          },
-          {
-            question: "Why did Bob Barker resign from hosting the Miss USA pageant in 1987?",
-            answer: "A committed animal welfare advocate, Barker stepped down in 1987 after pageant organizers declined his request to drop real fur coats from the winners' prize packages."
-          },
-          {
-            question: "What was the purpose of Bob Barker's DJ&T Foundation created in 1995?",
-            answer: "Named after his late wife Dorothy Jo and his mother Tillie, the DJ&T Foundation funded low-cost pet spay and neuter clinics alongside wildlife sanctuaries and university animal law courses."
-          }
-        ]
       }
     },
     {
@@ -2781,20 +2179,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Born on December 12, 1927, in Burlington, Iowa, physicist Robert Noyce joined Fairchild Semiconductor's founders after leaving William Shockley's laboratory and invented the planar silicon integrated circuit in January 1959. By co-founding Intel Corporation with Gordon Moore in 1968 and directing SEMATECH prior to his June 3, 1990 death, Noyce launched modern microelectronics and shaped Silicon Valley's collaborative startup culture.",
-        faqs: [
-          {
-            question: "How did Robert Noyce's 1959 integrated circuit improve on Jack Kilby's prototype?",
-            answer: "Building on Jean Hoerni's planar silicon process, Noyce printed flat aluminum wiring layers directly atop a protective oxide surface, eliminating fragile hand-soldered gold wires and enabling mass microchip production."
-          },
-          {
-            question: "Who were the Traitorous Eight that Robert Noyce led out of Shockley Semiconductor?",
-            answer: "In September 1957, Noyce and seven fellow Shockley engineers, including Gordon Moore alongside Jean Hoerni, resigned together to found Fairchild Semiconductor in Palo Alto."
-          },
-          {
-            question: "Why did Robert Noyce never share the 2000 Nobel Prize in Physics with Jack Kilby?",
-            answer: "Robert Noyce died of a heart attack in Austin, Texas in June 1990, ten years before the Nobel Committee recognized the integrated circuit in 2000; Nobel statutes prohibit posthumous awards."
-          }
-        ]
       }
     }
   ],
@@ -2846,20 +2230,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Born on December 12, 1940, in East Orange, New Jersey, Dionne Warwick elevated popular vocal phrasing through her classic 1960s recordings with Burt Bacharach and Hal David before achieving a double-Grammy Arista comeback and leading 1985's charity triumph \"That's What Friends Are For.\" Honored with a 2019 Grammy Lifetime Achievement Award alongside 2023 Kennedy Center Honors and 2024 Rock Hall induction, she stands among modern pop's finest interpreters.",
-        faqs: [
-          {
-            question: "Why is Dionne Warwick's professional surname spelled differently from her birth family's name Warrick?",
-            answer: "A printing error on Scepter Records' 1962 debut single 'Don't Make Me Over' spelled her surname 'Warwick,' and she kept the accidental spelling permanently as her stage name."
-          },
-          {
-            question: "How many Grammy Awards has Dionne Warwick won across her recording career?",
-            answer: "Dionne Warwick has won six competitive Grammy Awards, including two in one night in 1980 for 'I'll Never Love This Way Again' alongside 'Déjà Vu,' plus a 2019 Grammy Lifetime Achievement Award."
-          },
-          {
-            question: "What charity benefited from Dionne Warwick's 1985 hit That's What Friends Are For?",
-            answer: "Dionne Warwick recorded the chart-topping single alongside Stevie Wonder as well as Gladys Knight and Elton John, raising over $3 million for the American Foundation for AIDS Research (amfAR)."
-          }
-        ]
       }
     },
     {
@@ -2909,20 +2279,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Born on December 12, 1949, in Caterham, Surrey, Bill Nighy waited past fifty for international screen fame after three quiet decades anchoring Liverpool and London repertory stages, breaking out in 2003 with dual BAFTA-winning turns in Love Actually and State of Play. After embodying Davy Jones across Pirates of the Caribbean blockbusters and earning Tony notice on Broadway in Skylight, he received his first Best Actor Oscar nomination in 2023 for Oliver Hermanus's Living.",
-        faqs: [
-          {
-            question: "Which two roles earned Bill Nighy dual BAFTA wins following his 2003 breakthrough?",
-            answer: "In 2004, Bill Nighy won the BAFTA Film Award for Supporting Actor as aging rocker Billy Mack in Love Actually alongside the BAFTA Television Award for Best Actor in BBC thriller State of Play."
-          },
-          {
-            question: "How did Bill Nighy perform the character of Davy Jones in Pirates of the Caribbean?",
-            answer: "Nighy wore a grey motion-capture suit and facial tracking markers directly on set alongside his co-stars so Industrial Light & Magic animators could build Davy Jones's tentacles straight onto his live facial movements."
-          },
-          {
-            question: "Which film earned Bill Nighy his first Academy Award nomination at age seventy-three?",
-            answer: "Bill Nighy earned his first Oscar nomination for Best Actor in 2023 for playing dying 1950s London civil servant Mr. Williams in Living, written by Kazuo Ishiguro."
-          }
-        ]
       }
     },
     {
@@ -2972,20 +2328,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Born on December 12, 1957, in Oakland, California into the Escovedo percussion family, Sheila E. progressed out of 1970s Latin jazz fusion sessions alongside George Duke and Lionel Richie to anchor Prince's Sign o' the Times band and score hit singles including \"The Glamorous Life.\" Decades after breaking Billboard charts in 1984, her 2014 memoir alongside her philanthropy and 2023 Hollywood Walk of Fame star affirmed her trailblazing stature in modern popular music.",
-        faqs: [
-          {
-            question: "Who is Sheila E.'s famous musical father, and who served as her godfather?",
-            answer: "Sheila E. is the daughter of acclaimed Bay Area Latin-jazz percussionist Pete Escovedo (of Santana and Azteca fame), while legendary mambo and salsa bandleader Tito Puente served as her godfather."
-          },
-          {
-            question: "What major role did Sheila E. hold during Prince's 1987 Sign o' the Times era?",
-            answer: "After scoring her own mid-1980s solo hits, Sheila E. served as both live drummer and musical director for Prince's celebrated Sign o' the Times band and Lovesexy world tour."
-          },
-          {
-            question: "What historic milestone did Sheila E. achieve on the Hollywood Walk of Fame in 2023?",
-            answer: "When Sheila E. received her Hollywood Walk of Fame star in July 2023, she became the first female solo percussionist honored on Hollywood Boulevard."
-          }
-        ]
       }
     },
     {
@@ -3035,20 +2377,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Born on December 12, 1970, in Cairo, New York, Jennifer Connelly navigated child modeling and teen cult fame in Labyrinth before stepping into Yale and Stanford classrooms and reinventing herself as a fearless dramatic actor. From her transformative turn in Requiem for a Dream and her 2002 Oscar victory in A Beautiful Mind to global blockbuster success in Top Gun: Maverick, her four-decade career exemplifies patient artistic evolution.",
-        faqs: [
-          {
-            question: "Which university did Jennifer Connelly attend before returning to full-time acting?",
-            answer: "Jennifer Connelly studied English literature at Yale University for two years beginning in 1988 before transferring to Stanford University to study drama prior to her adult film comeback."
-          },
-          {
-            question: "For which movie did Jennifer Connelly win the Academy Award for Best Supporting Actress?",
-            answer: "Connelly won the Academy Award for Best Supporting Actress alongside a Golden Globe and BAFTA in 2002 for portraying Alicia Nash in Ron Howard's A Beautiful Mind."
-          },
-          {
-            question: "What was Jennifer Connelly's feature film debut before Labyrinth?",
-            answer: "At age eleven, Jennifer Connelly made her film debut playing young Deborah Gelly in Sergio Leone's 1984 gangster drama Once Upon a Time in America."
-          }
-        ]
       }
     },
     {
@@ -3098,20 +2426,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Born on December 12, 1975, in San Diego, California, Mayim Bialik turned early teen sitcom stardom on Blossom into an eleven-year academic pause to earn a Ph.D. in neuroscience at UCLA before returning triumphantly on CBS's hit comedy The Big Bang Theory. With four consecutive Primetime Emmy nominations portraying neuroscientist Dr. Amy Farrah Fowler alongside bestselling adolescent science books and two years co-hosting syndicated Jeopardy!, she forged an unmatched dual career bridging television comedy and academic scholarship.",
-        faqs: [
-          {
-            question: "What academic degree did Mayim Bialik earn between Blossom and The Big Bang Theory?",
-            answer: "After graduating from UCLA with a B.S. in neuroscience in 2000, Mayim Bialik completed her Ph.D. in neuroscience at UCLA in 2007 focusing on Prader-Willi syndrome."
-          },
-          {
-            question: "How many Primetime Emmy nominations did Mayim Bialik receive for The Big Bang Theory?",
-            answer: "Mayim Bialik received four consecutive Primetime Emmy Award nominations for Outstanding Supporting Actress in a Comedy Series between 2012 and 2015 playing Dr. Amy Farrah Fowler."
-          },
-          {
-            question: "Which famous singer did Mayim Bialik portray as a young girl in Beaches?",
-            answer: "At age twelve in Garry Marshall's 1988 drama Beaches, Bialik portrayed eleven-year-old Cecilia 'CC' Bloom, the younger version of Bette Midler's character."
-          }
-        ]
       }
     },
     {
@@ -3161,20 +2475,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Born on December 12, 1996, in Brooklyn Heights, New York, Lucas Hedges transitioned out of Saint Ann's school plays and Wes Anderson's Moonrise Kingdom to earn a Best Supporting Actor Academy Award nomination at age twenty in Kenneth Lonergan's acclaimed drama Manchester by the Sea. By following that breakthrough with memorable turns in Greta Gerwig's Lady Bird plus Boy Erased and demanding leading roles on Broadway and London's West End stage, he has built one of his generation's deepest dramatic resumes.",
-        faqs: [
-          {
-            question: "Which 2016 film earned Lucas Hedges an Academy Award nomination at age twenty?",
-            answer: "Lucas Hedges received an Oscar nomination for Best Supporting Actor in 2017 for portraying grieving teenager Patrick Chandler opposite Casey Affleck in Kenneth Lonergan's Manchester by the Sea."
-          },
-          {
-            question: "Who are Lucas Hedges's parents, and did he act for his father?",
-            answer: "His father is Oscar-nominated writer-director Peter Hedges and his mother is actress Susan Bruce Titman; Lucas had a childhood walk-on in his father's Dan in Real Life (2007) and starred in Ben Is Back (2018)."
-          },
-          {
-            question: "What famous stage production marked Lucas Hedges's London West End debut in 2023?",
-            answer: "In May 2023, Lucas Hedges debuted on the West End stage at @sohoplace playing Ennis Del Mar opposite Mike Faist in a theatrical adaptation of Brokeback Mountain."
-          }
-        ]
       }
     }
   ],
@@ -3226,20 +2526,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "English poet Robert Browning died peacefully inside his son's Venetian palace Ca' Rezzonico on December 12, 1889, the exact day his final poetry collection Asolando went on sale across London bookshops. He transformed English verse through dramatic monologues such as \"My Last Duchess\" alongside his multi-voiced epic The Ring and the Book, earning burial in Westminster Abbey's Poets' Corner alongside Britain's foremost literary figures.",
-        faqs: [
-          {
-            question: "What poetic form is Robert Browning most famous for perfecting?",
-            answer: "Robert Browning perfected the psychological dramatic monologue in poems like 'My Last Duchess' and 'Fra Lippo Lippi,' letting historical speakers unintentionally reveal their inner motives and flaws."
-          },
-          {
-            question: "Where did Robert Browning and Elizabeth Barrett Browning live during their marriage?",
-            answer: "After marrying secretly in London in 1846, Robert and Elizabeth Barrett Browning spent fifteen years in Florence, Italy, residing primarily at Casa Guidi until Elizabeth died in 1861."
-          },
-          {
-            question: "Where did Robert Browning die on December 12, 1889 and where is he buried?",
-            answer: "Robert Browning died in Venice inside his son's palace Ca' Rezzonico on December 12, 1889 and his body returned to London for burial in Westminster Abbey's Poets' Corner."
-          }
-        ]
       }
     },
     {
@@ -3289,20 +2575,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Emperor Menelik II died inside Addis Ababa's Grand Palace on December 12, 1913, at sixty-nine, leaving behind a rapidly growing highland capital city and an independent African empire recognized diplomatically across Europe. His decisive victory over invading Italian troops at Adwa in March 1896 alongside his Council of Ministers plus early postal services alongside hospitals and railway charters safeguarded Ethiopian sovereignty throughout the Scramble for Africa and laid foundations for the modern Ethiopian state.",
-        faqs: [
-          {
-            question: "Why did the 1889 Treaty of Wuchale spark war between Menelik II and Italy?",
-            answer: "Article 17 in Amharic made Italian diplomatic representation optional for Ethiopia, whereas the Italian version made it mandatory, leading Rome to falsely claim a protectorate until Menelik denounced the treaty."
-          },
-          {
-            question: "What did Menelik II's 1896 victory at the Battle of Adwa accomplish?",
-            answer: "By routing General Oreste Baratieri's Italian army on March 1, 1896, Menelik II forced Italy to sign the Treaty of Addis Ababa, guaranteeing international recognition of Ethiopia's sovereignty throughout the colonial era."
-          },
-          {
-            question: "How were Menelik II and Empress Taytu Betul connected to the founding of Addis Ababa?",
-            answer: "In 1886 Empress Taytu Betul established her residence around the Finfinne hot springs and named the settlement Addis Ababa, which Menelik II developed into Ethiopia's permanent imperial capital."
-          }
-        ]
       }
     },
     {
@@ -3352,20 +2624,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Douglas Fairbanks died of a heart attack at his Santa Monica home on December 12, 1939, at fifty-six, closing the curtain on silent cinema's greatest athletic showman and Hollywood builder. Through defining swashbuckling adventures in The Mark of Zorro alongside Robin Hood while co-founding United Artists with Mary Pickford and serving as the Academy's inaugural president, he helped establish Hollywood's modern studio era and global star culture for future film generations.",
-        faqs: [
-          {
-            question: "Which historic Hollywood studio and institution did Douglas Fairbanks help establish?",
-            answer: "Douglas Fairbanks co-founded United Artists alongside Mary Pickford as well as Charlie Chaplin and D. W. Griffith in 1919, and served as the inaugural president of the Academy of Motion Picture Arts and Sciences in 1927."
-          },
-          {
-            question: "What 1920 movie launched Douglas Fairbanks's swashbuckler phase?",
-            answer: "Fairbanks shifted away from contemporary light comedies into historical costume adventures with his hit 1920 silent feature The Mark of Zorro, followed by Robin Hood and The Thief of Bagdad."
-          },
-          {
-            question: "Who was Douglas Fairbanks married to at the height of Pickfair's fame?",
-            answer: "Fairbanks married fellow silent screen superstar and United Artists co-founder Mary Pickford in March 1920; they divorced in 1936 after hosting dignitaries at Pickfair throughout the 1920s."
-          }
-        ]
       }
     },
     {
@@ -3415,20 +2673,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "West Germany's first Federal President Theodor Heuss died at home in Stuttgart on December 12, 1963, at seventy-nine, mourned across German party lines as a civic bridge uniting Weimar humanism with postwar republican stability. Through co-founding the Free Democratic Party alongside shaping Bonn's 1949 Basic Law and demanding honest public reckoning with Nazi-era atrocities, he anchored the constitutional dignity and moral tone of West German democracy across Europe.",
-        faqs: [
-          {
-            question: "What major role did Theodor Heuss play in creating West Germany's constitution?",
-            answer: "In 1948 and 1949 Theodor Heuss represented liberals on the Parliamentary Council in Bonn, helping draft the Basic Law and proposing the official name Federal Republic of Germany."
-          },
-          {
-            question: "How did Theodor Heuss address Germany's Nazi past as president?",
-            answer: "While rejecting blanket inherited collective guilt for younger citizens, Heuss insisted in 1949 and at Bergen-Belsen in 1952 that Germans bore a lasting moral duty of collective shame and honest remembrance."
-          },
-          {
-            question: "What happened to Theodor Heuss's 1932 book Hitlers Weg under the Nazi regime?",
-            answer: "Hitlers Weg analyzed and criticized Adolf Hitler's movement prior to 1933, leading Nazi stormtroopers to burn copies publicly in May 1933 before banning Heuss from university teaching."
-          }
-        ]
       }
     },
     {
@@ -3478,20 +2722,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "Joseph Heller died of a sudden heart attack in East Hampton, New York on December 12, 1999, at seventy-six, leaving modern American literature with Catch-22 alongside its immortal eponymous dictionary phrase. By channeling his sixty harrowing World War II bombing missions over Italy and southern France into scathing black humor rather than solemn heroics, Heller reshaped contemporary political satire for generations of readers around the world.",
-        faqs: [
-          {
-            question: "Why did Joseph Heller change his novel's original Catch-18 title to Catch-22?",
-            answer: "Editor Robert Gottlieb and Heller changed the manuscript title ahead of its 1961 release because Leon Uris had just published a major novel called Mila 18, settling quickly on Catch-22."
-          },
-          {
-            question: "How many combat missions did Joseph Heller fly during World War II?",
-            answer: "During 1944 and 1945 while stationed on Corsica with the 488th Bombardment Squadron, Heller flew sixty combat missions as a B-25 Mitchell bombardier over northern Italy and southern France."
-          },
-          {
-            question: "What rare illness did Joseph Heller chronicle in his 1986 book No Laughing Matter?",
-            answer: "In December 1981 Heller contracted Guillain-Barré syndrome, leaving him temporarily paralyzed before months of physical rehabilitation restored his ability to walk and write."
-          }
-        ]
       }
     },
     {
@@ -3541,20 +2771,6 @@ export const December12Data: DayData = {
           }
         ],
         conclusion: "British novelist John le Carré died in Truro, Cornwall on December 12, 2020, at eighty-nine, leaving an unmatched twenty-five-novel literary canon rooted deeply in his covert Cold War years inside MI5 and MI6. By replacing glossy espionage heroics with moral ambiguity in The Spy Who Came in from the Cold alongside Tinker Tailor Soldier Spy and A Perfect Spy, he raised spy fiction into lasting modern tragedy.",
-        faqs: [
-          {
-            question: "What was John le Carré's real name, and why did he use a pen name?",
-            answer: "His real name was David John Moore Cornwell; he adopted the pseudonym John le Carré in 1961 because serving British Foreign Office and MI6 personnel were barred from publishing under real names."
-          },
-          {
-            question: "Which three novels make up John le Carré's famous Karla Trilogy?",
-            answer: "The Karla Trilogy featuring spymaster George Smiley consists of Tinker Tailor Soldier Spy (1974) alongside The Honourable Schoolboy (1977) and Smiley's People (1979)."
-          },
-          {
-            question: "What inspired John le Carré's breakthrough novel The Spy Who Came in from the Cold?",
-            answer: "During 1963 while working undercover as a British intelligence officer in Bonn, he drew upon Cold War disillusionment surrounding the Berlin Wall and covert moral betrayal."
-          }
-        ]
       }
     }
   ],

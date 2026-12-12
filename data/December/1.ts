@@ -58,20 +58,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "On the morning of December 21, 1956, Martin Luther King Jr., E. D. Nixon, Ralph Abernathy, and white minister Glenn Smiley boarded an integrated Montgomery city bus together without incident, while Rosa Parks posed for news photographers aboard a downtown route later that afternoon. Facing persistent death threats and economic retaliation after losing her department store job, Parks and her husband Raymond relocated to Detroit in 1957, where she spent twenty-three years working in the congressional office of Representative John Conyers Jr. while remaining active in national civil rights campaigns until her death in 2005.",
-        faqs: [
-          {
-            question: "Why did Rosa Parks get arrested on December 1, 1955?",
-            answer: "She was arrested on Cleveland Avenue bus 2857 in Montgomery, Alabama, for refusing driver James F. Blake's order to give up her seat in the middle section to a white passenger under the city's segregation ordinance."
-          },
-          {
-            question: "How long did the Montgomery Bus Boycott last?",
-            answer: "The boycott began on December 5, 1955, and lasted 381 days, ending on December 20, 1956, when the U.S. Supreme Court's mandate striking down bus segregation arrived in Montgomery."
-          },
-          {
-            question: "Which court case officially ended bus segregation in Montgomery?",
-            answer: "The federal civil lawsuit Browder v. Gayle (1956) directly challenged Alabama's bus segregation statutes under the Fourteenth Amendment and was affirmed by the U.S. Supreme Court on November 13, 1956."
-          }
-        ]
       }
     },
     {
@@ -119,20 +105,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Exhausted by decades of simultaneous wars, Spain formally recognized Portuguese independence and the sovereignty of the House of Braganza under the Treaty of Lisbon on February 13, 1668, mediated by English diplomats. The royal dynasty installed by the Lisbon coup of December 1, 1640 ruled Portugal until the proclamation of the Portuguese Republic in 1910, and Portugal has commemorated December 1 as Restoration of Independence Day ever since.",
-        faqs: [
-          {
-            question: "Who led the December 1, 1640 coup in Lisbon?",
-            answer: "A coalition of Portuguese nobles and administrators known as the Forty Conspirators organized the coup with legal agent João Pinto Ribeiro, restoring the House of Braganza under Duke John."
-          },
-          {
-            question: "What happened to Miguel de Vasconcelos during the coup?",
-            answer: "Miguel de Vasconcelos, the Spanish-backed Secretary of State in Lisbon, was discovered hiding inside a cabinet in Ribeira Palace, shot dead by conspirators, and thrown from a window onto the plaza below."
-          },
-          {
-            question: "How long did it take Spain to officially recognize Portuguese independence?",
-            answer: "Spain fought Portugal in the Restoration War for twenty-eight years before formally recognizing the House of Braganza and Portuguese sovereignty in the Treaty of Lisbon on February 13, 1668."
-          }
-        ]
       }
     },
     {
@@ -179,20 +151,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Although the Paris Peace Conference recognized Romania's expanded frontiers in 1920 and the Sibiu Governing Council dissolved into unified state ministries later that year, competing national claims over Transylvania shaped Central European diplomacy for decades, including the temporary partition under the 1940 Second Vienna Award before borders returned to their 1920 alignment after 1945. Following the 1989 revolution, Romania officially designated December 1 as Great Union Day (*Ziua Marii Uniri*), celebrating the Alba Iulia assembly annually as the country's primary national holiday.",
-        faqs: [
-          {
-            question: "How many delegates voted at the Alba Iulia assembly on December 1, 1918?",
-            answer: "Exactly 1,228 elected Romanian delegates gathered inside the Military Casino (Union Hall) in Alba Iulia to vote unanimously for union, accompanied by roughly 100,000 citizens outside."
-          },
-          {
-            question: "Who read the Resolution of Union on December 1, 1918?",
-            answer: "Politician and journalist Vasile Goldiș delivered the main speech and read the Resolution of Union to the delegates inside Union Hall, while Bishops Iuliu Hossu and Miron Cristea proclaimed it to the crowd outside."
-          },
-          {
-            question: "Which international treaty formally recognized the union of Transylvania with Romania?",
-            answer: "The Allied powers and Hungary officially codified Transylvania's transfer to the Kingdom of Romania in the Treaty of Trianon, signed in Versailles on June 4, 1920."
-          }
-        ]
       }
     },
     {
@@ -239,20 +197,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "More than six decades after the twelve original delegations signed the parchment in Washington, membership in the Antarctic Treaty has grown to fifty-eight countries, twenty-nine of which hold consultative decision-making status through active polar research programs. The Madrid Protocol's ban on commercial mining has remained in force since 1998 without a single armed conflict ever breaking out south of sixty degrees south latitude, and any party may only request a formal review conference on mineral rules beginning in 2048.",
-        faqs: [
-          {
-            question: "Which twelve nations originally signed the Antarctic Treaty on December 1, 1959?",
-            answer: "The twelve original signatories were Argentina, Australia, Belgium, Chile, France, Japan, New Zealand, Norway, South Africa, the Soviet Union, the United Kingdom, and the United States."
-          },
-          {
-            question: "How did the Antarctic Treaty handle competing territorial claims?",
-            answer: "Article IV froze all existing territorial claims without forcing nations to abandon them, while prohibiting any new claims or expansions of claims as long as the treaty remains in force."
-          },
-          {
-            question: "When did the Antarctic Treaty officially enter into force?",
-            answer: "After all twelve original signatory countries completed domestic ratification, the Antarctic Treaty formally entered into force on June 23, 1961."
-          }
-        ]
       }
     },
     {
@@ -298,20 +242,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "When Vicente Fox completed his single six-year constitutional term on December 1, 2006, PAN successor Felipe Calderón narrowly defeated leftist challenger Andrés Manuel López Obrador to extend non-PRI governance until 2012, when the PRI temporarily returned to Los Pinos under Enrique Peña Nieto before López Obrador's Morena movement swept to power in 2018. Fox's peaceful handover from Ernesto Zedillo on December 1, 2000 nevertheless stands as the turning point that established competitive multiparty alternation as the norm in Mexican national politics.",
-        faqs: [
-          {
-            question: "How long had the PRI ruled Mexico before Vicente Fox took office on December 1, 2000?",
-            answer: "The Institutional Revolutionary Party and its predecessor organizations had governed Mexico without interruption for seventy-one years, starting with the founding of the National Revolutionary Party in March 1929."
-          },
-          {
-            question: "Whom did Vicente Fox defeat in the July 2, 2000 Mexican presidential election?",
-            answer: "Vicente Fox won 42.52 percent of the vote, defeating PRI nominee Francisco Labastida Ochoa (36.11 percent) and PRD candidate Cuauhtémoc Cárdenas (16.64 percent)."
-          },
-          {
-            question: "Where did Vicente Fox take the presidential oath on December 1, 2000?",
-            answer: "Vicente Fox took the constitutional oath of office inside the Palacio Legislativo de San Lázaro, the seat of Mexico's federal Congress in eastern Mexico City."
-          }
-        ]
       }
     },
     {
@@ -357,20 +287,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Because the December 1, 2024 pardon spanned every potential federal offense across nearly eleven full years beginning January 1, 2014, legal scholars immediately compared its breadth to President Gerald Ford's 1974 blanket pardon of Richard Nixon. In the final weeks of his presidency in January 2025, Biden followed the Hunter Biden clemency order by issuing preemptive pardons to several siblings, public health officials, and members of the House January 6th Committee before transferring the presidency back to Donald Trump on January 20, 2025.",
-        faqs: [
-          {
-            question: "What time period did Joe Biden's pardon of Hunter Biden cover?",
-            answer: "The December 1, 2024 pardon was full and unconditional for all federal offenses committed or participated in from January 1, 2014 through December 1, 2024."
-          },
-          {
-            question: "Which two federal criminal cases did the pardon erase?",
-            answer: "The clemency grant terminated both the June 2024 felony firearm conviction in Wilmington, Delaware, and the September 2024 nine-count tax guilty plea in Los Angeles, California, before sentencing."
-          },
-          {
-            question: "Could courts or Congress overturn the Hunter Biden pardon?",
-            answer: "No. Under Article II, Section 2 of the U.S. Constitution, a president's power to grant pardons for federal offenses cannot be overturned by Congress or the federal courts."
-          }
-        ]
       }
     }
   ],
@@ -418,20 +334,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "That single dedicated wire linking the second-floor telegraph room to the Treasury Building in December 1878 expanded over subsequent decades into the round-the-clock White House Communications Agency established in the mid-twentieth century. Hayes's modest wooden wall receiver proved that real-time spoken voice could coexist with written federal archives, inaugurating an unbroken lineage of executive direct lines extending into every modern presidency.",
-        faqs: [
-          {
-            question: "Who did the first White House telephone connect to in 1878?",
-            answer: "The first permanent White House telephone connected exclusively via a direct wire to the United States Treasury Building next door in Washington, D.C."
-          },
-          {
-            question: "Why do sources mention both 1877 and 1878 for the first White House phone?",
-            answer: "Historical records indicate an early experimental demonstration line reached the White House telegraph room in May 1877, whereas permanent commercial-grade service linked to the Treasury was completed on December 1, 1878."
-          },
-          {
-            question: "What was the original phone number of the White House?",
-            answer: "On Washington's earliest local telephone network, the executive mansion was assigned the phone number 1."
-          }
-        ]
       }
     },
     {
@@ -477,20 +379,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Astor remained in Parliament through the Second World War as Plymouth suffered heavy Luftwaffe bombing raids, finally stepping down before the July 1945 general election under pressure from her family and party colleagues. Though Constance Markievicz remains honored in Irish history as the first woman elected to Westminster, Nancy Astor's entry on December 1, 1919 permanently broke the male monopoly over live debate and lawmaking inside the British House of Commons.",
-        faqs: [
-          {
-            question: "Was Nancy Astor the first woman ever elected to the British Parliament?",
-            answer: "No. Irish republican Constance Markievicz was the first woman elected in December 1918, but she refused to take her seat in Westminster. Nancy Astor became the first woman to actually sit and serve in the House of Commons on December 1, 1919."
-          },
-          {
-            question: "Which constituency did Nancy Astor represent?",
-            answer: "She represented Plymouth Sutton in Devon, winning the seat in a November 15, 1919 by-election after her husband Waldorf Astor inherited a peerage and moved to the House of Lords."
-          },
-          {
-            question: "Who escorted Nancy Astor into the House of Commons?",
-            answer: "Prime Minister David Lloyd George and former Prime Minister Arthur Balfour personally escorted her up the floor of the chamber to take her oath."
-          }
-        ]
       }
     },
     {
@@ -536,20 +424,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Newark Airport's first airway control room closed its manual chalkboards long ago as regional en-route management shifted to the New York Air Route Traffic Control Center in Ronkonkoma on Long Island. Every flight plan clearance and vertical separation standard used across global commercial skies today traces its lineage back to the tabletop shrimp boats pushed across Newark's operations room on December 1, 1935.",
-        faqs: [
-          {
-            question: "Which airlines opened the first airway traffic control station on December 1, 1935?",
-            answer: "A four-airline consortium comprising American Airlines, Eastern Air Lines, TWA, and United Air Lines jointly established and funded the Newark station."
-          },
-          {
-            question: "How did Newark controllers track airplanes in 1935 before radar existed?",
-            answer: "Controllers received telephoned position reports from company airline radio stations, wrote data on blackboards, and moved weighted map markers called shrimp boats across tabletop airway charts."
-          },
-          {
-            question: "When did the U.S. federal government take over airway traffic control?",
-            answer: "The Bureau of Air Commerce hired aviation organizer Earl Ward in March 1936 and formally took over operation of the Newark, Chicago, and Cleveland stations on July 6, 1936."
-          }
-        ]
       }
     },
     {
@@ -595,20 +469,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Decades after Jonathan Mann, James Bunn, and Thomas Netter approved a single day of honest public education in Geneva, UNAIDS estimates that roughly forty million people live with HIV worldwide, with over thirty million accessing lifesaving antiretroviral medication that prevents both illness and onward transmission. Each December 1 continues to honor more than forty-two million lives lost since 1981 while measuring remaining gaps in pediatric care, stigma reduction, and universal clinic funding.",
-        faqs: [
-          {
-            question: "Who created World AIDS Day?",
-            answer: "World AIDS Day was conceived in August 1987 by World Health Organization public information officers James W. Bunn and Thomas Netter in Geneva and approved by Global Programme on AIDS director Dr. Jonathan Mann."
-          },
-          {
-            question: "Why was December 1 chosen for World AIDS Day?",
-            answer: "Organizers picked December 1, 1988, because it fell cleanly after the 1988 U.S. presidential election and early enough before year-end holidays to capture sustained international media attention."
-          },
-          {
-            question: "Which agency coordinates World AIDS Day today?",
-            answer: "The World Health Organization organized the observance from 1988 until 1996, when UNAIDS assumed responsibility for coordinating annual global themes and community campaigns."
-          }
-        ]
       }
     },
     {
@@ -654,20 +514,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Both Herman Van Rompuy (who served two full terms through November 2014) and successor leaders Donald Tusk, Charles Michel, and António Costa have relied on the framework activated on December 1, 2009 to steer EU summits across financial bailouts, Brexit negotiations under Article 50, pandemic recovery borrowing, and European responses to the war in Ukraine. The Treaty of Lisbon remains the foundational constitutional rulebook governing twenty-seven EU member states today.",
-        faqs: [
-          {
-            question: "Who became the first permanent President of the European Council under the Treaty of Lisbon?",
-            answer: "Former Belgian Prime Minister Herman Van Rompuy was appointed on November 19, 2009, and assumed office as the first permanent full-time President of the European Council when the treaty entered into force on December 1, 2009."
-          },
-          {
-            question: "Which country was the last to complete ratification of the Treaty of Lisbon?",
-            answer: "The Czech Republic became the final member state to complete ratification when President Václav Klaus signed the treaty on November 3, 2009, clearing its December 1 launch."
-          },
-          {
-            question: "What major exit clause was introduced by the Treaty of Lisbon?",
-            answer: "The treaty introduced Article 50 of the Treaty on European Union, establishing for the first time a formal legal procedure for a member state to negotiate withdrawal from the bloc."
-          }
-        ]
       }
     },
     {
@@ -713,20 +559,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Neither FIFA nor UEFA treated the December 1, 2022 fixture at Al Bayt Stadium as a symbolic one-off appearance; the International Federation of Football History & Statistics subsequently voted Stéphanie Frappart the World's Best Woman Referee for four consecutive years while male elite leagues in England, Germany, and Spain steadily expanded appointments of female officials. Her opening whistle in Al Khor remains the concrete boundary stone separating nine decades of all-male men's World Cup refereeing from modern merit-based appointment.",
-        faqs: [
-          {
-            question: "Which match did Stéphanie Frappart referee at the 2022 FIFA World Cup?",
-            answer: "She refereed the Group E match between Costa Rica and Germany on December 1, 2022, at Al Bayt Stadium in Al Khor, Qatar, which Germany won 4-2."
-          },
-          {
-            question: "Who were the two assistant referees working with Stéphanie Frappart?",
-            answer: "Brazilian assistant referee Neuza Back and Mexican assistant referee Karen Díaz Medina ran the touchlines, forming the first all-female on-field officiating trio at a men's World Cup."
-          },
-          {
-            question: "What other historic men's matches had Frappart refereed before Qatar?",
-            answer: "Prior to the 2022 World Cup, Frappart became the first woman to referee a men's French Ligue 1 match, the 2019 UEFA Super Cup final, and a men's UEFA Champions League game in 2020."
-          }
-        ]
       }
     }
   ],
@@ -776,20 +608,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Henry V never lived to wear the French crown he secured in Paris on December 1, 1420; worn down during the brutal winter Siege of Meaux, he died of dysentery at the Château de Vincennes just east of Paris on August 31, 1422, less than two months before Charles VI died in October. Their infant son, Henry VI, inherited both kingdoms under a fragile regency that held Paris until French forces loyal to Charles VII recaptured the capital in April 1436.",
-        faqs: [
-          {
-            question: "Why did King Henry V enter Paris with King Charles VI on December 1, 1420?",
-            answer: "The joint entry publicly enforced the Treaty of Troyes, demonstrating that the incapacitated French King Charles VI and his Burgundian allies accepted Henry V as regent and legal heir to the French throne."
-          },
-          {
-            question: "Which city did Henry V have to capture before entering Paris?",
-            answer: "Henry V's Anglo-Burgundian army spent four months besieging the fortified Seine River town of Melun southeast of Paris, forcing its surrender on November 18, 1420, before marching into the capital."
-          },
-          {
-            question: "Did Henry V ever become King of France?",
-            answer: "No. Although the Estates-General ratified his succession in December 1420, Henry V died at Vincennes in August 1422, two months before Charles VI passed away, leaving the dual crown to Henry's infant son, Henry VI."
-          }
-        ]
       }
     },
     {
@@ -836,20 +654,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Rather than securing Unitarian dominance, the December 1, 1828 coup paved the way for Juan Manuel de Rosas to enter office as Governor of Buenos Aires in December 1829 carrying sweeping extraordinary powers, inaugurating over two decades of authoritarian Federalist rule. Lavalle fought stubbornly in later anti-Rosas campaigns until loyalist troops killed him by chance in Jujuy in October 1841, while Dorrego's remains were returned to Buenos Aires with state honors as a martyr of provincial federalism.",
-        faqs: [
-          {
-            question: "Why did General Juan Lavalle overthrow Manuel Dorrego on December 1, 1828?",
-            answer: "Lavalle and centralist Unitarian allies opposed Dorrego's Federalist policies and resented his administration's August 1828 peace treaty ending the war with Brazil through Uruguayan independence."
-          },
-          {
-            question: "What happened to Governor Manuel Dorrego after the December 1 coup?",
-            answer: "After fleeing to raise rural militia forces, Dorrego was defeated at Navarro on December 9, captured by mutinous troops, and executed by firing squad without trial on Lavalle's orders on December 13, 1828."
-          },
-          {
-            question: "How did the 1828 coup affect Argentine politics?",
-            answer: "The execution of Dorrego triggered a massive rural Federalist uprising that forced Lavalle out of office in 1829 and elevated Juan Manuel de Rosas to dominant power in Argentina until 1852."
-          }
-        ]
       }
     },
     {
@@ -897,20 +701,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Within six months of the December 1, 1941 Gozen Kaigi, Japanese forces swept across Malaya, Singapore, the Philippines, and the Dutch East Indies before devastating carrier losses at Midway in June 1942 halted Pacific expansion. After Japan's surrender in August 1945, Allied prosecutors at the Tokyo War Crimes Tribunal introduced the December 1 conference records as central evidence convicting Hideki Tōjō, Shigenori Tōgō, and senior commanders of waging aggressive war, while General Sugiyama committed suicide in September 1945.",
-        faqs: [
-          {
-            question: "What was decided at the December 1, 1941 Imperial Conference in Tokyo?",
-            answer: "Emperor Hirohito, Prime Minister Hideki Tōjō, military chiefs, and Privy Council officials formally ratified the resolution to launch war against the United States, Great Britain, and the Netherlands."
-          },
-          {
-            question: "Did Emperor Hirohito speak during the December 1, 1941 conference?",
-            answer: "Following Meiji-era constitutional custom, Emperor Hirohito remained silent while Privy Council President Yoshimichi Hara questioned ministers, then gave his formal silent assent ratifying the war resolution."
-          },
-          {
-            question: "When did Japanese forces receive final attack orders after the conference?",
-            answer: "Imperial General Headquarters set hostilities for December 8 Tokyo time (December 7 in Hawaii) and transmitted the coded execution signal 'Climb Mount Niitaka 1208' to Admiral Nagumo's fleet on December 2, 1941."
-          }
-        ]
       }
     },
     {
@@ -956,20 +746,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "In response to the uprising, President Aquino appointed Supreme Court Justice Hilario Davide Jr. to chair an independent fact-finding commission whose 1990 report led to military reforms and court-martial trials for dozens of mutineers. Elected peacefully as Aquino's successor in 1992, President Fidel V. Ramos later granted conditional amnesty to RAM leaders, bringing rebel organizers including Gregorio Honasan and Danilo Lim back into constitutional politics as elected senators and officials.",
-        faqs: [
-          {
-            question: "Who led the December 1, 1989 coup attempt in the Philippines?",
-            answer: "The rebellion was organized by renegade officers of the Reform the Armed Forces Movement (RAM) linked to fugitive Colonel Gregorio Honasan alongside pro-Marcos military factions."
-          },
-          {
-            question: "How did the United States respond to President Aquino's request during the coup?",
-            answer: "U.S. President George H.W. Bush ordered American F-4 Phantom jets from Clark Air Base to conduct low persuasion flights over Manila on December 1, grounding rebel aircraft without bombing the city."
-          },
-          {
-            question: "How did the six-day Manila rebellion finally end?",
-            answer: "Rebel Scout Rangers occupying high-rise buildings in the Makati financial district agreed to return to barracks by December 7 following negotiations, and final mutineers in Cebu surrendered on December 9, 1989."
-          }
-        ]
       }
     },
     {
@@ -1014,20 +790,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Failure to deploy American blocking troops alongside the December 2001 B-52 bombing campaign allowed Osama bin Laden to evade capture for nearly a decade, prolonging the war in Afghanistan as al-Qaeda and Taliban remnants rebuilt across the Pakistani frontier. A 2009 U.S. Senate Foreign Relations Committee report formally concluded that relying on local militias and airpower at Tora Bora represented a major missed opportunity before U.S. Navy SEALs finally killed bin Laden in Abbottabad, Pakistan, in May 2011.",
-        faqs: [
-          {
-            question: "Why did U.S. B-52 bombers strike Tora Bora starting on December 1, 2001?",
-            answer: "American intelligence tracked Osama bin Laden and hundreds of al-Qaeda fighters to fortified mountain caves in Tora Bora, prompting B-52 and B-1 bombers to blast bunkers while Afghan militias attacked on the ground."
-          },
-          {
-            question: "Which forces fought on the ground at Tora Bora?",
-            answer: "Small teams of CIA Jawbreaker operatives, U.S. Army Delta Force, Air Force combat controllers, and British Special Boat Service troops fought alongside Eastern Alliance Afghan militias led by commanders including Hazrat Ali and Haji Zaman."
-          },
-          {
-            question: "Did the December 2001 bombing capture Osama bin Laden?",
-            answer: "No. Despite intense bombardment destroying the cave network by December 17, 2001, the lack of blocking forces along high mountain trails allowed bin Laden to escape across the border into Pakistan."
-          }
-        ]
       }
     },
     {
@@ -1073,20 +835,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Once the November truce collapsed on December 1, 2023, sustained combat continued across the Gaza Strip for more than a year before a multi-phase ceasefire and hostage agreement finally took effect in January 2025. The weeklong November pause remained the solitary major hostage-for-prisoner exchange achieved throughout 2023 and 2024.",
-        faqs: [
-          {
-            question: "Why did the Gaza truce end on December 1, 2023?",
-            answer: "The seven-day pause expired at 7:00 a.m. after mediators failed to agree on terms for an eighth day, with Israel citing rocket fire and Hamas's failure to submit a new list of female hostages while Hamas accused Israel of rejecting proposed releases."
-          },
-          {
-            question: "How many hostages and prisoners were released before December 1, 2023?",
-            answer: "During the seven-day truce from November 24 to November 30, 105 hostages (81 Israelis, 23 Thais, and 1 Filipino) were freed from Gaza in exchange for 240 Palestinian prisoners held in Israel."
-          },
-          {
-            question: "Where did Israeli military operations expand after December 1, 2023?",
-            answer: "Following airstrikes and evacuation leaflets dropped on December 1, Israeli ground troops expanded major combat operations into Khan Younis in southern Gaza alongside continuing battles in the north."
-          }
-        ]
       }
     }
   ],
@@ -1134,20 +882,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Edison's copyright registration on December 1, 1903 preserved a film that reshaped American motion picture exhibition and inspired countless silent Western imitators over the following decade. In 1990, the Library of Congress selected *The Great Train Robbery* for preservation inside the National Film Registry as a foundational work of American cinema.",
-        faqs: [
-          {
-            question: "What happened with The Great Train Robbery on December 1, 1903?",
-            answer: "Thomas Edison's manufacturing company officially registered copyright entry H38748 for Edwin S. Porter's silent short film on December 1, 1903, ahead of its commercial December release."
-          },
-          {
-            question: "Where was The Great Train Robbery filmed?",
-            answer: "Interior scenes were filmed at Edison's studio in Manhattan, while outdoor train holdup and horseback pursuit scenes were shot in New Jersey along the Lackawanna Railroad and in Essex County Park."
-          },
-          {
-            question: "Why is The Great Train Robbery considered important in film history?",
-            answer: "Edwin S. Porter combined outdoor location filming, camera pans, cross-cutting between simultaneous events, and a striking direct-to-camera close-up to pioneer narrative editing."
-          }
-        ]
       }
     },
     {
@@ -1193,20 +927,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Laurel and Hardy remained inseparable partners on screen until 1951, earning an Academy Award for their 1932 short *The Music Box* and becoming one of cinema's best-loved comedy teams worldwide. Whether traced to early December previews or the December 3, 1927 MGM schedule, *Putting Pants on Philip* launched their official partnership as a billed comedy institution.",
-        faqs: [
-          {
-            question: "Was Putting Pants on Philip really the first Laurel and Hardy film?",
-            answer: "Stan Laurel and Oliver Hardy had appeared together earlier in shorts like The Lucky Dog (1921) and The Second Hundred Years (October 1927), but Putting Pants on Philip in early December 1927 was their first official film billed as an established comedy duo."
-          },
-          {
-            question: "Why do calendars mention both December 1 and December 3, 1927?",
-            answer: "Popular reference timelines often mark December 1, 1927 for the debut, while Metro-Goldwyn-Mayer studio distribution schedules record the official national release two days later on December 3, 1927."
-          },
-          {
-            question: "Who directed and produced Putting Pants on Philip?",
-            answer: "Clyde Bruckman directed the silent comedy short, Hal Roach produced it, and Leo McCarey served as story supervisor."
-          }
-        ]
       }
     },
     {
@@ -1252,20 +972,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Despite intense hostility from radio controllers and record chains, EMI severed ties with the band in January 1977 before Virgin Records signed them to release *Never Mind the Bollocks, Here's the Sex Pistols* later that year. The December 1, 1976 Thames Television broadcast remains the defining live confrontation between Britain's postwar television establishment and rebellious youth music.",
-        faqs: [
-          {
-            question: "Why were the Sex Pistols on Thames Television's Today show on December 1, 1976?",
-            answer: "EMI Records booked the Sex Pistols at the last minute because labelmates Queen had to withdraw when singer Freddie Mercury needed emergency dental treatment."
-          },
-          {
-            question: "Who swore during the live Bill Grundy interview?",
-            answer: "After Johnny Rotten muttered an initial curse, guitarist Steve Jones used explicit profanities directed at host Bill Grundy when Grundy goaded him on air to 'say something outrageous.'"
-          },
-          {
-            question: "What happened to Bill Grundy and the Sex Pistols after the broadcast?",
-            answer: "Thames Television suspended Bill Grundy and canceled Today in early 1977, while British tabloids ran outraged headlines like 'The Filth and the Fury!' and local councils canceled most of the band's upcoming tour dates."
-          }
-        ]
       }
     },
     {
@@ -1311,20 +1017,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Wellington's December 1, 2003 premiere cemented New Zealand's lasting reputation as a premier international filmmaking destination, spurring long-term expansion at Miramar studios and drawing tourists to Middle-earth locations across both North and South Island filming sites. In local memory, the massive Courtenay Place parade remains the most exuberant night in the capital's modern cultural history.",
-        faqs: [
-          {
-            question: "Where did The Lord of the Rings: The Return of the King have its world premiere?",
-            answer: "The world premiere took place on December 1, 2003, at the historic Embassy Theatre in Wellington, New Zealand, following a huge public parade through downtown streets."
-          },
-          {
-            question: "How many people attended the Wellington premiere celebrations?",
-            answer: "City officials and international news outlets estimated that well over 100,000 fans lined the parade route and red carpet through central Wellington."
-          },
-          {
-            question: "How successful was The Return of the King at the Oscars and box office?",
-            answer: "The film earned over $1.1 billion worldwide and won all eleven Academy Awards for which it was nominated at the 76th Oscars, including Best Picture and Best Director."
-          }
-        ]
       }
     },
     {
@@ -1370,20 +1062,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "With the curtain falling on the London premiere of December 1, 2014, Peter Jackson stepped back from directing Middle-earth theatrical features after spending sixteen years across two monumental trilogies. Though Amazon later launched television prequels in 2022 and Warner Bros. produced animated spin-offs, Jackson's six-film cycle launched between 2001 and 2014 remains the definitive cinematic realization of Tolkien's world.",
-        faqs: [
-          {
-            question: "Where did The Hobbit: The Battle of the Five Armies premiere on December 1, 2014?",
-            answer: "The world premiere took place at the Odeon Leicester Square in London, featuring a themed green carpet attended by Peter Jackson and the principal cast."
-          },
-          {
-            question: "Why was the final Hobbit movie retitled The Battle of the Five Armies?",
-            answer: "Originally announced as There and Back Again, the third film was retitled in April 2014 by Peter Jackson because its story focused squarely on the war beneath the Lonely Mountain."
-          },
-          {
-            question: "How much did The Battle of the Five Armies earn at the worldwide box office?",
-            answer: "The film grossed approximately $962 million globally, pushing total worldwide box office earnings for the three-part Hobbit trilogy to nearly $2.93 billion."
-          }
-        ]
       }
     }
   ],
@@ -1431,20 +1109,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Whether premeditated or opportunistic, the December 1, 1934 shooting at Smolny Institute served directly as Stalin's legal and propaganda engine for the Great Terror of 1937 and 1938, during which roughly seven hundred thousand Soviet citizens were executed and millions dispatched to labor camps. Every major wave of arrests inside the Red Army, party committees, and provincial governments traced its original emergency mandate back to the decree signed hours after Kirov fell.",
-        faqs: [
-          {
-            question: "Who assassinated Sergey Kirov on December 1, 1934?",
-            answer: "Disgruntled former party worker Leonid Nikolaev shot Sergey Kirov with a revolver inside a third-floor corridor of the Smolny Institute in Leningrad."
-          },
-          {
-            question: "What was the Law of December 1 enacted after Kirov's death?",
-            answer: "Signed by Joseph Stalin the same night, the decree mandated ten-day terror investigations, barred defense lawyers and appeals, and ordered immediate executions after conviction."
-          },
-          {
-            question: "Did historians prove Joseph Stalin ordered Sergey Kirov's murder?",
-            answer: "Declassified Soviet archives revealed suspicious security lapses around Smolny Institute, though researchers remain divided over whether Stalin ordered the killing directly or exploited a lone gunman's act for political purges."
-          }
-        ]
       }
     },
     {
@@ -1490,20 +1154,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Historical records showed Carl Webb loved poetry, wrote melancholy verse, and had brothers-in-law and relatives buried near Adelaide, explaining his presence along Somerton Beach on December 1, 1948 without invoking international spies. Although South Australia Police maintained formal caution pending independent confirmation of their own 2021 exhumation samples, forensic genetic genealogy resolved the central identity mystery that gripped Australian investigators for nearly three quarters of a century.",
-        faqs: [
-          {
-            question: "What does Tamám Shud mean in the Somerton Man case?",
-            answer: "Tamám Shud (frequently spelled Taman Shud in 1948 press reports) is a Persian phrase meaning 'it is finished' or 'it is ended,' printed on a tiny paper scrap torn from The Rubáiyát of Omar Khayyám found in the man's pocket."
-          },
-          {
-            question: "Who was the Somerton Man identified as in 2022?",
-            answer: "Professor Derek Abbott and genetic genealogist Colleen Fitzpatrick announced in July 2022 that DNA from hair trapped in his 1948 plaster death mask identified him as Melbourne electrical engineer Carl 'Charles' Webb, born in 1905."
-          },
-          {
-            question: "Why did investigators originally suspect Cold War espionage?",
-            answer: "Every label had been cut out of his clothes, toxicologists suspected an untraceable poison, and an uncracked five-line letter cipher appeared inside the Rubáiyát book found near Adelaide, near Australia's Woomera missile range."
-          }
-        ]
       }
     },
     {
@@ -1549,20 +1199,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "After the December 1, 1969 arrest in Mobile, Patricia Krenwinkel became the longest-incarcerated female inmate in California state prison history, confined at the California Institution for Women in Chino for over five decades. California parole panels rejected her release applications repeatedly for decades, and Governor Gavin Newsom reversed a 2022 parole board recommendation for release, keeping her behind bars well into the 2020s.",
-        faqs: [
-          {
-            question: "Why was Patricia Krenwinkel in Mobile, Alabama when arrested on December 1, 1969?",
-            answer: "Krenwinkel had briefly attended Spring Hill College in Mobile before joining Manson's commune and fled there in late 1969 to stay near her aunt while evading police and fearing retaliation from Manson."
-          },
-          {
-            question: "How did investigators link Krenwinkel to the August 1969 Los Angeles murders?",
-            answer: "After Manson follower Susan Atkins spoke about the killings to jail cellmates in November 1969, Los Angeles detectives matched Krenwinkel's fingerprints to a latent print found inside the Benedict Canyon house."
-          },
-          {
-            question: "What sentence did Patricia Krenwinkel ultimately serve?",
-            answer: "Initially sentenced to death in 1971 alongside Charles Manson, Susan Atkins, and Leslie Van Houten, her sentence was commuted to life imprisonment in 1972 when California temporarily invalidated the death penalty."
-          }
-        ]
       }
     },
     {
@@ -1608,20 +1244,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "The Interpol Red Notice made public on December 1, 2010 initiated one of the longest multi-jurisdictional legal sagas of the digital era, testing European extradition treaties, diplomatic asylum norms, and press-freedom boundaries under American espionage statutes. Assange's June 2024 guilty plea in Saipan formally closed both his Belmarsh detention and American prosecution while leaving continuing legal debate over prosecuting publishers of leaked state secrets unchanged.",
-        faqs: [
-          {
-            question: "Why did Interpol publish a Red Notice for Julian Assange on December 1, 2010?",
-            answer: "Interpol publicized the notice at Sweden's request after the Stockholm District Court issued a detention order seeking Assange for questioning over criminal misconduct allegations from August 2010."
-          },
-          {
-            question: "What happened to the Swedish investigation into Julian Assange?",
-            answer: "Swedish prosecutors suspended their inquiry in 2017 while Assange lived in London's Ecuadorian embassy, briefly reopened it in 2019, and formally dropped the investigation in November 2019."
-          },
-          {
-            question: "How did Julian Assange's U.S. legal battle finally end in 2024?",
-            answer: "On June 26, 2024, in a U.S. federal court in Saipan, Assange pleaded guilty to one Espionage Act conspiracy count in exchange for a sentence of time served in Belmarsh Prison and returned home to Australia."
-          }
-        ]
       }
     },
     {
@@ -1667,20 +1289,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "The adult terrorism indictment unveiled on December 1, 2021 set lasting legal precedents across American criminal law regarding both state terrorism statutes in public shootings and parental accountability for unsecured firearms. Michigan lawmakers subsequently enacted safe-storage firearm requirements in 2023 while civil litigation and independent school safety reviews prompted broad changes to threat-assessment protocols across Oxford Community Schools.",
-        faqs: [
-          {
-            question: "Why did Michigan prosecutors charge Ethan Crumbley with terrorism on December 1, 2021?",
-            answer: "Oakland County Prosecutor Karen McDonald filed a Michigan state terrorism causing death count alongside murder charges to reflect that the attack deliberately terrorized the entire Oxford High School community."
-          },
-          {
-            question: "What sentence did Ethan Crumbley receive?",
-            answer: "After pleading guilty to all twenty-four felony charges in October 2022, Ethan Crumbley was sentenced on December 8, 2023, to life in prison without the possibility of parole."
-          },
-          {
-            question: "What happened to Ethan Crumbley's parents, James and Jennifer Crumbley?",
-            answer: "In separate 2024 trials, both parents were convicted of four counts of involuntary manslaughter for failing to secure the firearm and act on warning signs, receiving ten-to-fifteen-year prison sentences in April 2024."
-          }
-        ]
       }
     }
   ],
@@ -1728,20 +1336,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Emmylou Harris, Dolly Parton, and Linda Ronstadt revived \"To Know Him Is to Love Him\" as a Grammy-winning country number one hit in 1987, demonstrating how firmly the melody outlived its teenage creators. On December 1, 1958, however, the unassuming ballad served primarily as the financial and creative springboard that propelled Phil Spector into modern record production.",
-        faqs: [
-          {
-            question: "Who sang lead vocals on The Teddy Bears' To Know Him Is to Love Him?",
-            answer: "Teenage singer Annette Kleinbard (later known professionally as Carol Connors) sang lead vocals, accompanied by Phil Spector and Marshall Lieb on harmony vocals."
-          },
-          {
-            question: "What inspired Phil Spector to write To Know Him Is to Love Him?",
-            answer: "Spector adapted the title from the inscription 'To Know Him Was to Love Him' engraved on the tombstone of his father, Benjamin Spector."
-          },
-          {
-            question: "How long did To Know Him Is to Love Him stay at number one?",
-            answer: "After reaching number one on the U.S. Billboard Hot 100 on December 1, 1958, the single held the top spot for three consecutive weeks."
-          }
-        ]
       }
     },
     {
@@ -1787,20 +1381,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Over subsequent decades, songs unveiled on December 1, 1967 became essential touchstones for rock guitarists worldwide, with \"Little Wing\" covered prominently by Eric Clapton's Derek and the Dominos and Stevie Ray Vaughan, and \"Castles Made of Sand\" studied for backward-tape guitar layering. *Axis: Bold as Love* bridged the trio's explosive 1967 arrival and their expansive 1968 double album *Electric Ladyland*.",
-        faqs: [
-          {
-            question: "What happened to the original Side One master tape of Axis: Bold as Love?",
-            answer: "Jimi Hendrix accidentally left the finished Side One master reel in the back of a London taxi in late October 1967, forcing Chas Chandler and Eddie Kramer to remix Side One overnight before the December 1 release."
-          },
-          {
-            question: "Where was Axis: Bold as Love recorded?",
-            answer: "The album was recorded primarily at Olympic Studios in Barnes, London, between May and October 1967 with producer Chas Chandler and engineer Eddie Kramer."
-          },
-          {
-            question: "Why was Axis: Bold as Love released later in the United States?",
-            answer: "Track Records released the LP in the UK on December 1, 1967, whereas Reprise Records delayed the U.S. release until January 1968 to avoid slowing holiday sales of the band's debut album."
-          }
-        ]
       }
     },
     {
@@ -1846,20 +1426,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Although \"Top of the World\" reached the summit through an unusual detour via Lynn Anderson's Nashville cover, its ascent to number one on December 1, 1973 confirmed The Carpenters as one of the dominant hitmaking acts of the decade. Richard Carpenter later included the remixed 1973 single edit across major greatest-hits anthologies, keeping the upbeat track among the duo's best-known recordings worldwide.",
-        faqs: [
-          {
-            question: "Why did The Carpenters wait over a year to release Top of the World as a single?",
-            answer: "They originally viewed the song strictly as an album cut on 1972's A Song for You, only re-recording and releasing it as a single in September 1973 after country star Lynn Anderson scored a major hit covering it."
-          },
-          {
-            question: "Who wrote Top of the World for The Carpenters?",
-            answer: "Richard Carpenter composed the music and John Bettis wrote the lyrics."
-          },
-          {
-            question: "How many Billboard Hot 100 number-one hits did The Carpenters achieve?",
-            answer: "The Carpenters scored three Billboard Hot 100 number-one singles: '(They Long to Be) Close to You' (1970), 'Top of the World' (1973), and 'Please Mr. Postman' (1975)."
-          }
-        ]
       }
     },
     {
@@ -1905,20 +1471,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Simultaneous number ones on December 1, 2007 elevated Alicia Keys alongside top pop figures of the decade while launching her marathon 2008 As I Am world tour across North America, Europe, and Asia. More than a decade later, \"No One\" remained her highest-streaming signature ballad and a centerpiece of her live concert repertoire.",
-        faqs: [
-          {
-            question: "What two Billboard charts did Alicia Keys top on December 1, 2007?",
-            answer: "She simultaneously held number one on the Billboard Hot 100 singles chart with 'No One' and debuted at number one on the Billboard 200 album chart with 'As I Am.'"
-          },
-          {
-            question: "How many copies did As I Am sell in its first week?",
-            answer: "According to Nielsen SoundScan figures for the December 1, 2007 chart week, As I Am sold 742,000 copies in the United States, setting a record opening week for a solo female R&B artist."
-          },
-          {
-            question: "How many Grammys did No One win?",
-            answer: "At the 50th Grammy Awards in February 2008, 'No One' won both Best Female R&B Vocal Performance and Best R&B Song."
-          }
-        ]
       }
     },
     {
@@ -1964,20 +1516,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Eleven years after \"Diamonds\" climbed to number one on December 1, 2012, Rihanna chose the ballad to close her acclaimed February 2023 Super Bowl LVII Halftime Show in Glendale, Arizona, standing high above the stadium on an illuminated suspended platform. The song remains one of the signature anthems of twenty-first-century pop and the centerpiece of Rihanna's prolific early-2010s chart reign.",
-        faqs: [
-          {
-            question: "Who wrote Rihanna's 2012 hit Diamonds?",
-            answer: "Australian singer-songwriter Sia Furler wrote the lyrics and melody in roughly fourteen minutes over an instrumental track created by producers Benny Blanco and Stargate."
-          },
-          {
-            question: "Whose Billboard Hot 100 record did Rihanna tie on December 1, 2012?",
-            answer: "With 'Diamonds' reaching number one, Rihanna earned her twelfth Hot 100 chart-topper, tying Madonna and The Supremes at the time for fifth-most in chart history."
-          },
-          {
-            question: "Which Rihanna album featured Diamonds?",
-            answer: "'Diamonds' served as the lead single for her seventh studio album, Unapologetic, which became her first album to debut at number one on the U.S. Billboard 200."
-          }
-        ]
       }
     }
   ],
@@ -2025,20 +1563,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Although the Bruins endured a last-place inaugural season after December 1, 1924, Adams and Ross rapidly rebuilt the lineup into a contender. Within five years Boston captured its first Stanley Cup championship in March 1929 inside the newly opened Boston Garden, cementing professional hockey permanently across New England.",
-        faqs: [
-          {
-            question: "Who scored the first goal in Boston Bruins history?",
-            answer: "Winger Smokey Harris scored the first goal in Bruins history during the second period against the Montreal Maroons on December 1, 1924, before Carson Cooper added the game-winning goal."
-          },
-          {
-            question: "Where was the first NHL game in the United States played?",
-            answer: "The game took place at Boston Arena on St. Botolph Street in Boston, Massachusetts, a 1910 indoor rink known today as Matthews Arena."
-          },
-          {
-            question: "How much did Charles Adams pay for the Boston Bruins franchise?",
-            answer: "Grocery executive Charles F. Adams paid an expansion fee of $15,000 to secure the NHL's first American franchise in autumn 1924."
-          }
-        ]
       }
     },
     {
@@ -2084,20 +1608,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Kelley's 1936 Heisman victory marked an early turning point for forward passing in American football, proving an end could command the national spotlight usually reserved for tailbacks and fullbacks. After his death in June 2000 at age 85, his family preserved the legacy of Yale's first Heisman winner in both New Haven and College Football Hall of Fame archives.",
-        faqs: [
-          {
-            question: "Why was Larry Kelley the first official Heisman Trophy winner?",
-            answer: "Jay Berwanger won the inaugural 1935 award when it was called the Downtown Athletic Club Trophy, and the club renamed it the Heisman Memorial Trophy after John W. Heisman died in October 1936."
-          },
-          {
-            question: "Who finished behind Larry Kelley in the 1936 Heisman vote?",
-            answer: "Kelley earned 213 points ahead of Nebraska fullback Sam Francis with 47, Marquette halfback Ray Buivid with 46, and TCU quarterback Sammy Baugh with 40."
-          },
-          {
-            question: "Did Larry Kelley play in the National Football League?",
-            answer: "No. Although drafted by the Detroit Lions in 1937, Kelley turned down pro offers to teach history and coach at Peddie School in New Jersey."
-          }
-        ]
       }
     },
     {
@@ -2143,20 +1653,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Evert's triumph at Kooyong confirmed her longevity across grass and clay as well as hard courts during a physical era of women's tennis. More than four decades later, only Martina Navratilova among women and Jimmy Connors and Roger Federer among men have surpassed her remarkable milestone of 1,300 professional singles wins.",
-        faqs: [
-          {
-            question: "Who did Chris Evert beat for her 1,000th career singles win?",
-            answer: "Evert defeated French player Pascale Paradis 6-1, 6-7, 6-2 in the third round of the 1984 Australian Open in Melbourne on December 1, 1984."
-          },
-          {
-            question: "Did Chris Evert win the 1984 Australian Open?",
-            answer: "Yes. After Helena Suková upset Martina Navratilova in the semifinals, Evert beat Suková 6-7, 6-1, 6-3 in the final for her second Australian Open singles title."
-          },
-          {
-            question: "What happened with Chris Evert's 1,000-win celebration cake?",
-            answer: "Australian Open organizers lit 1,000 candles atop a giant cake inside the press tent, creating so much heat and flame that onlookers worried it might set the tent on fire."
-          }
-        ]
       }
     },
     {
@@ -2202,20 +1698,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Final horn celebrations inside Wells Fargo Center after the 103-91 win spared Philadelphia from extending a record streak that threatened 30 games. Even though the 2015-16 squad still endured ten wins total, Covington's breakout game and Bryant's emotional Philadelphia curtain call remain memorable chapters in modern NBA history.",
-        faqs: [
-          {
-            question: "How long was the Philadelphia 76ers losing streak ended on December 1, 2015?",
-            answer: "The streak reached 28 consecutive games across two seasons, combining ten losses at the end of 2014-15 with an 0-18 start to the 2015-16 campaign."
-          },
-          {
-            question: "Who led the 76ers in scoring against the Lakers?",
-            answer: "Forward Robert Covington scored a team-high 23 points with five three-pointers, supported by 14 points each from Nerlens Noel and Jerami Grant."
-          },
-          {
-            question: "Why was the December 1, 2015 game special for Kobe Bryant?",
-            answer: "Just days after announcing he would retire at season's end, Bryant played his final NBA game in his hometown of Philadelphia, scoring 20 points before a cheering crowd."
-          }
-        ]
       }
     },
     {
@@ -2261,20 +1743,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Victory under Abu Dhabi's floodlights on December 1, 2019 sealed one of the cleanest campaigns of Lewis Hamilton's Formula One career, pairing eleven race wins with 33 straight points finishes. His Lap 53 fastest lap of 1:39.283 remained untouched on the original Yas Marina circuit layout until track modifications were introduced before the 2021 finale.",
-        faqs: [
-          {
-            question: "What did Lewis Hamilton achieve in the 2019 Abu Dhabi Grand Prix?",
-            answer: "Hamilton achieved the sixth Formula One grand slam of his career by taking pole position, leading all 55 laps, setting the fastest lap, and winning the race."
-          },
-          {
-            question: "Who finished on the podium behind Lewis Hamilton in Abu Dhabi?",
-            answer: "Red Bull's Max Verstappen finished second and Ferrari's Charles Leclerc finished third, just 0.87 seconds ahead of Mercedes driver Valtteri Bottas."
-          },
-          {
-            question: "Why was Ferrari fined after the 2019 Abu Dhabi Grand Prix?",
-            answer: "FIA stewards fined Ferrari €50,000 because pre-race technical checks revealed a 4.88-kilogram discrepancy in the fuel declared for Charles Leclerc's car."
-          }
-        ]
       }
     }
   ],
@@ -2322,20 +1790,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Astronomers later honored his mineralogical precision by naming lunar crater Klaproth after the Berlin chemist. By insisting on weighing every reaction residue before and after heating, Klaproth laid practical foundations for quantitative analytical chemistry long before atomic weights were standardized.",
-        faqs: [
-          {
-            question: "Which elements did Martin Heinrich Klaproth discover?",
-            answer: "Klaproth discovered uranium and zirconium in 1789 and independently co-discovered cerium in 1803, while also naming titanium in 1795 and verifying tellurium."
-          },
-          {
-            question: "Why did Klaproth name uranium after a planet?",
-            answer: "Following a chemical custom of associating metals with celestial bodies, Klaproth named the element uranium in 1789 to honor William Herschel's 1781 discovery of Uranus."
-          },
-          {
-            question: "What university post did Klaproth hold late in life?",
-            answer: "In 1810, Klaproth became the first full professor of chemistry at the newly founded University of Berlin, where he taught until shortly before his death in 1817."
-          }
-        ]
       }
     },
     {
@@ -2381,20 +1835,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Guided by her sons Joseph and Francis, Madame Tussauds relocated out of Baker Street into its larger Marylebone Road home in 1884, where her self-portrait modeled at age eighty-one still greets guests. Branches bearing her name now operate across major global capitals, extending a nineteenth-century touring show into an international cultural institution.",
-        faqs: [
-          {
-            question: "Who taught Marie Tussaud the art of wax sculpting?",
-            answer: "Swiss physician and wax modeler Philippe Curtius taught Marie the craft as a child in Bern and Paris before leaving his entire exhibition collection to her in 1794."
-          },
-          {
-            question: "How did Marie Tussaud survive the French Revolution?",
-            answer: "Arrested and held at La Force Prison because of her tutoring role at Versailles, she escaped execution after revolutionary contacts arranged for her release to cast wax death masks."
-          },
-          {
-            question: "When did Madame Tussaud open her first permanent London museum?",
-            answer: "After touring Great Britain and Ireland for thirty-three years, Marie Tussaud opened her first permanent exhibition at the Baker Street Bazaar in London in 1835."
-          }
-        ]
       }
     },
     {
@@ -2440,20 +1880,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Within fifteen years of Lobachevsky's death, Bernhard Riemann and Eugenio Beltrami demonstrated rigorously that hyperbolic geometry described negatively curved surfaces as solidly as Euclid described flat planes. That mathematical revolution later supplied the conceptual tools Albert Einstein required to model curved spacetime in general relativity.",
-        faqs: [
-          {
-            question: "What calendar nuance applies to Nikolai Lobachevsky's December 1 birth date?",
-            answer: "Because the Russian Empire used the Julian calendar in 1792, his birth is recorded as November 20 Old Style, corresponding to December 1, 1792 in the Gregorian calendar."
-          },
-          {
-            question: "What made Lobachevsky's 1829 publication historic?",
-            answer: "His article 'On the Principles of Geometry' in the Kazan Messenger became the first published work demonstrating a consistent non-Euclidean geometry."
-          },
-          {
-            question: "Did Carl Friedrich Gauss recognize Lobachevsky's work?",
-            answer: "Yes. Gauss praised Lobachevsky's 1840 German monograph in private letters and successfully nominated him to the Royal Society of Göttingen in 1842."
-          }
-        ]
       }
     },
     {
@@ -2499,20 +1925,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Honored with a star on the Hollywood Walk of Fame and inducted posthumously into the Rhythm & Blues Music Hall of Fame in 2016, Lou Rawls left dual legacies in American culture. His warm baritone anchors classic soul playlists worldwide while generations of university graduates owe tuition support to his annual telethon.",
-        faqs: [
-          {
-            question: "What was Lou Rawls's biggest crossover hit song?",
-            answer: "His 1976 single 'You'll Never Find Another Love Like Mine,' written and produced by Kenny Gamble and Leon Huff, reached number two on the Billboard Hot 100 and topped R&B charts."
-          },
-          {
-            question: "How many Grammy Awards did Lou Rawls win?",
-            answer: "Lou Rawls won three Grammy Awards for Best R&B Vocal Performance, earning honors in 1967 for 'Dead End Street,' in 1972 for 'A Natural Man,' and in 1978 for his album Unmistakably Lou."
-          },
-          {
-            question: "Which charity benefited from The Lou Rawls Parade of Stars?",
-            answer: "Founded by Rawls in 1980, the annual televised Parade of Stars raised more than $200 million for scholarships supporting the United Negro College Fund."
-          }
-        ]
       }
     },
     {
@@ -2558,20 +1970,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "After Escobar's death in December 1993, the Medellín Cartel dissolved quickly, handing global market share temporarily to the Cali Cartel before smaller Colombian and Mexican organizations reshaped trafficking routes. Decades later, Medellín rebuilt its international civic identity through public transit and education projects while confronting the long social toll of cartel-era violence.",
-        faqs: [
-          {
-            question: "When and where was Pablo Escobar born?",
-            answer: "Pablo Escobar was born on December 1, 1949, in the town of Rionegro in Colombia's Antioquia Department, near the city of Medellín."
-          },
-          {
-            question: "What was La Catedral prison?",
-            answer: "La Catedral was a custom-built private hilltop facility near Envigado where Escobar agreed to confinement in June 1991 before escaping when authorities tried to relocate him in July 1992."
-          },
-          {
-            question: "When did Pablo Escobar die?",
-            answer: "Colombian National Police tracked his signal to a house in Medellín and fatally shot him on a rooftop on December 2, 1993, one day after his forty-fourth birthday."
-          }
-        ]
       }
     },
     {
@@ -2617,20 +2015,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Even though Schillaci scored only seven international goals in sixteen appearances for Italy, six of them defined the unforgettable nights of Italia '90. Across Messina's lower leagues alongside Tokyo stadiums and Palermo youth pitches, his sudden ascent remains one of World Cup history's purest Cinderella stories.",
-        faqs: [
-          {
-            question: "How many goals did Salvatore Schillaci score at the 1990 World Cup?",
-            answer: "Schillaci scored six goals in seven matches against Austria, Czechoslovakia, Uruguay, the Republic of Ireland alongside Argentina and England, winning both the Golden Boot and Golden Ball."
-          },
-          {
-            question: "Which clubs did Schillaci play for before and after Juventus?",
-            answer: "Before joining Juventus in 1989, he spent seven seasons at Sicilian club Messina, and he later played for Inter Milan and Japanese J.League club Júbilo Iwata."
-          },
-          {
-            question: "When and where did Salvatore Schillaci pass away?",
-            answer: "Born in Palermo on December 1, 1964, Schillaci died in his hometown of Palermo on September 18, 2024, at the age of fifty-nine."
-          }
-        ]
       }
     }
   ],
@@ -2678,20 +2062,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Honored with the PGA Tour Lifetime Achievement Award in 2013, Trevino became an ambassador for Hispanic representation in professional golf long before diversity programs existed. His six major trophies and unforgettable humor ensure his permanent place among the sport's most popular champions.",
-        faqs: [
-          {
-            question: "How many major championships did Lee Trevino win?",
-            answer: "Lee Trevino won six major titles: two U.S. Opens (1968 and 1971), two Open Championships (1971 and 1972), and two PGA Championships (1974 and 1984)."
-          },
-          {
-            question: "What U.S. Open record did Lee Trevino set in 1968?",
-            answer: "At Oak Hill Country Club in 1968, Trevino became the first player in U.S. Open history to shoot all four rounds in the 60s, posting 69-68-69-69."
-          },
-          {
-            question: "What happened to Lee Trevino at the 1975 Western Open?",
-            answer: "On June 27, 1975, Trevino, Jerry Heard, and Tony Jacklin were struck by lightning during a tournament delay at Butler National Golf Club in Illinois."
-          }
-        ]
       }
     },
     {
@@ -2737,20 +2107,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "With a career spanning late-night writers' rooms, acclaimed HBO specials, and Disney blockbusters, Silverman carved out a durable space in modern American comedy. Her blend of fearless irony and candid personal storytelling continues to influence younger stand-up performers across television and streaming stages.",
-        faqs: [
-          {
-            question: "What Primetime Emmy Awards has Sarah Silverman won?",
-            answer: "Silverman won two Primetime Emmy Awards: one in 2008 for Outstanding Original Music and Lyrics for a Jimmy Kimmel Live segment, and another in 2014 for writing her HBO special We Are Miracles."
-          },
-          {
-            question: "Which Disney animated character did Sarah Silverman voice?",
-            answer: "She voiced young arcade racer Vanellope von Schweetz in Disney's Wreck-It Ralph (2012) and its 2018 sequel Ralph Breaks the Internet."
-          },
-          {
-            question: "Did Sarah Silverman work on Saturday Night Live?",
-            answer: "Yes. She served as a writer and featured player during the 1993-94 season of Saturday Night Live and later returned to host the show in October 2014."
-          }
-        ]
       }
     },
     {
@@ -2796,20 +2152,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Whether matching Aaron Sorkin's crisp newsroom cadence or directing nineteenth-century literary adaptations for British television, Emily Mortimer has established an inventive transatlantic portfolio. Her dual work as a perceptive character actor and sensitive storyteller keeps her among Britain's most versatile contemporary screen figures.",
-        faqs: [
-          {
-            question: "Why do sources differ on Emily Mortimer's 1971 birthday?",
-            answer: "Many celebrity calendars list December 1, 1971 as Emily Mortimer's birthday, whereas English civil birth records and standard biographical archives record October 6, 1971 in Hammersmith, London."
-          },
-          {
-            question: "Who was Emily Mortimer's famous father?",
-            answer: "Her father was Sir John Mortimer, the noted English barrister and dramatist who created the legal drama series Rumpole of the Bailey."
-          },
-          {
-            question: "Which HBO series starred Emily Mortimer as MacKenzie McHale?",
-            answer: "She starred opposite Jeff Daniels as executive producer MacKenzie McHale across all three seasons of Aaron Sorkin's HBO series The Newsroom (2012-2014)."
-          }
-        ]
       }
     },
     {
@@ -2855,20 +2197,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "By pairing Oscar-winning short filmmaking with Emmy-winning dramatic acting and politically pointed music, Riz Ahmed reshaped expectations for British performers in Hollywood. His work through Left Handed Films continues creating pathways for underrepresented writers and directors across both sides of the Atlantic.",
-        faqs: [
-          {
-            question: "Which HBO series earned Riz Ahmed a Primetime Emmy Award?",
-            answer: "Ahmed won the 2017 Primetime Emmy for Outstanding Lead Actor in a Limited Series for portraying accused student Nasir 'Naz' Khan in HBO's The Night Of."
-          },
-          {
-            question: "What Academy Award did Riz Ahmed win in 2022?",
-            answer: "Alongside director Aneil Karia, Riz Ahmed won the Oscar for Best Live Action Short Film for The Long Goodbye, a companion piece to his 2020 album."
-          },
-          {
-            question: "What historic Oscar milestone did Riz Ahmed achieve with Sound of Metal?",
-            answer: "His leading role as drummer Ruben Stone in Sound of Metal made Ahmed the first Muslim performer nominated for the Academy Award for Best Actor in 2021."
-          }
-        ]
       }
     },
     {
@@ -2914,20 +2242,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Retired with 11,263 receiving yards and twenty-six plays of sixty-plus yards into the end zone, DeSean Jackson redefined deep-ball spacing for modern NFL offenses. His jump onto the Delaware State sidelines extends his competitive influence into collegiate coaching.",
-        faqs: [
-          {
-            question: "What NFL touchdown record does DeSean Jackson hold?",
-            answer: "Jackson holds the NFL record for the most career touchdowns of 60 yards or longer, finishing his career with 26 such scores to surpass Jerry Rice's mark of 23."
-          },
-          {
-            question: "What was the Miracle at the New Meadowlands?",
-            answer: "On December 19, 2010, Jackson returned a punt 65 yards for a walk-off touchdown as time expired, completing a 38-31 Philadelphia Eagles comeback win over the New York Giants."
-          },
-          {
-            question: "Where did DeSean Jackson become a college head football coach?",
-            answer: "Delaware State University hired Jackson as head coach of the Hornets football program in December 2024."
-          }
-        ]
       }
     },
     {
@@ -2973,20 +2287,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Whether taking indie breakout roles in Sundance dramas, directing studio features, or portraying Catwoman on global IMAX screens, Zoë Kravitz has forged an independent artistic identity. Her work across film and television alongside music shows a steady evolution toward creative authorship.",
-        faqs: [
-          {
-            question: "Who are Zoë Kravitz's famous parents?",
-            answer: "She is the daughter of four-time Grammy-winning rock musician Lenny Kravitz and Emmy-nominated actress Lisa Bonet."
-          },
-          {
-            question: "What was Zoë Kravitz's feature film directorial debut?",
-            answer: "She co-wrote and directed the psychological thriller Blink Twice, which was released in theaters in August 2024 starring Naomi Ackie and Channing Tatum."
-          },
-          {
-            question: "Which superhero film featured Zoë Kravitz as Catwoman?",
-            answer: "Kravitz starred as Selina Kyle (Catwoman) opposite Robert Pattinson in Matt Reeves's 2022 film The Batman."
-          }
-        ]
       }
     }
   ],
@@ -3034,20 +2334,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Henry I died leaving behind a centralized administrative state whose financial and judicial institutions outlasted the succession crisis that followed him. His reign proved that written law, regular accounting, and royal courts could bind a sprawling medieval kingdom together.",
-        faqs: [
-          {
-            question: "Where did King Henry I of England die on December 1, 1135?",
-            answer: "Henry I died at the hunting lodge of Saint-Denis-le-Ferment near Lyons-la-Forêt in the Duchy of Normandy, before his body was transported to England for burial at Reading Abbey."
-          },
-          {
-            question: "What caused the succession crisis known as The Anarchy after Henry I died?",
-            answer: "His only legitimate son, William Adelin, drowned in the 1120 White Ship disaster. When Henry died in 1135, his nephew Stephen of Blois seized the throne against Henry's designated heir, Empress Matilda."
-          },
-          {
-            question: "Why was Henry I's Charter of Liberties historically significant?",
-            answer: "Issued at his coronation in August 1100, the Charter of Liberties placed written limits on royal taxation and church abuses, later serving as a model for Magna Carta in 1215."
-          }
-        ]
       }
     },
     {
@@ -3093,20 +2379,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Lorenzo Ghiberti spent half a century uniting technical mastery of bronze casting with Renaissance humanism. His Baptistery doors and written treatises preserved both the visual triumph and the workshop memory of early fifteenth-century Florence.",
-        faqs: [
-          {
-            question: "Who dubbed Lorenzo Ghiberti's East Baptistery doors the Gates of Paradise?",
-            answer: "Michelangelo Buonarroti famously remarked that Ghiberti's ten gilded Old Testament bronze panels were beautiful enough to serve as the Gates of Paradise."
-          },
-          {
-            question: "Who did Ghiberti defeat in the famous 1401 Florence Baptistery competition?",
-            answer: "Ghiberti narrowly won the 1401 trial relief contest over Filippo Brunelleschi, whose Sacrifice of Isaac panel is also preserved today in Florence's Bargello Museum."
-          },
-          {
-            question: "Why is Ghiberti's manuscript I Commentarii important to art history?",
-            answer: "Written near the end of his life, I Commentarii documents Renaissance optics, preserves biographies of fourteenth-century Tuscan artists, and contains the earliest surviving artist autobiography."
-          }
-        ]
       }
     },
     {
@@ -3152,20 +2424,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Alexander I stood at the crossroads of modern European diplomacy, turning defeat at Austerlitz into victory in Paris within a single decade. Both his sweeping geopolitical stature and the succession crisis following his death in Taganrog left deep marks on Imperial Russia.",
-        faqs: [
-          {
-            question: "What caused the December 1, 1825 death of Alexander I in Taganrog?",
-            answer: "Imperial court physicians documented that Alexander I contracted a violent typhus fever after visiting Crimea and died in Taganrog at age forty-seven."
-          },
-          {
-            question: "Who was Fyodor Kuzmich in relation to Emperor Alexander I?",
-            answer: "Fyodor Kuzmich was a mysterious nineteenth-century Siberian hermit whom popular Russian folklore claimed was Tsar Alexander I living incognito after staging his 1825 death, though no definitive proof supports the legend."
-          },
-          {
-            question: "Why did Alexander I's death lead to the Decembrist revolt?",
-            answer: "Alexander had no surviving children, and his brother Constantine had secretly renounced the throne in favor of Nicholas I, creating brief uncertainty over royal oaths that rebel officers exploited in December 1825."
-          }
-        ]
       }
     },
     {
@@ -3211,20 +2469,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "David Ben-Gurion saw the creation of a modern state out of scattered Mandate-era institutions, guiding its first military survival and civic foundations. His modest desert burial site remains a visible expression of the pioneering ethic he preached throughout his life.",
-        faqs: [
-          {
-            question: "Where is David Ben-Gurion buried following his December 1, 1973 death?",
-            answer: "Ben-Gurion was buried beside his wife Paula at Midreshet Ben-Gurion near Kibbutz Sde Boker in the Negev desert, overlooking the Zin Valley."
-          },
-          {
-            question: "What was David Ben-Gurion's original birth name?",
-            answer: "He was born David Grün on October 16, 1886, in Płońsk, Poland, adopting the Hebrew surname Ben-Gurion after moving to Palestine."
-          },
-          {
-            question: "How long did David Ben-Gurion serve as Israel's Prime Minister?",
-            answer: "He served two terms totaling roughly thirteen years, holding office from May 1948 until January 1954 and again from November 1955 until June 1963."
-          }
-        ]
       }
     },
     {
@@ -3270,20 +2514,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "James Baldwin spent forty years telling painful truths about race and American democracy without losing tenderness for human dignity. His essays and novels remain vital manuals for understanding American identity.",
-        faqs: [
-          {
-            question: "Where did James Baldwin spend the last years of his life and die?",
-            answer: "Baldwin lived from 1970 until his death from stomach cancer on December 1, 1987, at his farmhouse home in Saint-Paul-de-Vence, France."
-          },
-          {
-            question: "What are James Baldwin's two best-known books from 1953 and 1963?",
-            answer: "His debut novel Go Tell It on the Mountain appeared in 1953, followed a decade later by the civil rights essay classic The Fire Next Time in 1963."
-          },
-          {
-            question: "Why did James Baldwin leave the United States for Paris in 1948?",
-            answer: "At twenty-four, Baldwin moved to Paris to escape suffocating American racism and anti-queer prejudice, giving himself space to write truthfully about American life."
-          }
-        ]
       }
     },
     {
@@ -3329,20 +2559,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Sandra Day O'Connor cracked one of American law's highest ceilings and governed the Supreme Court's center through pragmatic restraint. Even in retirement, her iCivics classrooms kept teaching young citizens how constitutional democracy operates.",
-        faqs: [
-          {
-            question: "When did Sandra Day O'Connor join the United States Supreme Court?",
-            answer: "Nominated by President Ronald Reagan and confirmed 99 to 0 by the Senate, O'Connor was sworn in on September 25, 1981; she remained on the bench until January 2006."
-          },
-          {
-            question: "What civic initiative did Sandra Day O'Connor launch after retiring?",
-            answer: "She founded iCivics in 2009, creating free interactive classroom games and lessons to strengthen American middle and high school civics education."
-          },
-          {
-            question: "How did Sandra Day O'Connor rule in Planned Parenthood v. Casey?",
-            answer: "In 1992, she co-authored the joint plurality opinion reaffirming the central holding of Roe v. Wade while introducing the undue burden standard for state regulations."
-          }
-        ]
       }
     }
   ],
@@ -3390,20 +2606,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Henry I died leaving behind a centralized administrative state whose financial and judicial institutions outlasted the succession crisis that followed him. His reign proved that written law, regular accounting, and royal courts could bind a sprawling medieval kingdom together.",
-        faqs: [
-          {
-            question: "Where did King Henry I of England die on December 1, 1135?",
-            answer: "Henry I died at the hunting lodge of Saint-Denis-le-Ferment near Lyons-la-Forêt in the Duchy of Normandy, before his body was transported to England for burial at Reading Abbey."
-          },
-          {
-            question: "What caused the succession crisis known as The Anarchy after Henry I died?",
-            answer: "His only legitimate son, William Adelin, drowned in the 1120 White Ship disaster. When Henry died in 1135, his nephew Stephen of Blois seized the throne against Henry's designated heir, Empress Matilda."
-          },
-          {
-            question: "Why was Henry I's Charter of Liberties historically significant?",
-            answer: "Issued at his coronation in August 1100, the Charter of Liberties placed written limits on royal taxation and church abuses, later serving as a model for Magna Carta in 1215."
-          }
-        ]
       }
     },
     {
@@ -3449,20 +2651,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Lorenzo Ghiberti spent half a century uniting technical mastery of bronze casting with Renaissance humanism. His Baptistery doors and written treatises preserved both the visual triumph and the workshop memory of early fifteenth-century Florence.",
-        faqs: [
-          {
-            question: "Who dubbed Lorenzo Ghiberti's East Baptistery doors the Gates of Paradise?",
-            answer: "Michelangelo Buonarroti famously remarked that Ghiberti's ten gilded Old Testament bronze panels were beautiful enough to serve as the Gates of Paradise."
-          },
-          {
-            question: "Who did Ghiberti defeat in the famous 1401 Florence Baptistery competition?",
-            answer: "Ghiberti narrowly won the 1401 trial relief contest over Filippo Brunelleschi, whose Sacrifice of Isaac panel is also preserved today in Florence's Bargello Museum."
-          },
-          {
-            question: "Why is Ghiberti's manuscript I Commentarii important to art history?",
-            answer: "Written near the end of his life, I Commentarii documents Renaissance optics, preserves biographies of fourteenth-century Tuscan artists, and contains the earliest surviving artist autobiography."
-          }
-        ]
       }
     },
     {
@@ -3508,20 +2696,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Alexander I stood at the crossroads of modern European diplomacy, turning defeat at Austerlitz into victory in Paris within a single decade. Both his sweeping geopolitical stature and the succession crisis following his death in Taganrog left deep marks on Imperial Russia.",
-        faqs: [
-          {
-            question: "What caused the December 1, 1825 death of Alexander I in Taganrog?",
-            answer: "Imperial court physicians documented that Alexander I contracted a violent typhus fever after visiting Crimea and died in Taganrog at age forty-seven."
-          },
-          {
-            question: "Who was Fyodor Kuzmich in relation to Emperor Alexander I?",
-            answer: "Fyodor Kuzmich was a mysterious nineteenth-century Siberian hermit whom popular Russian folklore claimed was Tsar Alexander I living incognito after staging his 1825 death, though no definitive proof supports the legend."
-          },
-          {
-            question: "Why did Alexander I's death lead to the Decembrist revolt?",
-            answer: "Alexander had no surviving children, and his brother Constantine had secretly renounced the throne in favor of Nicholas I, creating brief uncertainty over royal oaths that rebel officers exploited in December 1825."
-          }
-        ]
       }
     },
     {
@@ -3567,20 +2741,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "David Ben-Gurion saw the creation of a modern state out of scattered Mandate-era institutions, guiding its first military survival and civic foundations. His modest desert burial site remains a visible expression of the pioneering ethic he preached throughout his life.",
-        faqs: [
-          {
-            question: "Where is David Ben-Gurion buried following his December 1, 1973 death?",
-            answer: "Ben-Gurion was buried beside his wife Paula at Midreshet Ben-Gurion near Kibbutz Sde Boker in the Negev desert, overlooking the Zin Valley."
-          },
-          {
-            question: "What was David Ben-Gurion's original birth name?",
-            answer: "He was born David Grün on October 16, 1886, in Płońsk, Poland, adopting the Hebrew surname Ben-Gurion after moving to Palestine."
-          },
-          {
-            question: "How long did David Ben-Gurion serve as Israel's Prime Minister?",
-            answer: "He served two terms totaling roughly thirteen years, holding office from May 1948 until January 1954 and again from November 1955 until June 1963."
-          }
-        ]
       }
     },
     {
@@ -3626,20 +2786,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "James Baldwin spent forty years telling painful truths about race and American democracy without losing tenderness for human dignity. His essays and novels remain vital manuals for understanding American identity.",
-        faqs: [
-          {
-            question: "Where did James Baldwin spend the last years of his life and die?",
-            answer: "Baldwin lived from 1970 until his death from stomach cancer on December 1, 1987, at his farmhouse home in Saint-Paul-de-Vence, France."
-          },
-          {
-            question: "What are James Baldwin's two best-known books from 1953 and 1963?",
-            answer: "His debut novel Go Tell It on the Mountain appeared in 1953, followed a decade later by the civil rights essay classic The Fire Next Time in 1963."
-          },
-          {
-            question: "Why did James Baldwin leave the United States for Paris in 1948?",
-            answer: "At twenty-four, Baldwin moved to Paris to escape suffocating American racism and anti-queer prejudice, giving himself space to write truthfully about American life."
-          }
-        ]
       }
     },
     {
@@ -3685,20 +2831,6 @@ export const December1Data: DayData = {
           }
         ],
         conclusion: "Sandra Day O'Connor cracked one of American law's highest ceilings and governed the Supreme Court's center through pragmatic restraint. Even in retirement, her iCivics classrooms kept teaching young citizens how constitutional democracy operates.",
-        faqs: [
-          {
-            question: "When did Sandra Day O'Connor join the United States Supreme Court?",
-            answer: "Nominated by President Ronald Reagan and confirmed 99 to 0 by the Senate, O'Connor was sworn in on September 25, 1981; she remained on the bench until January 2006."
-          },
-          {
-            question: "What civic initiative did Sandra Day O'Connor launch after retiring?",
-            answer: "She founded iCivics in 2009, creating free interactive classroom games and lessons to strengthen American middle and high school civics education."
-          },
-          {
-            question: "How did Sandra Day O'Connor rule in Planned Parenthood v. Casey?",
-            answer: "In 1992, she co-authored the joint plurality opinion reaffirming the central holding of Roe v. Wade while introducing the undue burden standard for state regulations."
-          }
-        ]
       }
     }
   ],

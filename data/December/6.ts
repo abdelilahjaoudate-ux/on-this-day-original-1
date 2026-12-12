@@ -42,20 +42,6 @@ const charlesMartinHallArticle: ArticleContent = {
     }
   ],
   conclusion: "Buried in Oberlin's Westwood Cemetery beside the college that trained him, Charles Martin Hall bequeathed shares worth millions to Oberlin College and helped establish the Harvard-Yenching Institute, while the Hall-Héroult electrolytic bath he built in his woodshed remains the worldwide method for smelting primary aluminum.",
-  faqs: [
-    {
-      question: "How did Charles Martin Hall discover a cheap way to make aluminum?",
-      answer: "On February 23, 1886, in a woodshed behind his family's home in Oberlin, Ohio, Hall dissolved purified aluminum oxide inside molten cryolite and passed electric current through the bath to plate metallic aluminum."
-    },
-    {
-      question: "Who was Paul Héroult in relation to Charles Martin Hall?",
-      answer: "Paul Héroult was a French chemist born in 1863 who independently discovered the same cryolite electrolysis smelting process in France during the spring of 1886, leading the method to be named the Hall-Héroult process."
-    },
-    {
-      question: "What company grew out of Charles Martin Hall's aluminum invention?",
-      answer: "Hall partnered with Alfred E. Hunt and Pittsburgh investors in 1888 to found the Pittsburgh Reduction Company, which was officially renamed the Aluminum Company of America, or Alcoa, in 1907."
-    }
-  ]
 };
 
 const iraGershwinArticle: ArticleContent = {
@@ -100,20 +86,6 @@ const iraGershwinArticle: ArticleContent = {
     }
   ],
   conclusion: "Awarded the Congressional Gold Medal alongside George posthumously in 1985 and commemorated through the Library of Congress Gershwin Prize, Ira Gershwin left behind annotated notebooks in Washington and songs still sung across concert stages worldwide.",
-  faqs: [
-    {
-      question: "Why did Ira Gershwin win a Pulitzer Prize in 1932 without his brother George?",
-      answer: "The 1932 Pulitzer Prize for Drama went to the 1931 political satire Of Thee I Sing, honoring authors George S. Kaufman and Morrie Ryskind plus lyricist Ira Gershwin because Pulitzer rules then excluded musical composition."
-    },
-    {
-      question: "What pen name did Ira Gershwin use at the beginning of his songwriting career?",
-      answer: "Ira initially wrote under the pseudonym Arthur Francis, formed from the first names of his younger brother Arthur and sister Frances, to avoid trading on brother George's growing Broadway fame."
-    },
-    {
-      question: "Who did Ira Gershwin collaborate with after George Gershwin died in 1937?",
-      answer: "After returning to songwriting in 1940, Ira wrote celebrated Broadway and film songs with Kurt Weill, Jerome Kern, Aaron Copland, and Harold Arlen."
-    }
-  ]
 };
 
 const gunnarMyrdalArticle: ArticleContent = {
@@ -158,20 +130,6 @@ const gunnarMyrdalArticle: ArticleContent = {
     }
   ],
   conclusion: "Remembered alongside Alva Myrdal as architects of modern Swedish social democracy and institutional economics, Gunnar Myrdal left a permanent imprint on twentieth-century civil rights jurisprudence through An American Dilemma and ongoing debates over global development.",
-  faqs: [
-    {
-      question: "What was the main argument of Gunnar Myrdal's 1944 book An American Dilemma?",
-      answer: "Myrdal argued that American race relations represented a moral conflict between the democratic American Creed of equal rights and the everyday practice of legal segregation, disenfranchisement, and economic discrimination."
-    },
-    {
-      question: "Who shared the 1974 Nobel Memorial Prize in Economic Sciences with Gunnar Myrdal?",
-      answer: "Myrdal shared the 1974 Nobel Memorial Prize jointly with Austrian free-market economist Friedrich Hayek for their work on monetary theory and institutional analysis."
-    },
-    {
-      question: "How was Gunnar Myrdal connected to Brown v. Board of Education?",
-      answer: "United States Supreme Court Chief Justice Earl Warren cited An American Dilemma directly in footnote 11 of the 1954 Brown v. Board of Education ruling banning segregated public schools."
-    }
-  ]
 };
 
 const daveBrubeckDec6Article: ArticleContent = {
@@ -216,20 +174,6 @@ const daveBrubeckDec6Article: ArticleContent = {
     }
   ],
   conclusion: "Honored posthumously with a dedicated museum archive at the University of the Pacific and commemorated through Connecticut concerts near his Wilton home, Dave Brubeck remains permanently identified with Time Out and a generation of musicians who expanded rhythm without losing accessible melody.",
-  faqs: [
-    {
-      question: "Where was Dave Brubeck born and raised in California?",
-      answer: "Dave Brubeck was born on December 6, 1920, in Concord, California, and moved with his family at age eleven to a large cattle ranch near Ione in the Sierra Nevada foothills."
-    },
-    {
-      question: "What inspired the irregular meters on Dave Brubeck's 1959 album Time Out?",
-      answer: "While traveling through Turkey, India, and Eastern Europe on a 1958 State Department tour, Brubeck heard street musicians playing complex nine-beat rhythms that inspired pieces like Blue Rondo à la Turk and Take Five."
-    },
-    {
-      question: "Did Dave Brubeck write Take Five himself?",
-      answer: "No. Quartet alto saxophonist Paul Desmond composed the melody and theme of Take Five over drummer Joe Morello's 5/4 drum groove and Brubeck's repeating minor piano accompaniment."
-    }
-  ]
 };
 
 const henrykGoreckiArticle: ArticleContent = {
@@ -274,20 +218,6 @@ const henrykGoreckiArticle: ArticleContent = {
     }
   ],
   conclusion: "Honored posthumously at Katowice's cathedral and performed continuously across international concert halls, Henryk Górecki showed late twentieth-century orchestral composers how unadorned modal repetition and Polish historical memory could reach millions far beyond specialist modernist circles.",
-  faqs: [
-    {
-      question: "What texts did Henryk Górecki set inside Symphony No. 3?",
-      answer: "Symphony No. 3 sets three Polish maternal laments: a fifteenth-century abbey prayer from Święty Krzyż, a 1944 inscription scratched onto a Gestapo prison wall in Zakopane, and an Upper Silesian folk song."
-    },
-    {
-      question: "Which 1992 recording turned Górecki's Symphony No. 3 into a million-seller?",
-      answer: "The Elektra Nonesuch recording conducted by David Zinman with the London Sinfonietta and soprano Dawn Upshaw sold over one million copies globally after heavy radio play in Britain and North America."
-    },
-    {
-      question: "Why did Henryk Górecki resign as rector of Katowice's music conservatory in 1979?",
-      answer: "Górecki resigned in 1979 to protest interference by Polish Communist officials after authorities blocked Pope John Paul II from visiting Katowice during his papal pilgrimage to Poland."
-    }
-  ]
 };
 
 const satoruIwataArticle: ArticleContent = {
@@ -332,20 +262,6 @@ const satoruIwataArticle: ArticleContent = {
     }
   ],
   conclusion: "Honored at the 2016 Game Developers Choice Awards with a Lifetime Achievement tribute and remembered across Nintendo Switch engineering files, Satoru Iwata bridged programmer empathy with corporate stewardship through his oft-cited ethos linking executives, developers, and players alike.",
-  faqs: [
-    {
-      question: "What major Nintendo consoles launched during Satoru Iwata's presidency?",
-      answer: "Appointed president in May 2002, Iwata oversaw the Nintendo DS, Wii, Nintendo 3DS, and Wii U, while guiding early development of the Nintendo Switch before his death in 2015."
-    },
-    {
-      question: "Which studio did Satoru Iwata lead before joining Nintendo?",
-      answer: "Iwata worked at HAL Laboratory starting in 1980, becoming its president in 1993 and helping create Kirby and Super Smash Bros. alongside salvaging EarthBound."
-    },
-    {
-      question: "What was the Nintendo Direct series introduced under Satoru Iwata?",
-      answer: "Launched in 2011, Nintendo Direct consisted of pre-recorded online video presentations hosted personally by Iwata and company leads to speak directly to players about upcoming games."
-    }
-  ]
 };
 
 const shekharKapurArticle: ArticleContent = {
@@ -390,20 +306,6 @@ const shekharKapurArticle: ArticleContent = {
     }
   ],
   conclusion: "Honored with India's Padma Shri civil distinction in 2000 and appointed president of the Film and Television Institute of India, Shekhar Kapur sustained an international career spanning Bombay soundstages, London period sets, and global film festivals.",
-  faqs: [
-    {
-      question: "What career did Shekhar Kapur pursue in London before becoming a filmmaker?",
-      answer: "After graduating in economics from St. Stephen's College in Delhi, Kapur qualified in London as a chartered accountant and worked as a management consultant before returning to India to act and direct."
-    },
-    {
-      question: "Which two notable films first carried Shekhar Kapur to international festival fame?",
-      answer: "His 1994 biographical drama Bandit Queen premiered to acclaim at the Cannes Film Festival, followed in 1998 by his British Tudor epic Elizabeth starring Cate Blanchett."
-    },
-    {
-      question: "How many Academy Award nominations did Shekhar Kapur's film Elizabeth receive?",
-      answer: "Elizabeth earned seven Academy Award nominations at the 71st Oscars, including Best Picture and Best Actress for Cate Blanchett, winning the Oscar for Best Makeup."
-    }
-  ]
 };
 
 const yoshihideSugaArticle: ArticleContent = {
@@ -448,20 +350,6 @@ const yoshihideSugaArticle: ArticleContent = {
     }
   ],
   conclusion: "Remaining an active parliamentary voice in Yokohama until announcing plans not to seek re-election ahead of later national cycles, Yoshihide Suga carved out a rare non-dynastic ascent in Japanese politics while leaving behind the Digital Agency, hometown tax system, and climate targets enacted during his premiership.",
-  faqs: [
-    {
-      question: "Why is Yoshihide Suga considered unusual among Japanese prime ministers?",
-      answer: "Unlike most modern Liberal Democratic Party leaders from political families, Suga grew up the son of a strawberry farmer in Akita Prefecture and worked in Tokyo factories to pay his way through Hosei University."
-    },
-    {
-      question: "What historical record did Yoshihide Suga set before becoming Prime Minister in 2020?",
-      answer: "Suga served continuously under Shinzo Abe as Chief Cabinet Secretary for nearly eight years starting in December 2012, making him the longest-serving holder of that office in Japanese history."
-    },
-    {
-      question: "What major domestic reforms did Suga's cabinet enact during 2020 and 2021?",
-      answer: "His administration launched Japan's new Digital Agency, pledged national net-zero carbon emissions by 2050, reduced mobile phone plan charges, and steered Tokyo through the 2021 Summer Olympics."
-    }
-  ]
 };
 
 const juddApatowArticle: ArticleContent = {
@@ -506,20 +394,6 @@ const juddApatowArticle: ArticleContent = {
     }
   ],
   conclusion: "Recipient of the Television Academy's Founders Award and Emmy honors for The Ben Stiller Show and documentary portrait The Zen Diaries of Garry Shandling, Judd Apatow reshaped early twenty-first-century Hollywood comedy around ensemble improvisation and candid adult growing pains.",
-  faqs: [
-    {
-      question: "Which early canceled TV series launched Judd Apatow's regular movie ensemble?",
-      answer: "NBC's 1999 high school series Freaks and Geeks and Fox's 2001 college comedy Undeclared both lasted one season yet introduced future stars including Seth Rogen, Jason Segel, and Jay Baruchel."
-    },
-    {
-      question: "What was Judd Apatow's first feature film as a director?",
-      answer: "Apatow made his feature directorial debut in 2005 with The 40-Year-Old Virgin, co-written with lead actor Steve Carell, earning over 177 million dollars worldwide."
-    },
-    {
-      question: "Which mentor shaped Judd Apatow's writing style during the 1990s?",
-      answer: "Comedian Garry Shandling mentored Apatow closely during his five years as writer and executive producer on HBO's The Larry Sanders Show, later honored in Apatow's 2018 documentary."
-    }
-  ]
 };
 
 const richardKrajicekArticle: ArticleContent = {
@@ -564,20 +438,6 @@ const richardKrajicekArticle: ArticleContent = {
     }
   ],
   conclusion: "Decades after raising the golden challenge cup in 1996, Richard Krajicek remains tournament director of the Rotterdam Open and leader of the Krajicek Foundation, standing alone as the sole Dutch Grand Slam men's singles champion in tennis history.",
-  faqs: [
-    {
-      question: "How did Richard Krajicek upset Pete Sampras at Wimbledon in 1996?",
-      answer: "In the 1996 Wimbledon quarterfinals, Krajicek struck thirty aces and attacked the net consistently to defeat three-time defending champion Pete Sampras in straight sets, 7-5, 7-6, 6-4."
-    },
-    {
-      question: "Who did Richard Krajicek beat in the 1996 Wimbledon final?",
-      answer: "Krajicek defeated unseeded American player MaliVai Washington in straight sets, 6-3, 6-4, 6-3, on July 7, 1996, becoming the first Dutch Wimbledon singles champion."
-    },
-    {
-      question: "What role does Richard Krajicek hold in Dutch tennis after retiring in 2003?",
-      answer: "Since 2004 Krajicek has served as tournament director of the ATP indoor event in Rotterdam while expanding youth neighborhood courts through the Krajicek Foundation."
-    }
-  ]
 };
 
 const giannisAntetokounmpoArticle: ArticleContent = {
@@ -622,20 +482,6 @@ const giannisAntetokounmpoArticle: ArticleContent = {
     }
   ],
   conclusion: "Anchored long-term in Milwaukee alongside brothers Thanasis and family foundations supporting Athens youth courts, Giannis Antetokounmpo stands among basketball's premier two-way forces after delivering Wisconsin's 2021 NBA Finals trophy and 2024 NBA Cup.",
-  faqs: [
-    {
-      question: "Where did Giannis Antetokounmpo grow up before moving to the NBA?",
-      answer: "Born in Athens on December 6, 1994, to Nigerian immigrant parents, Antetokounmpo grew up in the Sepolia neighborhood and gained formal Greek citizenship shortly before the 2013 NBA Draft."
-    },
-    {
-      question: "What statistical line did Giannis Antetokounmpo record in Game 6 of the 2021 NBA Finals?",
-      answer: "On July 20, 2021, Antetokounmpo scored 50 points with 14 rebounds and 5 blocked shots to seal a 105-98 victory over the Phoenix Suns and win unanimous Finals MVP."
-    },
-    {
-      question: "Which rare individual NBA season awards did Antetokounmpo win together in 2020?",
-      answer: "In 2020 Antetokounmpo won both NBA Most Valuable Player and Defensive Player of the Year in the same season, joining Michael Jordan and Hakeem Olajuwon."
-    }
-  ]
 };
 
 const sabrinaIonescuArticle: ArticleContent = {
@@ -680,20 +526,6 @@ const sabrinaIonescuArticle: ArticleContent = {
     }
   ],
   conclusion: "Holding Oregon's retired uniform legacy alongside her 2024 Olympic gold medal and New York Liberty championship ring, Sabrina Ionescu continues anchoring Brooklyn's backcourt as one of the premier playmakers and long-range shooters in modern women's basketball.",
-  faqs: [
-    {
-      question: "What historic NCAA records did Sabrina Ionescu achieve at Oregon?",
-      answer: "Ionescu retired from the University of Oregon as the NCAA all-time leader in career triple-doubles with 26 and became the first collegiate player ever to record 2,000 points, 1,000 rebounds, and 1,000 assists."
-    },
-    {
-      question: "What shooting record did Sabrina Ionescu set at the 2023 WNBA All-Star Weekend?",
-      answer: "In July 2023 she scored 37 out of 40 possible points in the final round of the WNBA Three-Point Contest, sinking 20 consecutive shots to break the combined NBA and WNBA record."
-    },
-    {
-      question: "What major team championships did Sabrina Ionescu win in 2024?",
-      answer: "In August 2024 Ionescu won Olympic gold with Team USA in Paris, followed in October 2024 by helping the New York Liberty capture their first WNBA championship over the Minnesota Lynx."
-    }
-  ]
 };
 
 const jeffersonDavisArticle: ArticleContent = {
@@ -738,20 +570,6 @@ const jeffersonDavisArticle: ArticleContent = {
     }
   ],
   conclusion: "Initially buried inside Metairie Cemetery in New Orleans before his remains were carried by rail to Hollywood Cemetery in Richmond in 1893, Jefferson Davis remained a fiercely contested emblem of Confederate memory whose congressional refusal to restore his citizenship stood for nearly nine decades until a posthumous 1978 act.",
-  faqs: [
-    {
-      question: "What federal cabinet role did Jefferson Davis hold before the American Civil War?",
-      answer: "Between 1853 and 1857, Davis served as United States Secretary of War under President Franklin Pierce, overseeing transcontinental railway surveys and regular Army modernization."
-    },
-    {
-      question: "Why did federal prosecutors never try Jefferson Davis for treason after his 1865 capture?",
-      answer: "After holding Davis at Fort Monroe for two years and releasing him on bail in 1867, federal authorities dropped prosecution in 1869 amid concerns over Fourteenth Amendment double jeopardy and doubtful jury verdicts in Richmond."
-    },
-    {
-      question: "Where did Jefferson Davis spend his final years writing his Civil War memoirs?",
-      answer: "Davis lived and wrote at Beauvoir, a coastal estate near Biloxi, Mississippi, before dying in New Orleans on December 6, 1889."
-    }
-  ]
 };
 
 const wernerVonSiemensArticle: ArticleContent = {
@@ -796,20 +614,6 @@ const wernerVonSiemensArticle: ArticleContent = {
     }
   ],
   conclusion: "Honored worldwide through the SI unit of electrical conductance bearing the name siemens and anchored in the German technology conglomerate carrying his surname, Werner von Siemens bridged laboratory physics, industrial cable networks, and social welfare reforms across nineteenth-century Europe.",
-  faqs: [
-    {
-      question: "What fundamental electrical breakthrough did Werner von Siemens announce in 1867?",
-      answer: "Siemens formulated the dynamo-electric principle, showing that residual iron magnetism could power self-exciting electromagnets to produce heavy electrical currents without permanent magnets."
-    },
-    {
-      question: "Who co-founded the original Siemens company in Berlin in 1847?",
-      answer: "Werner Siemens partnered with precision mechanic Johann Georg Halske on October 1, 1847, to open Telegraphen-Bauanstalt von Siemens & Halske."
-    },
-    {
-      question: "How is Werner von Siemens honored in modern international physics measurements?",
-      answer: "The International System of Units adopted the siemens, symbolized by S, as the official unit measuring electrical conductance."
-    }
-  ]
 };
 
 const brAmbedkarArticle: ArticleContent = {
@@ -854,20 +658,6 @@ const brAmbedkarArticle: ArticleContent = {
     }
   ],
   conclusion: "Posthumously awarded India's highest civilian honor, the Bharat Ratna, in 1990, B. R. Ambedkar endures through Article 17 and India's democratic charter as well as the continuing civic movement centered at Nagpur and Chaitya Bhoomi.",
-  faqs: [
-    {
-      question: "Why is B. R. Ambedkar honored as the chief architect of India's Constitution?",
-      answer: "Ambedkar chaired the Constituent Assembly's Drafting Committee between 1947 and 1949, guiding debates that outlawed untouchability under Article 17 and secured fundamental civil equality."
-    },
-    {
-      question: "What happened at Deekshabhoomi in Nagpur in October 1956?",
-      answer: "On October 14, 1956, seven weeks before his death, Ambedkar publicly renounced Hinduism and embraced Buddhism alongside nearly half a million followers in Nagpur."
-    },
-    {
-      question: "Why did B. R. Ambedkar resign as India's Law Minister in 1951?",
-      answer: "Ambedkar resigned in October 1951 after conservative lawmakers stalled passage of his Hindu Code Bill granting women inheritance, marriage, and divorce rights."
-    }
-  ]
 };
 
 const royOrbisonArticle: ArticleContent = {
@@ -912,20 +702,6 @@ const royOrbisonArticle: ArticleContent = {
     }
   ],
   conclusion: "Released two months after his death, Mystery Girl reached top-five album charts worldwide alongside Traveling Wilburys Vol. 1, earning Roy Orbison posthumous Grammy honors and permanent placement among rock songwriting's finest vocalists.",
-  faqs: [
-    {
-      question: "Why did Roy Orbison famously wear dark sunglasses during concerts?",
-      answer: "After misplacing his clear prescription glasses on an airplane during his 1963 British tour with The Beatles, Orbison wore prescription dark Wayfarer sunglasses onstage and kept them as his signature look."
-    },
-    {
-      question: "What supergroup revived Roy Orbison's career shortly before his death in December 1988?",
-      answer: "In 1988 Orbison joined George Harrison, Bob Dylan, Jeff Lynne, and Tom Petty in The Traveling Wilburys, recording Volume 1 under the alias Lefty Wilbury."
-    },
-    {
-      question: "What solo song by Roy Orbison became a posthumous hit in 1989?",
-      answer: "'You Got It,' co-written with Jeff Lynne and Tom Petty for the album Mystery Girl, climbed into the Billboard Hot 100 Top 10 shortly after Orbison's death."
-    }
-  ]
 };
 
 const donAmecheArticle: ArticleContent = {
@@ -970,20 +746,6 @@ const donAmecheArticle: ArticleContent = {
     }
   ],
   conclusion: "Honored with two stars along the Hollywood Walk of Fame for both radio and motion pictures, Don Ameche closed a remarkably steady sixty-year career with Venice Volpi Cup honors, an Academy Award for Cocoon, and beloved family performances screened years past his death.",
-  faqs: [
-    {
-      question: "For which 1985 film did Don Ameche win an Academy Award?",
-      answer: "Ameche won the Academy Award for Best Supporting Actor at age 77 for playing rejuvenated retiree Arthur 'Art' Selwyn in Ron Howard's 1985 science-fiction film Cocoon."
-    },
-    {
-      question: "How did Don Ameche's 1939 role create a slang word for the telephone?",
-      answer: "His earnest portrayal of inventor Alexander Graham Bell in Twentieth Century Fox's 1939 biopic became so iconic that radio comedians briefly joked about using an 'ameche' to call someone."
-    },
-    {
-      question: "Which 1983 comedy sparked Don Ameche's major Hollywood comeback?",
-      answer: "Director John Landis cast Ameche alongside Ralph Bellamy as coldhearted billionaire broker Mortimer Duke in Trading Places, ending Ameche's thirteen-year absence from major theatrical films."
-    }
-  ]
 };
 
 const tabareVazquezArticle: ArticleContent = {
@@ -1028,20 +790,6 @@ const tabareVazquezArticle: ArticleContent = {
     }
   ],
   conclusion: "Honored by the World Health Organization as a global anti-tobacco champion and remembered across Montevideo through Plan Ceibal classrooms, Tabaré Vázquez paired neighborhood oncology empathy with fiscal discipline across two historic Uruguayan presidencies.",
-  faqs: [
-    {
-      question: "What medical profession did Tabaré Vázquez practice before and during his political rise?",
-      answer: "Vázquez earned his medical degree at the University of the Republic and specialized in medical oncology and radiotherapy, treating cancer patients personally for years."
-    },
-    {
-      question: "How did Uruguay defeat Philip Morris International in court under Tabaré Vázquez?",
-      answer: "In July 2016 a World Bank ICSID arbitration tribunal rejected Philip Morris International's 2010 lawsuit completely, affirming Uruguay's sovereign right to require graphic warnings and anti-tobacco laws."
-    },
-    {
-      question: "What was the historic political milestone of Tabaré Vázquez's 2004 election?",
-      answer: "Taking office in March 2005 after winning the October 2004 ballot, Vázquez became Uruguay's first left-wing president, ending more than 170 years of two-party Colorado and Blanco alternation."
-    }
-  ]
 };
 
 export const December6Data: DayData = {
@@ -1108,20 +856,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Southern Black Codes and racial violence convinced Senator Lyman Trumbull and congressional Republicans in early 1866 that emancipation demanded active federal enforcement under Section 2. Congress overrode President Johnson's veto to pass the Civil Rights Act of 1866 and framed the Fourteenth and Fifteenth Amendments, converting Georgia's December 6 ratification into the constitutional anchor for modern American civil rights protections.",
-        faqs: [
-          {
-            question: "Why did Georgia's vote on December 6, 1865 put the Thirteenth Amendment into effect?",
-            answer: "Thirty-six states existed in the United States in December 1865, meaning three-fourths (twenty-seven states) had to ratify. Georgia became the twenty-seventh state to approve the amendment."
-          },
-          {
-            question: "When did the federal government officially proclaim the Thirteenth Amendment ratified?",
-            answer: "Secretary of State William H. Seward verified the state legislative returns and issued the formal proclamation of ratification on December 18, 1865."
-          },
-          {
-            question: "Which states initially refused to ratify the Thirteenth Amendment in 1865?",
-            answer: "Delaware, Kentucky, New Jersey, and Mississippi rejected or declined to ratify in 1865. New Jersey ratified in January 1866, while Delaware, Kentucky, and Mississippi ratified in the twentieth and twenty-first centuries."
-          }
-        ]
       }
     },
     {
@@ -1176,20 +910,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Steady growth across the high Guayllabamba valley over five centuries transformed the Spanish cabildo organized on December 6, 1534 into Ecuador's national capital, while its colonial churches and monastic plazas beside Pichincha survived intact enough to earn Quito a place on UNESCO's inaugural 1978 World Heritage list.",
-        faqs: [
-          {
-            question: "Why are both August 28 and December 6, 1534 linked to Quito's founding?",
-            answer: "Diego de Almagro drafted Quito's legal founding charter near Riobamba on August 28, 1534 to block rival Pedro de Alvarado, whereas Sebastián de Belalcázar physically occupied the site and installed the town council on December 6, 1534."
-          },
-          {
-            question: "Who burned the Inca city of Quito before the Spaniards arrived?",
-            answer: "Inca general Rumiñahui ordered Quito's palaces and storehouses burned and valuables hidden in mid-1534 to deny treasures to advancing Spanish forces."
-          },
-          {
-            question: "How many Spanish citizens registered in Quito on December 6, 1534?",
-            answer: "Municipal records enrolled 204 Spaniards as founding citizens of San Francisco de Quito, led by inaugural magistrates Diego de Tapia and Juan de Ampudia."
-          }
-        ]
       }
     },
     {
@@ -1242,20 +962,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Conservative deputies briefly elected German Prince Friedrich Karl of Hesse as Finnish king in autumn 1918, yet Germany's November surrender ended monarchist plans, and Kaarlo Juho Ståhlberg steered adoption of Finland's lasting republican constitution in July 1919 with December 6 honored permanently as Independence Day.",
-        faqs: [
-          {
-            question: "What was the exact vote in Finland's parliament on December 6, 1917?",
-            answer: "The Eduskunta approved the Senate's Declaration of Independence by a vote of 100 in favor to 88 against, defeating a Social Democratic counterproposal for negotiated secession."
-          },
-          {
-            question: "Who led the Finnish Senate that proposed independence in December 1917?",
-            answer: "Senate Chairman Pehr Evind Svinhufvud presented the Declaration of Independence on December 4, 1917 and personally traveled to Petrograd to secure Soviet Russian recognition."
-          },
-          {
-            question: "When did Soviet Russia officially recognize Finland's independence?",
-            answer: "Vladimir Lenin's Council of People's Commissars signed recognition on December 31, 1917, and the All-Russian Central Executive Committee ratified the decree on January 4, 1918."
-          }
-        ]
       }
     },
     {
@@ -1307,20 +1013,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Under the legal charter approved on December 6, 1978, Spain completed peaceful democratic power transfers, joined NATO in 1982, and entered the European Economic Community in 1986, governing seventeen autonomous communities under a constitution observed every December 6 as Constitution Day.",
-        faqs: [
-          {
-            question: "What percentage of Spanish voters approved the 1978 Constitution?",
-            answer: "Turnout reached 67.11 percent on December 6, 1978, with roughly 88 percent of all votes cast (and 91.81 percent excluding blank ballots) approving the democratic constitution."
-          },
-          {
-            question: "Who were the seven Fathers of the Spanish Constitution?",
-            answer: "The drafting committee comprised Gabriel Cisneros, Miguel Herrero y Rodríguez de Miñón, José Pedro Pérez-Llorca, Gregorio Peces-Barba, Jordi Solé Tura, Manuel Fraga Iribarne, and Miquel Roca i Junyent."
-          },
-          {
-            question: "When did the 1978 Spanish Constitution officially take effect?",
-            answer: "King Juan Carlos I signed the Constitution on December 27, 1978, and it entered into force upon publication in the Boletín Oficial del Estado on December 29, 1978."
-          }
-        ]
       }
     },
     {
@@ -1370,20 +1062,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Even after loyalist courts and parallel bodies stripped away its budget and legislative authority, the National Assembly elected on December 6, 2015 operated as Venezuela's sole internationally recognized democratic chamber until 2020 and supplied the constitutional basis cited when Assembly speaker Juan Guaidó challenged Maduro's presidency in 2019.",
-        faqs: [
-          {
-            question: "How many seats did Venezuela's opposition win on December 6, 2015?",
-            answer: "The Democratic Unity Roundtable won 109 regular seats plus 3 aligned indigenous seats, giving the coalition 112 out of 167 National Assembly seats (a two-thirds supermajority)."
-          },
-          {
-            question: "What was voter turnout in Venezuela's 2015 parliamentary election?",
-            answer: "Official National Electoral Council figures put voter turnout at roughly 74.17 percent, with opposition lists earning around 7.7 million votes (56.2 percent)."
-          },
-          {
-            question: "Why did the opposition lose its functional two-thirds majority shortly after the vote?",
-            answer: "On December 30, 2015, Venezuela's Supreme Tribunal of Justice suspended three opposition lawmakers elected from Amazonas state pending fraud complaints, cutting the opposition below 112 seats."
-          }
-        ]
       }
     },
     {
@@ -1435,20 +1113,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Washington formally merged its separate Consulate General serving Palestinians into the unified Jerusalem embassy on March 4, 2019, and successor President Joe Biden kept the United States Embassy inside Jerusalem after taking office in 2021 while virtually every other foreign government kept its mission in Tel Aviv.",
-        faqs: [
-          {
-            question: "What legal act lay behind the December 6, 2017 Jerusalem announcement?",
-            answer: "The decision implemented recognition provisions of the 1995 Jerusalem Embassy Act, although President Trump simultaneously signed another six-month waiver under the act while the State Department prepared the physical relocation."
-          },
-          {
-            question: "Did the December 6, 2017 proclamation settle Jerusalem's final borders?",
-            answer: "No. The White House explicitly stated that the United States took no position on final-status boundaries of Israeli sovereignty in Jerusalem and supported preserving the status quo at holy sites."
-          },
-          {
-            question: "When did the United States Embassy officially open in Jerusalem?",
-            answer: "The interim United States Embassy opened in Jerusalem's Arnona neighborhood on May 14, 2018, followed two days later by Guatemala opening its embassy there."
-          }
-        ]
       }
     }
   ],
@@ -1504,20 +1168,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Philadelphia returned Congress Hall to county judicial courtrooms after the federal government opened in Washington in November 1800, though early twentieth-century preservationists restored the legislative chambers so visitors inside Independence National Historical Park still stand beside the desks where federal legislative precedent opened on December 6, 1790.",
-        faqs: [
-          {
-            question: "Why did the U.S. Congress move to Congress Hall in Philadelphia on December 6, 1790?",
-            answer: "Under the Residence Act of July 1790, Congress relocated out of New York City so Philadelphia could serve as the temporary national capital for ten years while Washington, D.C. was under construction."
-          },
-          {
-            question: "How were the House and Senate arranged inside Congress Hall?",
-            answer: "The House of Representatives met on the ground floor under Speaker Frederick Muhlenberg, whereas the Senate met upstairs on the second floor under Vice President John Adams."
-          },
-          {
-            question: "What major legislation emerged from that first Congress Hall session?",
-            answer: "During the third session of the First Congress between December 1790 and March 1791, lawmakers chartered the First Bank of the United States, passed the federal whiskey excise tax, and approved statehood for Vermont and Kentucky."
-          }
-        ]
       }
     },
     {
@@ -1570,20 +1220,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Five months after Selfridge's death, Douglas McCurdy piloted the association's AEA Silver Dart off the frozen ice of Baddeck Bay on February 23, 1909 in Canada's first controlled powered airplane flight, completing the aeronautical progression opened by Cygnet's passenger tow launch on December 6, 1907.",
-        faqs: [
-          {
-            question: "Who piloted Alexander Graham Bell's Cygnet kite on December 6, 1907?",
-            answer: "United States Army Lieutenant Thomas Selfridge rode prone inside Cygnet's central frame during the seven-minute tow flight over Baddeck Bay, Nova Scotia."
-          },
-          {
-            question: "How high did Cygnet fly and what destroyed the craft?",
-            answer: "Towed by the steamboat Blue Hill, Cygnet reached an altitude of 168 feet before settling onto Baddeck Bay when the wind dropped; failure to cut the towrope quickly dragged and broke the airframe in the water."
-          },
-          {
-            question: "What happened to the Aerial Experiment Association after Cygnet?",
-            answer: "Association members including Glenn Curtiss, Casey Baldwin, and Douglas McCurdy built four powered aircraft, culminating in Silver Dart making Canada's first powered airplane flight at Baddeck Bay on February 23, 1909."
-          }
-        ]
       }
     },
     {
@@ -1636,20 +1272,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Shaken by the televised December 6, 1957 explosion alongside early Sputnik successes, Congress and President Eisenhower consolidated scattered military rocket offices into a unified civilian space agency by signing the National Aeronautics and Space Act in July 1958, opening NASA operations later that autumn and transforming Project Vanguard's early failure into the foundation of American civilian spaceflight.",
-        faqs: [
-          {
-            question: "What caused the Vanguard TV3 rocket explosion on December 6, 1957?",
-            answer: "Investigators determined that lower-than-required fuel tank and feed pressure allowed hot combustion gases to backflow through the X-405 engine injector, burning through plumbing and destroying thrust two seconds after ignition."
-          },
-          {
-            question: "What happened to the small Vanguard satellite aboard TV3?",
-            answer: "Thrown clear of the fireball into nearby scrubland, the dented three-pound aluminum sphere continued transmitting radio beeps and was preserved for display at the Smithsonian National Air and Space Museum."
-          },
-          {
-            question: "Which American rocket finally launched the first U.S. satellite after TV3 failed?",
-            answer: "Cleared after Vanguard's failure, Wernher von Braun's Army team launched Explorer 1 aboard a modified Jupiter-C rocket on January 31, 1958, followed by Vanguard 1 on March 17, 1958."
-          }
-        ]
       }
     },
     {
@@ -1701,20 +1323,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "One month into his presidency, on September 8, 1974, Ford stunned millions of citizens by granting Nixon a full pardon for Watergate offenses, a controversial decision that damaged Ford's standing and contributed narrowly to Jimmy Carter's victory over him in 1976 even after the Twenty-Fifth Amendment mechanism begun on December 6, 1973 proved its constitutional durability.",
-        faqs: [
-          {
-            question: "What were the congressional vote counts confirming Gerald Ford on December 6, 1973?",
-            answer: "The Senate confirmed Ford 92 to 3 on November 27, 1973, and the House of Representatives confirmed him 387 to 35 on December 6, 1973 roughly one hour before Chief Justice Warren Burger swore him in."
-          },
-          {
-            question: "Why did Spiro Agnew resign before Gerald Ford's appointment?",
-            answer: "Vice President Spiro Agnew resigned on October 10, 1973 after pleading no contest to federal income tax evasion amid an investigation into Maryland contractor kickbacks."
-          },
-          {
-            question: "Has Section 2 of the 25th Amendment been used since Gerald Ford?",
-            answer: "Yes, once more: when Ford became president in August 1974, he nominated Nelson Rockefeller under Section 2, and Congress confirmed Rockefeller as vice president in December 1974."
-          }
-        ]
       }
     },
     {
@@ -1765,20 +1373,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Although Mars Reconnaissance Orbiter spectroscopy later attributed most modern Martian gully movement to seasonal carbon dioxide frost rather than underground aquifers, the December 6, 2006 publication of Mars Global Surveyor's paired photographs overturned static models of the Red Planet and launched two decades of real-time planetary change monitoring.",
-        faqs: [
-          {
-            question: "Who led the Mars Global Surveyor study released on December 6, 2006?",
-            answer: "Michael C. Malin, Kenneth S. Edgett, and L. V. Posiolova of Malin Space Science Systems authored the Mars Orbiter Camera study published in the journal Science on December 6, 2006."
-          },
-          {
-            question: "Where did the fresh bright Martian gully deposits appear?",
-            answer: "Before-and-after orbital photographs captured two fresh bright gully deposits inside southern hemisphere craters located in Terra Sirenum and the Centauri Montes region."
-          },
-          {
-            question: "Was Mars Global Surveyor still operating when NASA announced the discovery?",
-            answer: "No. Ground controllers lost radio contact with Mars Global Surveyor on November 2, 2006 after a solar-array fault turned its antenna away from Earth, roughly one month before the findings were unveiled."
-          }
-        ]
       }
     },
     {
@@ -1830,20 +1424,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "When high Democratic turnout returned to New Orleans in November 2010, Democratic state legislator Cedric Richmond defeated Cao to reclaim Louisiana's Second District, returning Cao to private legal practice while leaving his December 6, 2008 victory recorded as the milestone opening Congress to Vietnamese American representation.",
-        faqs: [
-          {
-            question: "Why was Joseph Cao's congressional election held on December 6, 2008 instead of November?",
-            answer: "Hurricane Gustav forced Louisiana officials to postpone the Second District primary schedule in September 2008, pushing the final general election back one month to December 6."
-          },
-          {
-            question: "Who did Joseph Cao defeat to win Louisiana's Second Congressional District?",
-            answer: "Republican Joseph Cao defeated nine-term Democratic incumbent William J. Jefferson by a vote of 49.54 percent to 46.81 percent amid Jefferson's federal bribery indictment."
-          },
-          {
-            question: "What rare bipartisan vote did Joseph Cao cast in Congress in 2009?",
-            answer: "On November 7, 2009, Cao was the only Republican in the House of Representatives to vote in favor of the initial House health care reform bill after anti-abortion funding language was included."
-          }
-        ]
       }
     }
   ],
@@ -1897,20 +1477,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "When Prince Danylo rode back out of Central Europe to inspect the blackened Dnieper bluffs, Kyiv had lost its ancient political primacy forever, leaving Batu Khan's December 6, 1240 conquest as the turning point that placed East Slavic principalities under Golden Horde domination for more than two centuries.",
-        faqs: [
-          {
-            question: "Who led the defense of Kyiv during the December 1240 Mongol siege?",
-            answer: "Voivode Dmytro commanded Kyiv's defense on behalf of Prince Danylo of Galicia and survived the fall after Batu Khan spared him for his bravery."
-          },
-          {
-            question: "Where did Mongol siege engines breach Kyiv's walls on December 6, 1240?",
-            answer: "Concentrated Mongol catapult fire shattered the timber-topped earthen ramparts along the southern walls near the Polish Gate before overrunning the inner citadel."
-          },
-          {
-            question: "What happened to the Church of the Tithes during the fall of Kyiv?",
-            answer: "Hundreds of townspeople crowded onto the upper vaults and roof galleries of the stone Church of the Tithes for refuge, causing the overloaded structure to collapse onto them."
-          }
-        ]
       }
     },
     {
@@ -1961,20 +1527,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Colonel Pride's purge haunted British constitutional memory long after the Restoration of 1660 brought surviving excluded lawmakers back to Westminster and condemned surviving regicides, though Pride himself died peacefully in 1658 before Charles II returned and ordered his remains disinterred alongside Oliver Cromwell's.",
-        faqs: [
-          {
-            question: "What triggered Pride's Purge on December 6, 1648?",
-            answer: "The New Model Army intervened at Westminster hours after moderate House of Commons members voted 129 to 83 to accept King Charles I's Treaty of Newport concessions as grounds for a peace settlement."
-          },
-          {
-            question: "How many Members of Parliament were removed during Pride's Purge?",
-            answer: "Soldiers arrested roughly 45 moderate and Presbyterian MPs while barring or driving away well over 100 others, shrinking the Long Parliament into the compliant Rump Parliament."
-          },
-          {
-            question: "Who helped Colonel Thomas Pride identify targeted lawmakers at the door?",
-            answer: "Radical Parliamentarian peer Lord Grey of Groby stood beside Colonel Pride on the Westminster stairs to point out moderate MPs arriving for the morning session."
-          }
-        ]
       }
     },
     {
@@ -2025,20 +1577,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Five months after signing that dictated peace, Romania re-entered the war on November 10, 1918 as Central Powers fronts collapsed across Europe, allowing King Ferdinand and General Berthelot to ride back into liberated Bucharest on December 1, 1918 and unite Transylvania within an enlarged Romanian kingdom.",
-        faqs: [
-          {
-            question: "Which Central Powers commanders led the capture of Bucharest on December 6, 1916?",
-            answer: "Field Marshal August von Mackensen commanded the Danube Army from the south while General Erich von Falkenhayn led the German Ninth Army advancing across the Carpathian passes from the north."
-          },
-          {
-            question: "Where did the Romanian government relocate after Bucharest fell?",
-            answer: "King Ferdinand I and cabinet officials retreated northeastward with surviving Romanian army units to Iași in Moldavia, which served as the provisional wartime capital."
-          },
-          {
-            question: "Who led the destruction of Romania's Ploiești oil fields before German forces took them?",
-            answer: "British engineer and Member of Parliament Lieutenant Colonel John Norton-Griffiths oversaw demolition teams that blew up refineries and plugged oil wells while burning stored oil and grain across Ploiești and the Prahova Valley."
-          }
-        ]
       }
     },
     {
@@ -2089,20 +1627,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Exhaustion and violence claimed both chief Irish signatories within ten days in August 1922 as Arthur Griffith died of a cerebral hemorrhage on August 12 and anti-treaty ambushes killed Michael Collins at Béal na Bláth on August 22, leaving the Free State to reclaim the Treaty Ports peacefully in 1938 and declare a full republic outside the Commonwealth in 1949.",
-        faqs: [
-          {
-            question: "Who signed the Anglo-Irish Treaty for Ireland on December 6, 1921?",
-            answer: "Arthur Griffith and Michael Collins signed for the Irish delegation at 10 Downing Street in London alongside Robert Barton plus fellow delegates Éamonn Duggan and George Gavan Duffy."
-          },
-          {
-            question: "Why did Irish delegates agree to sign the treaty early on December 6?",
-            answer: "British Prime Minister David Lloyd George presented an ultimatum warning that refusal to sign immediately would trigger an immediate resumption of full-scale war in Ireland."
-          },
-          {
-            question: "By what margin did Dáil Éireann ratify the Anglo-Irish Treaty?",
-            answer: "After weeks of bitter debate, Dáil Éireann approved the treaty on January 7, 1922 by a narrow vote of 64 to 57, splitting the republican movement and sparking the Irish Civil War."
-          }
-        ]
       }
     },
     {
@@ -2153,20 +1677,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Twenty years after his negotiated December 6, 2001 Kandahar surrender ended Taliban regime rule, the movement's fighters marched back into Kandahar in August 2021 days before Kabul fell, proving how incomplete disarmament and rival warlord politics shaped two decades of Afghan conflict.",
-        faqs: [
-          {
-            question: "Who did the Taliban agree to hand Kandahar over to on December 6, 2001?",
-            answer: "Under surrender terms announced by interim Afghan chairman Hamid Karzai, Taliban leaders agreed to turn weapons and control over to local Pashtun commander Mullah Naqibullah."
-          },
-          {
-            question: "Why did the United States object to parts of the Kandahar surrender deal?",
-            answer: "Defense Secretary Donald Rumsfeld firmly opposed any arrangement granting amnesty or safe passage to Taliban supreme leader Mullah Omar or senior Al-Qaeda figures."
-          },
-          {
-            question: "What happened to Mullah Omar when Kandahar fell on December 7, 2001?",
-            answer: "Rather than submit to capture, Mullah Omar slipped out of central Kandahar before rival anti-Taliban forces entered the city, evading capture until his death in 2013."
-          }
-        ]
       }
     },
     {
@@ -2215,20 +1725,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Ten months after Israeli troops breached central Khan Younis on December 6, 2023, patrols from the 828th Brigade encountered and killed Hamas leader Yahya Sinwar inside a damaged building in Rafah's Tel al-Sultan district on October 16, 2024, closing Israel's yearlong manhunt across southern Gaza while diplomatic ceasefires and hostage negotiations remained deadlocked.",
-        faqs: [
-          {
-            question: "Which Israeli division led the December 6, 2023 push into central Khan Younis?",
-            answer: "The Israel Defense Forces 98th Paratroopers Division, supported by commando units and the Givati Brigade, breached Hamas defenses and pushed into central Khan Younis."
-          },
-          {
-            question: "What rare diplomatic step did UN Secretary-General António Guterres take on December 6, 2023?",
-            answer: "Guterres invoked Article 99 of the UN Charter for the first time during his tenure, formally warning the Security Council of imminent humanitarian collapse in Gaza and urging an immediate ceasefire."
-          },
-          {
-            question: "When did Israeli forces withdraw from their Khan Younis campaign and where was Yahya Sinwar found?",
-            answer: "On April 7, 2024, Israel withdrew the 98th Division from Khan Younis before soldiers killed Yahya Sinwar during an encounter in Rafah on October 16, 2024."
-          }
-        ]
       }
     }
   ],
@@ -2280,20 +1776,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Picnic remained one of 1950s Hollywood's cleanest stage-to-screen adaptations, launching Kim Novak into stardom and inspiring later television remakes in 1986 and 2000 while William Inge's Kansas setting stayed tied forever to the summer streets of Halstead and James Wong Howe's CinemaScope frames.",
-        faqs: [
-          {
-            question: "Where did Joshua Logan's film Picnic hold its world premiere on December 6, 1955?",
-            answer: "Picnic held its theatrical world premiere at the Warner Beverly Hills Theater in Beverly Hills, California, ahead of limited December qualifying dates and a February 1956 national release."
-          },
-          {
-            question: "Which Kansas towns served as exterior filming locations for Picnic?",
-            answer: "Director Joshua Logan and cinematographer James Wong Howe filmed exterior scenes across Halstead alongside nearby Hutchinson and Nickerson in central Kansas using local townspeople as picnic extras."
-          },
-          {
-            question: "How many Academy Awards did the 1955 film adaptation of Picnic win?",
-            answer: "Picnic earned six Academy Award nominations overall and won two Oscars: Best Art Direction in Color and Best Film Editing."
-          }
-        ]
       }
     },
     {
@@ -2343,20 +1825,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "When surviving original Santa and Rudolph puppets surfaced decades later for television appraisals and museum exhibitions, the December 6, 1964 broadcast stood secure as the foundation of Rankin/Bass's holiday catalog, proving that handcrafted wire-and-felt animation could outlast generations of slicker computer graphics.",
-        faqs: [
-          {
-            question: "Which network aired Rudolph the Red-Nosed Reindeer for the first time on December 6, 1964?",
-            answer: "NBC broadcast the original December 6, 1964 premiere under General Electric sponsorship before the annual holiday special moved to CBS in 1972."
-          },
-          {
-            question: "Where were the Animagic stop-motion puppets filmed for the 1964 special?",
-            answer: "Veteran stop-motion director Tadahito Mochinaga led animators at MOM Productions in Tokyo, Japan, while voice actors recorded tracks in New York and Toronto."
-          },
-          {
-            question: "Why did Rankin and Bass change the ending of Rudolph after the 1964 broadcast?",
-            answer: "Young viewers sent letters upset that Santa never returned to save the Island of Misfit Toys, prompting creators to animate a new rescue finale for the 1965 rebroadcast."
-          }
-        ]
       }
     },
     {
@@ -2406,20 +1874,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Decades after its December 6, 1997 Westwood premiere, As Good as It Gets stands as the last pure comedy-drama to win both Best Actor and Best Actress Oscars in the same night, while leaving cinema one of its most quoted romantic lines about wanting to be a better person.",
-        faqs: [
-          {
-            question: "Where did As Good as It Gets premiere on December 6, 1997?",
-            answer: "The film held its official world premiere at the Regency Village Theatre in Westwood, Los Angeles, before opening widely across American theaters on December 23, 1997."
-          },
-          {
-            question: "Which Oscars did As Good as It Gets win at the 70th Academy Awards?",
-            answer: "Out of seven total nominations, the film won Best Actor for Jack Nicholson and Best Actress for Helen Hunt, a rare double lead-acting victory."
-          },
-          {
-            question: "Who played Simon Bishop and who portrayed his dog Verdell in the film?",
-            answer: "Greg Kinnear starred as Manhattan painter Simon Bishop, while several trained Brussels Griffon terriers shared the screen role of his dog Verdell."
-          }
-        ]
       }
     },
     {
@@ -2469,20 +1923,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Adaptation secured its place after December 6, 2002 as modern cinema's boldest study of creative anxiety, proving a screenwriter could confess complete failure to adapt a nonfiction book and earn both an Academy Award nomination and an international Berlin prize for turning the struggle inside out.",
-        faqs: [
-          {
-            question: "When did Adaptation open in American theaters?",
-            answer: "Columbia Pictures gave Spike Jonze's film a limited theatrical release in the United States on December 6, 2002, before expanding into wider national distribution later that winter."
-          },
-          {
-            question: "Why was fictional character Donald Kaufman nominated for an Academy Award?",
-            answer: "Charlie Kaufman co-credited his invented twin brother Donald on the film's official screenplay, resulting in Donald becoming the only fictional person ever nominated for an Oscar."
-          },
-          {
-            question: "Which actors won Golden Globes and Oscars for their roles in Adaptation?",
-            answer: "Chris Cooper won both the Golden Globe and the Academy Award for Best Supporting Actor as John Laroche, while Meryl Streep won a Golden Globe for portraying author Susan Orlean."
-          }
-        ]
       }
     },
     {
@@ -2532,20 +1972,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "What opened modestly on December 6, 2019 with one nurse stepping out of a city sedan into Canadian mountain fog grew steadily into Netflix's most durable romantic franchise, reshaping how major streaming platforms invest in evergreen comfort drama.",
-        faqs: [
-          {
-            question: "When did Season 1 of Virgin River premiere on Netflix?",
-            answer: "Netflix released all ten episodes of Virgin River's debut season globally on Friday, December 6, 2019."
-          },
-          {
-            question: "Where was Netflix's Virgin River filmed in real life?",
-            answer: "Although set in Northern California, Virgin River is filmed around Vancouver in British Columbia across communities such as Fort Langley alongside Squamish plus North Vancouver and New Westminster."
-          },
-          {
-            question: "How big was Virgin River's streaming milestone on Nielsen charts in late 2020?",
-            answer: "After its second season arrived, Virgin River logged 1.79 billion viewing minutes in a single week between November 30 and December 6, 2020, overtaking The Crown to rank number one on Nielsen's streaming chart."
-          }
-        ]
       }
     }
   ],
@@ -2597,20 +2023,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Although Patrick Eugene Prendergast went to the gallows in July 1894 after the trial launched on December 6, 1893, his case pushed Clarence Darrow permanently into criminal advocacy and shaped Illinois courtroom debates over delusion and mental culpability for decades.",
-        faqs: [
-          {
-            question: "Who was Patrick Eugene Prendergast tried for murdering on December 6, 1893?",
-            answer: "Prendergast stood trial in Chicago's Cook County Criminal Court for fatally shooting five-term Chicago Mayor Carter Harrison Sr. at the mayor's Ashland Boulevard home on October 28, 1893."
-          },
-          {
-            question: "What defense strategy did Prendergast's attorneys present during his murder trial?",
-            answer: "Defense attorneys entered a plea of not guilty by reason of insanity, citing Prendergast's severe delusions that Mayor Harrison owed him appointment as city Corporation Counsel."
-          },
-          {
-            question: "How did Clarence Darrow become involved in the Prendergast case?",
-            answer: "Clarence Darrow did not handle the December 1893 murder trial itself, yet he joined Prendergast's defense during a post-conviction sanity hearing in 1894 in an unsuccessful effort to spare him from hanging."
-          }
-        ]
       }
     },
     {
@@ -2660,20 +2072,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Edith Thompson's family and legal historians campaigned across the twentieth century to clear her name before the Criminal Cases Review Commission, keeping the December 6, 1922 Old Bailey opening forever linked to British debates over moral bias and wrongful execution.",
-        faqs: [
-          {
-            question: "Why was Edith Thompson convicted alongside Frederick Bywaters even though she did not wield the knife?",
-            answer: "Crown prosecutors used dramatic passages inside Edith Thompson's private love letters to argue she incited and conspired with Bywaters to kill her husband Percy Thompson."
-          },
-          {
-            question: "What did medical examiners find regarding claims of poison or glass in Edith Thompson's letters?",
-            answer: "Post-mortem tests on Percy Thompson found no poison or ground glass, indicating those phrases in Edith's letters had not been carried out."
-          },
-          {
-            question: "When were Frederick Bywaters and Edith Thompson executed after their December 1922 trial?",
-            answer: "After guilty verdicts on December 11, 1922 and failed appeals, both were hanged on January 9, 1923 at Pentonville and Holloway prisons."
-          }
-        ]
       }
     },
     {
@@ -2723,20 +2121,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "More than three decades after December 6, 1989, federal cabinets later banned the Ruger Mini-14 across Canada in 2020 alongside other semi-automatic rifles, while annual white-ribbon ceremonies and Mount Royal's fourteen lights preserve the memory of Montreal's murdered engineering students.",
-        faqs: [
-          {
-            question: "What happened at École Polytechnique in Montreal on December 6, 1989?",
-            answer: "Gunman Marc Lépine used a semi-automatic Ruger Mini-14 rifle to separate male and female engineering students, fatally shooting fourteen women across classrooms plus hallways and a cafeteria before taking his own life."
-          },
-          {
-            question: "How did Canadian gun laws change following the 1989 Montreal attack?",
-            answer: "Parliament passed Bill C-17 in 1991 introducing waiting periods and background checks, followed by Bill C-68 in 1995 establishing universal firearm licensing and a federal registry."
-          },
-          {
-            question: "How does Canada officially commemorate December 6 each year?",
-            answer: "Canada observes December 6 as the National Day of Remembrance and Action on Violence against Women, highlighted in Montreal by fourteen beams of light projected from Mount Royal."
-          }
-        ]
       }
     },
     {
@@ -2786,20 +2170,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Five locally employed workers who reported for ordinary morning duties on December 6, 2004 saved colleagues during the chaotic Jeddah breach, leaving behind hardened American consular architecture across the Gulf and marking one of Al-Qaeda's final high-profile strikes inside Saudi borders.",
-        faqs: [
-          {
-            question: "How many people were killed when militants attacked the US Consulate in Jeddah on December 6, 2004?",
-            answer: "Five non-American locally employed staff members and contract security personnel were killed during the assault alongside three of the five Al-Qaeda militants."
-          },
-          {
-            question: "How did Saudi security forces resolve the Jeddah consulate hostage standoff?",
-            answer: "Saudi special forces and National Guard units surrounded and stormed the compound within hours, killing three attackers and capturing two wounded militants while rescuing surviving employees."
-          },
-          {
-            question: "Who served as United States Consul General in Jeddah during the 2004 attack?",
-            answer: "United States diplomat Gina Abercrombie-Winstanley served as Consul General in Jeddah during the attack, in which her personal driver was among the five local employees killed."
-          }
-        ]
       }
     },
     {
@@ -2849,20 +2219,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Convicted on December 6, 2022 inside Justice Juan Merchan's courtroom, the Trump Organization carried permanent felony stains into subsequent New York civil fraud trials and criminal proceedings, marking a rare white-collar corporate verdict in modern American legal history.",
-        faqs: [
-          {
-            question: "Which Trump Organization entities were convicted on December 6, 2022?",
-            answer: "A Manhattan jury convicted the Trump Corporation and the Trump Payroll Corporation on all seventeen criminal tax fraud charges alongside conspiracy and falsified business records."
-          },
-          {
-            question: "Who testified as the prosecution's key insider witness during the 2022 trial?",
-            answer: "Longtime Trump Organization Chief Financial Officer Allen Weisselberg testified after pleading guilty to fifteen felonies in exchange for a five-month Rikers Island jail sentence."
-          },
-          {
-            question: "What penalty did Justice Juan Merchan impose at the January 2023 sentencing?",
-            answer: "On January 13, 2023, Justice Juan Merchan ordered the two corporate entities to pay 1.61 million dollars combined, the maximum financial penalty permitted under New York criminal law."
-          }
-        ]
       }
     }
   ],
@@ -2914,20 +2270,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "What left Hector Berlioz deeply in debt inside a chilly Paris hall on December 6, 1846 later entered permanent international repertoire through Édouard Colonne's revivals and Raoul Gunsbourg's Monte Carlo staging, securing La Damnation de Faust beside the Symphonie fantastique among his defining achievements.",
-        faqs: [
-          {
-            question: "Where did Hector Berlioz premiere La Damnation de Faust on December 6, 1846?",
-            answer: "Berlioz conducted the world premiere at the Salle Favart, home of the Opéra-Comique in Paris, as an unstaged dramatic concert legend."
-          },
-          {
-            question: "Why was the December 1846 premiere financially damaging for Berlioz?",
-            answer: "Severe winter snow combined with awkward afternoon scheduling plus Parisian skepticism toward hybrid concert opera kept audiences away, leaving Berlioz with heavy personal debts."
-          },
-          {
-            question: "Who led the posthumous revival that made La Damnation de Faust famous?",
-            answer: "French conductor Édouard Colonne sparked popular Parisian enthusiasm in 1877, while Raoul Gunsbourg mounted the first full operatic staging in Monte Carlo in 1893."
-          }
-        ]
       }
     },
     {
@@ -2977,20 +2319,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Decades after its December 6, 1968 British arrival in that plain white invitation jacket, later compact disc and archival vinyl editions finally restored Barry Feinstein's infamous restroom cover photograph, honoring Beggars Banquet as the record that launched The Rolling Stones' greatest creative decade.",
-        faqs: [
-          {
-            question: "Why was Beggars Banquet delayed before its December 6, 1968 UK release?",
-            answer: "Decca Records and US partner London Records refused to print Barry Feinstein's graffiti-covered restroom cover photo, delaying release for months until the band agreed to a plain white invitation sleeve."
-          },
-          {
-            question: "Who produced Beggars Banquet for The Rolling Stones?",
-            answer: "American producer Jimmy Miller helmed the sessions alongside recording engineer Glyn Johns at Olympic Sound Studios in London."
-          },
-          {
-            question: "What was Brian Jones's contribution to Beggars Banquet?",
-            answer: "Although sidelined by personal struggles, Brian Jones played memorable acoustic slide guitar on \"No Expectations\" alongside sitar as well as harmonica and mellotron on his final Rolling Stones album released in his lifetime."
-          }
-        ]
       }
     },
     {
@@ -3040,20 +2368,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Seven years after playing before barely a hundred curious industry guests at The Ritz on December 6, 1980, U2 topped American album charts with The Joshua Tree and sold out Madison Square Garden, fulfilling every ambition sparked on East 11th Street.",
-        faqs: [
-          {
-            question: "Where did U2 perform their very first concert in North America?",
-            answer: "U2 made their North American live debut at The Ritz nightclub on East 11th Street in Manhattan, New York City, on December 6, 1980."
-          },
-          {
-            question: "Why was December 6 at The Ritz U2's first US show instead of Rochester?",
-            answer: "A December 5 concert scheduled at the Penny Arcade in Rochester, New York was canceled because of added tour dates in France, making The Ritz show their US debut."
-          },
-          {
-            question: "Which songs did U2 play during their December 1980 debut at The Ritz?",
-            answer: "U2 opened and closed the night with \"11 O'Clock Tick Tock\" alongside Boy tracks such as \"I Will Follow\" and \"Out of Control\" plus \"The Electric Co.\""
-          }
-        ]
       }
     },
     {
@@ -3103,20 +2417,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Two decades after December 6, 2005, Rappa Ternt Sanga remains recognized as the blueprint that shifted modern rap away from purely spoken bars toward sung, digitally sculpted melodies heard across nearly every global streaming chart today.",
-        faqs: [
-          {
-            question: "What does the album title Rappa Ternt Sanga mean?",
-            answer: "The title spells \"rapper turned singer\" in phonetic slang, highlighting T-Pain's creative shift away from straight Tallahassee rap toward melodic Auto-Tune singing."
-          },
-          {
-            question: "Which singles propelled Rappa Ternt Sanga onto Billboard charts?",
-            answer: "Lead single \"I'm Sprung\" alongside follow-up \"I'm 'n Luv (wit a Stripper)\" featuring Mike Jones both climbed into the Top Ten of the US Billboard Hot 100."
-          },
-          {
-            question: "How successful was T-Pain's debut album commercially?",
-            answer: "Released on December 6, 2005, Rappa Ternt Sanga reached number thirty-three on the Billboard 200 and earned an official RIAA Gold certification on March 9, 2006."
-          }
-        ]
       }
     },
     {
@@ -3166,20 +2466,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "More than a decade after December 6, 2010, tracks from 4x4=12 remain regular fixtures across Joel Zimmerman's cube-stage arena shows, marking the album that carried Deadmau5's Mau5trap sound from Toronto livestreams onto the Grammy broadcast stage.",
-        faqs: [
-          {
-            question: "Why did Deadmau5 name his 2010 album 4x4=12?",
-            answer: "The title came from a playful mathematical slip on a live Ustream studio broadcast in which Joel Zimmerman mistakenly stated that four banks of four live controllers equaled twelve."
-          },
-          {
-            question: "Who collaborated with Deadmau5 on the Grammy-nominated track \"Raise Your Weapon\"?",
-            answer: "Faroese vocalist Greta Svabo Bech sang on \"Raise Your Weapon,\" which was co-written with Sonny Moore (Skrillex) and later famously remixed by Madeon."
-          },
-          {
-            question: "What Grammy nominations did 4x4=12 receive?",
-            answer: "At the 54th Grammy Awards in 2012, 4x4=12 was nominated for Best Dance/Electronica Album while \"Raise Your Weapon\" received a nomination for Best Dance Recording."
-          }
-        ]
       }
     }
   ],
@@ -3231,20 +2517,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Red Grange returned safely to Chicago years later to help George Halas capture NFL championships in 1932 and 1933, while Tim Mara's Polo Grounds payday on December 6, 1925 kept pro football anchored inside New York City permanently.",
-        faqs: [
-          {
-            question: "What was the final score of the December 6, 1925 game at the Polo Grounds?",
-            answer: "The Chicago Bears defeated the New York Giants 19 to 7 behind two Joey Sternaman touchdowns and a fourth-quarter interception return by Red Grange."
-          },
-          {
-            question: "How many spectators attended Red Grange's 1925 Polo Grounds debut?",
-            answer: "Historical estimates place the Polo Grounds crowd between roughly sixty-eight thousand and seventy-three thousand fans, shattering earlier professional football attendance records."
-          },
-          {
-            question: "Why did the 1925 game save the New York Giants franchise?",
-            answer: "Heavy gate receipts paid by spectators eager to watch Red Grange wiped out founder Tim Mara's forty-thousand-dollar debt and kept the first-year Giants financially alive."
-          }
-        ]
       }
     },
     {
@@ -3294,20 +2566,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Nearly fifty years after December 6, 1956, surviving players including Ervin Zádor and Valentin Prokopov reunited peacefully for historical documentary interviews, leaving Hungary's 4 to 0 Melbourne triumph remembered forever as the defining collision of Cold War politics and Olympic sport.",
-        faqs: [
-          {
-            question: "Why was the December 6, 1956 Olympic water polo match called Blood in the Water?",
-            answer: "Soviet player Valentin Prokopov punched Hungarian star Ervin Zádor above the eye late in Hungary's 4 to 0 victory, causing visible bleeding as Zádor stepped out of the pool."
-          },
-          {
-            question: "Who won the 1956 Olympic gold medal in men's water polo after that match?",
-            answer: "Hungary defeated Yugoslavia 2 to 1 in their final match to capture Olympic gold, while the Soviet Union earned the bronze medal."
-          },
-          {
-            question: "What happened to Ervin Zádor after the 1956 Melbourne Olympics?",
-            answer: "Rather than return to Soviet-controlled Hungary, eighteen-year-old Ervin Zádor defected to the West alongside other Hungarian athletes and later coached swimming in California."
-          }
-        ]
       }
     },
     {
@@ -3357,20 +2615,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Jerry Rice finished his twenty-year Hall of Fame career with 197 receiving touchdowns, nearly doubling the 101st catch he hauled in from Steve Young amid Candlestick Park's mud on December 6, 1992.",
-        faqs: [
-          {
-            question: "Who held the NFL career touchdown reception record before Jerry Rice broke it?",
-            answer: "Seattle Seahawks Hall of Fame receiver Steve Largent previously held the all-time NFL record with 100 career touchdown catches before Rice caught his 101st."
-          },
-          {
-            question: "Who threw the record-breaking 101st touchdown pass to Jerry Rice?",
-            answer: "San Francisco 49ers quarterback Steve Young threw a 12-yard touchdown pass to Jerry Rice with 8:56 left in the fourth quarter against Miami."
-          },
-          {
-            question: "What was the final score of the 49ers vs. Dolphins game on December 6, 1992?",
-            answer: "San Francisco defeated the Miami Dolphins 27 to 3 in heavy rain at Candlestick Park despite missing injured running back Ricky Watters."
-          }
-        ]
       }
     },
     {
@@ -3420,20 +2664,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "Years after moving past 100 career rushing touchdowns with Baltimore, Derrick Henry remained inseparable from his 238-yard Thursday Night explosion on December 6, 2018, the night he joined Tony Dorsett atop the NFL record book with a 99-yard sprint.",
-        faqs: [
-          {
-            question: "Whose NFL record did Derrick Henry tie with his 99-yard touchdown run?",
-            answer: "Derrick Henry tied Hall of Fame Dallas Cowboys running back Tony Dorsett, who ran 99 yards for a touchdown against the Minnesota Vikings in January 1983."
-          },
-          {
-            question: "What were Derrick Henry's full rushing stats on December 6, 2018?",
-            answer: "Henry carried the ball just 16 times for a franchise-record 238 rushing yards and tied a team single-game record with four rushing touchdowns."
-          },
-          {
-            question: "Who played quarterback for the Titans and Jaguars during that game?",
-            answer: "Marcus Mariota handed the ball off for Tennessee under coach Mike Vrabel, while backup Cody Kessler started for Jacksonville under coach Doug Marrone."
-          }
-        ]
       }
     },
     {
@@ -3483,20 +2713,6 @@ export const December6Data: DayData = {
           }
         ],
         conclusion: "By defeating Vancouver Whitecaps FC 3 to 1 on December 6, 2025 inside Chase Stadium, Inter Miami captured its maiden MLS Cup crown and gave retiring champions Sergio Busquets and Jordi Alba a triumphant final walk off the pitch beside MVP Lionel Messi.",
-        faqs: [
-          {
-            question: "Who scored the goals in Inter Miami's 3 to 1 MLS Cup 2025 victory?",
-            answer: "Inter Miami scored through an Édier Ocampo own goal plus second-half strikes by Rodrigo De Paul and Tadeo Allende, while Ali Ahmed scored Vancouver's lone goal."
-          },
-          {
-            question: "Who won the MLS Cup MVP award on December 6, 2025?",
-            answer: "Inter Miami captain Lionel Messi earned MLS Cup Most Valuable Player honors after supplying the decisive assists on both Rodrigo De Paul's and Tadeo Allende's goals."
-          },
-          {
-            question: "Which legendary Inter Miami players retired after winning the 2025 MLS Cup?",
-            answer: "Spanish teammates Jordi Alba and Sergio Busquets both retired following the season, playing their final professional match together in the Fort Lauderdale final."
-          }
-        ]
       }
     }
   ],

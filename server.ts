@@ -251,10 +251,6 @@ app.get("/api/history", (req, res) => {
   });
 });
 
-app.get("/api/more-events", (req, res) => {
-  res.json([]);
-});
-
 app.post("/api/full-article", (req, res) => {
   try {
     const { eventText, year, month, day, existingArticle } = req.body;

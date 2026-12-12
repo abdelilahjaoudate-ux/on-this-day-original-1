@@ -58,20 +58,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Two years after the Paris vote, the United Nations General Assembly formally proclaimed December 10 as annual Human Rights Day under Resolution 423 in December 1950. Nearly every newly independent republic entering the United Nations after 1948 embedded core provisions from the thirty articles into its domestic bill of rights or ratified its binding 1966 companion covenants.",
-        faqs: [
-          {
-            question: "Which countries abstained during the December 10, 1948 vote in Paris?",
-            answer: "Eight nations abstained: the Soviet Union, Ukraine, Byelorussia, Poland, Czechoslovakia, Yugoslavia, South Africa, and Saudi Arabia, while Honduras and Yemen were absent."
-          },
-          {
-            question: "Was the Universal Declaration of Human Rights legally binding when adopted in 1948?",
-            answer: "No. Adopted as United Nations General Assembly Resolution 217 A, it served as an authoritative declaration of shared standards until its principles were codified in two binding 1966 covenants that entered force in 1976."
-          },
-          {
-            question: "Who played the main roles in drafting the 1948 document?",
-            answer: "Eleanor Roosevelt chaired the Commission on Human Rights while John Peters Humphrey prepared the Secretariat draft. René Cassin structured the final text alongside Peng Chun Chang and Charles Malik as well as Hansa Mehta."
-          }
-        ]
       }
     },
     {
@@ -121,20 +107,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Less than one month after the December 10 bonfire outside the Elster Gate, Pope Leo X formally excommunicated Martin Luther through the bull Decet Romanum Pontificem on January 3, 1521. That permanent breach compelled Emperor Charles V to summon Luther to the Diet of Worms in April 1521, splitting Western Christianity into Catholic and Protestant confessions.",
-        faqs: [
-          {
-            question: "Why did Martin Luther wait until December 10, 1520 to burn Exsurge Domine?",
-            answer: "Exsurge Domine granted Luther sixty days from official receipt to recant forty-one condemned propositions; having received the decree around October 10, he burned it on the exact final day of the deadline."
-          },
-          {
-            question: "What else did Luther burn alongside the papal bull outside Wittenberg's Elster Gate?",
-            answer: "Luther and colleagues burned volumes of medieval canon law, including Gratian's Decretum and papal decretals, alongside polemical works by Johann Eck and Hieronymus Emser."
-          },
-          {
-            question: "What happened immediately after the Wittenberg book burning?",
-            answer: "Pope Leo X issued the formal excommunication bull Decet Romanum Pontificem on January 3, 1521, leading directly to Luther's imperial hearing at the Diet of Worms in April 1521."
-          }
-        ]
       }
     },
     {
@@ -184,20 +156,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "December 10 permanently became annual Nobel Day, honoring the exact calendar anniversary of Alfred Nobel's death through dual award ceremonies in Sweden and Norway. Four years later, even when Norway and Sweden dissolved their political union in 1905, both capitals preserved the shared dual-city award structure established in 1901.",
-        faqs: [
-          {
-            question: "Why were the first Nobel Prizes awarded on December 10, 1901 in two different countries?",
-            answer: "Alfred Nobel's 1895 will assigned scientific and literary awards to Swedish institutions in Stockholm while placing the peace prize under a Norwegian Storting committee in Christiania during the Sweden-Norway union."
-          },
-          {
-            question: "Who won the inaugural Nobel Prizes on December 10, 1901?",
-            answer: "Wilhelm Röntgen won Physics while Jacobus Henricus van 't Hoff won Chemistry alongside Emil von Behring in Medicine. Sully Prudhomme took Literature, while Henry Dunant shared Peace with Frédéric Passy."
-          },
-          {
-            question: "Why did the 1901 Nobel Prize in Literature spark criticism?",
-            answer: "Forty-two Swedish writers including August Strindberg protested publicly after the Swedish Academy passed over Russian novelist Leo Tolstoy in favor of French poet Sully Prudhomme."
-          }
-        ]
       }
     },
     {
@@ -247,20 +205,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "After formal publication in the Government Gazette on December 18, 1996, South Africa's permanent Constitution took legal effect nationwide on February 4, 1997. Over subsequent decades, civic groups invoked its Chapter 2 socio-economic clauses directly before the Constitutional Court, winning historic judgments in the Grootboom housing case and the Treatment Action Campaign ruling requiring public access to medication preventing mother-to-child HIV transmission.",
-        faqs: [
-          {
-            question: "Why did Nelson Mandela sign the South African Constitution in Sharpeville on December 10, 1996?",
-            answer: "Mandela signed the charter in Sharpeville to honor sixty-nine unarmed protesters killed there by police on March 21, 1960, while selecting December 10 aligned the occasion with International Human Rights Day."
-          },
-          {
-            question: "Why did South Africa's Constitutional Court initially reject the May 1996 constitutional draft?",
-            answer: "On September 6, 1996, the Constitutional Court ruled that nine provisions failed to satisfy the thirty-four Constitutional Principles from 1993, requiring Parliament to strengthen provincial powers and watchdog independence before re-certification."
-          },
-          {
-            question: "When did the Constitution signed on December 10, 1996 take official legal effect?",
-            answer: "Act 108 of 1996 appeared in the Government Gazette on December 18, 1996. It entered full legal force across South Africa on February 4, 1997."
-          }
-        ]
       }
     },
     {
@@ -310,20 +254,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Cristina Fernández de Kirchner governed Argentina across two consecutive terms ending on December 10, 2015, later winning election as Vice President alongside Alberto Fernández from 2019 through 2023. Her 2007 inauguration opened an eight-year political cycle that reshaped Argentine social welfare policy while deepening fierce divisions over inflation reporting and export taxation.",
-        faqs: [
-          {
-            question: "Was Cristina Fernández de Kirchner the first female president in Argentine history?",
-            answer: "No. Isabel Martínez de Perón became Argentina's first female president in 1974 after succeeding her late husband as vice president, whereas Cristina Fernández de Kirchner was the first woman directly elected president."
-          },
-          {
-            question: "Why did Cristina Fernández de Kirchner avoid a presidential runoff in 2007?",
-            answer: "Under Argentina's 1994 Constitution, winning more than 45 percent of valid votes wins the presidency outright; she secured 45.29 percent on October 28, 2007, finishing over 22 points ahead of Elisa Carrió."
-          },
-          {
-            question: "Who handed the presidential sash to Cristina Fernández de Kirchner on December 10, 2007?",
-            answer: "Her husband and immediate predecessor, outgoing President Néstor Kirchner, placed the presidential sash and handed the baton of office to her in Buenos Aires."
-          }
-        ]
       }
     },
     {
@@ -373,20 +303,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Twelve days after the December 10 announcement, Israeli and American officials flew directly from Tel Aviv to Rabat to sign a Joint Declaration reopening official liaison missions and commercial aviation links. The United States kept its 2020 Western Sahara sovereignty proclamation intact under subsequent leadership, while Israel followed in July 2023 with its own formal recognition of Moroccan sovereignty across the territory.",
-        faqs: [
-          {
-            question: "Did Morocco and Israel ever maintain diplomatic contacts before December 10, 2020?",
-            answer: "Yes. Both countries operated low-level diplomatic liaison offices from 1994 until Morocco closed the missions in October 2000 following the outbreak of the Second Intifada."
-          },
-          {
-            question: "What did the United States offer Morocco under the December 10, 2020 agreement?",
-            answer: "President Donald Trump signed a proclamation recognizing Moroccan sovereignty over Western Sahara and announced plans to open a United States consulate in Dakhla."
-          },
-          {
-            question: "When were the agreements announced on December 10, 2020 formally signed in Rabat?",
-            answer: "Israeli and American delegations flew on the first direct El Al flight to Rabat on December 22, 2020, signing the Joint Declaration alongside accords governing aviation corridors and water engineering."
-          }
-        ]
       }
     }
   ],
@@ -438,20 +354,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When Massachusetts raised its follow-up emission to forty thousand pounds in February 1691 and enacted a five percent tax-payment bonus in 1692, paper bills moved cleanly alongside silver coin across Boston commerce. By solving a mutinous military debt crisis without metallic reserves, the December 10, 1690 order inaugurated public fiat paper money across North America.",
-        faqs: [
-          {
-            question: "Why did Massachusetts Bay Colony issue paper currency on December 10, 1690?",
-            answer: "The colony faced mutiny threats from unpaid soldiers returning after Sir William Phips's failed 1690 military expedition against Quebec left Boston's treasury empty."
-          },
-          {
-            question: "How much paper currency did the Massachusetts General Court first authorize?",
-            answer: "Lawmakers initially authorized seven thousand pounds in printed bills of credit on December 10, 1690, before lifting the cap to forty thousand pounds in February 1691."
-          },
-          {
-            question: "Do any original December 10, 1690 Massachusetts banknotes survive today?",
-            answer: "No original December 10, 1690 notes are known to survive because worn bills were redeemed for taxes and burned, though slightly later 1691 specimens remain preserved in collections."
-          }
-        ]
       }
     },
     {
@@ -501,20 +403,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When Wyoming joined the Union as a state on July 10, 1890 with its women's suffrage clause intact, it became the first American state to guarantee equal voting rights from its founding day. Twenty-eight years later in 1918, Governor Campbell's statute served directly as precedent cited in congressional debates leading to the Nineteenth Amendment.",
-        faqs: [
-          {
-            question: "Who introduced and signed Wyoming's 1869 women's suffrage law?",
-            answer: "Territorial Council President William H. Bright of South Pass City introduced the bill, and Republican territorial Governor John Allen Campbell signed it into law on December 10, 1869."
-          },
-          {
-            question: "Who was the first woman to vote under Wyoming's 1869 suffrage law?",
-            answer: "Seventy-year-old Louisa Ann Swain cast the first ballot under the statute on September 6, 1870 in Laramie, Wyoming."
-          },
-          {
-            question: "Did Wyoming lawmakers ever try to repeal women's suffrage after 1869?",
-            answer: "Yes. Democratic lawmakers passed a repeal bill in 1871, yet Governor Campbell vetoed the repeal and his veto held by one single vote in the territorial Council."
-          }
-        ]
       }
     },
     {
@@ -564,20 +452,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Just thirty-three days after Zanzibar's December 10 independence celebration, armed insurgents toppled Sultan Jamshid bin Abdullah on January 12, 1964 and ended the centuries-old Busaidi sultanate. On April 26, 1964, revolutionary Zanzibar united with Tanganyika to create the modern United Republic of Tanzania.",
-        faqs: [
-          {
-            question: "Who led Zanzibar's government when it became independent on December 10, 1963?",
-            answer: "Sultan Jamshid bin Abdullah served as constitutional monarch while Muhammad Shamte Hamadi served as Prime Minister heading the ZNP-ZPPP coalition government."
-          },
-          {
-            question: "Why did Zanzibar's July 1963 election cause political anger before independence?",
-            answer: "Although the Afro-Shirazi Party won roughly 54 percent of the popular vote, single-member constituency boundaries gave the ZNP-ZPPP coalition 18 of 31 parliamentary seats."
-          },
-          {
-            question: "How long did independent monarchical rule last in Zanzibar after December 10, 1963?",
-            answer: "Monarchical rule lasted just thirty-three days before the January 12, 1964 Zanzibar Revolution deposed Sultan Jamshid and paved the way for April's union with Tanganyika to form Tanzania."
-          }
-        ]
       }
     },
     {
@@ -627,20 +501,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Ninety days after Zorig opened the December 10 rally, Mongolia's ruling Politburo resigned without firing a single shot, scheduling July 1990 multiparty elections. Though Sanjaasürengiin Zorig was murdered inside his Ulaanbaatar apartment on October 2, 1998, his peaceful civic discipline anchored Mongolia's lasting parliamentary democracy in East Asia.",
-        faqs: [
-          {
-            question: "Where did Mongolia's first public pro-democracy protest happen on December 10, 1989?",
-            answer: "Roughly three hundred demonstrators gathered at noon outside the Youth Cultural Center in Ulaanbaatar on International Human Rights Day."
-          },
-          {
-            question: "What organization was founded during the December 10, 1989 rally in Ulaanbaatar?",
-            answer: "Activists led by Sanjaasürengiin Zorig announced the founding of the Mongolian Democratic Union and issued thirteen demands including multiparty elections and human rights guarantees."
-          },
-          {
-            question: "What happened to Sanjaasürengiin Zorig after Mongolia transitioned to democracy?",
-            answer: "He served in parliament and became Minister of Infrastructure in 1998 before being assassinated inside his Ulaanbaatar apartment on October 2, 1998 at age thirty-six."
-          }
-        ]
       }
     },
     {
@@ -690,20 +550,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When Mary Barra took office on January 15, 2014 and added the board chairmanship in January 2016, her tenure immediately survived the 2014 ignition-switch recall crisis before guiding General Motors across European divestitures and electric vehicle investments into the mid-2020s. Twelve years after December 10, 2013, the former Pontiac co-op student remained one of America's longest-serving major industrial chief executives.",
-        faqs: [
-          {
-            question: "When did Mary Barra officially begin serving as General Motors CEO?",
-            answer: "General Motors announced Mary Barra's appointment on December 10, 2013; she officially succeeded Dan Akerson as chief executive officer on January 15, 2014."
-          },
-          {
-            question: "What immediate crisis faced Mary Barra right after taking office in early 2014?",
-            answer: "Weeks into her tenure, she had to manage recalls affecting roughly thirty million vehicles over defective ignition switches that could shut off engines and disable airbags while driving."
-          },
-          {
-            question: "How long had Mary Barra worked at General Motors before becoming CEO?",
-            answer: "She had worked at General Motors for thirty-three years since starting at age eighteen in 1980 as an engineering co-op student at the Pontiac Motor Division."
-          }
-        ]
       }
     },
     {
@@ -753,20 +599,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Ten years after delegates gathered in Al-Malikiyah on December 10, 2015, the Syrian Democratic Council remained the primary civilian political framework representing northern and eastern Syria through the 2025 Damascus integration talks. Born out of wartime urgency to link Kurdish and Arab towns with Syriac communities, its structure directly shaped post-Assad constitutional negotiations.",
-        faqs: [
-          {
-            question: "Where and when was the Syrian Democratic Council established?",
-            answer: "Kurdish and Arab delegates joined Syriac alongside Turkmen and Yazidi political representatives to form the Syrian Democratic Council on December 10, 2015 at a two-day congress in Al-Malikiyah (Dêrik) in northeastern Syria."
-          },
-          {
-            question: "Who were elected as the first co-chairs of the Syrian Democratic Council?",
-            answer: "Delegates elected Kurdish political leader Îlham Ehmed and secular Arab opposition figure Haytham Manna as the council's founding co-chairs."
-          },
-          {
-            question: "How is the Syrian Democratic Council connected to the Syrian Democratic Forces?",
-            answer: "Created two months after the Syrian Democratic Forces formed in October 2015, the council serves as the multiethnic political and legislative umbrella coordinating civilian governance across northeastern Syria."
-          }
-        ]
       }
     }
   ],
@@ -818,20 +650,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "After withdrawing toward Catalonia with barely half his field army intact, Starhemberg surrendered Spain's interior permanently to Philip V. When diplomats finalized the Peace of Utrecht in 1713, the December 10 clash at Villaviciosa stood as the military turning point that preserved the Bourbon crown in Madrid.",
-        faqs: [
-          {
-            question: "Who commanded the opposing armies at the Battle of Villaviciosa?",
-            answer: "French Marshal Louis Joseph (Duke of Vendôme) alongside King Philip V led the Franco-Spanish Bourbon army, while Austrian Field Marshal Guido von Starhemberg commanded the Grand Alliance force."
-          },
-          {
-            question: "What happened just one day before the Battle of Villaviciosa?",
-            answer: "On December 8 and 9, 1710, Bourbon forces surrounded nearby Brihuega and forced British general James Stanhope's rearguard to surrender before Starhemberg could arrive."
-          },
-          {
-            question: "How did the Battle of Villaviciosa affect the War of the Spanish Succession?",
-            answer: "Heavy Allied losses and Starhemberg's retreat toward Barcelona ended Habsburg control inside Castile, securing Spain for Philip V ahead of the 1713 Treaties of Utrecht."
-          }
-        ]
       }
     },
     {
@@ -881,20 +699,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Freed by Plevna's fall on December 10, 1877, Russian and Romanian armies crossed the Balkan range in midwinter and forced Ottoman capitulation within eight weeks. Osman Pasha's 143-day stand became a lasting textbook study in field fortification even as European powers redrew Balkan borders at Berlin in July 1878.",
-        faqs: [
-          {
-            question: "Who led the Ottoman defense during the Siege of Plevna?",
-            answer: "Ottoman Field Marshal Osman Nuri Pasha fortified Plevna in July 1877 and held off joint Russian and Romanian forces for 143 days before surrendering on December 10, 1877."
-          },
-          {
-            question: "Why did the Siege of Plevna end on December 10, 1877?",
-            answer: "Cut off from food and supplies by General Eduard Totleben's blockade, Osman Pasha tried to break out westward across the Vid River, yet his troops stalled under heavy fire and Osman suffered a leg wound before surrendering."
-          },
-          {
-            question: "How many Ottoman soldiers were captured when Plevna fell?",
-            answer: "Historical accounts place the surrendered garrison at roughly forty to forty-three thousand Ottoman troops, clearing the path for Russian forces to cross the Balkans toward Istanbul."
-          }
-        ]
       }
     },
     {
@@ -944,20 +748,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Exchanged ratifications on April 11, 1899 made the December 10 Treaty of Paris binding international law, marking Spain's final exit as a transoceanic colonial power and launching American overseas governance across Puerto Rico alongside Guam and the Philippines. Inside Madrid, shock over the loss spurred the Generation of 1898 reform movement, while Filipino nationalists waged a years-long struggle against U.S. annexation.",
-        faqs: [
-          {
-            question: "Where did American and Spanish diplomats sign the 1898 Treaty of Paris?",
-            answer: "Plenipotentiaries led by William R. Day and Eugenio Montero Ríos signed the treaty inside the French Ministry of Foreign Affairs on the Quai d'Orsay in Paris on December 10, 1898."
-          },
-          {
-            question: "Why did the United States pay Spain twenty million dollars under the Treaty of Paris?",
-            answer: "American commissioners offered twenty million dollars to compensate Spain for ceding the entire Philippine archipelago after Spanish envoys argued Manila fell after the August armistice."
-          },
-          {
-            question: "When did the United States Senate ratify the 1898 Treaty of Paris?",
-            answer: "After fierce anti-imperialist debate, the U.S. Senate approved ratification on February 6, 1899 by a vote of 57 to 27, clearing the two-thirds requirement by one vote."
-          }
-        ]
       }
     },
     {
@@ -1007,20 +797,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When Royal Australian and British destroyers returned surviving Force Z sailors to Singapore that night, Britain possessed zero operational capital ships across the Pacific or eastern Indian oceans. Within nine weeks of December 10, 1941, Japanese troops marched into Singapore itself, proving permanently that command of ocean airspace governed survival at sea.",
-        faqs: [
-          {
-            question: "Why did HMS Prince of Wales and HMS Repulse sail without air cover?",
-            answer: "Force Z's assigned aircraft carrier HMS Indomitable was delayed after running aground off Jamaica, and Admiral Tom Phillips maintained radio silence hoping cloud cover would shield his ships off Malaya."
-          },
-          {
-            question: "Which Japanese units sank Force Z on December 10, 1941?",
-            answer: "Land-based Mitsubishi G3M Nell and G4M Betty bombers from the Imperial Japanese Navy's Genzan alongside Mihoro and Kanoya air groups based in French Indochina sank both warships."
-          },
-          {
-            question: "How many sailors died in the sinking of Prince of Wales and Repulse?",
-            answer: "Out of nearly three thousand crewmen aboard both capital ships, 840 sailors perished, including 513 on HMS Repulse and 327 on HMS Prince of Wales alongside Admiral Tom Phillips."
-          }
-        ]
       }
     },
     {
@@ -1070,20 +846,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "What began as a localized northern breakout toward Ndélé on December 10, 2012 overthrew Bozizé inside four months and shattered state authority across the Central African Republic for over a decade. Even after Touadéra's government reclaimed major highways alongside allied foreign forces in the 2020s, splintered armed factions born out of Séléka's collapse continued contesting rural provinces.",
-        faqs: [
-          {
-            question: "What did the name Séléka mean during the 2012 Central African Republic uprising?",
-            answer: "Séléka means coalition or alliance in the Sango language, reflecting the merger of northern rebel groups led by figures such as Michel Djotodia against President François Bozizé."
-          },
-          {
-            question: "Which northern towns were hit as Séléka launched its December 10, 2012 offensive?",
-            answer: "Rebels launched attacks across northern and northeastern prefectures beginning December 10, capturing Ndélé alongside Sam Ouandja and Ouadda before advancing southwest toward Bangui."
-          },
-          {
-            question: "What happened after Séléka captured Bangui in March 2013?",
-            answer: "President François Bozizé fled into exile while Michel Djotodia took power, triggering widespread rebel looting followed by brutal anti-balaka militia reprisals and UN intervention."
-          }
-        ]
       }
     },
     {
@@ -1133,20 +895,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Within forty-eight hours of December 10, 2024, Israel reduced Syria's Soviet-era navy to smoking wrecks in Latakia and hollowed out airfields built over five decades. By holding forward positions on Mount Hermon alongside strict southern deployment bans into 2026, Operation Arrow of Bashan permanently redrew military realities across post-Assad Syria.",
-        faqs: [
-          {
-            question: "What was Operation Arrow of Bashan on December 9 and 10, 2024?",
-            answer: "It was a large-scale Israeli Navy and Air Force campaign launched right after Bashar al-Assad's fall to destroy Syrian missile boats at Latakia alongside airfields and heavy weapon depots."
-          },
-          {
-            question: "How many Syrian naval ships were struck in Latakia and Al-Bayda?",
-            answer: "Israeli military statements and satellite imagery indicated roughly fifteen former Syrian Navy vessels, including Osa II-class missile boats armed with anti-ship missiles, were destroyed at port piers."
-          },
-          {
-            question: "What happened in the Golan Heights buffer zone during the December 2024 campaign?",
-            answer: "Israeli ground units crossed the 1974 UNDOF disengagement line into Quneitra and occupied the Syrian-side summit of Mount Hermon, establishing forward military posts into 2026."
-          }
-        ]
       }
     }
   ],
@@ -1198,20 +946,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When Lawrence of Arabia finished its initial 1963 theatrical run after sweeping seven Oscars, Columbia Pictures owned one of postwar cinema's most durable prestige hits. Decades after its December 10, 1962 royal unveiling in London, Steven Spielberg alongside Martin Scorsese cited David Lean's widescreen craftsmanship as the spark behind their own filmmaking careers.",
-        faqs: [
-          {
-            question: "Who attended the December 10, 1962 world premiere of Lawrence of Arabia?",
-            answer: "Queen Elizabeth II attended the Royal World Premiere at London's Odeon Leicester Square alongside director David Lean with producer Sam Spiegel and star Peter O'Toole."
-          },
-          {
-            question: "Where was Lawrence of Arabia filmed for its desert scenes?",
-            answer: "Production shot extensively across Wadi Rum in Jordan before completing additional urban and railway sequences in southern Spain and Morocco."
-          },
-          {
-            question: "How many Academy Awards did Lawrence of Arabia win?",
-            answer: "Out of ten nominations at the 1963 Oscars, the film won seven awards including Best Picture alongside Best Director with Best Cinematography and Best Original Score."
-          }
-        ]
       }
     },
     {
@@ -1261,20 +995,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When Universal wrapped winter bookings in early 1983 with over thirty million dollars earned against a nine-million-dollar budget, Alan J. Pakula proved mature literary tragedy could thrive inside mainstream theaters. Four decades after December 10, 1982, Meryl Streep's performance remains a staple conservatory study across international film schools.",
-        faqs: [
-          {
-            question: "Whose novel inspired Alan J. Pakula's 1982 film Sophie's Choice?",
-            answer: "Pakula wrote and directed his screenplay directly from American novelist William Styron's bestselling 1979 book of the same title."
-          },
-          {
-            question: "Which actor made his feature film debut in Sophie's Choice?",
-            answer: "Stage actor Kevin Kline made his feature film debut portraying Nathan Landau opposite Meryl Streep and Peter MacNicol."
-          },
-          {
-            question: "How did Sophie's Choice perform at the 1983 Academy Awards?",
-            answer: "The film received five Oscar nominations including Best Adapted Screenplay and Best Cinematography, with Meryl Streep winning Best Actress."
-          }
-        ]
       }
     },
     {
@@ -1324,20 +1044,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When New Line Cinema tallied nearly nine hundred million dollars worldwide alongside four Academy Awards in spring 2002, Shaye's unprecedented back-to-back production gamble stood completely vindicated. After debuting in London on December 10, 2001, The Fellowship of the Ring reshaped studio franchise architecture across twenty-first-century Hollywood.",
-        faqs: [
-          {
-            question: "Where did The Fellowship of the Ring hold its world premiere?",
-            answer: "The film held its world premiere on December 10, 2001 at the Odeon Leicester Square cinema in London before wide international release later that month."
-          },
-          {
-            question: "How much did The Fellowship of the Ring earn at the global box office?",
-            answer: "Produced for roughly ninety-three million dollars as part of a simultaneous trilogy shoot, it earned roughly 897.5 million dollars worldwide including re-releases."
-          },
-          {
-            question: "How many Academy Awards did The Fellowship of the Ring win?",
-            answer: "Out of thirteen Oscar nominations in 2002, the picture won four awards for Best Cinematography alongside Best Makeup with Best Original Score and Best Visual Effects."
-          }
-        ]
       }
     },
     {
@@ -1387,20 +1093,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "After opening to stunned London reviewers on December 10, 2009 and climbing above 2.92 billion dollars worldwide, Avatar permanently pushed cinema projection away from celluloid prints toward digital 3D exhibition. Through subsequent hits The Way of Water in 2022 and Fire and Ash in December 2025, Cameron's Pandora saga sustained one of modern Hollywood's largest theatrical empires.",
-        faqs: [
-          {
-            question: "Where did James Cameron's Avatar hold its world premiere?",
-            answer: "Avatar held its world premiere on December 10, 2009 at the Odeon Leicester Square in London before launching in international theaters one week later."
-          },
-          {
-            question: "How much did Avatar earn at the worldwide box office?",
-            answer: "Avatar became the first motion picture to pass two billion dollars worldwide and reached roughly 2.924 billion dollars globally across original and subsequent theatrical releases."
-          },
-          {
-            question: "Who played the Na'vi and human lead characters in Avatar?",
-            answer: "Sam Worthington starred as Jake Sully alongside Zoe Saldaña as Neytiri, with Sigourney Weaver playing Dr. Grace Augustine and Stephen Lang portraying Colonel Quaritch."
-          }
-        ]
       }
     },
     {
@@ -1450,20 +1142,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "By closing after twenty carefully plotted episodes in February 2019 rather than stretching into formulaic filler, Counterpart left behind a self-contained two-season espionage puzzle centered on Simmons's dual performance. Long after its surprise December 10, 2017 post-Outlander sneak preview, the series continued drawing new streaming audiences drawn to its quiet Berlin paranoia.",
-        faqs: [
-          {
-            question: "Why did Starz air Counterpart early on December 10, 2017?",
-            answer: "Starz broadcast the pilot episode as a surprise sneak preview right after the Season 3 finale of Outlander to introduce viewers ahead of the regular January 21, 2018 premiere."
-          },
-          {
-            question: "What characters did J. K. Simmons play in Counterpart?",
-            answer: "J. K. Simmons portrayed two parallel-universe versions of the same Berlin intelligence worker named Howard Silk: a mild-mannered Alpha clerk and a ruthless Prime field operative."
-          },
-          {
-            question: "How many seasons did Counterpart run on Starz?",
-            answer: "Counterpart ran for two seasons totaling twenty episodes between December 2017 and February 2019 before Starz opted not to renew the series."
-          }
-        ]
       }
     }
   ],
@@ -1515,20 +1193,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Once Dereham and Culpeper died at Tyburn on December 10, 1541, Parliament closed every legal defense left to Henry VIII's young queen through an Act of Attainder. Catherine Howard followed both men to the block two months later on February 13, 1542, reshaping Tudor succession law around treasonable royal marriage.",
-        faqs: [
-          {
-            question: "Why were Thomas Culpeper and Francis Dereham executed on December 10, 1541?",
-            answer: "A Guildhall court convicted both courtiers of high treason after royal councilors uncovered Francis Dereham's pre-marital affair with Queen Catherine Howard and Thomas Culpeper's secret meetings during her marriage."
-          },
-          {
-            question: "How did Culpeper's execution differ from Dereham's at Tyburn?",
-            answer: "Because Culpeper had been a favored Privy Chamber gentleman, King Henry VIII commuted his hanging alongside drawing and quartering to beheading, whereas Dereham suffered the full traitor's sentence."
-          },
-          {
-            question: "What happened to Queen Catherine Howard after the December 10 executions?",
-            answer: "Parliament passed a Bill of Attainder condemning Catherine Howard and Jane Boleyn, leading to both women's execution by beheading inside the Tower of London on February 13, 1542."
-          }
-        ]
       }
     },
     {
@@ -1578,20 +1242,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When Japan's criminal statute of limitations expired at midnight on December 10, 1975, Tokyo detectives closed the largest manhunt in national policing history without charging a single suspect. Half a century later, none of the 294.3 million yen stolen outside Fuchū Prison was ever traced into circulation.",
-        faqs: [
-          {
-            question: "How much money was stolen in the 1968 Tokyo robbery near Fuchū Prison?",
-            answer: "The lone disguised perpetrator drove off with 294,307,500 yen in cash intended for year-end worker bonuses at Toshiba's Fuchū manufacturing complex."
-          },
-          {
-            question: "How did the thief convince bank clerks to abandon their cash car?",
-            answer: "Disguised as a traffic policeman, he warned them their branch manager's house had been bombed and lit a smoke flare underneath their car, causing all four clerks to flee."
-          },
-          {
-            question: "Was anyone ever arrested for the December 10, 1968 robbery?",
-            answer: "No culprit was ever charged; Japan's seven-year criminal statute of limitations expired permanently on December 10, 1975 despite over 170,000 investigators working the case."
-          }
-        ]
       }
     },
     {
@@ -1641,20 +1291,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Intended by martial law commanders to extinguish organized dissent, the arrests following December 10, 1979 instead forged the leadership core of Taiwan's Democratic Progressive Party. Within eight years of Kaohsiung's Human Rights Day clashes, Taipei ended martial law and moved steadily toward competitive presidential elections.",
-        faqs: [
-          {
-            question: "What triggered the December 10, 1979 Kaohsiung Incident in Taiwan?",
-            answer: "Violence broke out when martial law riot police blocked thousands of Formosa Magazine activists marching peacefully to demand democratic reforms on International Human Rights Day."
-          },
-          {
-            question: "Who were the Kaohsiung Eight tried after the December 1979 rally?",
-            answer: "They were eight prominent Dangwai leaders (including Shih Ming-teh alongside Huang Hsin-chieh and Lu Hsiu-lien) tried on sedition charges by a military court in spring 1980."
-          },
-          {
-            question: "How did the Kaohsiung Incident affect Taiwan's political future?",
-            answer: "Public trials generated widespread sympathy for the democracy movement, inspiring defense lawyers like Chen Shui-bian to build the Democratic Progressive Party ahead of martial law ending in 1987."
-          }
-        ]
       }
     },
     {
@@ -1704,20 +1340,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Under life imprisonment without parole inside Texas state prison following Governor Greg Abbott's rare February 2018 commutation, Bart Whitaker remained separated permanently from society yet alive solely through his father's relentless clemency campaign. Fifteen years after the December 10, 2003 Sugar Land shootings destroyed the family home, Texas capital clemency law recorded one of its most unusual pardons-board reversals.",
-        faqs: [
-          {
-            question: "Who carried out the December 10, 2003 Sugar Land shootings?",
-            answer: "Accomplice Chris Brashear fired the fatal shots inside the Whitaker residence as part of a staged burglary plot planned by Bart Whitaker, while Steven Champagne drove the getaway car."
-          },
-          {
-            question: "Why did Bart Whitaker plot to kill his family in December 2003?",
-            answer: "Prosecutors showed Bart wanted to claim over one million dollars in family estate inheritance before his parents discovered he had forged his college enrollment and upcoming graduation."
-          },
-          {
-            question: "Why was Bart Whitaker's death sentence commuted in 2018?",
-            answer: "Surviving father Kent Whitaker waged a fourteen-year clemency campaign, persuading the Texas Board of Pardons and Paroles and Governor Greg Abbott to commute his son's sentence to life without parole."
-          }
-        ]
       }
     },
     {
@@ -1767,20 +1389,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Every December 10 since 2016, Turkish police officials alongside Beşiktaş football club supporters lay red carnations along Şehitler Tepesi beside Vodafone Arena in memory of the forty-six victims killed in forty-five seconds. Claimed by TAK amid Turkey's deadliest wave of urban terror attacks, the stadium bombings spurred sweeping internal security raids and heavy criminal convictions across Turkish courts.",
-        faqs: [
-          {
-            question: "Who carried out the December 10, 2016 twin bombings in Istanbul?",
-            answer: "The Kurdistan Freedom Hawks (TAK), a militant Kurdish nationalist splinter group, claimed responsibility the day after striking riot police outside Beşiktaş's Vodafone Arena."
-          },
-          {
-            question: "Why were casualties mostly police officers rather than football fans?",
-            answer: "The blasts detonated roughly ninety minutes after the Beşiktaş versus Bursaspor match ended, after most spectators had left, striking waiting riot-police transport buses."
-          },
-          {
-            question: "How was the Istanbul stadium bombing site commemorated afterward?",
-            answer: "Beşiktaş municipal officials renamed the surrounding plaza Şehitler Tepesi (Martyrs' Hill) and dedicated nearby 10 December Martyrs Park in honor of the forty-six victims."
-          }
-        ]
       }
     }
   ],
@@ -1832,20 +1440,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When Giulio Gatti-Casazza placed a silver wreath in Giacomo Puccini's hands on December 10, 1910, the Metropolitan Opera stepped onto equal footing with La Scala and Covent Garden as an international birthplace for new repertory. Over a century later, La fanciulla del West retains its place in opera catalogs for bold frontier orchestration and Toscanini's celebrated premiere.",
-        faqs: [
-          {
-            question: "Why was the December 10, 1910 premiere of La fanciulla del West historic?",
-            answer: "It marked the very first world premiere of a major opera ever staged at New York's Metropolitan Opera House, drawing global press coverage and dozens of curtain calls."
-          },
-          {
-            question: "Who starred in the Metropolitan Opera world premiere of La fanciulla del West?",
-            answer: "Arturo Toscanini conducted soprano Emmy Destinn as Minnie alongside tenor Enrico Caruso as Dick Johnson and baritone Pasquale Amato as Sheriff Jack Rance."
-          },
-          {
-            question: "What American play inspired Puccini's La fanciulla del West?",
-            answer: "Librettists Carlo Zangarini and Guelfo Civinini adapted the opera from playwright David Belasco's 1905 Broadway hit The Girl of the Golden West."
-          }
-        ]
       }
     },
     {
@@ -1895,20 +1489,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When George D. Hay handed the microphone to DeFord Bailey on December 10, 1927 under the newly minted Grand Ole Opry banner, he gave southern string music a permanent national identity. Nearly a century later, the Saturday night broadcast still runs live every week in Nashville, sustaining America's longest-running radio tradition.",
-        faqs: [
-          {
-            question: "How did the Grand Ole Opry get its name on December 10, 1927?",
-            answer: "After conductor Walter Damrosch's classical NBC broadcast ended, WSM announcer George D. Hay joked that listeners had heard Grand Opera and would next hear the Grand Ole Opry."
-          },
-          {
-            question: "Who performed right after George D. Hay coined the Grand Ole Opry name?",
-            answer: "African American harmonica player DeFord Bailey followed Hay's introduction by performing his signature train imitation instrumental \"Pan American Blues.\""
-          },
-          {
-            question: "When did the Grand Ole Opry move into Nashville's Ryman Auditorium?",
-            answer: "After outgrowing studio auditoriums and neighborhood halls, the weekly broadcast moved into downtown Nashville's Ryman Auditorium in June 1943 and stayed until 1974."
-          }
-        ]
       }
     },
     {
@@ -1958,20 +1538,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Victory atop the Billboard Hot 100 on December 10, 1966 turned \"Good Vibrations\" into the crowning commercial achievement of Brian Wilson's modular studio method. Even after Capitol shelved the original SMiLE sessions months later, the single permanently reshaped rock production expectations around multitrack editing and studio experimentation.",
-        faqs: [
-          {
-            question: "Why did Good Vibrations cost so much to record in 1966?",
-            answer: "Brian Wilson booked dozens of modular recording sessions across four Los Angeles studios over seven months, consuming over ninety hours of tape and top session musicians."
-          },
-          {
-            question: "What unusual instrument creates the soaring chorus sound in Good Vibrations?",
-            answer: "Musician Paul Tanner played his custom Electro-Theremin, a slide-controlled oscillator device producing smooth, eerie melodic tones across the chorus."
-          },
-          {
-            question: "Which album eventually included Good Vibrations after SMiLE was shelved?",
-            answer: "Although recorded during SMiLE preparations, the chart-topping single appeared on The Beach Boys' stripped-down September 1967 album Smiley Smile."
-          }
-        ]
       }
     },
     {
@@ -2021,20 +1587,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Even though Electric Circus peaked at number forty-seven on the Billboard 200 after its December 10, 2002 arrival, the adventurous MCA release cemented Common's reputation for fearless studio exploration. Three years later, Common paired those hard-won artistic instincts with fellow Chicago producer Kanye West on Be, scoring the biggest chart success of his career.",
-        faqs: [
-          {
-            question: "Who produced Common's experimental 2002 album Electric Circus?",
-            answer: "Members of the Soulquarians collective led production at New York's Electric Lady Studios, headed by Questlove alongside James Poyser and J Dilla, plus The Neptunes on \"Come Close.\""
-          },
-          {
-            question: "Which uncredited music legend appeared on Electric Circus?",
-            answer: "Prince contributed uncredited guitar and keyboard performances on the funk-influenced album cut \"Star * 69 (PS With Love)\" alongside credited guests like Erykah Badu and Laetitia Sadier."
-          },
-          {
-            question: "How did Electric Circus perform commercially compared with Common's earlier work?",
-            answer: "Despite warm critical reviews, its experimental rock and electronic sound peaked at number 47 on the Billboard 200, falling well short of his gold-selling 2000 release Like Water for Chocolate."
-          }
-        ]
       }
     },
     {
@@ -2084,20 +1636,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "With 119,000 first-week units at number two on the Billboard 200 following its December 10, 2021 release, Fighting Demons paired Juice WRLD's starkest unreleased recordings with HBO's Into the Abyss documentary. Beyond commercial streaming charts, the synchronized release directly amplified his mother Carmela Wallace's Live Free 999 fund supporting youth mental health and addiction counseling.",
-        faqs: [
-          {
-            question: "When and how was Juice WRLD's Fighting Demons album released?",
-            answer: "Grade A Productions and Interscope Records released Fighting Demons on December 10, 2021 as the second posthumous studio album following his death in December 2019."
-          },
-          {
-            question: "What documentary accompanied the release of Fighting Demons?",
-            answer: "The album served as a companion release to Tommy Oliver's HBO Music Box documentary Juice WRLD: Into the Abyss, which premiered on December 16, 2021."
-          },
-          {
-            question: "Which featured artists appeared on Juice WRLD's Fighting Demons?",
-            answer: "The album included posthumous collaborations with Justin Bieber on \"Wandered to LA\" alongside Suga of BTS as well as Polo G and Trippie Redd."
-          }
-        ]
       }
     }
   ],
@@ -2149,20 +1687,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Once Ed Jankowski crossed New York's goal line in the fourth quarter on December 10, 1939, Green Bay closed the NFL Championship Game's first-ever shutout victory before thirty-two thousand Wisconsin fans. With his fifth league title as Packers coach secured, Curly Lambeau proved small-city Wisconsin football could outlast New York's biggest market powerhouse.",
-        faqs: [
-          {
-            question: "Where was the December 10, 1939 NFL Championship Game played?",
-            answer: "The Green Bay Packers hosted the New York Giants at Wisconsin State Fair Park in West Allis near Milwaukee, promoted locally as the Dairy Bowl."
-          },
-          {
-            question: "What made Green Bay's 27 to 0 win over New York historic?",
-            answer: "It was the first shutout ever recorded in an official NFL Championship Game since the league launched annual title playoffs in 1933."
-          },
-          {
-            question: "How did Green Bay neutralize Giants coverage on Don Hutson?",
-            answer: "Coach Curly Lambeau used bruised star Don Hutson largely as a decoy to clear defensive backs so Arnie Herber and Cecil Isbell could hit Milt Gantenbein and Joe Laws."
-          }
-        ]
       }
     },
     {
@@ -2212,20 +1736,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When Milwaukee finished off a 120 to 104 victory inside Milwaukee Arena on December 10, 1971, Kareem Abdul-Jabbar walked off the floor holding the highest single-game scoring mark of his entire career. Across two decades collecting six championships and 38,387 regular-season points, fifty-five against Boston stood unmatched.",
-        faqs: [
-          {
-            question: "How many points did Kareem Abdul-Jabbar score on December 10, 1971?",
-            answer: "Kareem Abdul-Jabbar scored fifty-five points on twenty-three-of-thirty-six field goals and nine-of-eleven free throws alongside eighteen rebounds against the Boston Celtics."
-          },
-          {
-            question: "Did Kareem Abdul-Jabbar ever score more than 55 points in an NBA game?",
-            answer: "No; despite finishing with 38,387 regular-season career points over twenty NBA seasons, his 55-point game on December 10, 1971 remained his single-game career high."
-          },
-          {
-            question: "Which teammates helped Abdul-Jabbar beat Boston 120 to 104?",
-            answer: "Forward Bob Dandridge scored twenty-three points with nine rebounds while veteran point guard Oscar Robertson added fourteen points and ten assists."
-          }
-        ]
       }
     },
     {
@@ -2275,20 +1785,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When Steve Largent stepped onto the Meadowlands turf on December 10, 1994 to congratulate Art Monk on 178 straight games with a catch, pro football honored consistency over flash despite New York's 18 to 7 loss. Monk carried that streak to 183 games before retiring and earned Pro Football Hall of Fame induction in 2008.",
-        faqs: [
-          {
-            question: "How did Art Monk break the NFL consecutive-games catch record on December 10, 1994?",
-            answer: "On the New York Jets' very first offensive play against Detroit, Art Monk caught a five-yard pass from quarterback Boomer Esiason for his 178th straight game with a reception."
-          },
-          {
-            question: "Whose record did Art Monk break on December 10, 1994?",
-            answer: "Monk surpassed Seattle Seahawks great Steve Largent's 177-game streak; Largent, then a U.S. Congressman-elect, walked onto the field to congratulate Monk personally."
-          },
-          {
-            question: "How long did Art Monk's consecutive reception streak eventually reach?",
-            answer: "Monk extended the streak to 183 consecutive regular-season games across 1995 with Philadelphia before Jerry Rice later pushed the all-time NFL record to 274 games."
-          }
-        ]
       }
     },
     {
@@ -2338,20 +1834,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When LaDainian Tomlinson powered through Denver's defensive front three times inside Qualcomm Stadium on December 10, 2006, he buried Shaun Alexander's year-old touchdown mark before finishing at thirty-one. Earned alongside 1,815 rushing yards and the 2006 NFL MVP trophy, Tomlinson's single-season scoring record still stands unbroken.",
-        faqs: [
-          {
-            question: "Which NFL record did LaDainian Tomlinson break on December 10, 2006?",
-            answer: "Tomlinson broke the NFL single-season touchdown scoring record of twenty-eight set by Shaun Alexander in 2005, scoring his 29th alongside his 30th and 31st touchdowns against Denver."
-          },
-          {
-            question: "How many total touchdowns did LaDainian Tomlinson finish with in 2006?",
-            answer: "Tomlinson finished the 2006 regular season with thirty-one total touchdowns (twenty-eight rushing plus three receiving) and earned NFL MVP honors."
-          },
-          {
-            question: "Who played quarterback for San Diego during Tomlinson's record game against Denver?",
-            answer: "First-year starting quarterback Philip Rivers completed fifteen of twenty-three passes for 279 yards and two touchdowns in the Chargers' 48 to 20 victory."
-          }
-        ]
       }
     },
     {
@@ -2401,20 +1883,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "When the referee's whistle confirmed Morocco's 1 to 0 upset over Portugal inside Al Thumama Stadium on December 10, 2022, African and Arab football crossed into a World Cup semifinal for the first time in ninety-two years of tournament history. Four days later, Walid Regragui's side pushed France hard before completing an unforgettable fourth-place campaign in Qatar.",
-        faqs: [
-          {
-            question: "Who scored the winning goal when Morocco beat Portugal on December 10, 2022?",
-            answer: "Striker Youssef En-Nesyri headed in left-back Yahia Attiyat Allah's cross in the forty-second minute above Portugal goalkeeper Diogo Costa for the game's sole goal."
-          },
-          {
-            question: "Why was Morocco's December 10, 2022 win over Portugal historic?",
-            answer: "With its 1 to 0 victory at Doha's Al Thumama Stadium, Morocco became the first African nation and first Arab nation ever to reach a FIFA World Cup semifinal."
-          },
-          {
-            question: "What happened to Morocco after eliminating Portugal in the quarterfinals?",
-            answer: "Without suspended substitute Walid Cheddira after his late red card, Morocco lost 2 to 0 to defending champion France in the December 14 semifinal and finished fourth."
-          }
-        ]
       }
     }
   ],
@@ -2466,20 +1934,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Born on December 10, 1805 in coastal Newburyport, William Lloyd Garrison turned a cramped Boston printing press into thirty-five years of uncompromising pressure against American chattel slavery. Once the Thirteenth Amendment took effect in December 1865, he closed The Liberator cleanly and redirected his remaining years toward women's suffrage and civil equality before his 1879 death.",
-        faqs: [
-          {
-            question: "When and why did William Lloyd Garrison found The Liberator?",
-            answer: "Garrison launched The Liberator in Boston on January 1, 1831 to demand immediate, uncompensated emancipation of enslaved Americans instead of gradual abolition or overseas colonization."
-          },
-          {
-            question: "Why did William Lloyd Garrison burn the U.S. Constitution in 1854?",
-            answer: "On July 4, 1854 in Framingham, Massachusetts, Garrison burned the Fugitive Slave Act and the Constitution because he believed federal protections for slavery corrupted the Union."
-          },
-          {
-            question: "When did William Lloyd Garrison stop publishing The Liberator?",
-            answer: "He printed the final issue on December 29, 1865 immediately after ratification of the Thirteenth Amendment outlawed slavery across the United States."
-          }
-        ]
       }
     },
     {
@@ -2529,20 +1983,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Born in London on December 10, 1815, Ada Lovelace transformed a French lecture summary into Note G's algorithmic blueprint and a clear vision of symbolic computing long before electronic circuits existed. Buried beside Lord Byron in Hucknall in 1852, she remains recognized globally through the Ada language and annual Ada Lovelace Day tributes.",
-        faqs: [
-          {
-            question: "Why is Ada Lovelace considered the first computer programmer?",
-            answer: "In her 1843 Note G commentary on Charles Babbage's Analytical Engine, Lovelace published a detailed step-by-step sequence using loops and variables to compute Bernoulli numbers."
-          },
-          {
-            question: "How did Ada Lovelace envision computers going beyond numbers?",
-            answer: "In Note A of her 1843 Scientific Memoirs paper, she wrote that a machine handling symbolic rules could compose scientific music or manipulate non-numerical patterns."
-          },
-          {
-            question: "Who introduced Ada Lovelace to Charles Babbage?",
-            answer: "Scottish mathematician and astronomer Mary Somerville mentored young Ada and hosted intellectual circles connecting her to Charles Babbage's calculating engines in 1833 and 1834."
-          }
-        ]
       }
     },
     {
@@ -2592,20 +2032,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Born on December 10, 1822 in Liège before spending half a century at Parisian keyboards, César Franck forged late-Romantic French symphonic language primarily inside Sainte-Clotilde's organ loft. Months after his April 1890 String Quartet triumph, he died in Paris after finishing the Trois Chorals, remembered widely for his Symphony in D minor and Violin Sonata.",
-        faqs: [
-          {
-            question: "Where did César Franck serve as church organist for over thirty years?",
-            answer: "In 1858, César Franck began holding the organ post at Paris's Basilica of Sainte-Clotilde, where its Aristide Cavaillé-Coll pipe organ shaped his improvisations and late symphonic harmonies."
-          },
-          {
-            question: "What are César Franck's most famous late musical compositions?",
-            answer: "Written mostly after age fifty, his major works include the Violin Sonata in A major (1886) alongside Symphony in D minor (1888), String Quartet in D major plus Trois Chorals."
-          },
-          {
-            question: "How did César Franck influence younger French composers?",
-            answer: "As Paris Conservatoire organ professor from 1872 and leader in the Société Nationale de Musique, he trained Vincent d'Indy alongside Ernest Chausson and Henri Duparc in cyclic form."
-          }
-        ]
       }
     },
     {
@@ -2655,20 +2081,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Born on December 10, 1830 inside the Amherst Homestead, Emily Dickinson spent quiet decades assembling forty hand-stitched booklets containing nearly 1,800 poems far ahead of Victorian print taste. Once Lavinia unlocked her manuscripts after Emily's May 1886 death and Thomas H. Johnson restored original texts in 1955, Dickinson gained universal standing alongside Walt Whitman at the center of American poetry.",
-        faqs: [
-          {
-            question: "How many poems did Emily Dickinson publish during her lifetime?",
-            answer: "Roughly ten of her nearly 1,800 poems reached print during her lifetime, almost always anonymously in newspapers like the Springfield Republican with editors altering her punctuation."
-          },
-          {
-            question: "How were Emily Dickinson's poems discovered after her death in 1886?",
-            answer: "Her sister Lavinia found forty hand-sewn manuscript booklets plus loose sheets inside a locked chest, then enlisted Mabel Loomis Todd and Thomas Wentworth Higginson to edit the 1890 volume."
-          },
-          {
-            question: "Why was Thomas H. Johnson's 1955 edition of Emily Dickinson important?",
-            answer: "Johnson's three-volume 1955 variorum was the first complete edition publishing all 1,775 known poems while restoring Dickinson's original dashes alongside slant rhymes and capitalization."
-          }
-        ]
       }
     },
     {
@@ -2718,20 +2130,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Born in Adams Center, New York on December 10, 1851, Melvil Dewey permanently organized modern public libraries through his 1876 decimal catalog alongside the School of Library Economy and the American Library Association. Yet even as millions still browse shelves labeled by his numbered system, the association voted in 2019 to remove his name from its flagship medal over his documented exclusion and harassment record.",
-        faqs: [
-          {
-            question: "When and where did Melvil Dewey publish the Dewey Decimal system?",
-            answer: "Dewey published his forty-four-page decimal subject classification pamphlet in 1876 based on cataloging work developed inside Amherst College's library."
-          },
-          {
-            question: "Why was Melvil Dewey forced to resign as New York State Librarian in 1906?",
-            answer: "Public petitions condemned antisemitic and discriminatory membership bans at his Lake Placid Club, prompting Board of Regents pressure alongside separate ALA misconduct complaints."
-          },
-          {
-            question: "What happened to the Melvil Dewey Medal in 2019?",
-            answer: "In June 2019, the American Library Association Council voted to rename the award the ALA Medal of Excellence due to Dewey's documented racism alongside antisemitism and sexual harassment."
-          }
-        ]
       }
     },
     {
@@ -2781,20 +2179,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Born on December 10, 1957 in Chicago before spending his twenties digging utility trenches for Peoples Gas, Michael Clarke Duncan transformed late-blooming screen presence into an Oscar-nominated turn in The Green Mile. After his death in Los Angeles on September 3, 2012 at age fifty-four, his performance as John Coffey endures among modern cinema's most memorable supporting turns.",
-        faqs: [
-          {
-            question: "How did Michael Clarke Duncan land the role of John Coffey in The Green Mile?",
-            answer: "After befriending him on the 1998 set of Armageddon, co-star Bruce Willis personally recommended Duncan to writer-director Frank Darabont for the 1999 Stephen King adaptation."
-          },
-          {
-            question: "What jobs did Michael Clarke Duncan work before becoming an actor?",
-            answer: "After leaving Alcorn State University to help his ill mother, Duncan dug ditches for Peoples Gas in Chicago and worked as a Los Angeles bouncer and celebrity bodyguard."
-          },
-          {
-            question: "What awards did Michael Clarke Duncan earn for The Green Mile?",
-            answer: "His performance opposite Tom Hanks earned Best Supporting Actor nominations at the Academy Awards alongside the Golden Globes and Screen Actors Guild Awards."
-          }
-        ]
       }
     }
   ],
@@ -2846,20 +2230,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Born in Belfast on December 10, 1960 before growing up in Reading, Sir Kenneth Branagh built a career spanning classical theater alongside Shakespearean cinema and studio filmmaking. After directing Henry V and serving nearly a decade as RADA president, he won his first Academy Award for writing the semi-autobiographical drama Belfast.",
-        faqs: [
-          {
-            question: "Which film finally won Kenneth Branagh his first Academy Award?",
-            answer: "Branagh won the Academy Award for Best Original Screenplay in March 2022 for Belfast (2021), his semi-autobiographical drama set in 1969 Northern Ireland."
-          },
-          {
-            question: "What theater company did Kenneth Branagh co-found in 1987?",
-            answer: "Alongside producer David Parfitt, Branagh co-founded the Renaissance Theatre Company, an actor-managed ensemble dedicated to fresh, accessible classical stagings."
-          },
-          {
-            question: "Which Agatha Christie detective has Kenneth Branagh directed and portrayed?",
-            answer: "He directed and starred as Belgian detective Hercule Poirot across Murder on the Orient Express (2017), Death on the Nile (2022), plus A Haunting in Venice (2023)."
-          }
-        ]
       }
     },
     {
@@ -2909,20 +2279,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Born in New York City on December 10, 1964, Bobby Flay turned early training under Jonathan Waxman and French Culinary Institute instruction into a nationwide restaurant and broadcast portfolio. Decades after opening Mesa Grill in 1991, he remains a central fixture of American culinary television and Las Vegas dining.",
-        faqs: [
-          {
-            question: "Where did Bobby Flay receive his formal culinary education?",
-            answer: "After restaurateur Jonathan Waxman spotted his talent at Jams, Flay attended the French Culinary Institute in New York City, graduating in its inaugural 1984 class."
-          },
-          {
-            question: "What was the flagship restaurant that launched Bobby Flay's fame?",
-            answer: "Flay opened Southwestern restaurant Mesa Grill along Fifth Avenue in Manhattan in January 1991 with partner Jerome Kretchmer, later adding locations in Las Vegas and the Bahamas."
-          },
-          {
-            question: "How did Beat Bobby Flay work as a television competition?",
-            answer: "First aired in 2013, the Food Network format matched two chefs in an opening round before the winner faced Flay directly cooking the challenger's own signature dish."
-          }
-        ]
       }
     },
     {
@@ -2972,20 +2328,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Born in Michigan on December 10, 1974, Meg White first sat behind a drum kit in 1997 without prior training before powering four Grammy wins with The White Stripes. Even after choosing quiet private life following the duo's 2011 breakup, her driving rhythm on Seven Nation Army secured her 2025 Rock and Roll Hall of Fame induction.",
-        faqs: [
-          {
-            question: "How many Grammy Awards did Meg White win with The White Stripes?",
-            answer: "Together with Jack White, she won four Grammy Awards out of eight nominations, spanning Best Alternative Music Album three times alongside Best Rock Song for Seven Nation Army."
-          },
-          {
-            question: "Why did The White Stripes stop touring in 2007 before breaking up in 2011?",
-            answer: "The duo canceled autumn 2007 tour dates because Meg White experienced acute anxiety, and after one 2009 television finale they formally disbanded in February 2011."
-          },
-          {
-            question: "Did Meg White attend The White Stripes' 2025 Rock and Roll Hall of Fame ceremony?",
-            answer: "No, she remained out of the public eye as she had since 2011, while Jack White accepted the induction in Los Angeles and relayed her thanks."
-          }
-        ]
       }
     },
     {
@@ -3035,20 +2377,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Born in Philadelphia on December 10, 1980, Sarah Chang turned an eight-year-old New York Philharmonic audition before Zubin Mehta into decades of international solo concerts. Equipped with Dorothy DeLay's Juilliard training alongside a 1999 Avery Fisher Prize and an extensive EMI Classics catalog, she bridged child-prodigy acclaim into lasting concert maturity.",
-        faqs: [
-          {
-            question: "How old was Sarah Chang when she debuted with the New York Philharmonic?",
-            answer: "She was eight years old in 1989 when conductor Zubin Mehta auditioned her and invited her to perform Paganini's Violin Concerto No. 1 with the orchestra."
-          },
-          {
-            question: "Who was Sarah Chang's longtime violin teacher at The Juilliard School?",
-            answer: "Chang studied for years at Juilliard under legendary violin pedagogue Dorothy DeLay, graduating from the conservatory's undergraduate program in 1999."
-          },
-          {
-            question: "What major American classical music award did Sarah Chang win in 1999?",
-            answer: "In 1999 she received the prestigious Avery Fisher Prize after having previously won an Avery Fisher Career Grant early in her teenage years."
-          }
-        ]
       }
     },
     {
@@ -3098,20 +2426,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Born in Brest on December 10, 1987 before maturing at Buenos Aires's River Plate, Gonzalo Higuaín collected domestic titles at Real Madrid and Juventus while shattering Gunnar Nordahl's sixty-six-year Serie A scoring record at Napoli. His late 2024 return to Inter Miami as a Player Development Coach extended his lasting influence on modern attacking football.",
-        faqs: [
-          {
-            question: "Why was Gonzalo Higuaín born in France despite playing for Argentina?",
-            answer: "He was born in Brest, France in December 1987 because his Argentine footballer father Jorge Higuaín was playing club football there for Stade Brestois at the time."
-          },
-          {
-            question: "What Italian league record did Gonzalo Higuaín break with Napoli?",
-            answer: "In the 2015-16 Serie A season he scored 36 goals in 35 matches, breaking Gunnar Nordahl's 1949-50 single-season scoring record of 35 goals."
-          },
-          {
-            question: "Which MLS club did Gonzalo Higuaín retire with before returning as a coach?",
-            answer: "He finished his playing career with Inter Miami in October 2022 after netting 29 goals and returned to the club as a Player Development Coach in late 2024."
-          }
-        ]
       }
     },
     {
@@ -3161,20 +2475,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Born in Ames, Iowa on December 10, 1996 before growing up in Athens, Ohio, Joe Burrow turned a graduate transfer between Ohio State and LSU into a 60-touchdown Heisman Trophy campaign. Selected first overall by the Cincinnati Bengals in 2020, he brought Super Bowl contention back to Ohio alongside franchise passing records and two NFL Comeback Player awards.",
-        faqs: [
-          {
-            question: "Why did Joe Burrow leave Ohio State for LSU in 2018?",
-            answer: "After graduating early in three years at Ohio State and losing the 2018 spring quarterback battle to Dwayne Haskins, Burrow used graduate transfer eligibility to join LSU for two starting seasons."
-          },
-          {
-            question: "How many touchdown passes did Joe Burrow throw during LSU's 2019 title season?",
-            answer: "He threw 60 touchdown passes alongside 5,671 passing yards while leading LSU to a 15-0 record and winning the 2019 Heisman Trophy."
-          },
-          {
-            question: "Which rare NFL honor has Joe Burrow won twice with the Cincinnati Bengals?",
-            answer: "Burrow won AP NFL Comeback Player of the Year twice, first after his 2020 knee injury in 2021 and again after 2023 wrist surgery in 2024."
-          }
-        ]
       }
     }
   ],
@@ -3226,20 +2526,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Alfred Nobel died in Sanremo on December 10, 1896 after patenting 355 inventions spanning dynamite and synthetic smokeless propellants. Five years to the day after his passing, the first Nobel Prizes were awarded in Stockholm and Christiania on December 10, 1901, fulfilling the final Paris will executed with executor Ragnar Sohlman's perseverance.",
-        faqs: [
-          {
-            question: "Where did Alfred Nobel die on December 10, 1896?",
-            answer: "He died of a cerebral hemorrhage at age sixty-three inside his coastal villa Mio Nido in Sanremo, Italy, before his body was returned to Stockholm for burial."
-          },
-          {
-            question: "How did Alfred Nobel stabilize nitroglycerin into dynamite in 1867?",
-            answer: "He absorbed volatile liquid nitroglycerin into diatomaceous earth called kieselguhr, creating a safe moldable paste ignited cleanly by a separate blasting cap."
-          },
-          {
-            question: "When were the first Nobel Prizes officially awarded after Alfred Nobel's death?",
-            answer: "After legal settlements led by executor Ragnar Sohlman concluded, the first Nobel Prizes were presented on December 10, 1901, marking the fifth anniversary of Nobel's death."
-          }
-        ]
       }
     },
     {
@@ -3289,20 +2575,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Charles Rennie Mackintosh died in London on December 10, 1928, leaving scarcely eighty-eight pounds in savings after years painting quiet Mediterranean watercolors in Port-Vendres. Though 2014 and 2018 blazes scarred the Glasgow School of Art, his surviving Willow Tea Rooms and steel-shielded Hill House preserve his decisive place in twentieth-century design.",
-        faqs: [
-          {
-            question: "What architectural works are considered Charles Rennie Mackintosh's greatest triumphs?",
-            answer: "His chief architectural monuments are the Glasgow School of Art (built in stages between 1897 and 1909) alongside The Hill House in Helensburgh and Glasgow's Willow Tea Rooms."
-          },
-          {
-            question: "Why did Charles Rennie Mackintosh stop practicing architecture in 1923?",
-            answer: "Repeated rejections by conservative British clients and years of financial hardship drove him to leave architectural practice behind and paint watercolors in Port-Vendres, France."
-          },
-          {
-            question: "Where were Charles Rennie Mackintosh's ashes scattered after his 1928 cremation?",
-            answer: "After cremation at Golders Green in London, his widow Margaret Macdonald took his ashes back to Port-Vendres in southern France and scattered them at sea in May 1929."
-          }
-        ]
       }
     },
     {
@@ -3352,20 +2624,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Luigi Pirandello died in Rome on December 10, 1936, insisting in his final will on an unceremonious hearse without officials or speeches. Over a decade after his cremation, his ashes returned to Agrigento's coastal pines near his birthplace, leaving modern theater permanently altered by Six Characters in Search of an Author and Henry IV.",
-        faqs: [
-          {
-            question: "What 1903 family disaster altered Luigi Pirandello's life and writing?",
-            answer: "A mine flood ruined his father's Sicilian sulfur pit in 1903, wiping out the family fortune and triggering his wife Antonietta's severe mental breakdown while inspiring The Late Mattia Pascal."
-          },
-          {
-            question: "How did Rome audiences react to the 1921 premiere of Six Characters in Search of an Author?",
-            answer: "Audience members at Rome's Teatro Valle shouted insults and brawled in the aisles over its unconventional bare-stage premise before subsequent productions won international acclaim."
-          },
-          {
-            question: "What unusual instructions did Luigi Pirandello leave for his funeral?",
-            answer: "His will demanded zero religious ceremony alongside zero mourners or speeches plus secret cremation and burial inside a simple stone near his birthplace in Agrigento, Sicily."
-          }
-        ]
       }
     },
     {
@@ -3415,20 +2673,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Otis Redding died at age twenty-six in Lake Monona outside Madison, Wisconsin on December 10, 1967, leaving behind an unfinished vocal placeholder that became a timeless whistle fade. Buried at his Big O Ranch in Georgia, he achieved historic crossover immortality three months later when Dock of the Bay became America's first posthumous Billboard Hot 100 number one.",
-        faqs: [
-          {
-            question: "What caused Otis Redding's death on December 10, 1967?",
-            answer: "His twin-engine Beechcraft H18 plane crashed into freezing Lake Monona while approaching Madison, Wisconsin in foggy weather ahead of a scheduled university concert."
-          },
-          {
-            question: "When did Otis Redding record (Sittin' On) The Dock of the Bay?",
-            answer: "He cut the song alongside co-writer Steve Cropper at Stax Studios in Memphis on December 7, 1967, just three days before the fatal plane crash."
-          },
-          {
-            question: "Who survived the 1967 Lake Monona plane crash alongside Otis Redding?",
-            answer: "Out of eight passengers and crew aboard, Bar-Kays trumpeter Ben Cauley was the sole survivor after clinging to a floating seat cushion until rescuers arrived."
-          }
-        ]
       }
     },
     {
@@ -3478,20 +2722,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Jascha Heifetz died in Los Angeles on December 10, 1987, seventy years after his Carnegie Hall debut shocked New York musicians into resetting violin standards. Recorded extensively across sixty years and honored posthumously with a 1989 Grammy Lifetime Achievement Award, his 1742 Guarneri del Gesù still rests on view inside San Francisco's Legion of Honor Museum.",
-        faqs: [
-          {
-            question: "Why was Jascha Heifetz's October 1917 Carnegie Hall debut historic?",
-            answer: "At sixteen years old, his flawless pitch alongside clean brisk tempos and restrained vibrato immediately superseded lush nineteenth-century violin habits before an audience packed with famous peers."
-          },
-          {
-            question: "Which celebrated violins did Jascha Heifetz play across his career?",
-            answer: "He played a 1714 Antonio Stradivarius known as the Dolphin before making a 1742 Guarneri del Gesù, previously owned by Ferdinand David, his lifelong concert instrument."
-          },
-          {
-            question: "Where did Jascha Heifetz teach violin after stepping back from global tours?",
-            answer: "In 1962 he began teaching masterclasses at the University of Southern California alongside longtime chamber partner and cellist Gregor Piatigorsky."
-          }
-        ]
       }
     },
     {
@@ -3541,20 +2771,6 @@ export const December10Data: DayData = {
           }
         ],
         conclusion: "Richard Pryor died of a heart attack in Encino, California on December 10, 2005, nineteen years after his 1986 multiple sclerosis diagnosis ended his peak touring era. By walking off a Las Vegas showroom in 1967 to forge unfiltered autobiographical stand-up across Live in Concert and Live on the Sunset Strip, he set the direct standard honored by the inaugural 1998 Mark Twain Prize.",
-        faqs: [
-          {
-            question: "Why did Richard Pryor walk off a Las Vegas stage in 1967?",
-            answer: "Tired of performing sanitized, crowd-pleasing routines modeled on Bill Cosby inside segregated showrooms, he walked off the Aladdin Hotel stage in September 1967 and reinvented his comedy in Berkeley."
-          },
-          {
-            question: "What illness limited Richard Pryor's final two decades of life?",
-            answer: "Diagnosed with multiple sclerosis in 1986, Pryor gradually lost mobility and vocal strength over the following nineteen years before dying of a heart attack at age sixty-five."
-          },
-          {
-            question: "What major comedy honor did Richard Pryor receive first in 1998?",
-            answer: "In October 1998 the John F. Kennedy Center named Pryor the inaugural winner of the Mark Twain Prize for American Humor."
-          }
-        ]
       }
     }
   ],

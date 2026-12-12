@@ -62,20 +62,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Apollo 17 did not spark an immediate return to deep space; NASA shifted budgets toward Skylab and the Earth-orbital Space Shuttle while Eugene Cernan remained the last human being to walk on the Moon for more than half a century. Those preserved glass beads and deep core tubes gathered after the December 7, 1972 night launch nevertheless kept lunar science active for three generations of planetary researchers.",
-        faqs: [
-          {
-            question: "Who flew aboard Apollo 17 when it launched on December 7, 1972?",
-            answer: "Commander Eugene A. Cernan led the mission alongside Command Module Pilot Ronald E. Evans and Harvard-trained geologist Harrison H. Schmitt."
-          },
-          {
-            question: "Why did NASA delay the Apollo 17 launch into December 7, 1972?",
-            answer: "A hardware fault inside the Terminal Countdown Sequencer prevented automatic pressurization of the third-stage liquid oxygen tank at T-minus 30 seconds, forcing a 2-hour-40-minute hold until 12:33 a.m. EST."
-          },
-          {
-            question: "How much lunar material did Apollo 17 return to Earth?",
-            answer: "Cernan and Schmitt collected 254 pounds (115 kilograms) of rock and soil samples across three moonwalks, setting an Apollo record."
-          }
-        ]
       }
     },
     {
@@ -127,20 +113,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Less than six months after Pearl Harbor burned, repaired American carriers crippled Nagumo's carrier fleet at the Battle of Midway in June 1942. Within three years, industrial mobilization launched after December 7, 1941 carried Allied fleets across the central Pacific to Tokyo Bay, where Admiral Chester Nimitz accepted Japan's formal surrender aboard USS Missouri in September 1945.",
-        faqs: [
-          {
-            question: "How many Americans died during the Pearl Harbor attack on December 7, 1941?",
-            answer: "A total of 2,403 Americans died in the attack (2,335 military personnel and 68 civilians), including 1,177 crewmen aboard the battleship USS Arizona."
-          },
-          {
-            question: "Why were no U.S. aircraft carriers destroyed at Pearl Harbor?",
-            answer: "All three Pacific Fleet aircraft carriers assigned to Pearl Harbor were away on December 7: Enterprise and Lexington were ferrying aircraft in the Pacific, and Saratoga was in California."
-          },
-          {
-            question: "Why did Admiral Nagumo decline to order a third air strike?",
-            answer: "Nagumo feared rising American ground fire and worried that surviving U.S. aircraft carriers nearby might counterattack his fleet if he delayed withdrawal, sparing Pearl Harbor's fuel tanks and drydocks."
-          }
-        ]
       }
     },
     {
@@ -192,20 +164,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Delaware's unanimous vote on December 7, 1787 converted small-state anxieties over large-state tariffs into an enthusiastic federal alliance, launching a ratification wave that brought the United States Constitution into force within seven months and preserved equal state Senate power permanently.",
-        faqs: [
-          {
-            question: "Who presided over Delaware's constitutional ratifying convention?",
-            answer: "James Latimer of New Castle County served as president of the thirty-member convention in Dover, while Thomas Collins served concurrently as Delaware's state governor."
-          },
-          {
-            question: "Where did Delaware delegates meet to vote on December 7, 1787?",
-            answer: "Delegates gathered inside Battell's Tavern, also called the Golden Fleece Tavern, located beside Dover Green in Delaware's capital."
-          },
-          {
-            question: "Why did Delaware support ratifying the U.S. Constitution so rapidly?",
-            answer: "Equal representation of two senators per state protected small states in Congress, and federal control over interstate trade shielded Delaware commerce from tariffs imposed by larger neighbors."
-          }
-        ]
       }
     },
     {
@@ -256,20 +214,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Cabinet ministers issued the relocation decree amid collapsing mainland front lines on December 7, 1949, preserving Republic of China governance on Taiwan for more than seven decades and converting a temporary wartime refuge into a prosperous self-governing democracy at the center of Indo-Pacific security politics.",
-        faqs: [
-          {
-            question: "Which city served as the Nationalist seat just before the move to Taipei?",
-            answer: "The Executive Yuan convened in Chengdu, Sichuan Province on December 7, 1949 to order the transfer of central ministries to Taipei, while naming Xichang as a mainland military post."
-          },
-          {
-            question: "Who signed or directed the December 7, 1949 relocation order in Chengdu?",
-            answer: "Premier Yan Xishan led the emergency Executive Yuan cabinet meeting issuing the move to Taipei while Acting President Li Zongren was in the United States and Chiang Kai-shek directed military operations."
-          },
-          {
-            question: "What historical treasures were transported to Taipei alongside the Nationalist retreat?",
-            answer: "Naval ships and planes moved China's central bank gold reserves and nearly three thousand crates of imperial artwork and manuscripts now displayed at Taipei's National Palace Museum."
-          }
-        ]
       }
     },
     {
@@ -319,20 +263,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Thousands of same-sex couples wed legally across Australian registry offices and beachside venues throughout 2018 under the statute passed on December 7, 2017, while federal lawmakers later revisited broader religious discrimination bills in subsequent parliaments without disturbing the settled civil definition of marriage.",
-        faqs: [
-          {
-            question: "What triggered the December 7, 2017 parliamentary vote in Australia?",
-            answer: "Lawmakers acted right after the Australian Marriage Law Postal Survey, in which 61.6 percent of nearly 12.73 million participating Australians voted in favor of marriage equality."
-          },
-          {
-            question: "Which four MPs opposed the final bill in the House of Representatives?",
-            answer: "Only four members stood opposing final passage (Bob Katter and Keith Pitt alongside Russell Broadbent plus David Littleproud), fewer than the five required to force a formal roll-call division."
-          },
-          {
-            question: "When did the first legal same-sex marriages happen under the new Australian law?",
-            answer: "Royal assent on December 8 brought the law into force on December 9, 2017; after the standard one-month waiting period, most weddings began January 9, 2018, alongside earlier compassionate waivers."
-          }
-        ]
       }
     },
     {
@@ -382,20 +312,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Notre-Dame Cathedral reopened on December 7, 2024 inside President Macron's ambitious five-year window and resumed daily worship while remaining funds out of the 846-million-euro global endowment financed continuing exterior stonework and sacristy repairs across Île de la Cité.",
-        faqs: [
-          {
-            question: "How much did the restoration of Notre-Dame Cathedral cost?",
-            answer: "Core reconstruction ahead of the December 7, 2024 reopening cost roughly 700 million euros out of 846 million euros pledged by 340,000 donors across 150 countries, leaving funds for remaining exterior repairs."
-          },
-          {
-            question: "Why were parts of the December 7, 2024 reopening moved indoors?",
-            answer: "Severe gusting winds tied to Storm Darragh prompted Paris authorities and diocese planners to move opening speeches out of the open square inside the cathedral nave."
-          },
-          {
-            question: "How many oak trees were used to rebuild Notre-Dame's roof and spire?",
-            answer: "Forestry teams harvested roughly two thousand mature French oak trees across national forests to reconstruct the medieval roof truss and Viollet-le-Duc's 315-foot spire."
-          }
-        ]
       }
     }
   ],
@@ -447,20 +363,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "More than eighteen decades after sixty-three players gathered inside the Apollo Rooms on December 7, 1842, the New York Philharmonic remains the oldest continuously operating symphony orchestra in the United States, performing Beethoven's Fifth Symphony beside contemporary commissions inside Lincoln Center's David Geffen Hall while carrying forward its founding commitment to symphonic excellence.",
-        faqs: [
-          {
-            question: "What musical piece opened the New York Philharmonic's first concert?",
-            answer: "Founder Ureli Corelli Hill opened the December 7, 1842 program by conducting Ludwig van Beethoven's Symphony No. 5 in C minor."
-          },
-          {
-            question: "Where did the Philharmonic Society of New York perform its inaugural concert?",
-            answer: "The orchestra performed inside the Apollo Rooms at 410 Broadway in lower Manhattan before roughly six hundred attendees."
-          },
-          {
-            question: "How were the sixty-three musicians paid during the 1842 inaugural season?",
-            answer: "Members formed a self-governing cooperative and pooled subscription revenues after expenses, splitting the surplus equally to earn twenty-five dollars each for the season."
-          }
-        ]
       }
     },
     {
@@ -510,20 +412,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Federal domestic resettlement offices inside Washington's health and welfare agencies grew directly out of the administrative templates tested in Miami after December 7, 1960, while Miami Dade College preserves the restored Freedom Tower on Biscayne Boulevard today as a cultural museum honoring El Refugio and Cuban exile resilience.",
-        faqs: [
-          {
-            question: "Who led the federal inspection that created the Miami refugee center?",
-            answer: "President Dwight D. Eisenhower dispatched Personal Representative Tracy S. Voorhees in November 1960; Voorhees's findings prompted a $1 million contingency grant opening the center on December 7, 1960."
-          },
-          {
-            question: "Which downtown Miami building became famous as the Cuban Refugee Center?",
-            answer: "After opening in 1960 on Northeast Second Avenue, processing expanded into the former Miami News building at 600 Biscayne Boulevard in 1962, known affectionately as the Freedom Tower."
-          },
-          {
-            question: "What services did the Cuban Emergency Refugee Center provide?",
-            answer: "It coordinated intake registration alongside U.S. Public Health Service clinics, emergency food and cash stipends, English classes alongside professional recertification loans plus flights to U.S. sponsor cities."
-          }
-        ]
       }
     },
     {
@@ -572,20 +460,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Official United States diplomatic dialogue opened in Tunis nine days after Arafat's December 7, 1988 Stockholm declaration, permanently transforming Middle East diplomacy by placing mutual two-state recognition onto the formal negotiating agenda ahead of the 1991 Madrid Conference and the 1993 Oslo Accords.",
-        faqs: [
-          {
-            question: "Who attended the secret Stockholm talks with Yasser Arafat in December 1988?",
-            answer: "Swedish Foreign Minister Sten Andersson hosted Arafat at Haga Palace alongside five American Jewish delegates: Rita Hauser and Menachem Rosensaft alongside Stanley Sheinbaum plus Avraham Udovitch and Drora Kass."
-          },
-          {
-            question: "What did Arafat announce on December 7, 1988 in Stockholm?",
-            answer: "He stated publicly for the first time that the PLO accepted the existence of Israel as a state in a two-state framework and rejected terrorism in all forms."
-          },
-          {
-            question: "What did Washington do immediately after Arafat's Stockholm and Geneva speeches?",
-            answer: "After Arafat delivered an explicit restatement in Geneva on December 14, Secretary of State George Shultz authorized Ambassador Robert Pelletreau to open direct U.S. talks with the PLO in Tunis."
-          }
-        ]
       }
     },
     {
@@ -633,20 +507,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Bankruptcy erased the original Napster service within three years of the December 1999 lawsuit rollout, yet A&M Records v. Napster permanently rewrote digital copyright law and compelled global record labels to abandon physical disc monopolies in favor of licensed online music ecosystems.",
-        faqs: [
-          {
-            question: "Who filed the December 7, 1999 lawsuit against Napster?",
-            answer: "The Recording Industry Association of America (RIAA) coordinated the complaint on behalf of eighteen major labels including A&M Records and Sony alongside Universal plus Warner and EMI in San Francisco federal court."
-          },
-          {
-            question: "Why did Judge Marilyn Hall Patel reject Napster's DMCA defense?",
-            answer: "She ruled that Napster operated an active central file directory with knowledge of massive copyright infringement rather than functioning passively like a standard internet service provider."
-          },
-          {
-            question: "When did original Napster shut down free file sharing?",
-            answer: "After Ninth Circuit judges upheld the injunction in early 2001, Napster failed to meet strict filtering benchmarks and shut down its free network in July 2001."
-          }
-        ]
       }
     },
     {
@@ -695,20 +555,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "By salvaging Akatsuki with tiny attitude thrusters on December 7, 2015, Japanese engineers demonstrated extraordinary deep-space ingenuity and gathered over eight years of planetary weather observations now guiding NASA's DAVINCI and VERITAS alongside Europe's EnVision orbiters planned for the 2030s.",
-        faqs: [
-          {
-            question: "Why did Akatsuki miss Venus on its first attempt in 2010?",
-            answer: "On December 7, 2010, a clogged fuel check valve caused uneven combustion that shattered Akatsuki's ceramic main engine nozzle, sending the craft into orbit around the Sun for five years."
-          },
-          {
-            question: "How did JAXA get Akatsuki into Venus orbit on December 7, 2015?",
-            answer: "Engineers led by Masato Nakamura fired four small attitude-control thrusters for roughly twenty minutes to capture Venus gravity at a lower-mass orbital crossing."
-          },
-          {
-            question: "What major atmospheric feature did Akatsuki discover on Venus?",
-            answer: "Akatsuki imaged a massive 6,000-mile stationary bow wave hovering above Aphrodite Terra, proving Venusian surface mountains directly disturb high-altitude cloud winds."
-          }
-        ]
       }
     },
     {
@@ -755,20 +601,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Sworn in during acute institutional turmoil on December 7, 2022, Dina Boluarte secured a permanent place in history as Peru's first female president even as deadly unrest alongside diplomatic ruptures and fragile congressional alliances overshadowed her remaining term in Lima.",
-        faqs: [
-          {
-            question: "How did Dina Boluarte become president of Peru on December 7, 2022?",
-            answer: "As Peru's sitting vice president, she succeeded constitutionally once Congress voted 101 to 6 to remove President Pedro Castillo after he attempted illegally to dissolve the legislature."
-          },
-          {
-            question: "What historical first did Dina Boluarte achieve upon taking office?",
-            answer: "She became the first woman ever to serve as president of the Republic of Peru since national independence in 1821."
-          },
-          {
-            question: "Why did Pedro Castillo's December 7, 2022 attempt to rule by decree fail?",
-            answer: "Peru's military and police alongside the Constitutional Tribunal plus his own resigning ministers refused to enforce his broadcast order, clearing Congress to impeach and police to arrest him."
-          }
-        ]
       }
     }
   ],
@@ -818,20 +650,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Though only a brief frontier skirmish on December 7, 1819, the defeat at Pileu taught Chilean independence commanders that subduing guerrilla resistance across the Biobio frontier required coordinated multi-column campaigns rather than risky small-unit cattle raids.",
-        faqs: [
-          {
-            question: "Who commanded the opposing forces at the Battle of Pileu on December 7, 1819?",
-            answer: "Polish-born Captain Pedro Kursky led fifty Chilean patriot cavalrymen against roughly two hundred Spanish royalist guerrillas commanded by Vicente Benavides."
-          },
-          {
-            question: "Why had Patriot troops crossed the Biobio River before the ambush?",
-            answer: "General Ramón Freire ordered Kursky across the river to capture royalist cattle needed to feed starving soldiers and residents inside besieged Concepción."
-          },
-          {
-            question: "What happened to royalist guerrilla leader Vicente Benavides afterward?",
-            answer: "After continuing guerrilla raids through 1821, Benavides was captured while trying to escape by sea toward Peru and was executed in Santiago in February 1822."
-          }
-        ]
       }
     },
     {
@@ -877,20 +695,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Loyalist columns crushed William Lyon Mackenzie's disorganized uprising in half an hour outside Montgomery's Tavern on December 7, 1837, yet the short battle exposed deep flaws in colonial rule and directly accelerated Canada's peaceful shift toward responsible self-government.",
-        faqs: [
-          {
-            question: "Who commanded the loyalist militia at Montgomery's Tavern on December 7, 1837?",
-            answer: "Adjutant General James FitzGibbon led main Toronto columns alongside Hamilton militia commander Sir Allan Napier MacNab under Lieutenant Governor Sir Francis Bond Head."
-          },
-          {
-            question: "How long did fighting last at Montgomery's Tavern?",
-            answer: "Outnumbered rebels holding adjacent woods scattered within roughly thirty minutes once loyalist brass cannons began firing directly into the pine ridge and tavern walls."
-          },
-          {
-            question: "What political reforms resulted from the 1837 Upper Canada Rebellion?",
-            answer: "British policymakers subsequently commissioned Lord Durham's 1839 investigation, which led to uniting the Canadian provinces and establishing responsible cabinet governance."
-          }
-        ]
       }
     },
     {
@@ -938,20 +742,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Federal troops occupied Van Buren within weeks of the December 7, 1862 clash so never again did a major Confederate field army seriously contest northwest Arkansas or Missouri, cementing Prairie Grove's strategic significance despite tactically balanced casualty lists.",
-        faqs: [
-          {
-            question: "Who commanded the Union and Confederate forces at Prairie Grove?",
-            answer: "Union Brigadier Generals James G. Blunt and Francis J. Herron combined divisions to fight Confederate Major General Thomas C. Hindman's Army of the Trans-Mississippi."
-          },
-          {
-            question: "How did General Francis Herron reach the battlefield in time on December 7, 1862?",
-            answer: "Herron led his infantry and artillery divisions on a forced winter march of roughly 110 miles from Springfield, Missouri into northwestern Arkansas in little more than three days."
-          },
-          {
-            question: "Why was Prairie Grove a strategic Union victory despite equal losses?",
-            answer: "Low on ammunition and rations, Hindman retreated back across the Boston Mountains overnight, ending serious Confederate efforts to retake northern Arkansas and Missouri."
-          }
-        ]
       }
     },
     {
@@ -999,20 +789,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Nearly twenty-seven years after Indonesian paratroopers descended upon Dili on December 7, 1975 during Operation Seroja, the Democratic Republic of Timor-Leste formally claimed its seat at the United Nations as Asia's youngest sovereign nation in 2002.",
-        faqs: [
-          {
-            question: "Why did Indonesia launch Operation Seroja against East Timor on December 7, 1975?",
-            answer: "President Suharto's military government claimed the newly proclaimed left-leaning Fretilin government threatened regional security following Portugal's rapid withdrawal."
-          },
-          {
-            question: "What diplomatic meeting occurred right before the December 7 invasion?",
-            answer: "On December 6, 1975 in Jakarta, U.S. President Gerald Ford and Secretary Henry Kissinger met Suharto and indicated Washington would not publicly oppose Indonesian action."
-          },
-          {
-            question: "How long did Indonesian occupation of East Timor last?",
-            answer: "Indonesian rule lasted nearly twenty-four years until a 1999 UN-supervised referendum voted overwhelmingly for independence, leading to full Timor-Leste statehood in May 2002."
-          }
-        ]
       }
     },
     {
@@ -1060,20 +836,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "The December 7, 2001 surrender of Kandahar dismantled the Taliban's last provincial capital and enabled Hamid Karzai's interim administration to take office in Kabul fifteen days later, even though Mullah Omar's escape preserved an insurgent leadership that waged twenty years of conflict.",
-        faqs: [
-          {
-            question: "Who led the anti-Taliban militias that took Kandahar on December 7, 2001?",
-            answer: "Pashtun commanders Gul Agha Sherzai advancing from the south and newly named interim leader Hamid Karzai marching from the north entered Kandahar alongside U.S. Special Forces teams."
-          },
-          {
-            question: "Did coalition troops capture Taliban founder Mullah Omar in Kandahar?",
-            answer: "No. Despite American refusal to grant Omar amnesty during local handover negotiations, he slipped out of Kandahar around December 7 and remained in hiding until dying in 2013."
-          },
-          {
-            question: "What phase of the 2001 Afghan War followed Kandahar's fall?",
-            answer: "With every major Afghan city freed from Taliban governance, coalition attention shifted directly toward hunting Osama bin Laden and Al-Qaeda fighters around Tora Bora."
-          }
-        ]
       }
     },
     {
@@ -1121,20 +883,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "What began as a thirty-five-minute clash along Si Sa Ket's disputed ridge on December 7, 2025 shattered the bilateral October ceasefire within twenty-four hours and triggered weeks of heavy border fighting alongside massive civilian evacuations across northeastern Thailand and northern Cambodia.",
-        faqs: [
-          {
-            question: "Where did the December 7, 2025 Cambodia and Thailand clash take place?",
-            answer: "The firefight occurred near the Phu Pha Lek and Phlan Hin Paet Kon sector in Kantharalak District, Si Sa Ket Province in northeastern Thailand."
-          },
-          {
-            question: "How many Thai provinces initiated civilian evacuations after the December 7 clash?",
-            answer: "Thai military authorities ordered precautionary evacuations across four border provinces: Si Sa Ket alongside Surin plus Buriram and Ubon Ratchathani."
-          },
-          {
-            question: "What happened to the two Thai soldiers struck during the firefight?",
-            answer: "Sergeant Anuchart Rueankham suffered a leg gunshot wound and Private Pornchai Champajum suffered chest bruising protected by body armor; both were evacuated safely to Kantharalak Hospital."
-          }
-        ]
       }
     }
   ],
@@ -1186,20 +934,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Rock, Rock, Rock! delivered modest initial box-office returns after opening on December 7, 1956, yet its surviving footage secured priceless visual records of Chuck Berry alongside Frankie Lymon and LaVern Baker performing at full strength. Alan Freed kept promoting live concerts until payola hearings ended his network broadcasting career in 1960, while the feature entered midnight revival houses and television syndication.",
-        faqs: [
-          {
-            question: "Who dubbed Tuesday Weld's singing voice in Rock, Rock, Rock!?",
-            answer: "A young Connie Francis recorded the singing vocals heard during Tuesday Weld's scenes, including 'I Never Had a Sweetheart,' shortly before Francis launched her own hit recording career."
-          },
-          {
-            question: "Which major rock and roll pioneers appeared in the 1956 film?",
-            answer: "Chuck Berry performed 'You Can't Catch Me,' joined by Frankie Lymon and the Teenagers alongside LaVern Baker, The Moonglows, The Flamingos, the Johnny Burnette Trio, and Alan Freed."
-          },
-          {
-            question: "Why is the Rock, Rock, Rock! Chess Records LP historically notable?",
-            answer: "Released as Chess LP 1425 in December 1956, the companion album became the first long-playing LP ever issued by Chess Records and marked Chuck Berry's debut LP appearance."
-          }
-        ]
       }
     },
     {
@@ -1249,20 +983,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "By collecting roughly 139 million dollars globally following its December 7, 1979 debut, Star Trek: The Motion Picture proved the franchise could thrive on movie screens for generations. Director Robert Wise returned twenty-two years later to assemble an updated Director's Edition in 2001, tightening story pacing and finishing computer-generated visual effects sequences studio deadlines had forced aside in 1979.",
-        faqs: [
-          {
-            question: "Who directed Star Trek: The Motion Picture in 1979?",
-            answer: "Veteran filmmaker Robert Wise directed the movie after previously winning Academy Awards for West Side Story and The Sound of Music."
-          },
-          {
-            question: "How did the abandoned Star Trek: Phase II TV series shape the movie?",
-            answer: "Paramount retooled the planned Phase II pilot story treatment 'In Thy Image' by Alan Dean Foster, carrying over sets and characters including Commander Decker and Ilia."
-          },
-          {
-            question: "How did Star Trek: The Motion Picture perform at the Oscars and box office?",
-            answer: "The film grossed roughly 139 million dollars worldwide and earned three nominations at the 52nd Academy Awards for Best Visual Effects, Best Art Direction, and Best Original Score."
-          }
-        ]
       }
     },
     {
@@ -1313,20 +1033,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "After its December 7, 1984 theatrical premiere, Apoorva Sangama enjoyed a sixteen-week box-office run and stood as Dr. Rajkumar's final screen remake alongside Shankar Nag under Y. R. Swamy's direction. Decades of Kannada television broadcasts have kept Upendra Kumar's hit songs and the brothers' dramatic reunion familiar to younger viewers across Karnataka.",
-        faqs: [
-          {
-            question: "Which classic Hindi film inspired Apoorva Sangama (1984)?",
-            answer: "Apoorva Sangama was the official Kannada remake of the 1970 Hindi hit Johny Mera Naam, marking the eighteenth and final remake in Dr. Rajkumar's career."
-          },
-          {
-            question: "What roles did Dr. Rajkumar and Shankar Nag play in Apoorva Sangama?",
-            answer: "Dr. Rajkumar starred as Santhosh/Gopi, an undercover brother infiltrating criminals, while Shankar Nag played his estranged police-officer brother Harish/Suresh opposite Ambika and villain Vajramuni."
-          },
-          {
-            question: "Who directed Apoorva Sangama and how long did it run in theaters?",
-            answer: "Veteran director Y. R. Swamy helmed the feature for Sri Kalikamba Creations with music by Upendra Kumar, completing a successful sixteen-week theatrical run."
-          }
-        ]
       }
     },
     {
@@ -1375,20 +1081,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Its December 7, 2007 release stood as the lone theatrical chapter of New Line Cinema's His Dark Materials gamble once corporate restructuring ended film sequels. Even after falling short of a trilogy onstage, the picture captured an Academy Award for digital craftsmanship and proved Pullman's expansive universe could sustain major screen adaptations.",
-        faqs: [
-          {
-            question: "Who played young heroine Lyra Belacqua in The Golden Compass (2007)?",
-            answer: "British newcomer Dakota Blue Richards won the lead role out of roughly 10,000 audition candidates, acting opposite Nicole Kidman, Daniel Craig, Sam Elliott, and Eva Green."
-          },
-          {
-            question: "What Academy Award did The Golden Compass win in 2008?",
-            answer: "It won Best Visual Effects at the 80th Academy Awards for digital animal companions and armored polar bears created by Rhythm & Hues and Framestore."
-          },
-          {
-            question: "Why were sequels to The Golden Compass never made in theaters?",
-            answer: "A muted 70-million-dollar domestic run left New Line facing steep losses because the studio had pre-sold lucrative overseas distribution rights before production."
-          }
-        ]
       }
     },
     {
@@ -1439,20 +1131,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "TNT's December 7, 2008 premiere launched a defining hit of the late-2000s basic-cable era while nurturing one of television's most resilient fan communities. Across seventy-seven original episodes and a multi-season New Orleans streaming revival, Leverage demonstrated lasting appetite for smart capers where everyday people triumph through teamwork and ingenuity.",
-        faqs: [
-          {
-            question: "Who played mastermind Nathan Ford in Leverage?",
-            answer: "Oscar-winning actor Timothy Hutton portrayed former insurance investigator Nathan Ford across all five original seasons on TNT."
-          },
-          {
-            question: "What was the title and viewership of Leverage's December 7, 2008 premiere?",
-            answer: "Written by John Rogers and Chris Downey and directed by Dean Devlin, 'The Nigerian Job' drew 4.99 million viewers initially and 5.6 million combined premiere-night viewers."
-          },
-          {
-            question: "Where was Leverage filmed and did the series return later?",
-            answer: "After shooting the pilot in Chicago and season one in Los Angeles, seasons two through five filmed in Portland before Leverage: Redemption revived the series in New Orleans in 2021."
-          }
-        ]
       }
     }
   ],
@@ -1508,20 +1186,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Gallatin residents preserved local monuments honoring Captain John W. Sheets long after Jesse James died in St. Joseph and Frank James retired quietly onto his Clay County farm. The December 7, 1869 robbery marked the precise moment former Civil War bushwhackers stepped permanently into public view as America's most notorious outlaw brothers.",
-        faqs: [
-          {
-            question: "Who was fatally shot during the December 7, 1869 Gallatin bank robbery?",
-            answer: "Bank cashier Captain John W. Sheets was shot dead inside the Daviess County Savings Association, reportedly after the robber mistook him for former Union militia officer Major Samuel P. Cox."
-          },
-          {
-            question: "How did authorities connect Jesse James to the Gallatin bank raid?",
-            answer: "Jesse's nervous bay mare bolted during the chaotic street getaway, allowing deputies to trace both horse and saddle directly back to the James family stables near Kearney in Clay County."
-          },
-          {
-            question: "What happened to local lawyer William McDowell and citizen Daniel Smoot?",
-            answer: "Lawyer William McDowell suffered a gunshot wound in the arm while fleeing the bank to raise the alarm, and the fleeing outlaws stole Daniel Smoot's horse outside town to escape toward the railroad."
-          }
-        ]
       }
     },
     {
@@ -1575,20 +1239,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "When Charlie Brooks Jr. died at 12:16 a.m. on December 7, 1982, Texas replaced electric chairs with clinical gurneys and initiated modern lethal injection across the United States. Four decades later, pharmaceutical shortages alongside secrecy laws and ongoing court challenges keep the procedure born inside Huntsville under relentless legal scrutiny.",
-        faqs: [
-          {
-            question: "Who was the first person executed by lethal injection in the United States?",
-            answer: "Charlie Brooks Jr., convicted in Texas for the December 1976 kidnapping and murder of Fort Worth auto mechanic David Gregory, died at the Huntsville Unit on December 7, 1982."
-          },
-          {
-            question: "Why did original prosecutor Jack Strickland support clemency before the execution?",
-            answer: "Strickland argued publicly that Texas might execute a man who never fired the fatal bullet, especially after accomplice Woody Loudres won a retrial and accepted a forty-year plea deal."
-          },
-          {
-            question: "Which chemicals formed the original 1982 Huntsville execution protocol?",
-            answer: "Designed by Dr. Jay Chapman, the sequence paired sodium thiopental for deep sedation with pancuronium bromide to paralyze muscles and potassium chloride to halt cardiac rhythm."
-          }
-        ]
       }
     },
     {
@@ -1642,20 +1292,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "After his March 22, 1995 sentencing by Judge Donald E. Belfi, Colin Ferguson entered maximum-security New York state prisons including Attica Correctional Facility serving 315 years and eight months to life with zero prospect of release. Across Long Island, Carolyn McCarthy's nine congressional terms and permanent station memorials anchored the legacy of the December 7, 1993 attack in national firearm legislation.",
-        faqs: [
-          {
-            question: "How did passengers stop Colin Ferguson on the Long Island Rail Road train?",
-            answer: "When Ferguson paused to reach for a third magazine after firing thirty shots inside car three, commuters Kevin Blum alongside Mark McEntee and Mike O'Connor tackled and disarmed him."
-          },
-          {
-            question: "Why did Colin Ferguson represent himself at his 1995 murder trial?",
-            answer: "Ferguson dismissed defense lawyers William Kunstler and Ron Kuby because he rejected their proposed 'black rage' insanity defense, choosing instead to question survivors himself."
-          },
-          {
-            question: "What sentence did Judge Donald E. Belfi impose on Colin Ferguson?",
-            answer: "On March 22, 1995, Judge Belfi sentenced Ferguson to consecutive terms totaling 315 years and eight months to life in state prison."
-          }
-        ]
       }
     },
     {
@@ -1709,20 +1345,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "The December 7, 2018 first-degree murder verdict against James Alex Fields Jr. sealed his lifelong incarceration across both state and federal prison systems. After formal sentencings under Judges Michael F. Urbanski and Richard Moore alongside major civil judgments in Sines v. Kessler, Charlottesville removed the Confederate statues tied to the August 2017 rally while honoring Heather Heyer along Fourth Street.",
-        faqs: [
-          {
-            question: "What charges did the Charlottesville jury convict James Alex Fields Jr. of on December 7, 2018?",
-            answer: "Jurors found Fields guilty on nine felonies: first-degree murder for killing Heather Heyer alongside five counts of aggravated malicious wounding, three counts of malicious wounding, and felony hit-and-run."
-          },
-          {
-            question: "How did prosecutors disprove defense claims that Fields panicked in self-defense?",
-            answer: "Overhead video showed an empty street behind Fields's Challenger as he backed up, paused, and accelerated deliberately forward, supported by earlier text messages depicting cars striking protesters."
-          },
-          {
-            question: "What final state and federal prison sentences did Fields receive in 2019?",
-            answer: "Federal Judge Michael Urbanski imposed life without parole on June 28, 2019 for 29 hate crimes, and Judge Richard Moore imposed Virginia's sentence of life plus 419 years on July 15, 2019."
-          }
-        ]
       }
     },
     {
@@ -1775,20 +1397,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Federal jurors who convicted John Dougherty across sixty-six counts on December 7, 2023 ended an era of unchecked union spending in Philadelphia politics. Dougherty entered federal prison for a six-year term alongside former ally Bobby Henon and former president Brian Burrows, leaving behind tightened federal oversight across Local 98 and an altered balance of power inside City Hall.",
-        faqs: [
-          {
-            question: "How many counts did jurors convict John Dougherty and Brian Burrows of on December 7, 2023?",
-            answer: "Jurors convicted former Local 98 leader John Dougherty on 66 counts and former union president Brian Burrows on 21 counts covering conspiracy alongside embezzlement, wire fraud, false tax returns, and inaccurate Labor Department reports."
-          },
-          {
-            question: "How much union money was diverted in the IBEW Local 98 embezzlement scheme?",
-            answer: "Federal prosecutors proved leaders siphoned more than $600,000 in union dues between 2010 and 2016 to pay for home remodeling alongside personal groceries plus restaurant meals and entertainment tickets."
-          },
-          {
-            question: "What prison sentences did Judge Jeffrey Schmehl hand down in 2024?",
-            answer: "On June 26, 2024, Brian Burrows received four years in federal prison, and on July 11, 2024, Judge Schmehl sentenced John Dougherty to six years in prison covering both his bribery and embezzlement trials."
-          }
-        ]
       }
     }
   ],
@@ -1840,20 +1448,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "That December 7, 1967 vocal session at Stax Studios gave Otis Redding both his greatest commercial hit and his final artistic statement before Lake Monona claimed his life three days later. Uncluttered and warm beside Steve Cropper's soft guitar licks, the quiet whistled fade carried Memphis soul into households across the globe.",
-        faqs: [
-          {
-            question: "Who co-wrote and finished mixing (Sittin' On) The Dock of the Bay?",
-            answer: "Stax Records guitarist Steve Cropper co-wrote the track with Otis Redding in autumn 1967 and added coastal wave and seagull sound effects after Redding's December 10 plane crash."
-          },
-          {
-            question: "Why did Otis Redding whistle at the end of the December 7, 1967 take?",
-            answer: "Redding had not yet written a closing spoken verse during the December 7 session, so he improvised a relaxed whistle across the outro fade intending to replace it later."
-          },
-          {
-            question: "When did Volt Records release the single and what chart milestone did it set?",
-            answer: "Issued as Volt 45-157 on January 8, 1968, the single reached number one on the Billboard Hot 100 on March 16, 1968 as the first posthumous chart-topper in U.S. history."
-          }
-        ]
       }
     },
     {
@@ -1903,20 +1497,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "When The Beatles reached number one across Britain on December 7, 1968, the milestone confirmed that fierce studio arguments had not dulled the quartet's magnetic grip on record buyers worldwide. Soon after finishing their eight-week British chart reign early in 1969, the four musicians gathered back inside Abbey Road one last time for Abbey Road before formally dissolving in 1970.",
-        faqs: [
-          {
-            question: "How many weeks did the White Album stay at number one in the UK?",
-            answer: "The Beatles topped the UK Albums Chart for seven straight weeks starting December 7, 1968 and returned for an eighth week on February 1, 1969."
-          },
-          {
-            question: "Why did Paul McCartney play drums on two White Album songs?",
-            answer: "Amid strained studio arguments in August 1968, Ringo Starr temporarily quit the band for two weeks, prompting McCartney to record drum tracks for 'Back in the U.S.S.R.' and 'Dear Prudence.'"
-          },
-          {
-            question: "Who designed the plain white sleeve and took the four enclosed portraits?",
-            answer: "Pop artist Richard Hamilton conceived the numbered blind-embossed sleeve and fold-out poster collage, while photographer John Kelly shot the four glossy color member portraits."
-          }
-        ]
       }
     },
     {
@@ -1966,20 +1546,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Spinefarm Records' December 7, 1998 launch of Oceanborn raised an ambitious small-town Kitee outfit into Europe's front rank of symphonic power metal. Earning Platinum honors across Finland before conquering German charts and sharing concert stages with Rage, the album proved classical soprano discipline and high-speed metal thrived together before enthusiastic international crowds.",
-        faqs: [
-          {
-            question: "Who mixed and mastered Nightwish's 1998 album Oceanborn?",
-            answer: "Recorded mainly at Caverock Studios in Kitee with Tero Kinnunen, Oceanborn was mixed by Mikko Karmila and mastered by Mika Jussila at Finnvox Studios in Helsinki."
-          },
-          {
-            question: "Which Finntroll vocalist guested on two tracks from Oceanborn?",
-            answer: "Tapio Wilska provided harsh male vocal parts on both 'The Pharaoh Sails to Orion' and 'Devil & the Deep Dark Ocean' alongside Tarja Turunen's soprano vocals."
-          },
-          {
-            question: "Which single helped Drakkar boost international Oceanborn sales in 1999?",
-            answer: "Drakkar added Nightwish's August 1999 solar eclipse single 'Sleeping Sun' to international pressings after it sold over 15,000 copies and reached number 69 in Germany."
-          }
-        ]
       }
     },
     {
@@ -2029,20 +1595,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "When Purple Haze finally hit store shelves on December 7, 2004 after more than a year of corporate upheaval inside Roc-A-Fella, Cam'ron turned executive gridlock into his most celebrated solo work. Backed by Gold sales and unmistakable Harlem swagger, the album claimed an honored spot among twenty-first-century East Coast hip-hop classics.",
-        faqs: [
-          {
-            question: "Who produced Cam'ron's track 'Killa Cam' and 'Down and Out' on Purple Haze?",
-            answer: "In-house Dipset production duo The Heatmakerz produced 'Killa Cam,' while Brian 'All Day' Miller crafted the 'Down and Out' beat alongside credited collaborator and guest vocalist Kanye West."
-          },
-          {
-            question: "Which classic songs were sampled on 'Get 'Em Girls' and 'Harlem Streets'?",
-            answer: "'Get 'Em Girls' sampled Carl Orff's choral piece 'O Fortuna' from Carmina Burana, while 'Harlem Streets' used elements from Mike Post's Hill Street Blues theme."
-          },
-          {
-            question: "How did Purple Haze perform commercially upon its December 7, 2004 release?",
-            answer: "It debuted at number 20 on the Billboard 200 with roughly 123,000 first-week sales, eventually earning RIAA Gold certification alongside Hot 100 single 'Down and Out.'"
-          }
-        ]
       }
     },
     {
@@ -2092,20 +1644,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Ultra Records' December 7, 2010 domestic launch of 4x4=12 accelerated North American electronic music's rise out of late-night clubs onto packed arena stages and Grammy telecasts. Backed by Gold U.S. sales, Platinum honors in Canada, and a historic solo night inside London's Earls Court, the album confirmed Joel Zimmerman's standing as an exacting sound designer who carried playful online humor onto international stages.",
-        faqs: [
-          {
-            question: "How did Deadmau5 get the unusual title 4x4=12?",
-            answer: "While explaining his live performance setup of four banks of four MIDI controllers on a Ustream broadcast, Joel Zimmerman joked 'four times four equals twelve' and adopted the math slip as his album title."
-          },
-          {
-            question: "Who sang and co-wrote on Deadmau5's track 'Raise Your Weapon'?",
-            answer: "Faroese singer Greta Svabo Bech sang lead vocals on 'Raise Your Weapon,' which Deadmau5 co-wrote alongside Sonny Moore (Skrillex) and Cydney Sheffield."
-          },
-          {
-            question: "What major London live milestone followed days after 4x4=12's U.S. launch?",
-            answer: "On December 18, 2010, Deadmau5 headlined Earls Court Exhibition Centre in London, becoming the first electronic producer to headline the historic rock venue solo."
-          }
-        ]
       }
     }
   ],
@@ -2153,20 +1691,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "His 1:25.4 swim in Pittsburgh on December 7, 1925 extended Johnny Weissmuller's unbroken streak of swimming dominance across the Roaring Twenties. Even after retiring undefeated following the 1928 Amsterdam Olympics to enter film studios, his streamlined high-body crawl remained standard textbook form for generations of sprinters.",
-        faqs: [
-          {
-            question: "What swimming world record did Johnny Weissmuller set on December 7, 1925?",
-            answer: "He broke the world record in the 150-yard freestyle in Pittsburgh with an official time of 1 minute and 25.4 seconds."
-          },
-          {
-            question: "Who coached Johnny Weissmuller at the Illinois Athletic Club?",
-            answer: "Chicago trainer William Bachrach designed Weissmuller's high-floating crawl stroke mechanics and disciplined daily training regimen."
-          },
-          {
-            question: "How many Olympic medals did Weissmuller earn before retiring?",
-            answer: "Weissmuller won five Olympic gold medals in swimming across Paris 1924 and Amsterdam 1928, plus one Olympic bronze medal in water polo."
-          }
-        ]
       }
     },
     {
@@ -2212,20 +1736,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "That 35 to 7 halftime turnaround on December 7, 1980 gave NFL fans their earliest unmistakable proof of Joe Montana's poised late-game mastery. By holding the league's largest regular-season comeback mark across four decades, the win turned a losing December afternoon into the psychological cornerstone of San Francisco's 1980s dynasty.",
-        faqs: [
-          {
-            question: "What was the halftime score when the 49ers began their December 7, 1980 rally?",
-            answer: "The winless New Orleans Saints led San Francisco 35 to 7 at halftime at Candlestick Park before the 49ers scored 31 unanswered points."
-          },
-          {
-            question: "How long did San Francisco's 28-point comeback stand as an NFL record?",
-            answer: "It stood as the largest regular-season comeback in NFL history for 42 years until Minnesota rallied from 33 points down against Indianapolis in December 2022."
-          },
-          {
-            question: "Who kicked the game-winning overtime field goal for the 49ers?",
-            answer: "Kicker Ray Wersching converted a 36-yard field goal 7 minutes and 40 seconds into overtime to seal the 38 to 35 victory."
-          }
-        ]
       }
     },
     {
@@ -2271,20 +1781,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "A stunning 37 to 27 upset of third-ranked Nebraska in St. Louis on December 7, 1996 handed unranked Texas the inaugural Big 12 championship trophy and shattered Cornhusker national title hopes. Coach Mackovic's willingness to risk fourth-and-inches from deep inside his own territory transformed a lopsided betting mismatch into an unforgettable afternoon of collegiate audacity.",
-        faqs: [
-          {
-            question: "What bold fourth-down play sealed Texas's victory over Nebraska on December 7, 1996?",
-            answer: "On 4th-and-inches at their own 28-yard line late in the fourth quarter, quarterback James Brown executed 'Roll Left' and found tight end Derek Lewis for a 61-yard catch."
-          },
-          {
-            question: "Where was the inaugural Big 12 Football Championship Game held?",
-            answer: "The game took place indoors at the Trans World Dome in St. Louis, Missouri."
-          },
-          {
-            question: "Who led Texas rushing in the 37 to 27 upset?",
-            answer: "Running back Priest Holmes rushed for 120 yards and scored three touchdowns against Nebraska's defense."
-          }
-        ]
       }
     },
     {
@@ -2330,20 +1826,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "A two-nil defeat of Olympiacos at Anfield on December 7, 2000 carried Liverpool smoothly into the UEFA Cup final sixteen and fueled belief inside Houllier's squad. Five months later, those same resilient defenders and hungry attackers stood beside three trophies at season's end.",
-        faqs: [
-          {
-            question: "Who scored Liverpool's goals against Olympiacos on December 7, 2000?",
-            answer: "Emile Heskey scored first in the 28th minute and Nick Barmby added the second goal in the 60th minute at Anfield."
-          },
-          {
-            question: "What was the aggregate score of Liverpool vs. Olympiacos?",
-            answer: "After drawing 2 to 2 in Athens, Liverpool won 2 to 0 in Liverpool to advance 4 to 2 on aggregate."
-          },
-          {
-            question: "Which trophies did Liverpool win during the 2000 to 2001 season?",
-            answer: "Under manager Gérard Houllier, Liverpool captured a knockout cup treble comprising the League Cup alongside the FA Cup and UEFA Cup."
-          }
-        ]
       }
     },
     {
@@ -2389,20 +1871,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "By outpointing José Luis Castillo unanimously on December 7, 2002, Floyd Mayweather Jr. closed the closest competitive chapter of his professional career. Defending his WBC and The Ring lightweight titles in Las Vegas set Mayweather securely on course toward multi-division stardom and boxing's richest box-office reign.",
-        faqs: [
-          {
-            question: "What were the judges' scorecards for Mayweather vs. Castillo II on December 7, 2002?",
-            answer: "Judges awarded Mayweather a unanimous decision with scores of 115 to 113 twice and 116 to 113 on the third tally."
-          },
-          {
-            question: "Why was a rematch scheduled eight months after their first fight?",
-            answer: "Their April 2002 bout ended controversially as Castillo outlanded an injured Mayweather in total punches despite losing a narrow decision."
-          },
-          {
-            question: "Which titles did Mayweather defend at Mandalay Bay?",
-            answer: "Mayweather retained both the WBC lightweight world championship and The Ring lineal lightweight belt, improving to 29 wins and zero losses."
-          }
-        ]
       }
     }
   ],
@@ -2456,20 +1924,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Richard Warren Sears died of Bright's disease in Waukesha, Wisconsin on September 28, 1914, only months after turning fifty. Under Julius Rosenwald and later General Robert Wood, the Chicago mail-order enterprise opened urban department stores across North America, scaling the rural distribution engine Sears had launched inside a Minnesota train depot.",
-        faqs: [
-          {
-            question: "How did Richard Sears start selling watches in 1886?",
-            answer: "While serving as a railway station agent in North Redwood, Minnesota, Sears obtained permission from a Chicago wholesaler to sell an unclaimed C.O.D. shipment of gold-filled pocket watches to railroad colleagues."
-          },
-          {
-            question: "When did Sears and Alvah Roebuck formally adopt the name Sears, Roebuck and Co.?",
-            answer: "After partnering earlier in Chicago watch repairs during 1887, they formally launched Sears, Roebuck and Co. in September 1893, two years before Julius Rosenwald bought into the partnership."
-          },
-          {
-            question: "Why did Richard Sears retire from his company in 1908?",
-            answer: "Worsening health combined with growing executive disputes with Julius Rosenwald over aggressive catalog promises and inventory fulfillment led Sears to step down in November 1908."
-          }
-        ]
       }
     },
     {
@@ -2520,20 +1974,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Willa Cather suffered a fatal cerebral hemorrhage at her Park Avenue apartment in Manhattan on April 24, 1947, at age seventy-three. Buried beside Edith Lewis in the Old Burying Ground in Jaffrey, New Hampshire, she left a lasting body of Great Plains and Southwestern novels central to modern American letters.",
-        faqs: [
-          {
-            question: "Which Willa Cather novel won the Pulitzer Prize?",
-            answer: "Her World War I novel One of Ours, inspired in part by her cousin killed in France, won the Pulitzer Prize for Fiction in 1923."
-          },
-          {
-            question: "Where did Willa Cather spend the childhood years behind My Ántonia?",
-            answer: "After moving from Virginia at age nine in 1883, she lived in Webster County and Red Cloud, Nebraska among Czech, Scandinavian, and German homesteaders."
-          },
-          {
-            question: "What role did Sarah Orne Jewett play in Willa Cather's career?",
-            answer: "The older New England novelist advised Cather in 1908 to step away from magazine editing at McClure's and draw deeply on her Nebraska frontier memories."
-          }
-        ]
       }
     },
     {
@@ -2584,20 +2024,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Gerard Peter Kuiper died of a sudden heart attack on December 23, 1973 while vacationing in Mexico City, sixteen days past his sixty-eighth birthday. His University of Arizona Lunar and Planetary Laboratory went on to build imaging instruments aboard Voyager and Cassini, alongside New Horizons cameras that revealed close-up worlds across the icy outer belt he mapped from Earth.",
-        faqs: [
-          {
-            question: "Which two moons did Gerard Kuiper discover at McDonald Observatory?",
-            answer: "Kuiper discovered Uranus's fifth known moon, Miranda, in February 1948 and Neptune's distant outer moon, Nereid, in May 1949."
-          },
-          {
-            question: "What discovery did Kuiper make about Saturn's moon Titan in 1944?",
-            answer: "Using lead-sulfide infrared spectroscopy, Kuiper detected methane gas bands in Titan's spectrum, proving it was the first known moon wrapped in a dense atmosphere."
-          },
-          {
-            question: "How did Gerard Kuiper support NASA's Apollo program?",
-            answer: "After founding the Lunar and Planetary Laboratory in Tucson in 1960, Kuiper served as principal investigator on the Ranger missions and helped evaluate lunar terrain for Apollo landing sites."
-          }
-        ]
       }
     },
     {
@@ -2647,20 +2073,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "After brain surgery for a benign meningioma tumor in October 1975, Louis Prima remained in a coma for nearly three years until dying in New Orleans on August 24, 1978, at age sixty-seven. Carved beneath the opening musical notes of 'Just a Gigolo' at Metairie Cemetery, his headstone salutes a tireless bandleader who welded Crescent City brass onto Las Vegas nightlife.",
-        faqs: [
-          {
-            question: "What famous 1936 swing standard did Louis Prima write?",
-            answer: "Prima composed 'Sing, Sing, Sing (With a Swing)' in 1936 before Benny Goodman and Gene Krupa turned an instrumental arrangement into a famous Carnegie Hall centerpiece."
-          },
-          {
-            question: "Who teamed with Louis Prima to transform Las Vegas lounge shows in the 1950s?",
-            answer: "Singer Keely Smith and New Orleans tenor saxophonist Sam Butera and the Witnesses anchored Prima's Sahara Casbar Lounge shows, winning a Grammy Award for 'That Old Black Magic.'"
-          },
-          {
-            question: "Which Disney character did Louis Prima voice in 1967?",
-            answer: "He voiced orangutan King Louie in The Jungle Book, singing the scat-driven duet 'I Wan'na Be Like You' with Phil Harris."
-          }
-        ]
       }
     },
     {
@@ -2710,20 +2122,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Eli Wallach died at his Manhattan home on June 24, 2014, at age ninety-eight, survived by Anne Jackson and their three children. Across Broadway stages and dusty Spanish western locations, his gift for giving bandits and aging mentors unforgettable human warmth set a lasting benchmark for American character acting.",
-        faqs: [
-          {
-            question: "What role did Eli Wallach play in Sergio Leone's The Good, the Bad and the Ugly?",
-            answer: "He played the cunning, volatile Mexican bandit Tuco ('The Ugly') alongside Clint Eastwood and Lee Van Cleef in the 1966 spaghetti western."
-          },
-          {
-            question: "Did Eli Wallach ever win an Academy Award?",
-            answer: "Yes, the Academy awarded him an Honorary Oscar in November 2010 at age ninety-four honoring his lifetime career of memorable character roles."
-          },
-          {
-            question: "Where did Eli Wallach first learn to ride horses before starring in westerns?",
-            answer: "He learned horseback riding while earning his bachelor's degree in history at the University of Texas at Austin during the mid-1930s."
-          }
-        ]
       }
     },
     {
@@ -2773,20 +2171,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Mário Soares died at the Red Cross Hospital in Lisbon on January 7, 2017, one month after his ninety-second birthday. Honored with three days of national mourning and democratic Portugal's first state funeral before burial alongside Maria Barroso at Lisbon's Cemitério dos Prazeres, he left behind a stable European republic anchored in decades of civic stubbornness.",
-        faqs: [
-          {
-            question: "Where did Mário Soares help found the Portuguese Socialist Party in 1973?",
-            answer: "While living in European exile during the Estado Novo dictatorship, Soares and fellow dissidents founded the Socialist Party in Bad Münstereifel, West Germany, on April 19, 1973."
-          },
-          {
-            question: "Which historic 1985 treaty did Soares sign as Prime Minister of Portugal?",
-            answer: "On June 12, 1985 at Jerónimos Monastery, Soares signed Portugal's treaty of accession to the European Economic Community, taking effect on January 1, 1986."
-          },
-          {
-            question: "What offices did Mário Soares hold inside democratic Portugal?",
-            answer: "He served as foreign minister after the 1974 Carnation Revolution, twice as prime minister (1976 to 1978 and 1983 to 1985), and two full terms as president (1986 to 1996)."
-          }
-        ]
       }
     }
   ],
@@ -2838,20 +2222,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Born on December 7, 1928, Noam Chomsky bridged theoretical linguistics and radical social criticism. His pioneering work on generative grammar reshaped cognitive science, while his unyielding critique of media propaganda cemented his status as a defining intellectual voice of the modern era.",
-        faqs: [
-          {
-            question: "When was Noam Chomsky born?",
-            answer: "Noam Chomsky was born on December 7, 1928 in Philadelphia, Pennsylvania."
-          },
-          {
-            question: "What major theory did Chomsky introduce in his 1957 book Syntactic Structures?",
-            answer: "He introduced generative grammar, arguing that human language acquisition relies on innate cognitive structures rather than purely environmental conditioning."
-          },
-          {
-            question: "What is the core argument of Manufacturing Consent by Chomsky and Herman?",
-            answer: "The book argues that commercial mass media operates through structural filters that manufacture public consent for elite political and corporate agendas."
-          }
-        ]
       }
     },
     {
@@ -2901,20 +2271,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Born on December 7, 1932, Ellen Burstyn redefined female autonomy in American film. Her unforgettable performances in The Last Picture Show, The Exorcist, and Alice Doesn't Live Here Anymore secured her enduring place among the masters of dramatic art.",
-        faqs: [
-          {
-            question: "When was Ellen Burstyn born?",
-            answer: "Ellen Burstyn was born on December 7, 1932 in Detroit, Michigan."
-          },
-          {
-            question: "For which film did Ellen Burstyn win her Academy Award for Best Actress?",
-            answer: "She won the Best Actress Oscar in 1975 for her starring role as Alice Hyatt in Martin Scorsese's Alice Doesn't Live Here Anymore."
-          },
-          {
-            question: "What major theatrical honor did Burstyn achieve in 1975?",
-            answer: "She won the Tony Award for Best Actress in a Play for Same Time, Next Year, completing part of her Triple Crown of Acting."
-          }
-        ]
       }
     },
     {
@@ -2964,20 +2320,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Born on December 7, 1949, Tom Waits created an inimitable musical universe combining smoky jazz ballads and clanging avant-garde noise. His poetic storytelling and raspy growl secured his status as an American musical original.",
-        faqs: [
-          {
-            question: "When was Tom Waits born?",
-            answer: "Tom Waits was born on December 7, 1949 in Pomona, California."
-          },
-          {
-            question: "What was Tom Waits's debut studio album?",
-            answer: "He released his debut album, Closing Time, on Asylum Records in 1973."
-          },
-          {
-            question: "When was Tom Waits inducted into the Rock and Roll Hall of Fame?",
-            answer: "He was inducted into the Rock and Roll Hall of Fame in 2011 by Neil Young."
-          }
-        ]
       }
     },
     {
@@ -3027,20 +2369,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Born on December 7, 1956, Larry Bird became an icon of basketball brilliance. His combination of shooting precision, fierce competitiveness, and team-first passing led the Boston Celtics to three championships and forever elevated professional basketball.",
-        faqs: [
-          {
-            question: "When was Larry Bird born?",
-            answer: "Larry Bird was born on December 7, 1956 in West Baden Springs, Indiana."
-          },
-          {
-            question: "How many consecutive NBA MVP awards did Larry Bird win?",
-            answer: "Bird won three consecutive regular-season MVP awards in 1984, 1985, and 1986."
-          },
-          {
-            question: "How many NBA championships did Bird win with the Boston Celtics?",
-            answer: "He won three NBA championships with Boston in 1981, 1984, and 1986."
-          }
-        ]
       }
     },
     {
@@ -3090,20 +2418,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Born on December 7, 1980, John Terry became synonymous with defensive resilience and leadership at Chelsea FC. His five Premier League titles and Champions League triumph cemented his status as one of England's greatest ever central defenders.",
-        faqs: [
-          {
-            question: "When was John Terry born?",
-            answer: "John Terry was born on December 7, 1980 in Barking, London."
-          },
-          {
-            question: "How many Premier League titles did John Terry win as Chelsea captain?",
-            answer: "Terry captained Chelsea to five Premier League titles during his illustrious Stamford Bridge career."
-          },
-          {
-            question: "Did John Terry win the UEFA Champions League?",
-            answer: "Yes, he captained Chelsea to victory in the 2012 UEFA Champions League final against Bayern Munich."
-          }
-        ]
       }
     },
     {
@@ -3153,20 +2467,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Born on December 7, 1989, Nicholas Hoult evolved seamlessly from child actor into a versatile cinematic leading man. His memorable performances in About a Boy, Mad Max: Fury Road, and The Great secured his standing among elite actors of his generation.",
-        faqs: [
-          {
-            question: "When was Nicholas Hoult born?",
-            answer: "Nicholas Hoult was born on December 7, 1989 in Wokingham, Berkshire, England."
-          },
-          {
-            question: "What was Hoult's breakout child acting role?",
-            answer: "He gained international recognition at age twelve playing Marcus Brewer alongside Hugh Grant in the 2002 film About a Boy."
-          },
-          {
-            question: "Which television series earned Hoult Emmy and Golden Globe nominations?",
-            answer: "He starred as Emperor Peter III in Hulu's satirical historical comedy series The Great from 2020 to 2023."
-          }
-        ]
       }
     }
   ],
@@ -3218,20 +2518,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Died on December 7, 1902, Thomas Nast left an indelible mark on American visual culture. His sharp ink strokes toppled corrupt political machines and created cultural symbols that remain active across public life today.",
-        faqs: [
-          {
-            question: "When did Thomas Nast die?",
-            answer: "Thomas Nast died of yellow fever in Guayaquil, Ecuador on December 7, 1902."
-          },
-          {
-            question: "What political machine did Nast's cartoons help dismantle?",
-            answer: "His Harper's Weekly cartoons exposed and helped dismantle William Marcy 'Boss' Tweed's corrupt Tammany Hall machine in New York City."
-          },
-          {
-            question: "Which popular holiday figure did Thomas Nast help popularize?",
-            answer: "Nast created enduring holiday illustrations during the 1860s that popularized the modern depiction of Santa Claus."
-          }
-        ]
       }
     },
     {
@@ -3281,20 +2567,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Died on December 7, 1962, Kirsten Flagstad enchanted global audiences with her majestic soprano voice. Her definitive interpretations of Wagnerian opera remain unmatched benchmarks in vocal history.",
-        faqs: [
-          {
-            question: "When did Kirsten Flagstad die?",
-            answer: "Kirsten Flagstad died in Oslo, Norway on December 7, 1962."
-          },
-          {
-            question: "What was Flagstad best known for performing?",
-            answer: "She was celebrated globally as the premier Wagnerian dramatic soprano of the twentieth century, starring in roles like Isolde and Brünnhilde."
-          },
-          {
-            question: "Which opera company did she direct in her later years?",
-            answer: "Flagstad served as the first general director of the Norwegian National Opera in Oslo."
-          }
-        ]
       }
     },
     {
@@ -3344,20 +2616,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Died on December 7, 1975, Thornton Wilder left an enduring legacy across American literature and theater. His Pulitzer-winning plays and novels continue moving audiences with profound reflections on daily life and eternity.",
-        faqs: [
-          {
-            question: "When did Thornton Wilder die?",
-            answer: "Thornton Wilder died in Hamden, Connecticut, on December 7, 1975."
-          },
-          {
-            question: "How many Pulitzer Prizes did Wilder win?",
-            answer: "He won three Pulitzer Prizes: two for drama (Our Town and The Skin of Our Teeth) and one for fiction (The Bridge of San Luis Rey)."
-          },
-          {
-            question: "What famous Alfred Hitchcock film did Wilder co-write?",
-            answer: "Wilder co-wrote the screenplay for Alfred Hitchcock's classic 1943 psychological thriller Shadow of a Doubt."
-          }
-        ]
       }
     },
     {
@@ -3407,20 +2665,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Died on December 7, 1979, Cecilia Payne-Gaposchkin unlocked the chemical composition of the cosmos. Her revolutionary 1925 thesis proved hydrogen dominates the universe, inspiring generations of women in STEM fields.",
-        faqs: [
-          {
-            question: "When did Cecilia Payne-Gaposchkin die?",
-            answer: "She died in Cambridge, Massachusetts, on December 7, 1979."
-          },
-          {
-            question: "What was the core finding of her 1925 doctoral thesis?",
-            answer: "She proved that stars are composed overwhelmingly of hydrogen and helium, making hydrogen the most abundant element in the universe."
-          },
-          {
-            question: "What historic milestone did she achieve at Harvard University in 1956?",
-            answer: "She became the first woman to be promoted to full professor at Harvard University and the first female department chair."
-          }
-        ]
       }
     },
     {
@@ -3470,20 +2714,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Died on December 7, 1993, Félix Houphouët-Boigny shaped Ivory Coast's destiny for over three decades. His visionary agricultural policies created the Ivorian economic miracle and established a lasting legacy of regional diplomacy.",
-        faqs: [
-          {
-            question: "When did Félix Houphouët-Boigny die?",
-            answer: "He died in Yamoussoukro, Ivory Coast, on December 7, 1993."
-          },
-          {
-            question: "How long did he serve as president of Ivory Coast?",
-            answer: "He served as president for thirty-three years from independence in 1960 until his death in 1993."
-          },
-          {
-            question: "What major French colonial injustice did he help abolish in 1946?",
-            answer: "He successfully sponsored the Houphouët-Boigny Law, which abolished forced labor across French African territories."
-          }
-        ]
       }
     },
     {
@@ -3533,20 +2763,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Died on December 7, 2020, Chuck Yeager pushed human flight into the supersonic age. His courageous flight in the Bell X-1 on October 14, 1947, forever transformed aerospace engineering and exploration.",
-        faqs: [
-          {
-            question: "When did Chuck Yeager die?",
-            answer: "Chuck Yeager died in Los Angeles on December 7, 2020, at age ninety-seven."
-          },
-          {
-            question: "When did Yeager break the sound barrier?",
-            answer: "He became the first person to break the sound barrier in level flight on October 14, 1947, flying the rocket-powered Bell X-1."
-          },
-          {
-            question: "What aircraft was named after his wife during his record-breaking flight?",
-            answer: "He named the Bell X-1 experimental rocket plane Glamour Glennis after his wife, Glennis Yeager."
-          }
-        ]
       }
     }
   ],
@@ -3598,20 +2814,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Died on December 7, 1902, Thomas Nast left an indelible mark on American visual culture. His sharp ink strokes toppled corrupt political machines and created cultural symbols that remain active across public life today.",
-        faqs: [
-          {
-            question: "When did Thomas Nast die?",
-            answer: "Thomas Nast died of yellow fever in Guayaquil, Ecuador on December 7, 1902."
-          },
-          {
-            question: "What political machine did Nast's cartoons help dismantle?",
-            answer: "His Harper's Weekly cartoons exposed and helped dismantle William Marcy 'Boss' Tweed's corrupt Tammany Hall machine in New York City."
-          },
-          {
-            question: "Which popular holiday figure did Thomas Nast help popularize?",
-            answer: "Nast created enduring holiday illustrations during the 1860s that popularized the modern depiction of Santa Claus."
-          }
-        ]
       }
     },
     {
@@ -3661,20 +2863,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Died on December 7, 1962, Kirsten Flagstad enchanted global audiences with her majestic soprano voice. Her definitive interpretations of Wagnerian opera remain unmatched benchmarks in vocal history.",
-        faqs: [
-          {
-            question: "When did Kirsten Flagstad die?",
-            answer: "Kirsten Flagstad died in Oslo, Norway on December 7, 1962."
-          },
-          {
-            question: "What was Flagstad best known for performing?",
-            answer: "She was celebrated globally as the premier Wagnerian dramatic soprano of the twentieth century, starring in roles like Isolde and Brünnhilde."
-          },
-          {
-            question: "Which opera company did she direct in her later years?",
-            answer: "Flagstad served as the first general director of the Norwegian National Opera in Oslo."
-          }
-        ]
       }
     },
     {
@@ -3724,20 +2912,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Died on December 7, 1975, Thornton Wilder left an enduring legacy across American literature and theater. His Pulitzer-winning plays and novels continue moving audiences with profound reflections on daily life and eternity.",
-        faqs: [
-          {
-            question: "When did Thornton Wilder die?",
-            answer: "Thornton Wilder died in Hamden, Connecticut, on December 7, 1975."
-          },
-          {
-            question: "How many Pulitzer Prizes did Wilder win?",
-            answer: "He won three Pulitzer Prizes: two for drama (Our Town and The Skin of Our Teeth) and one for fiction (The Bridge of San Luis Rey)."
-          },
-          {
-            question: "What famous Alfred Hitchcock film did Wilder co-write?",
-            answer: "Wilder co-wrote the screenplay for Alfred Hitchcock's classic 1943 psychological thriller Shadow of a Doubt."
-          }
-        ]
       }
     },
     {
@@ -3787,20 +2961,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Died on December 7, 1979, Cecilia Payne-Gaposchkin unlocked the chemical composition of the cosmos. Her revolutionary 1925 thesis proved hydrogen dominates the universe, inspiring generations of women in STEM fields.",
-        faqs: [
-          {
-            question: "When did Cecilia Payne-Gaposchkin die?",
-            answer: "She died in Cambridge, Massachusetts, on December 7, 1979."
-          },
-          {
-            question: "What was the core finding of her 1925 doctoral thesis?",
-            answer: "She proved that stars are composed overwhelmingly of hydrogen and helium, making hydrogen the most abundant element in the universe."
-          },
-          {
-            question: "What historic milestone did she achieve at Harvard University in 1956?",
-            answer: "She became the first woman to be promoted to full professor at Harvard University and the first female department chair."
-          }
-        ]
       }
     },
     {
@@ -3850,20 +3010,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Died on December 7, 1993, Félix Houphouët-Boigny shaped Ivory Coast's destiny for over three decades. His visionary agricultural policies created the Ivorian economic miracle and established a lasting legacy of regional diplomacy.",
-        faqs: [
-          {
-            question: "When did Félix Houphouët-Boigny die?",
-            answer: "He died in Yamoussoukro, Ivory Coast, on December 7, 1993."
-          },
-          {
-            question: "How long did he serve as president of Ivory Coast?",
-            answer: "He served as president for thirty-three years from independence in 1960 until his death in 1993."
-          },
-          {
-            question: "What major French colonial injustice did he help abolish in 1946?",
-            answer: "He successfully sponsored the Houphouët-Boigny Law, which abolished forced labor across French African territories."
-          }
-        ]
       }
     },
     {
@@ -3913,20 +3059,6 @@ export const December7Data: DayData = {
           }
         ],
         conclusion: "Died on December 7, 2020, Chuck Yeager pushed human flight into the supersonic age. His courageous flight in the Bell X-1 on October 14, 1947, forever transformed aerospace engineering and exploration.",
-        faqs: [
-          {
-            question: "When did Chuck Yeager die?",
-            answer: "Chuck Yeager died in Los Angeles on December 7, 2020, at age ninety-seven."
-          },
-          {
-            question: "When did Yeager break the sound barrier?",
-            answer: "He became the first person to break the sound barrier in level flight on October 14, 1947, flying the rocket-powered Bell X-1."
-          },
-          {
-            question: "What aircraft was named after his wife during his record-breaking flight?",
-            answer: "He named the Bell X-1 experimental rocket plane Glamour Glennis after his wife, Glennis Yeager."
-          }
-        ]
       }
     }
   ],

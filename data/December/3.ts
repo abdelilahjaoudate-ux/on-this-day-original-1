@@ -58,20 +58,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Although British arms crushed the Eureka Stockade in less than half an hour on December 3, 1854, the brief uprising broke Victoria's authoritarian licensing regime permanently. Within two years the colony introduced manhood suffrage for lower-house elections and pioneered the secret ballot. Those victories secured the tattered Southern Cross banner a permanent place in Australian political history.",
-        faqs: [
-          {
-            question: "What caused the Eureka Stockade rebellion on December 3, 1854?",
-            answer: "Ballarat gold miners rebelled against steep monthly mining license fees, aggressive police license inspections, perceived judicial corruption, and lack of voting representation in Victoria's colonial government."
-          },
-          {
-            question: "Who led the miners inside the Eureka Stockade?",
-            answer: "Irish-born civil engineer Peter Lalor served as commander-in-chief of the armed diggers at Eureka, lost his left arm from a battle wound, and later served in Victoria's Parliament."
-          },
-          {
-            question: "What happened to the miners arrested after the Eureka Stockade battle?",
-            answer: "Colonial prosecutors charged thirteen captured rebels with high treason in Melbourne in 1855, but local juries acquitted every defendant amid strong public support for goldfield reform."
-          }
-        ]
       }
     },
     {
@@ -121,20 +107,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Vasili III's death on December 3, 1533 handed Muscovy to a toddler whose survival depended first on Elena Glinskaya's resolute regency and then on navigating vicious boyar factionalism. Those turbulent years of minority rule hardened Ivan IV's distrust of hereditary nobility and propelled him toward autocratic centralization once he claimed the title of Tsar in 1547.",
-        faqs: [
-          {
-            question: "How old was Ivan IV when he became Grand Prince of Moscow in 1533?",
-            answer: "Born on August 25, 1530, Ivan IV was three years old when his father Vasili III died on December 3, 1533 and left the Muscovite throne to him."
-          },
-          {
-            question: "Who governed Muscovy during Ivan IV's early childhood?",
-            answer: "Ivan's mother, Grand Princess Elena Glinskaya, pushed aside rival councilors and ruled effectively as regent until her sudden death in April 1538."
-          },
-          {
-            question: "Why did Ivan IV later take the title of Tsar instead of Grand Prince?",
-            answer: "In January 1547, sixteen-year-old Ivan IV adopted the title Tsar, derived from Caesar, to elevate Russian monarchy alongside ancient imperial crowns and curb boyar dominance."
-          }
-        ]
       }
     },
     {
@@ -184,20 +156,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "President Monroe's signature on December 3, 1818 formally brought Illinois into the Union as its twenty-first state and linked Mississippi River prairies directly with the Great Lakes trade corridor. Though early leaders sidestepped strict emancipation in Kaskaskia, Nathaniel Pope's expanded northern border helped ensure Illinois rejected slavery in 1824 and later nurtured Abraham Lincoln's political career.",
-        faqs: [
-          {
-            question: "Which city served as Illinois's first state capital in December 1818?",
-            answer: "The historic French-founded Mississippi River town of Kaskaskia served as the first capital of Illinois from statehood in 1818 until the seat moved north to Vandalia in 1820."
-          },
-          {
-            question: "How did Chicago end up in Illinois instead of Wisconsin?",
-            answer: "In 1818, Illinois territorial delegate Nathaniel Pope persuaded Congress to shift Illinois's northern boundary roughly sixty miles north, so Lake Michigan's southwestern shore and Chicago fell inside Illinois."
-          },
-          {
-            question: "Who was elected the first Governor of Illinois?",
-            answer: "Former territorial delegate and farmer Shadrach Bond became Illinois's first governor in October 1818, two months before President Monroe signed the final federal admission resolution."
-          }
-        ]
       }
     },
     {
@@ -247,20 +205,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "The Tripartite Agreement signed in London on December 3, 1925 averted immediate border conflict and relieved the young Irish Free State of crushing British war debt, yet it left northern nationalist minorities separated permanently from Dublin. By shelving the Boundary Commission report indefinitely, Baldwin alongside Cosgrave and Craig cemented Ireland's partition for the rest of the twentieth century.",
-        faqs: [
-          {
-            question: "Who signed the December 3, 1925 Irish Boundary Agreement in London?",
-            answer: "British Prime Minister Stanley Baldwin signed alongside Irish Free State President W. T. Cosgrave and Northern Ireland Prime Minister Sir James Craig on behalf of their three governments."
-          },
-          {
-            question: "What did the Irish Free State receive in exchange for accepting the Northern Ireland border?",
-            answer: "Under the agreement, London waived the Irish Free State's Article 5 obligation to help repay Britain's First World War public debt."
-          },
-          {
-            question: "When was Justice Richard Feetham's Boundary Commission report finally made public?",
-            answer: "The government kept the report sealed inside official British records for over four decades until historians gained public access in 1969."
-          }
-        ]
       }
     },
     {
@@ -310,20 +254,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Finalized on December 3, 1979, Iran's constitutional referendum replaced centuries of royal rule with a durable theocratic republic anchored by the Supreme Leader. That institutional blend of clerical veto power and popular elections reshaped Iranian society and anchored Tehran's regional posture across the modern Middle East.",
-        faqs: [
-          {
-            question: "What does Velayat-e Faqih mean in Iran's 1979 constitution?",
-            answer: "Velayat-e Faqih translates as Guardianship of the Islamic Jurist, the political-theological doctrine placing a senior Shia cleric above elected branches to supervise Islamic law and state defense."
-          },
-          {
-            question: "Who led the Assembly of Experts that drafted Iran's constitution in 1979?",
-            answer: "Ayatollah Hossein-Ali Montazeri served as chairman of the seventy-three-member Assembly of Experts alongside key organizer Ayatollah Mohammad Beheshti."
-          },
-          {
-            question: "Did all political groups in Iran participate in the December 1979 vote?",
-            answer: "No. While official tallies recorded 99.5 percent approval among ballots cast, secular reformers along with leftist factions and major Kurdish movements boycotted the referendum."
-          }
-        ]
       }
     },
     {
@@ -373,20 +303,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Kevin Rudd's swearing-in on December 3, 2007 ended John Howard's long conservative era and opened an ambitious reform chapter marked immediately by Australia's Kyoto Protocol ratification. Though internal party turmoil cut short Rudd's first term in 2010, his administration reshaped Australian climate diplomacy, industrial relations, and post-crisis fiscal policy.",
-        faqs: [
-          {
-            question: "What was Kevin Rudd's first official act on December 3, 2007?",
-            answer: "Hours after taking office in Canberra, Prime Minister Kevin Rudd signed instruments committing Australia to ratify the Kyoto Protocol on climate change."
-          },
-          {
-            question: "Who became Australia's first female Deputy Prime Minister alongside Kevin Rudd?",
-            answer: "Julia Gillard took the oath on December 3, 2007 as Australia's first female Deputy Prime Minister while also overseeing employment and education portfolios."
-          },
-          {
-            question: "Who did Kevin Rudd defeat to become Prime Minister in 2007?",
-            answer: "Rudd led Labor to victory over conservative Prime Minister John Howard, whose Coalition government had held power since 1996 and who lost his own seat in Sydney."
-          }
-        ]
       }
     }
   ],
@@ -438,20 +354,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Conducted on December 3, 1834 to settle tariff payouts fairly, the Zollverein's first coordinated census turned fragmented German principalities into a measurable shared economy. Regular winter counts supplied vital demographic data across central Europe and laid practical statistical groundwork for modern Germany.",
-        faqs: [
-          {
-            question: "Why did the German Zollverein hold its first census on December 3, 1834?",
-            answer: "Member states agreed to split shared external customs revenue according to head count, so they needed an accurate synchronized census across all territories when winter kept travelers at home."
-          },
-          {
-            question: "How many people were recorded in the 1834 Zollverein census?",
-            answer: "The December 3, 1834 census recorded 23,478,120 residents living across the eighteen participating German kingdoms along with duchies and principalities."
-          },
-          {
-            question: "How often did the Zollverein repeat its coordinated population counts?",
-            answer: "Customs union treaties mandated repeating the synchronized population census every three years on December 3 until German unification created imperial census agencies in 1871."
-          }
-        ]
       }
     },
     {
@@ -501,20 +403,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Duquesne defeated the Western Pennsylvania All-Stars 16 to 0 on December 3, 1898, western Pennsylvania clubs proved professional gridiron talent could draw paying spectators into major ballparks. That cold afternoon at Exposition Park launched a pro football all-star tradition that later evolved into the NFL Pro Bowl.",
-        faqs: [
-          {
-            question: "What was the final score of the December 3, 1898 pro football all-star game?",
-            answer: "The Duquesne Country and Athletic Club shut out the Western Pennsylvania All-Stars 16 to 0 under 1898 rules awarding five points per touchdown and one point per conversion."
-          },
-          {
-            question: "Where was the first professional football all-star match played?",
-            answer: "The game took place at Exposition Park in Allegheny City, Pennsylvania, across the Allegheny River opposite downtown Pittsburgh."
-          },
-          {
-            question: "Who organized the Western Pennsylvania All-Stars squad in 1898?",
-            answer: "Latrobe Athletic Association manager Dave Berry assembled the regional all-star team to challenge William C. Temple's unbeaten Duquesne roster."
-          }
-        ]
       }
     },
     {
@@ -564,20 +452,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Georges Claude lit up the Grand Palais colonnade on December 3, 1910, surplus industrial gas became one of the twentieth century's defining urban art forms. His durable sealed-electrode neon tubes failed to replace household bulbs, yet they reshaped nighttime streetscapes around the world.",
-        faqs: [
-          {
-            question: "Where did Georges Claude first demonstrate neon lighting on December 3, 1910?",
-            answer: "Claude unveiled two thirty-eight-foot glowing red neon tubes along the entrance peristyle of the Grand Palais during the 1910 Paris Motor Show."
-          },
-          {
-            question: "How did Georges Claude obtain enough neon gas for commercial lighting?",
-            answer: "Claude extracted large volumes of neon as a byproduct while manufacturing industrial oxygen and nitrogen through his air-liquefaction firm Air Liquide."
-          },
-          {
-            question: "Why did neon lighting become famous for signs instead of home interiors?",
-            answer: "Pure neon gas emitted an intense red-orange glow unsuitable for reading at home, yet that vibrant hue stood out brightly outdoors along crowded commercial boulevards."
-          }
-        ]
       }
     },
     {
@@ -627,20 +501,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "By restarting Denise Darvall's heart inside Louis Washkansky on December 3, 1967, Christiaan Barnard shattered long-standing medical barriers surrounding death and organ replacement. Though Washkansky survived only eighteen days, the Cape Town breakthrough reshaped global transplant medicine and ethics permanently.",
-        faqs: [
-          {
-            question: "Who received the world's first human heart transplant on December 3, 1967?",
-            answer: "Fifty-three-year-old Cape Town grocer Louis Washkansky received the transplanted heart at Groote Schuur Hospital and lived eighteen days before dying of pneumonia."
-          },
-          {
-            question: "Who donated the heart used in Christiaan Barnard's 1967 surgery?",
-            answer: "Twenty-five-year-old bank clerk Denise Darvall suffered fatal head injuries in a Cape Town car accident, and her father Edward Darvall consented to donate her heart and kidney."
-          },
-          {
-            question: "Why did early heart transplant patients struggle to survive long-term in the 1960s?",
-            answer: "Early anti-rejection medications severely weakened patients' immune systems against infections until selective drugs like cyclosporine arrived in the late 1970s and early 1980s."
-          }
-        ]
       }
     },
     {
@@ -690,20 +550,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Florida State's 27 to 22 upset over Virginia Tech on December 3, 2005 launched the ACC Football Championship Game with unforgettable special-teams drama in Jacksonville. Willie Reid's record return run lifted Bobby Bowden's Seminoles out of a late-season slump into the Orange Bowl and inaugurated an annual conference tradition.",
-        faqs: [
-          {
-            question: "Who won MVP honors in the first ACC Football Championship Game on December 3, 2005?",
-            answer: "Florida State return specialist and receiver Willie Reid earned MVP honors after tallying 180 punt return yards including a decisive third-quarter 83-yard touchdown."
-          },
-          {
-            question: "Why did the ACC launch a football championship game in 2005?",
-            answer: "Boston College's arrival in 2005 brought ACC membership to twelve schools to satisfy NCAA rules required to organize two divisions and stage a postseason title game."
-          },
-          {
-            question: "What bowl game did Florida State earn by winning the 2005 ACC title?",
-            answer: "The conference championship secured the ACC's automatic Bowl Championship Series bid to play Penn State in the January 2006 Orange Bowl."
-          }
-        ]
       }
     },
     {
@@ -753,20 +599,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Luka Modrić's Ballon d'Or victory in Paris on December 3, 2018 ended Cristiano Ronaldo and Lionel Messi's ten-year grip on football's top individual award while honoring a historic World Cup captaincy. Sharing the night with inaugural women's winner Ada Hegerberg marked a fresh chapter for international soccer recognition.",
-        faqs: [
-          {
-            question: "Who was the last player to win the Ballon d'Or before Messi and Ronaldo's 10-year streak?",
-            answer: "Brazilian midfielder Kaká won the 2007 Ballon d'Or while playing for AC Milan, one year before Cristiano Ronaldo and Lionel Messi swept every award from 2008 onward until Luka Modrić won in 2018."
-          },
-          {
-            question: "Who won the inaugural Women's Ballon d'Or on December 3, 2018?",
-            answer: "Norwegian striker Ada Hegerberg of Olympique Lyonnais won the very first Ballon d'Or Féminin presented in Paris alongside Luka Modrić's men's trophy."
-          },
-          {
-            question: "How many points did Luka Modrić score to win the 2018 Ballon d'Or?",
-            answer: "Modrić topped the journalists' poll with 753 points and finished 277 points clear of second-place Cristiano Ronaldo and third-place Antoine Griezmann."
-          }
-        ]
       }
     }
   ],
@@ -818,20 +650,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "General Moreau's snowstorm trap at Hohenlinden on December 3, 1800 broke Austria's finest remaining field army and brought the War of the Second Coalition to a decisive close. By turning wooded terrain and winter weather against Habsburg columns, France secured continental peace on terms enshrined months later in the Treaty of Lunéville.",
-        faqs: [
-          {
-            question: "Who commanded the French army at the Battle of Hohenlinden on December 3, 1800?",
-            answer: "General Jean Victor Moreau commanded the French Army of the Rhine, with vital battlefield strikes delivered by subordinates Michel Ney alongside Emmanuel de Grouchy and Antoine Richepanse."
-          },
-          {
-            question: "Why did Archduke John lose control of his army during the battle?",
-            answer: "Archduke John sent four separate columns down narrow snow-clogged forest tracks out of mutual support, so French troops smashed the trapped central highway column before flanking wings arrived."
-          },
-          {
-            question: "What treaty ended the War of the Second Coalition after Hohenlinden?",
-            answer: "Austria signed the Armistice of Steyr on December 25, 1800, followed by the formal Treaty of Lunéville in February 1801."
-          }
-        ]
       }
     },
     {
@@ -881,20 +699,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "General Decaen's surrender on December 3, 1810 closed France's final naval stronghold across the Indian Ocean and secured British East India trade routes for more than a century. By preserving local laws and customs in Mauritius under British rule, the quiet capitulation left a lasting French cultural legacy across the island.",
-        faqs: [
-          {
-            question: "Why did Britain invade Isle de France in November and December 1810?",
-            answer: "French warships and privateers based on Isle de France repeatedly raided wealthy British East India Company convoys and had defeated a Royal Navy squadron at Grand Port in August 1810."
-          },
-          {
-            question: "Where did British troops land to capture Isle de France?",
-            answer: "Major-General John Abercromby landed roughly ten thousand troops at Cap Malheureux along the island's lightly defended northern coast on November 29, 1810."
-          },
-          {
-            question: "What rights did French settlers keep after the December 3, 1810 surrender?",
-            answer: "Surrender articles allowed Mauritian residents to preserve their French language alongside civil laws, Catholic religious institutions, and personal estates under British governance."
-          }
-        ]
       }
     },
     {
@@ -944,20 +748,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Signed inside a railcar on December 3, 1912, the Chataldzha Armistice briefly froze First Balkan War land combat after Bulgaria's exhausting assault stalled before Constantinople. Because Greece kept fighting offshore and nationalist officers seized power inside Turkey weeks later, the winter truce proved merely a brief pause before Balkan maps changed permanently.",
-        faqs: [
-          {
-            question: "Which Balkan countries signed the Chataldzha Armistice on December 3, 1912?",
-            answer: "Bulgaria signed on behalf of itself alongside Serbia and Montenegro with the Ottoman Empire, while Greece refused to sign and continued military and naval operations."
-          },
-          {
-            question: "Why did Bulgaria agree to the armistice so close to Constantinople?",
-            answer: "Exhausted supply lines, fortified Ottoman trenches at Chataldzha, and a severe cholera outbreak halted Bulgaria's November assault roughly twenty-five miles outside Constantinople."
-          },
-          {
-            question: "What broke the Chataldzha Armistice early in 1913?",
-            answer: "Young Turk officers led by Enver Bey overthrew the Ottoman government on January 23, 1913 to resist giving up Adrianople and prompted Balkan allies to resume fighting on February 3."
-          }
-        ]
       }
     },
     {
@@ -1007,20 +797,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "The Syntagma Square shootings on December 3, 1944 shattered Greece's post-liberation coalition and launched thirty-seven days of destructive street warfare in Athens. Direct British military intervention saved the Athens government while hardening bitter divisions that soon engulfed the nation in full civil war.",
-        faqs: [
-          {
-            question: "What triggered the Dekemvriana fighting in Athens on December 3, 1944?",
-            answer: "Police opened fire on an unarmed EAM demonstration in Syntagma Square protesting orders to disarm ELAS guerrillas in an attack that killed at least fifteen marchers and prompted ELAS strikes on police stations."
-          },
-          {
-            question: "Why did British troops fight against Greek leftists in December 1944?",
-            answer: "Prime Minister Winston Churchill ordered General Ronald Scobie to defend Georgios Papandreou's government against armed takeover so Britain could safeguard Mediterranean influence."
-          },
-          {
-            question: "How long did the Dekemvriana battle in Athens last?",
-            answer: "Heavy street combat persisted for thirty-seven days until British reinforcements pushed ELAS out of Athens and secured a ceasefire on January 11, 1945."
-          }
-        ]
       }
     },
     {
@@ -1070,20 +846,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Pakistan's preemptive December 3, 1971 airfield raids failed to cripple Indian air power and instantly opened the full-scale Indo-Pakistani War. Within two decisive weeks, Indian forces achieved victory on December 16 that birthed independent Bangladesh and permanently redrew South Asian politics.",
-        faqs: [
-          {
-            question: "What was Operation Chengiz Khan on December 3, 1971?",
-            answer: "Operation Chengiz Khan was Pakistan's evening preemptive bombing strike targeting eleven western Indian airbases and radar stations in an effort to neutralize Indian air power."
-          },
-          {
-            question: "Why did Operation Chengiz Khan cause minimal damage to Indian aircraft?",
-            answer: "Indian Air Force commanders acted on advance warnings to shelter fighter jets inside hardened bunkers, so Pakistani bombs mostly cratered runways repaired within hours."
-          },
-          {
-            question: "How did the war launched on December 3, 1971 end?",
-            answer: "Thirteen days later on December 16, 1971, Lieutenant-General A. A. K. Niazi surrendered roughly ninety-three thousand Pakistani personnel in Dhaka to establish independent Bangladesh."
-          }
-        ]
       }
     },
     {
@@ -1133,20 +895,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "By holding Shawali Kowt against determined Taliban counterattacks on December 3, 2001, tribal fighters cracked open the final defensive barrier shielding Kandahar. Though marred two days later by tragic friendly fire, the desert engagement cleared the road for Hamid Karzai's interim government and ended Taliban rule over southern Afghanistan.",
-        faqs: [
-          {
-            question: "Who fought alongside Hamid Karzai at Shawali Kowt in December 2001?",
-            answer: "Captain Jason Amerine and twelve U.S. Army Special Forces soldiers of ODA 574 plus Air Force combat controllers fought beside Karzai's southern Pashtun tribal militia."
-          },
-          {
-            question: "Why was Shawali Kowt strategically important in the 2001 Afghanistan campaign?",
-            answer: "Shawali Kowt controlled the vital bridge over the Arghandab River roughly twenty-five miles north of Kandahar, the Taliban's spiritual stronghold and last major city."
-          },
-          {
-            question: "What happened in Kandahar shortly after the Battle of Shawali Kowt?",
-            answer: "Taliban forces abandoned Kandahar on December 6 and December 7, 2001, days after Afghan delegates in Bonn named Hamid Karzai Afghanistan's interim leader."
-          }
-        ]
       }
     }
   ],
@@ -1198,20 +946,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Putting Pants on Philip reached American theaters on December 3, 1927, Stan Laurel and Oliver Hardy crystallized the slow-burn comic chemistry that carried them across more than a century of comedy history. Guided by Leo McCarey and Clyde Bruckman, their first official outing as a duo changed slapstick timing forever.",
-        faqs: [
-          {
-            question: "Why is Putting Pants on Philip significant in Laurel and Hardy's career?",
-            answer: "Released on December 3, 1927, Putting Pants on Philip was the first film in which Hal Roach deliberately packaged Stan Laurel and Oliver Hardy as an official comedy team."
-          },
-          {
-            question: "Who directed and supervised Putting Pants on Philip in 1927?",
-            answer: "Clyde Bruckman directed the silent short under producer Hal Roach while future Oscar-winning filmmaker Leo McCarey supervised the story and George Stevens shot the film."
-          },
-          {
-            question: "Had Stan Laurel and Oliver Hardy appeared in a movie before December 1927?",
-            answer: "Yes, both actors appeared together in the 1921 silent short The Lucky Dog and several 1926 Roach comedies, though they were not yet marketed as a permanent duo."
-          }
-        ]
       }
     },
     {
@@ -1261,20 +995,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Camelot weathered exhausting tryouts and mixed reviews when it opened on Broadway on December 3, 1960 before capturing America's imagination through television and music. Led by Richard Burton alongside Julie Andrews and Robert Goulet, its closing verse gave the Kennedy presidency its lasting poetic nickname.",
-        faqs: [
-          {
-            question: "Who starred in the original Broadway cast of Camelot on December 3, 1960?",
-            answer: "Richard Burton played King Arthur opposite Julie Andrews as Queen Guenevere and Broadway newcomer Robert Goulet as Lancelot at the Majestic Theatre."
-          },
-          {
-            question: "What television appearance turned Camelot into a massive box-office hit?",
-            answer: "A twenty-minute live costumed medley performed by the cast on The Ed Sullivan Show in March 1961 sparked huge ticket lines across New York."
-          },
-          {
-            question: "How did Camelot become associated with President John F. Kennedy?",
-            answer: "After the 1963 assassination, Jacqueline Kennedy told Life magazine that her husband loved playing the title song's closing lyrics about one brief shining moment."
-          }
-        ]
       }
     },
     {
@@ -1324,20 +1044,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Parks and Recreation aired Tom's Divorce on December 3, 2009, Harris Wittels's sharp script proved the Pawnee ensemble could deliver genuine heartbreak alongside big Thursday-night laughs. By exposing real vulnerability beneath Tom Haverford's flashy swagger, the episode elevated season two into modern sitcom greatness.",
-        faqs: [
-          {
-            question: "Who wrote and directed the Parks and Recreation episode Tom's Divorce?",
-            answer: "Staff writer and comedian Harris Wittels wrote the episode while veteran comedy filmmaker Troy Miller directed the broadcast for NBC on December 3, 2009."
-          },
-          {
-            question: "What secret about Tom Haverford's marriage is revealed in Tom's Divorce?",
-            answer: "Tom confesses to Leslie Knope that he originally married his wife Wendy purely so she could receive an American green card before actually falling in love with her."
-          },
-          {
-            question: "How many people watched Tom's Divorce on its original NBC broadcast?",
-            answer: "Nielsen Media Research recorded 4.83 million American viewers on December 3, 2009, up roughly five percent over the previous week's ratings."
-          }
-        ]
       }
     },
     {
@@ -1387,20 +1093,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Black Swan opened in limited American theaters on December 3, 2010, Darren Aronofsky transformed classical ballet into gripping gothic cinema that swept global box offices. Anchored by Natalie Portman's Oscar-winning performance as Nina Sayers, the thriller proved fierce psychological daring could captivate worldwide audiences.",
-        faqs: [
-          {
-            question: "How did Black Swan perform on its December 3, 2010 opening weekend?",
-            answer: "Across eighteen US theaters via Fox Searchlight, Black Swan earned over 1.44 million dollars with an extraordinary average exceeding eighty thousand dollars per venue."
-          },
-          {
-            question: "Which Academy Award did Black Swan win after its 2010 release?",
-            answer: "Natalie Portman won the Academy Award for Best Actress out of the film's five total nominations including Best Picture and Best Director."
-          },
-          {
-            question: "How long did Natalie Portman train for her ballet role in Black Swan?",
-            answer: "Portman spent more than a year training up to eight hours daily with ballet instructors and choreographer Benjamin Millepied to master authentic pointe technique."
-          }
-        ]
       }
     },
     {
@@ -1450,20 +1142,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Netflix premiered Pride and Prejudice on December 3, 2026, Dolly Alderton and Euros Lyn breathed fresh comic vitality into Jane Austen's timeless Hertfordshire romance. Led by Emma Corrin alongside Jack Lowden and Olivia Colman, the six-episode adaptation proved literary classics thrive anew in the streaming era.",
-        faqs: [
-          {
-            question: "Who wrote and directed Netflix's December 3, 2026 Pride and Prejudice series?",
-            answer: "British author Dolly Alderton wrote the six-part screenplay while Euros Lyn directed the series produced by BBC Studios subsidiary Lookout Point."
-          },
-          {
-            question: "Who played Elizabeth Bennet and Mr. Darcy in the 2026 Netflix adaptation?",
-            answer: "Emma Corrin starred as Elizabeth Bennet alongside Scottish actor Jack Lowden as Mr. Fitzwilliam Darcy, with Olivia Colman and Rufus Sewell as the Bennet parents."
-          },
-          {
-            question: "Where was Netflix's 2026 Pride and Prejudice limited series filmed?",
-            answer: "Principal photography took place on location across the United Kingdom starting in July 2025 that included historic streets in Rye alongside London and Derbyshire's Peak District."
-          }
-        ]
       }
     }
   ],
@@ -1515,20 +1193,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "James Cross's peaceful release on December 3, 1970 ended two harrowing months of captivity and closed the active hostage drama of Canada's October Crisis. Through delicate diplomatic staging on Notre Dame Island, authorities preserved a hostage's life even as Quebec's political future shifted permanently toward the ballot box.",
-        faqs: [
-          {
-            question: "How long was British diplomat James Cross held hostage in 1970?",
-            answer: "The FLQ Liberation Cell held James Cross captive for sixty days from his abduction on October 5 until his release in Montreal on December 3, 1970."
-          },
-          {
-            question: "What deal secured James Cross's safe freedom on December 3, 1970?",
-            answer: "Canadian authorities granted Cross's five FLQ kidnappers and their close family members safe air passage into exile in Cuba once Cross was safely handed over."
-          },
-          {
-            question: "Where did the final hostage exchange for James Cross take place?",
-            answer: "Officials designated the former Expo 67 Canada Pavilion on Montreal's Notre Dame Island as temporary Cuban diplomatic ground to oversee the December 3 transfer."
-          }
-        ]
       }
     },
     {
@@ -1578,20 +1242,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "The December 3, 1976 shooting at 56 Hope Road failed to silence Bob Marley, instead turning his brave Smile Jamaica appearance two nights later into a global symbol of musical courage. Out of political turmoil and London exile came Exodus to carry reggae's peace message to every corner of the world.",
-        faqs: [
-          {
-            question: "Who was wounded during the December 3, 1976 attack at Bob Marley's home?",
-            answer: "Gunmen wounded Bob Marley in the chest and arm alongside his wife Rita Marley, manager Don Taylor, and crew member Louis Griffiths at 56 Hope Road in Kingston."
-          },
-          {
-            question: "Did Bob Marley cancel the Smile Jamaica concert after being shot?",
-            answer: "No. Two days later on December 5, 1976, Bob Marley defied threats and performed a ninety-minute set before roughly eighty thousand people in Kingston."
-          },
-          {
-            question: "Were the gunmen who shot Bob Marley in 1976 ever convicted?",
-            answer: "No attackers were ever formally arrested or tried in Jamaican courts despite police investigations following the Hope Road ambush."
-          }
-        ]
       }
     },
     {
@@ -1641,20 +1291,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Superintendent Kayode Uanreroro's bold raid on December 3, 1986 captured Lawrence Anini in Benin City and broke Nigeria's most notorious criminal syndicate. Beyond halting months of highway robberies, Anini's subsequent confession exposed corrupt police complicity and reshaped Nigerian urban policing.",
-        faqs: [
-          {
-            question: "Who led the police team that captured Lawrence Anini on December 3, 1986?",
-            answer: "Superintendent Kayode Uanreroro led a ten-man plainclothes detective unit that tracked Anini to Oyemwosa Street in Benin City and shot him in the ankle to stop his escape."
-          },
-          {
-            question: "How did Lawrence Anini evade Nigerian police capture for so long in 1986?",
-            answer: "Senior police officer George Iyamu leaked confidential raid plans and supplied automatic weapons to Anini's gang until investigators bypassed corrupt channels."
-          },
-          {
-            question: "What happened to Lawrence Anini after his arrest in December 1986?",
-            answer: "After surgery amputated his wounded leg, Anini was convicted alongside accomplice George Iyamu by a military tribunal and executed by firing squad in March 1987."
-          }
-        ]
       }
     },
     {
@@ -1704,20 +1340,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Judge Allan J. Goodman's December 3, 2003 dismissal protected environmental photography under California's anti-SLAPP law and cemented one of modern media's great cautionary tales. In trying to erase one aerial photograph off the web, Barbra Streisand turned Image 3850 into the namesake of the Streisand Effect.",
-        faqs: [
-          {
-            question: "Why did Judge Allan J. Goodman dismiss Barbra Streisand's 2003 lawsuit?",
-            answer: "Judge Goodman ruled under California's anti-SLAPP statute that Kenneth Adelman's coastal erosion photographs were protected public-interest speech taken legally from public airspace."
-          },
-          {
-            question: "How much did Barbra Streisand have to pay after losing the Malibu photo case?",
-            answer: "After dismissing the suit under anti-SLAPP protections, the court ordered Streisand to pay more than 177,000 dollars to cover Kenneth Adelman's legal defense fees."
-          },
-          {
-            question: "How many times had Image 3850 been downloaded before Streisand sued?",
-            answer: "Court filings revealed the aerial photo had been downloaded only six times before the lawsuit with two downloads by Streisand's own attorneys."
-          }
-        ]
       }
     },
     {
@@ -1767,20 +1389,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Judge Sean J. McLaughlin sentenced Kenneth Barnes to forty-five years on December 3, 2008, federal courts delivered stiff accountability for Erie's notorious 2003 collar-bomb robbery plot. Barnes's sentencing and later witness testimony anchored the prosecution that finally locked away mastermind Marjorie Diehl-Armstrong for life.",
-        faqs: [
-          {
-            question: "Why was Kenneth Barnes sentenced to forty-five years on December 3, 2008?",
-            answer: "U.S. District Judge Sean J. McLaughlin imposed fifteen years above the thirty-year minimum because evidence showed Barnes helped plan the Erie robbery and suggested lethal bomb parts."
-          },
-          {
-            question: "What was the motive behind the 2003 Erie collar-bomb bank robbery conspiracy?",
-            answer: "Investigators found Marjorie Diehl-Armstrong sought stolen bank funds to pay Kenneth Barnes to murder her father so she could inherit his estate."
-          },
-          {
-            question: "Did Kenneth Barnes testify against mastermind Marjorie Diehl-Armstrong?",
-            answer: "Yes. After his September 2008 guilty plea and December 3 sentencing, Barnes testified against Diehl-Armstrong at her 2010 federal trial and helped secure her life sentence."
-          }
-        ]
       }
     }
   ],
@@ -1832,20 +1440,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Let's Have Another Party reached number one on December 3, 1954, Winifred Atwell turned cheerful ragtime parlor tunes into British pop history. As the first Black artist and first female instrumentalist atop the UK Singles Chart, the Trinidad-born pianist broke barriers long before rock and roll reshaped radio.",
-        faqs: [
-          {
-            question: "What chart record did Winifred Atwell set on December 3, 1954?",
-            answer: "Winifred Atwell became the first Black artist and first female instrumentalist to reach number one on the UK Singles Chart with Let's Have Another Party."
-          },
-          {
-            question: "How long did Let's Have Another Party stay at number one in the UK?",
-            answer: "The Philips ragtime medley held number one on the New Musical Express singles chart for five consecutive weeks across December 1954 and January 1955."
-          },
-          {
-            question: "Where was pianist Winifred Atwell born before moving to London?",
-            answer: "Winifred Atwell was born in Tunapuna, Trinidad, where she trained in classical piano and worked as a pharmacist before studying music in London."
-          }
-        ]
       }
     },
     {
@@ -1895,20 +1489,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Parlophone issued Rubber Soul on December 3, 1965, The Beatles elevated pop albums from disposable teen souvenirs into cohesive artistic statements. From George Harrison's sitar on Norwegian Wood to George Martin's sped-up piano on In My Life, those four autumn studio weeks reshaped modern songwriting.",
-        faqs: [
-          {
-            question: "What made Norwegian Wood historically notable on Rubber Soul in 1965?",
-            answer: "George Harrison played an Indian sitar on John Lennon's Norwegian Wood. That session made it the first mainstream Western pop recording to feature the classical South Asian instrument."
-          },
-          {
-            question: "Who produced and engineered The Beatles' Rubber Soul sessions?",
-            answer: "George Martin produced the album and played the sped-up piano solo on In My Life while Norman Smith engineered his final Beatles LP before signing Pink Floyd."
-          },
-          {
-            question: "Which famous rock band also released an album in the UK on December 3, 1965?",
-            answer: "English rock group The Who released their explosive debut studio album My Generation in the United Kingdom on the exact same Friday as Rubber Soul."
-          }
-        ]
       }
     },
     {
@@ -1958,20 +1538,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Winchester Cathedral reached number one on the Billboard Hot 100 on December 3, 1966, Geoff Stephens and John Carter turned a tongue-in-cheek twenties homage into an international sensation. Beating Motown icons on the charts and rock classics at the Grammys made The New Vaudeville Band unforgettable pop trivia.",
-        faqs: [
-          {
-            question: "How did singer John Carter create the retro vocal sound on Winchester Cathedral?",
-            answer: "Session singer John Carter sang through cupped hands inside the London studio to imitate 1920s megaphone crooner Rudy Vallée."
-          },
-          {
-            question: "Which song did Winchester Cathedral replace at number one on December 3, 1966?",
-            answer: "The New Vaudeville Band displaced The Supremes' Motown hit You Keep Me Hangin' On atop the US Billboard Hot 100."
-          },
-          {
-            question: "What surprising Grammy Award did Winchester Cathedral win in 1967?",
-            answer: "Despite its twenties foxtrot arrangement, the single won Best Contemporary Rock and Roll Recording at the 9th Annual Grammy Awards."
-          }
-        ]
       }
     },
     {
@@ -2021,20 +1587,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Mariah Carey released Charmbracelet on December 3, 2002, she turned painful public scrutiny into dignified musical recovery across MonarC and Island Records. Though modest beside her blockbuster nineties hits, the Platinum album steady-handed her comeback trail straight toward The Emancipation of Mimi.",
-        faqs: [
-          {
-            question: "How did Mariah Carey's Charmbracelet perform on its December 2002 US debut?",
-            answer: "Charmbracelet sold 241,000 copies in its first week in the United States and debuted at number three on the Billboard 200 before earning RIAA Platinum status in January 2003."
-          },
-          {
-            question: "Which record label released Charmbracelet on December 3, 2002?",
-            answer: "Island Records released the album alongside Mariah Carey's newly founded MonarC Entertainment imprint following her departure from Virgin Records."
-          },
-          {
-            question: "What was the lead single released ahead of Charmbracelet in 2002?",
-            answer: "Carey released the inspirational ballad Through the Rain co-written with Jimmy Jam and Terry Lewis, which topped the US Dance Club Play chart."
-          }
-        ]
       }
     },
     {
@@ -2084,20 +1636,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Patience and Beautiful World topped Britain's single and album charts together on December 3, 2006, Take That pulled off one of pop music's greatest second acts. Trading teenage choreography for mature songwriting under producer John Shanks, the reunited quartet proved grown-up pop bands could still own the charts.",
-        faqs: [
-          {
-            question: "Which two UK charts did Take That lead simultaneously on December 3, 2006?",
-            answer: "Single Patience held number one on the UK Singles Chart while studio album Beautiful World debuted at number one on the UK Albums Chart."
-          },
-          {
-            question: "Which Take That members recorded Beautiful World in 2006?",
-            answer: "The reunited four-piece lineup featured Gary Barlow alongside Mark Owen, Howard Donald, and Jason Orange, without former member Robbie Williams."
-          },
-          {
-            question: "Who produced Take That's 2006 comeback album Beautiful World?",
-            answer: "Grammy-winning American producer John Shanks helmed the album sessions. He shaped a mature guitar and piano pop sound for the quartet."
-          }
-        ]
       }
     }
   ],
@@ -2149,20 +1687,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When the Toronto Argonauts defeated the Edmonton Eskimos 23 to 0 on December 3, 1921, they captured their second Grey Cup with the championship's first shutout. Just as importantly, Edmonton's journey to Varsity Stadium transformed a regional eastern tournament into Canada's proud national football tradition.",
-        faqs: [
-          {
-            question: "Why was the December 3, 1921 Grey Cup historically important for Canadian football?",
-            answer: "The ninth Grey Cup marked the first time a club from Western Canada, the Edmonton Eskimos, competed for the championship against an eastern opponent."
-          },
-          {
-            question: "What championship record did Toronto set against Edmonton in 1921?",
-            answer: "Toronto's 23 to 0 win at Varsity Stadium recorded the first shutout in Grey Cup history while completing an undefeated season for the Argonauts."
-          },
-          {
-            question: "Which famous multi-sport Canadian star played for the 1921 Argonauts?",
-            answer: "Legendary athlete Lionel Conacher, nicknamed the Big Train, starred in the Toronto backfield before later winning Stanley Cups and Canadian athlete honors."
-          }
-        ]
       }
     },
     {
@@ -2212,20 +1736,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Auburn edged Alabama 14 to 13 on December 3, 1949, coach Earl Brown's underdogs turned a forgotten season into an immortal Iron Bowl classic. Powered by Johnny Wallis's pick-six, Charlie Davis's touchdown, and Bill Tucker's two true extra points, the Tigers proved rivalry heart can topple any favorite.",
-        faqs: [
-          {
-            question: "How did Auburn score its points against Alabama on December 3, 1949?",
-            answer: "Auburn scored on a nineteen-yard interception return by Johnny Wallis and a ten-yard run by Charlie Davis, while Bill Tucker kicked both extra points."
-          },
-          {
-            question: "How did the 1949 Iron Bowl end in the final minutes?",
-            answer: "Alabama running back Tom Calvin scored a one-yard touchdown late in the fourth quarter, yet the Tide missed the tying extra point and lost 14 to 13."
-          },
-          {
-            question: "What was Auburn's record entering the 1949 Alabama game?",
-            answer: "Auburn entered Legion Field with a 1-4-3 record after losing 55 to 0 to Alabama in the 1948 rivalry renewal."
-          }
-        ]
       }
     },
     {
@@ -2275,20 +1785,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Wilt Chamberlain scored fifty-two points and hauled down thirty-one rebounds on December 3, 1956, his Kansas debut exceeded every ounce of national hype. Leading the Jayhawks past Northwestern 87 to 69 under coach Dick Harp, the young center set a school scoring standard that still endures.",
-        faqs: [
-          {
-            question: "What stats did Wilt Chamberlain post in his December 3, 1956 Kansas debut?",
-            answer: "Wilt Chamberlain scored fifty-two points and grabbed thirty-one rebounds while leading Kansas to an 87 to 69 win over Northwestern at Allen Fieldhouse."
-          },
-          {
-            question: "Why did Wilt Chamberlain not play Kansas varsity basketball during his freshman year?",
-            answer: "NCAA eligibility rules in the 1950s prohibited freshmen from competing on varsity rosters. Those rules forced Chamberlain to wait until his sophomore season."
-          },
-          {
-            question: "Does Wilt Chamberlain's fifty-two-point single-game Kansas record still stand?",
-            answer: "Yes, Chamberlain's fifty-two-point debut against Northwestern remains the highest single-game scoring total in Kansas men's basketball history."
-          }
-        ]
       }
     },
     {
@@ -2338,20 +1834,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Gustavo Kuerten swept Andre Agassi 6-4, 6-4, 6-4 on December 3, 2000, he turned Lisbon's Tennis Masters Cup into Brazilian sporting history. By beating Pete Sampras and Agassi on consecutive days, Kuerten silenced hard-court skeptics and became South America's first year-end World No. 1.",
-        faqs: [
-          {
-            question: "What was the final score when Gustavo Kuerten defeated Andre Agassi in 2000?",
-            answer: "Gustavo Kuerten defeated Andre Agassi in straight sets by an identical scoreline of 6-4, 6-4, 6-4 at Pavilhão Atlântico in Lisbon."
-          },
-          {
-            question: "Who did Gustavo Kuerten overtake for the 2000 year-end World No. 1 ranking?",
-            answer: "Kuerten edged Russian star Marat Safin on the final day of the season to become the first South American year-end ATP World No. 1."
-          },
-          {
-            question: "Whom did Gustavo Kuerten defeat in the 2000 Masters Cup semifinals before Agassi?",
-            answer: "Kuerten knocked out American great Pete Sampras in three sets one day before facing Andre Agassi in the championship final."
-          }
-        ]
       }
     },
     {
@@ -2401,20 +1883,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When LSU dismantled Georgia 42 to 10 on December 3, 2011, coach Les Miles's Tigers proved why they ruled college football's toughest conference undefeated at 13-0. Behind Tyrann Mathieu's game-changing punt returns and Kenny Hilliard's three touchdowns, LSU captured its eleventh SEC championship in unforgettable second-half fashion.",
-        faqs: [
-          {
-            question: "Who won MVP of the December 3, 2011 SEC Championship Game?",
-            answer: "LSU sophomore cornerback and return specialist Tyrann Mathieu won MVP honors after scoring on a sixty-two-yard punt return and recovering a fumble."
-          },
-          {
-            question: "How many unanswered points did LSU score against Georgia in the 2011 SEC final?",
-            answer: "After trailing 10 to 0 early, LSU scored forty-two unanswered points with thirty-five in the second half to beat Georgia 42 to 10."
-          },
-          {
-            question: "Which LSU running back scored three touchdowns in the 2011 SEC Championship?",
-            answer: "Freshman running back Kenny Hilliard rushed for three touchdowns during LSU's dominant second-half surge at the Georgia Dome."
-          }
-        ]
       }
     }
   ],
@@ -2466,20 +1934,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Across colonial Rhode Island workshops, London galleries, plus Philadelphia parlors, Gilbert Stuart shaped how Americans remember their earliest leaders. Born on December 3, 1755, his natural brushwork captured living human expression over stiff formality and left the nation its defining image of George Washington.",
-        faqs: [
-          {
-            question: "Which Gilbert Stuart painting appears on the US one-dollar bill?",
-            answer: "His unfinished 1796 Athenaeum Portrait of George Washington served as the visual model for the portrait printed on the United States one-dollar bill."
-          },
-          {
-            question: "Why did Gilbert Stuart leave the Athenaeum Portrait unfinished?",
-            answer: "Stuart kept the coat and background unpainted so he could hold onto the original canvas inside his studio and sell scores of replicated copies to buyers."
-          },
-          {
-            question: "Which American presidents did Gilbert Stuart paint during his lifetime?",
-            answer: "Stuart painted portraits of the first six United States presidents: George Washington, John Adams, Thomas Jefferson, James Madison, James Monroe, plus John Quincy Adams."
-          }
-        ]
       }
     },
     {
@@ -2529,20 +1983,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Ellen Swallow Richards turned every barrier she met into an open laboratory door for women and public health. Born on December 3, 1842, the first female student and instructor at MIT united rigorous analytical chemistry with daily human welfare through water sanitation, nutritional standards, and ecological awareness.",
-        faqs: [
-          {
-            question: "Why was Ellen Swallow Richards's 1871 admission to MIT historic?",
-            answer: "She became the first woman ever admitted to the Massachusetts Institute of Technology. She earned her degree in 1873 before later serving as MIT's first female instructor."
-          },
-          {
-            question: "What was the Normal Chlorine Map directed by Ellen Swallow Richards?",
-            answer: "It was a pioneering 1890 Massachusetts water-quality survey based on over forty thousand laboratory samples that helped cities detect sewage contamination and curb typhoid."
-          },
-          {
-            question: "How did Ellen Swallow Richards help shape the field of home economics?",
-            answer: "She organized the Lake Placid Conferences on household science and nutrition before serving as the first president of the American Home Economics Association in 1909."
-          }
-        ]
       }
     },
     {
@@ -2592,20 +2032,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Born far from saltwater in landlocked Berdychiv on December 3, 1857, Joseph Conrad lived two extraordinary lives across open oceans and English bookshelves. Transforming brutal colonial memories and shipboard solidarity into Heart of Darkness and Lord Jim, the master mariner reshaped modern psychological fiction forever.",
-        faqs: [
-          {
-            question: "What was Joseph Conrad's native name and nationality at birth?",
-            answer: "He was born Józef Teodor Konrad Korzeniowski into a Polish noble family in Berdychiv, then part of the Russian Empire and now in Ukraine, before becoming a British citizen in 1886."
-          },
-          {
-            question: "How did Conrad's 1890 voyage influence Heart of Darkness?",
-            answer: "In 1890, while commanding a steamboat on the Congo River, Conrad witnessed brutal Belgian colonial exploitation firsthand. Those scenes inspired the setting and moral horror of Heart of Darkness."
-          },
-          {
-            question: "When did Joseph Conrad learn to speak and write in English?",
-            answer: "English was Conrad's third language after Polish and French, mastered in his twenties while serving aboard British merchant ships before publishing his first novel in 1895."
-          }
-        ]
       }
     },
     {
@@ -2655,20 +2081,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Born in Örebro on December 3, 1886, Manne Siegbahn proved that precise instrument design unlocks nature's deepest quantum secrets. Honored with the 1924 Nobel Prize in Physics, his X-ray spectrographs mapped inner electron shells accurately and inspired generations of Swedish physicists including his own Nobel-winning son.",
-        faqs: [
-          {
-            question: "Why did Manne Siegbahn win the 1924 Nobel Prize in Physics?",
-            answer: "The Royal Swedish Academy of Sciences honored Siegbahn for his precision discoveries alongside spectrographs and measurements in the field of X-ray spectroscopy."
-          },
-          {
-            question: "What is Siegbahn notation in atomic physics?",
-            answer: "It is a standardized labeling system introduced by Manne Siegbahn to classify characteristic X-ray emission lines across inner atomic electron shells."
-          },
-          {
-            question: "Which member of Manne Siegbahn's family also won a Nobel Prize?",
-            answer: "His younger son Kai Siegbahn won the 1981 Nobel Prize in Physics for advancing high-resolution electron spectroscopy."
-          }
-        ]
       }
     },
     {
@@ -2718,20 +2130,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Born in Vienna on December 3, 1895, Anna Freud emerged beyond her father's long shadow and built child psychoanalysis on empirical observation and human warmth. Through The Ego and the Mechanisms of Defense and London's Hampstead clinics, she taught psychology to protect every child's developing inner world.",
-        faqs: [
-          {
-            question: "What was Anna Freud's most influential book in psychology?",
-            answer: "Her 1936 book The Ego and the Mechanisms of Defense defined modern ego psychology by detailing how individuals cope with anxiety through repression alongside denial and projection."
-          },
-          {
-            question: "Why did Anna Freud leave Vienna for London in 1938?",
-            answer: "After Nazi Germany annexed Austria in 1938 and Gestapo officers questioned her in Vienna, Anna escaped with her father Sigmund Freud and settled in Hampstead, London."
-          },
-          {
-            question: "What clinic did Anna Freud establish in London after World War Two?",
-            answer: "She established the Hampstead Child-Therapy Clinic in 1952, later renamed the Anna Freud Centre, which became a leading global center for child mental health research."
-          }
-        ]
       }
     },
     {
@@ -2781,20 +2179,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Born in Milan on December 3, 1911, Nino Rota bridged nineteenth-century opera warmth and twentieth-century world cinema without sacrificing personal humility. Whether scoring Federico Fellini's circus dreams or Francis Ford Coppola's Sicilian tragedies, his Academy Award-winning melodies remain among the most recognizable notes ever written for screen.",
-        faqs: [
-          {
-            question: "Which film won Nino Rota his Academy Award for Best Original Score?",
-            answer: "Nino Rota won the Academy Award for Best Original Dramatic Score in 1975 alongside Carmine Coppola for Francis Ford Coppola's The Godfather Part II."
-          },
-          {
-            question: "Why was Nino Rota's score for the first Godfather film disqualified from the 1973 Oscars?",
-            answer: "The Academy withdrew his 1973 nomination after ruling that the main Love Theme recycled music Rota had previously written for the 1958 Italian comedy Fortunella."
-          },
-          {
-            question: "Which famous Italian director partnered with Nino Rota across most of his career?",
-            answer: "Director Federico Fellini collaborated continuously with Nino Rota for over twenty-five years on classics including La Strada, La Dolce Vita, 8½, and Amarcord."
-          }
-        ]
       }
     }
   ],
@@ -2846,20 +2230,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Born in North Carolina on December 3, 1960, Julianne Moore carried childhood adaptability into one of modern cinema's richest screen careers. Moving seamlessly between blockbusters and daring independent dramas like Far from Heaven and Still Alice, the Oscar winner built an unhurried standard of dramatic excellence.",
-        faqs: [
-          {
-            question: "Which film won Julianne Moore the Academy Award for Best Actress?",
-            answer: "Julianne Moore won the Academy Award for Best Actress at the 87th Oscars in 2015 for portraying linguistics professor Alice Howland in Still Alice."
-          },
-          {
-            question: "What role gave Julianne Moore her early Daytime Emmy Award?",
-            answer: "She won a 1988 Daytime Emmy Award playing half-sisters Frannie and Sabrina Hughes on the CBS daytime drama As the World Turns."
-          },
-          {
-            question: "Why did Julianne Moore choose her professional stage name?",
-            answer: "Because Julie Smith was already registered with the actors' union, she combined her first names with her father Peter Moore Smith's middle name."
-          }
-        ]
       }
     },
     {
@@ -2909,20 +2279,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Born in Chicago on December 3, 1960, Daryl Hannah paired screen magic in Blade Runner and Splash with fierce real-world environmental conviction. Whether trading sword blows in Kill Bill or protesting fossil-fuel pipelines, she refused to let Hollywood expectations shrink her voice.",
-        faqs: [
-          {
-            question: "Which 1984 hit movie made Daryl Hannah a household name as a mermaid?",
-            answer: "She became a major star opposite Tom Hanks playing mermaid Madison in Ron Howard's 1984 romantic comedy Splash."
-          },
-          {
-            question: "Who did Daryl Hannah portray in Quentin Tarantino's Kill Bill films?",
-            answer: "Hannah portrayed one-eyed Deadly Viper assassin Elle Driver across both Kill Bill Volume 1 and Volume 2."
-          },
-          {
-            question: "What environmental causes has Daryl Hannah championed offscreen?",
-            answer: "She has advocated strongly for solar living and biodiesel fuels while joining frontline protests against mountaintop coal mining and the Keystone XL oil pipeline."
-          }
-        ]
       }
     },
     {
@@ -2972,20 +2328,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Born in Indianapolis on December 3, 1968, Brendan Fraser charmed generations as daring adventurer Rick O'Connell before conquering deep personal adversity. Winning the Academy Award for The Whale transformed a beloved nineties hero into one of cinema's most inspiring dramatic comeback stories.",
-        faqs: [
-          {
-            question: "Which film earned Brendan Fraser the 2023 Academy Award for Best Actor?",
-            answer: "Brendan Fraser won the Oscar for Best Actor at the 95th Academy Awards for playing reclusive English instructor Charlie in Darren Aronofsky's The Whale."
-          },
-          {
-            question: "Why did Brendan Fraser step back from major action movies in the 2010s?",
-            answer: "Years of performing intense stunts took a heavy toll on his body that required multiple surgeries across his back alongside knees and vocal cords amid personal challenges."
-          },
-          {
-            question: "What character did Brendan Fraser play in Martin Scorsese's Killers of the Flower Moon?",
-            answer: "He appeared opposite Leonardo DiCaprio and Robert De Niro as defense attorney W. S. Hamilton in the 2023 historical crime drama."
-          }
-        ]
       }
     },
     {
@@ -3035,20 +2377,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Born in Los Angeles on December 3, 1979, Tiffany Haddish climbed past foster care and homelessness with relentless grit and laughter. Breaking barriers on Saturday Night Live and winning a Grammy for Black Mitzvah, she stands tall as one of modern comedy's sharpest and warmest voices.",
-        faqs: [
-          {
-            question: "What movie turned Tiffany Haddish into a global star in 2017?",
-            answer: "Malcolm D. Lee's smash comedy Girls Trip launched her into stardom through her scene-stealing performance as loyal friend Dina."
-          },
-          {
-            question: "What history did Tiffany Haddish make at the 2021 Grammy Awards?",
-            answer: "She won Best Comedy Album for Black Mitzvah and became only the second Black woman after Whoopi Goldberg to win that Grammy category."
-          },
-          {
-            question: "What charitable mission does Tiffany Haddish's She Ready Foundation serve?",
-            answer: "The foundation supports youth living in foster care by donating sturdy suitcases so children do not carry belongings in trash bags alongside educational mentoring."
-          }
-        ]
       }
     },
     {
@@ -3098,20 +2426,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Born in Hartford on December 3, 1980, Jenna Dewan built a lasting career out of tireless studio discipline and natural screen warmth. Moving effortlessly beyond Janet Jackson arena stages into Step Up and long-running television drama The Rookie, she proved dancers can command dramatic television on their own terms.",
-        faqs: [
-          {
-            question: "Which pop legend hired Jenna Dewan as a backup dancer early in her career?",
-            answer: "Janet Jackson hired Dewan as a tour dancer during the All for You era, alongside music video appearances for Pink, Missy Elliott, and Ricky Martin."
-          },
-          {
-            question: "What 2006 movie made Jenna Dewan famous opposite Channing Tatum?",
-            answer: "She starred as conservatory ballerina Nora Clark in the hit 2006 romantic dance film Step Up."
-          },
-          {
-            question: "Who does Jenna Dewan play on the ABC television series The Rookie?",
-            answer: "She portrays fearless firefighter alongside paramedic and Army Reservist Bailey Nune, who marries lead officer John Nolan."
-          }
-        ]
       }
     },
     {
@@ -3161,20 +2475,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "Born in Allentown on December 3, 1985, Amanda Seyfried quietly turned teen comedy fame into one of modern acting's most versatile careers. Spanning joyous ABBA musicals alongside Fincher's Mank and her Emmy-winning portrait of Elizabeth Holmes in The Dropout, she commands every screen genre effortlessly.",
-        faqs: [
-          {
-            question: "Which series won Amanda Seyfried the Primetime Emmy Award in 2022?",
-            answer: "Amanda Seyfried won the Primetime Emmy Award and Golden Globe for Best Actress in a Limited Series for portraying Theranos founder Elizabeth Holmes in Hulu's The Dropout."
-          },
-          {
-            question: "What was Amanda Seyfried's first feature film role in 2004?",
-            answer: "She made her feature film debut playing Karen Smith alongside Lindsay Lohan and Rachel McAdams in Tina Fey's comedy Mean Girls."
-          },
-          {
-            question: "Which 2020 film earned Amanda Seyfried her first Oscar nomination?",
-            answer: "Her acclaimed portrayal of real-life actress Marion Davies in David Fincher's Mank earned Seyfried an Academy Award nomination for Best Supporting Actress."
-          }
-        ]
       }
     }
   ],
@@ -3226,20 +2526,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Carl Zeiss died on December 3, 1888 in Jena, his modest brass shop stood at the summit of global optical engineering. By uniting Ernst Abbe's physics with Otto Schott's specialty glass, Zeiss helped doctors see microscopic bacteria clearly and built a model industrial foundation.",
-        faqs: [
-          {
-            question: "Who were Carl Zeiss's two key scientific partners in Jena?",
-            answer: "Carl Zeiss partnered with physicist Ernst Abbe, who formulated mathematical lens optics, and glass chemist Otto Schott, who invented low-distortion optical glass."
-          },
-          {
-            question: "Why were Carl Zeiss microscopes vital for nineteenth-century medicine?",
-            answer: "Microscopes engineered by Zeiss and Abbe eliminated blurry color fringes so scientists like Robert Koch could spot tuberculosis and cholera bacteria."
-          },
-          {
-            question: "What happened to the Carl Zeiss company after his death in 1888?",
-            answer: "Partner Ernst Abbe founded the Carl Zeiss Foundation in 1889 to fund scientific research and secure employee pensions alongside fair factory hours."
-          }
-        ]
       }
     },
     {
@@ -3289,20 +2575,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Robert Louis Stevenson died on December 3, 1894 at Vailima, readers worldwide mourned an author whose imagination spanned Edinburgh fogs and Pacific reefs alike. Through Long John Silver plus Doctor Jekyll and Kidnapped, the frail traveler turned restless life into timeless adventure literature.",
-        faqs: [
-          {
-            question: "How and where did Robert Louis Stevenson die on December 3, 1894?",
-            answer: "He died suddenly of a cerebral hemorrhage at age forty-four at his Vailima estate on the island of Upolu in Samoa."
-          },
-          {
-            question: "What did Samoans call Robert Louis Stevenson during his years on Upolu?",
-            answer: "Island residents lovingly called him Tusitala, a Samoan title meaning Teller of Tales, and built a mountain road to bury him atop Mount Vaea."
-          },
-          {
-            question: "Which two famous Stevenson books appeared in the same year, 1886?",
-            answer: "Stevenson published both Strange Case of Dr Jekyll and Mr Hyde and his Scottish historical adventure novel Kidnapped in 1886."
-          }
-        ]
       }
     },
     {
@@ -3352,20 +2624,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Mary Baker Eddy died on December 3, 1910, she left one of the most influential American-born religious movements and a respected journalistic institution. Born on a rural New Hampshire farm, she built The Mother Church in Boston and launched The Christian Science Monitor at an age when most leaders retire.",
-        faqs: [
-          {
-            question: "What is the foundational book written by Mary Baker Eddy in 1875?",
-            answer: "She authored Science and Health with Key to the Scriptures, first published in 1875 as the central theological textbook of Christian Science."
-          },
-          {
-            question: "Which international newspaper did Mary Baker Eddy launch in 1908?",
-            answer: "At age eighty-seven, Eddy founded The Christian Science Monitor in Boston to deliver calm, non-sensational world journalism."
-          },
-          {
-            question: "Where did Mary Baker Eddy spend her final years before dying on December 3, 1910?",
-            answer: "She lived and oversaw church revisions at her Chestnut Hill residence in Newton near Boston, Massachusetts."
-          }
-        ]
       }
     },
     {
@@ -3415,20 +2673,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Pierre-Auguste Renoir died at Cagnes-sur-Mer on December 3, 1919, modern art lost its brightest celebrant of warmth and human companionship. Moving gracefully past Limoges porcelain workshops into Impressionist masterpieces like Luncheon of the Boating Party, Renoir kept painting sunlight even with crippled hands.",
-        faqs: [
-          {
-            question: "What early craft job taught Pierre-Auguste Renoir brushwork before fine art?",
-            answer: "At age thirteen in Paris, Renoir worked as a porcelain painter decorating floral teacups and plates until industrial printing replaced hand painters."
-          },
-          {
-            question: "Where did Pierre-Auguste Renoir live and die on December 3, 1919?",
-            answer: "He lived and died at age seventy-eight at Domaine des Collettes, his olive-grove farmhouse estate in Cagnes-sur-Mer on the French Riviera."
-          },
-          {
-            question: "Which famous film director was Pierre-Auguste Renoir's son?",
-            answer: "Celebrated French cinema master Jean Renoir, director of La Grande Illusion and The Rules of the Game, was his second son."
-          }
-        ]
       }
     },
     {
@@ -3478,20 +2722,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Giovanni Battista Belzoni died in Gwato on December 3, 1823, archaeology lost its most colorful nineteenth-century pioneer. Moving dramatically beyond Sadler's Wells strongman stages to uncover Abu Simbel alongside Seti I's tomb and Khafre's chamber, the Paduan giant opened Egypt's treasures to careful modern documentation.",
-        faqs: [
-          {
-            question: "What career did Giovanni Battista Belzoni hold in London before visiting Egypt?",
-            answer: "At six feet seven inches tall, Belzoni performed at Sadler's Wells Theatre as a circus strongman billed as the Patagonian Samson while building hydraulic water shows."
-          },
-          {
-            question: "Which major Egyptian discoveries did Belzoni achieve between 1817 and 1818?",
-            answer: "He cleared buried sand from the Great Temple of Abu Simbel, discovered Pharaoh Seti I's painted tomb, and found the modern entrance into Khafre's Second Pyramid at Giza."
-          },
-          {
-            question: "Where and why did Belzoni die on December 3, 1823?",
-            answer: "He died of dysentery at Gwato in the Kingdom of Benin, in modern Nigeria, while mounting an expedition toward Timbuktu."
-          }
-        ]
       }
     },
     {
@@ -3541,20 +2771,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Scott Weiland died on December 3, 2015 in Minnesota, nineties alternative rock lost one of its sharpest vocal chameleons and showmen. Moving effortlessly between Interstate Love Song and Velvet Revolver's Slither, his voice anchored defining multi-platinum chapters of modern hard rock.",
-        faqs: [
-          {
-            question: "Where did Scott Weiland pass away on December 3, 2015?",
-            answer: "Scott Weiland was found dead at age forty-eight aboard his tour bus parked outside Bloomington, Minnesota ahead of a concert with the Wildabouts."
-          },
-          {
-            question: "Which hit song won Stone Temple Pilots their 1994 Grammy Award?",
-            answer: "Their breakthrough Core single Plush won Best Hard Rock Performance at the 36th Annual Grammy Awards in 1994."
-          },
-          {
-            question: "Which supergroup did Scott Weiland front alongside Slash in 2004?",
-            answer: "He fronted Velvet Revolver alongside former Guns N' Roses members Slash, Duff McKagan, and Matt Sorum as the band topped charts with Contraband and Grammy winner Slither."
-          }
-        ]
       }
     }
   ],
@@ -3606,20 +2822,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Carl Zeiss died on December 3, 1888 in Jena, his modest brass shop stood at the summit of global optical engineering. By uniting Ernst Abbe's physics with Otto Schott's specialty glass, Zeiss helped doctors see microscopic bacteria clearly and built a model industrial foundation.",
-        faqs: [
-          {
-            question: "Who were Carl Zeiss's two key scientific partners in Jena?",
-            answer: "Carl Zeiss partnered with physicist Ernst Abbe, who formulated mathematical lens optics, and glass chemist Otto Schott, who invented low-distortion optical glass."
-          },
-          {
-            question: "Why were Carl Zeiss microscopes vital for nineteenth-century medicine?",
-            answer: "Microscopes engineered by Zeiss and Abbe eliminated blurry color fringes so scientists like Robert Koch could spot tuberculosis and cholera bacteria."
-          },
-          {
-            question: "What happened to the Carl Zeiss company after his death in 1888?",
-            answer: "Partner Ernst Abbe founded the Carl Zeiss Foundation in 1889 to fund scientific research and secure employee pensions alongside fair factory hours."
-          }
-        ]
       }
     },
     {
@@ -3669,20 +2871,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Robert Louis Stevenson died on December 3, 1894 at Vailima, readers worldwide mourned an author whose imagination spanned Edinburgh fogs and Pacific reefs alike. Through Long John Silver plus Doctor Jekyll and Kidnapped, the frail traveler turned restless life into timeless adventure literature.",
-        faqs: [
-          {
-            question: "How and where did Robert Louis Stevenson die on December 3, 1894?",
-            answer: "He died suddenly of a cerebral hemorrhage at age forty-four at his Vailima estate on the island of Upolu in Samoa."
-          },
-          {
-            question: "What did Samoans call Robert Louis Stevenson during his years on Upolu?",
-            answer: "Island residents lovingly called him Tusitala, a Samoan title meaning Teller of Tales, and built a mountain road to bury him atop Mount Vaea."
-          },
-          {
-            question: "Which two famous Stevenson books appeared in the same year, 1886?",
-            answer: "Stevenson published both Strange Case of Dr Jekyll and Mr Hyde and his Scottish historical adventure novel Kidnapped in 1886."
-          }
-        ]
       }
     },
     {
@@ -3732,20 +2920,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Mary Baker Eddy died on December 3, 1910, she left one of the most influential American-born religious movements and a respected journalistic institution. Born on a rural New Hampshire farm, she built The Mother Church in Boston and launched The Christian Science Monitor at an age when most leaders retire.",
-        faqs: [
-          {
-            question: "What is the foundational book written by Mary Baker Eddy in 1875?",
-            answer: "She authored Science and Health with Key to the Scriptures, first published in 1875 as the central theological textbook of Christian Science."
-          },
-          {
-            question: "Which international newspaper did Mary Baker Eddy launch in 1908?",
-            answer: "At age eighty-seven, Eddy founded The Christian Science Monitor in Boston to deliver calm, non-sensational world journalism."
-          },
-          {
-            question: "Where did Mary Baker Eddy spend her final years before dying on December 3, 1910?",
-            answer: "She lived and oversaw church revisions at her Chestnut Hill residence in Newton near Boston, Massachusetts."
-          }
-        ]
       }
     },
     {
@@ -3795,20 +2969,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Pierre-Auguste Renoir died at Cagnes-sur-Mer on December 3, 1919, modern art lost its brightest celebrant of warmth and human companionship. Moving gracefully past Limoges porcelain workshops into Impressionist masterpieces like Luncheon of the Boating Party, Renoir kept painting sunlight even with crippled hands.",
-        faqs: [
-          {
-            question: "What early craft job taught Pierre-Auguste Renoir brushwork before fine art?",
-            answer: "At age thirteen in Paris, Renoir worked as a porcelain painter decorating floral teacups and plates until industrial printing replaced hand painters."
-          },
-          {
-            question: "Where did Pierre-Auguste Renoir live and die on December 3, 1919?",
-            answer: "He lived and died at age seventy-eight at Domaine des Collettes, his olive-grove farmhouse estate in Cagnes-sur-Mer on the French Riviera."
-          },
-          {
-            question: "Which famous film director was Pierre-Auguste Renoir's son?",
-            answer: "Celebrated French cinema master Jean Renoir, director of La Grande Illusion and The Rules of the Game, was his second son."
-          }
-        ]
       }
     },
     {
@@ -3858,20 +3018,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Giovanni Battista Belzoni died in Gwato on December 3, 1823, archaeology lost its most colorful nineteenth-century pioneer. Moving dramatically beyond Sadler's Wells strongman stages to uncover Abu Simbel alongside Seti I's tomb and Khafre's chamber, the Paduan giant opened Egypt's treasures to careful modern documentation.",
-        faqs: [
-          {
-            question: "What career did Giovanni Battista Belzoni hold in London before visiting Egypt?",
-            answer: "At six feet seven inches tall, Belzoni performed at Sadler's Wells Theatre as a circus strongman billed as the Patagonian Samson while building hydraulic water shows."
-          },
-          {
-            question: "Which major Egyptian discoveries did Belzoni achieve between 1817 and 1818?",
-            answer: "He cleared buried sand from the Great Temple of Abu Simbel, discovered Pharaoh Seti I's painted tomb, and found the modern entrance into Khafre's Second Pyramid at Giza."
-          },
-          {
-            question: "Where and why did Belzoni die on December 3, 1823?",
-            answer: "He died of dysentery at Gwato in the Kingdom of Benin, in modern Nigeria, while mounting an expedition toward Timbuktu."
-          }
-        ]
       }
     },
     {
@@ -3921,20 +3067,6 @@ export const December3Data: DayData = {
           }
         ],
         conclusion: "When Scott Weiland died on December 3, 2015 in Minnesota, nineties alternative rock lost one of its sharpest vocal chameleons and showmen. Moving effortlessly between Interstate Love Song and Velvet Revolver's Slither, his voice anchored defining multi-platinum chapters of modern hard rock.",
-        faqs: [
-          {
-            question: "Where did Scott Weiland pass away on December 3, 2015?",
-            answer: "Scott Weiland was found dead at age forty-eight aboard his tour bus parked outside Bloomington, Minnesota ahead of a concert with the Wildabouts."
-          },
-          {
-            question: "Which hit song won Stone Temple Pilots their 1994 Grammy Award?",
-            answer: "Their breakthrough Core single Plush won Best Hard Rock Performance at the 36th Annual Grammy Awards in 1994."
-          },
-          {
-            question: "Which supergroup did Scott Weiland front alongside Slash in 2004?",
-            answer: "He fronted Velvet Revolver alongside former Guns N' Roses members Slash, Duff McKagan, and Matt Sorum as the band topped charts with Contraband and Grammy winner Slither."
-          }
-        ]
       }
     }
   ],
