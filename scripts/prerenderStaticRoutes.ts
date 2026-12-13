@@ -72,7 +72,7 @@ async function main() {
   const sortedDays = Object.keys(DECEMBER_DATA).sort((a, b) => Number(a) - Number(b));
   for (const day of sortedDays) {
     const dayData = DECEMBER_DATA[day];
-    if (!dayData) continue;
+    if (!dayData || !dayData.events || dayData.events.length === 0) continue;
 
     // Day page: /december/:day -> dist/december/:day.html
     const dayPath = buildDayPath("December", day);
