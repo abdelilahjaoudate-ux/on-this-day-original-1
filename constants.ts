@@ -14,6 +14,7 @@ import { December12Data } from "./data/December/12";
 import { December13Data } from "./data/December/13";
 import { December14Data } from "./data/December/14";
 import { December15Data } from "./data/December/15";
+import { December16Data } from "./data/December/16";
 import {
   MONTHS,
   DAYS,
@@ -56,4 +57,5 @@ export const DECEMBER_DATA: Record<string, DayData> = {
   "13": December13Data,
   "14": December14Data,
   "15": December15Data,
+  "16": December16Data,
 };
