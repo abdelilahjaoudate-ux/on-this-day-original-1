@@ -1466,7 +1466,7 @@ export const December3Data: DayData = {
           {
             heading: "Sitar Strings and Baroque Piano Expand Pop Sound",
             content: [
-              "Track two, John Lennon's mysterious waltz Norwegian Wood, stunned pop listeners when George Harrison laid down crisp droning notes upon an Indian sitar he had first picked up while filming Help!. Never before had Western chart pop woven South Asian classical instrumentation seamlessly inside an acoustic three-quarter beat.",
+              "Track two, John Lennon's mysterious waltz Norwegian Wood, stunned pop listeners when George Harrison laid down crisp droning notes upon an Indian sitar he had first picked up while filming Help!. Never before had Western chart pop woven South Asian classical instrumentation so naturally inside an acoustic three-quarter beat.",
               "Side two delivered Lennon's tender autobiographical masterpiece In My Life that recalled old Liverpool bus routes and lost friends over chiming guitars. Because Lennon wanted a baroque keyboard solo nobody could play accurately at full tempo, George Martin recorded his piano bridge at half speed and played the tape back twice as fast.",
               "Paul McCartney balanced Lennon's introspection with crisp humor on Drive My Car plus bittersweet French-laced ballad Michelle alongside Ringo Starr's country shuffle What Goes On."
             ]
@@ -2229,7 +2229,7 @@ export const December3Data: DayData = {
             ]
           }
         ],
-        conclusion: "Born in North Carolina on December 3, 1960, Julianne Moore carried childhood adaptability into one of modern cinema's richest screen careers. Moving seamlessly between blockbusters and daring independent dramas like Far from Heaven and Still Alice, the Oscar winner built an unhurried standard of dramatic excellence.",
+        conclusion: "Born in North Carolina on December 3, 1960, Julianne Moore carried childhood adaptability into one of modern cinema's richest screen careers. Shifting fluidly between studio releases and daring independent dramas like Far from Heaven and Still Alice, the Oscar winner built an unhurried standard of dramatic excellence.",
       }
     },
     {

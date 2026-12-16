@@ -266,10 +266,10 @@ const joanDidionArticle: ArticleContent = {
 
 const joseCarrerasArticle: ArticleContent = {
   title: "José Carreras Carries Lyric Opera Stages Worldwide and Founds Leukemia Relief",
-  seoTitle: "José Carreras Opera Tenor Born December 5, 1946",
+  seoTitle: "José Carreras Tenor and Philanthropist Born December 5, 1946",
   year: "1946",
   urlSlug: "jose-carreras-biography-born-december-5-1946",
-  metaDescription: "Born on December 5, 1946, in Barcelona, Spanish tenor José Carreras starred in Verdi and Puccini operas, survived leukemia, and co-starred in The Three Tenors.",
+  metaDescription: "Born on December 5, 1946, in Barcelona, Spanish tenor José Carreras starred in Verdi and Puccini operas, survived leukemia, and formed The Three Tenors.",
   introduction: "Josep Carreras i Coll was born on December 5, 1946, in Barcelona's working-class Sants neighborhood, the youngest child of Catalan traffic policeman Josep Carreras i Soler and hairdresser Antònia Coll i Saura. When he was five years old, a brief move to Argentina and a cinema screening of Mario Lanza in The Great Caruso ignited an obsession with opera; soon the boy sang entire arias around the family barbershop until relatives sent him to Barcelona's municipal conservatory.\n\nDebuting as an eleven-year-old boy soprano at the Gran Teatre del Liceu in 1958, Carreras blossomed into one of the defining lyric tenors of the twentieth century. Celebrated for warm phrasing across Verdi and Puccini hero roles, he survived acute lymphoblastic leukemia in 1987 before returning to concert halls worldwide with The Three Tenors.",
   sections: [
     {
@@ -293,7 +293,7 @@ const joseCarrerasArticle: ArticleContent = {
       content: [
         "At the peak of global fame in July 1987 while filming Luigi Comencini's screen adaptation of La Bohème in Paris, Carreras noticed crushing fatigue and bleeding gums between studio takes. Blood tests confirmed acute lymphoblastic leukemia, giving doctors little initial hope of long-term remission.",
         "Following intensive chemotherapy in Barcelona, Carreras traveled to Seattle's Fred Hutchinson Cancer Research Center, where pioneering transplant physician E. Donnall Thomas oversaw total-body irradiation and an autologous bone marrow transplant drawn from his own harvested cells.",
-        "Returning home in remission in 1988, Carreras poured gratitude into action by establishing the Fundació Josep Carreras contra la Leucèmia in Barcelona, expanding bone marrow donor registries and hematology research across Spain and Germany."
+        "When he returned home in remission in 1988, Carreras poured gratitude into action by establishing the Fundació Josep Carreras contra la Leucèmia in Barcelona, expanding bone marrow donor registries and hematology research across Spain and Germany."
       ]
     },
     {
@@ -313,8 +313,8 @@ const johnRzeznikArticle: ArticleContent = {
   seoTitle: "John Rzeznik Goo Goo Dolls Singer Born December 5, 1965",
   year: "1965",
   urlSlug: "john-rzeznik-biography-born-december-5-1965",
-  metaDescription: "Born on December 5, 1965, in Buffalo, New York, Goo Goo Dolls frontman John Rzeznik wrote alternative rock hits including Name, Slide, and Iris.",
-  introduction: "John Joseph Theodore Rzeznik was born on December 5, 1965, in Buffalo, New York, the youngest of five children and only son of Polish-American bar owner and postal clerk Joseph Rzeznik and Edith Pomeroy. Growing up on Buffalo's working-class East Side, Rzeznik lost his father at fifteen and his mother just six months later, leaving his four older sisters to raise him while music became his emotional lifeline.\n\nPlaying rough-edged guitar in local club bands before forming the Goo Goo Dolls with bassist Robby Takac in 1986, Rzeznik spent nearly a decade driving rusted tour vans between college towns. His transition from punk shouting to confessional acoustic songwriting during the mid-1990s produced 'Name' and 'Iris,' cementing the Buffalo trio among the era's most enduring rock bands.",
+  metaDescription: "Born on December 5, 1965, in Buffalo, New York, Goo Goo Dolls frontman John Rzeznik wrote hit alternative rock songs including Name, Slide, and Iris.",
+  introduction: "John Joseph Theodore Rzeznik was born on December 5, 1965, in Buffalo, New York, the youngest of five children and only son of Polish-American bar owner and postal clerk Joseph Rzeznik and Edith Pomeroy. Growing up on Buffalo's working-class East Side, Rzeznik lost his father at fifteen and his mother just six months later, leaving his four older sisters to raise him while music became his emotional lifeline.\n\nPlaying rough-edged guitar in local club bands before forming the Goo Goo Dolls with bassist Robby Takac in 1986, Rzeznik spent nearly a decade driving rusted tour vans between college towns. His transition from punk shouting to confessional acoustic songwriting during the mid-1990s produced 'Name' and 'Iris,' cementing the Buffalo trio among the era's most lasting rock bands.",
   sections: [
     {
       heading: "Buffalo Loss, Guitar Escape, and Early Punk Records",
@@ -343,7 +343,7 @@ const johnRzeznikArticle: ArticleContent = {
     {
       heading: "Songwriters Hall Honor, Later Albums, and Sober Longevity",
       content: [
-        "Navigating personal burnout and alcoholism through the 2000s, Rzeznik guided Goo Goo Dolls through platinum follow-ups Gutterflower (2002) and Let Love In (2006), delivering adult-alternative staples such as 'Here Is Gone' and 'Better Days.' In June 2008 the Songwriters Hall of Fame presented him with its prestigious Hal David Starlight Award recognizing gifted young lyricists.",
+        "Through personal burnout and alcoholism during the 2000s, Rzeznik still guided Goo Goo Dolls to platinum follow-ups Gutterflower (2002) and Let Love In (2006), delivering adult-alternative staples such as 'Here Is Gone' and 'Better Days.' In June 2008 the Songwriters Hall of Fame presented him with its prestigious Hal David Starlight Award recognizing gifted young lyricists.",
         "Achieving long-term sobriety in 2014 sharpened his studio focus across later records including Magnetic, Boxes, and 2022's Chaos in Bloom, while his catalog gained massive new streaming discovery among younger listeners.",
         "Four decades after plugging into small Buffalo amplifiers, Rzeznik remains the principal voice and songwriter anchoring one of American alternative rock's longest-running partnerships alongside Takac."
       ]
@@ -371,7 +371,7 @@ const margaretChoArticle: ArticleContent = {
     {
       heading: "All-American Girl and the Cost of Primetime Interference",
       content: [
-        "Premiering on ABC in September 1994, All-American Girl cast Cho as rebellious college student Margaret Kim navigating generational clashes inside a Korean American family in Los Angeles. Historically, no major American broadcast network had centered an entire prime-time situation comedy on an Asian American cast.",
+        "Upon its premiere on ABC in September 1994, All-American Girl cast Cho as rebellious college student Margaret Kim navigating generational clashes inside a Korean American family in Los Angeles. Historically, no major American broadcast network had centered an entire prime-time situation comedy on an Asian American cast.",
         "Behind closed doors, however, network executives delivered contradictory demands, criticizing Cho for appearing 'too Asian' in one note and 'not Asian enough' in the next while hiring cultural consultants mid-season and pressuring her to lose thirty pounds within two weeks. Crash dieting triggered severe kidney failure that hospitalized Cho shortly before ABC canceled the series after nineteen episodes.",
         "Shaken by depression and substance dependency in the aftermath of cancellation, Cho spent several years away from prime-time television rebuilding her voice off the club circuit."
       ]
@@ -381,7 +381,7 @@ const margaretChoArticle: ArticleContent = {
       content: [
         "Rather than waiting for Hollywood gatekeepers to extend another sitcom deal, Cho turned her painful network ordeal and family stories into a blistering one-woman stage show in 1999 titled I'm the One That I Want. After packed Off-Broadway engagements earned rave New York reviews, she financed a 2000 feature concert film outside major studio systems.",
         "Its critical and box-office success established an independent blueprint for modern stand-up specials, followed rapidly by Notorious C.H.O. (2002), Revolution (2003), Assassin (2005), Beautiful (2009), and PsyCHO (2015). Five of those albums earned Grammy Award nominations for Best Comedy Album.",
-        "Her biting impression of her strict yet loving mother—anchored by sharp voice shifts and disarming warmth—became one of contemporary stand-up's signature comic routines."
+        "Her biting impression of her strict yet loving mother, anchored by sharp voice shifts and disarming warmth, became one of contemporary stand-up's signature comic routines."
       ]
     },
     {
@@ -401,37 +401,37 @@ const ronnieOSullivanArticle: ArticleContent = {
   seoTitle: "Ronnie O'Sullivan Snooker Champion Born December 5, 1975",
   year: "1975",
   urlSlug: "ronnie-osullivan-biography-born-december-5-1975",
-  metaDescription: "Born on December 5, 1975, English snooker icon Ronnie O'Sullivan won seven World Championships, set the fastest 147 break record, and holds 23 Triple Crowns.",
+  metaDescription: "Born on December 5, 1975, English snooker champion Ronnie O'Sullivan won seven World Championships, set the 147 break record, and holds 23 Triple Crowns.",
   introduction: "Ronald Antonio O'Sullivan was born on December 5, 1975, in Wordsley in England's West Midlands to Ronald John O'Sullivan and Maria Catalano before growing up in Chigwell, Essex. Given a miniature snooker table by his father at age seven, the youngster displayed natural cue-ball control so uncanny that he compiled his first competitive century break at ten and pocketed an official 147 maximum break at fifteen.\n\nTurning professional in 1992 at sixteen, O'Sullivan promptly won thirty-eight consecutive matches and seized the 1993 UK Championship before his eighteenth birthday. Over more than three decades at the top of cue sports, 'The Rocket' has collected seven World Snooker Championships, twenty-three Triple Crown titles, and every major scoring record in the game.",
   sections: [
     {
       heading: "Essex Prodigy, Family Crisis, and Record 1993 UK Triumph",
       content: [
-        "Practicing relentlessly at London and Essex snooker clubs under his father's encouragement, teenage O'Sullivan stunned veterans by winning the British Under-16 Championship at thirteen and capturing the 1991 IBSF World Under-21 title in Bangalore. Days after turning sixteen in 1992, he joined the World Snooker main tour and demolished opponents with breathtaking shot speed.",
+        "Teenage O'Sullivan practiced relentlessly at London and Essex snooker clubs under his father's encouragement, stunning veterans by winning the British Under-16 Championship at thirteen and capturing the 1991 IBSF World Under-21 title in Bangalore. Days after turning sixteen in 1992, he joined the World Snooker main tour and demolished opponents with breathtaking shot speed.",
         "Tragedy struck his household that same year when his father received a life prison sentence for murder following a nightclub brawl, forcing teenage Ronnie to shoulder family finances amid immense private grief.",
-        "Channelling focus onto the baize in November 1993, O'Sullivan defeated reigning king Stephen Hendry 10–6 in Preston to lift the UK Championship at seventeen years and 358 days old—still the youngest winner of any ranking tournament in snooker history."
+        "With laser focus on the baize in November 1993, O'Sullivan defeated reigning king Stephen Hendry 10 to 6 in Preston to lift the UK Championship at seventeen years and 358 days old, still the youngest winner of any ranking tournament in snooker history."
       ]
     },
     {
       heading: "The Five-Minute Maximum Break and Ambidextrous Genius",
       content: [
         "On April 21, 1997, during the opening round of the World Snooker Championship against Mick Price at Sheffield's Crucible Theatre, O'Sullivan delivered the single most famous five minutes in cue sports history. Gliding rapidly around the table without hesitation, he cleared all fifteen reds with blacks and every color for a 147 maximum break in five minutes and eight seconds.",
-        "That astonishing display cemented his nickname 'The Rocket' and remains by far the fastest official 147 in professional tournament play. A year earlier at the 1996 Crucible, he had shocked Alain Robidoux by switching effortlessly to play frames left-handed, explaining afterward he simply sought greater cueing fluency—a rare ambidextrous gift he still deploys routinely.",
-        "After battling depression, substance misuse, and erratic form through the late 1990s, O'Sullivan captured his maiden World Snooker Championship in May 2001 by defeating John Higgins 18–14."
+        "That astonishing display cemented his nickname 'The Rocket' and remains by far the fastest official 147 in professional tournament play. A year earlier at the 1996 Crucible, he had shocked Alain Robidoux by switching effortlessly to play frames left-handed, explaining afterward he simply sought greater cueing fluency, a rare ambidextrous gift he still deploys routinely.",
+        "After battling depression, substance misuse, and erratic form through the late 1990s, O'Sullivan captured his maiden World Snooker Championship in May 2001 by defeating John Higgins 18 to 14."
       ]
     },
     {
       heading: "Seven Crucible World Titles and Working With Steve Peters",
       content: [
         "O'Sullivan added second and third Crucible crowns in 2004 and 2008, yet intense self-criticism nearly drove him into early retirement by 2011 until he began consulting sports psychiatrist Steve Peters. Using Peters's 'Chimp Paradox' framework to calm emotional spirals inside tense arenas, O'Sullivan entered a second golden age.",
-        "He stormed through the 2012 World Championship and returned in 2013 after taking nearly a full season away from tournaments to defend the title convincingly over Barry Hawkins—becoming the only player in modern history to defend a Crucible crown after a year off.",
+        "He stormed through the 2012 World Championship and returned in 2013 after taking nearly a full season away from tournaments to defend the title convincingly over Barry Hawkins, becoming the only player in modern history to defend a Crucible crown after a year off.",
         "More milestones followed relentlessly: a sixth world title in 2020 and a dominant seventh in May 2022 over Judd Trump at age forty-six, tying Stephen Hendry's modern Crucible record while becoming the oldest world champion ever."
       ]
     },
     {
-      heading: "Triple Crown Mastery, 1,200 Centuries, and Enduring Aura",
+      heading: "Triple Crown Mastery, 1,200 Centuries, and Lasting Aura",
       content: [
-        "Across three decades of elite competition, O'Sullivan has rewritten snooker's statistical record books across every major metric. He holds outright records for twenty-three Triple Crown trophies—comprising seven World Championships, eight Masters titles, and eight UK Championships—alongside forty-one ranking titles.",
+        "Across three decades of elite competition, O'Sullivan has rewritten snooker's statistical record books across every major metric. He holds outright records for twenty-three Triple Crown trophies (comprising seven World Championships, eight Masters titles, and eight UK Championships) alongside forty-one ranking titles.",
         "In 2019 he broke Stephen Hendry's career century milestone en route to surpassing 1,200 competitive century breaks, while compiling fifteen official tournament 147 maximums in competition.",
         "Even into his late forties, O'Sullivan remains the sport's unmatched global box-office draw from Sheffield to Riyadh and Shanghai, combining lightning tactical clarity with unmatched artistic flair around the pockets."
       ]
@@ -442,10 +442,10 @@ const ronnieOSullivanArticle: ArticleContent = {
 
 const frankieMunizArticle: ArticleContent = {
   title: "Frankie Muniz Moves From Malcolm in the Middle Fame to Full-Time NASCAR Racing",
-  seoTitle: "Frankie Muniz Actor and Racer Born December 5, 1985",
+  seoTitle: "Frankie Muniz Actor and NASCAR Driver Born December 5, 1985",
   year: "1985",
   urlSlug: "frankie-muniz-biography-born-december-5-1985",
-  metaDescription: "Born on December 5, 1985, in New Jersey, Frankie Muniz starred in Malcolm in the Middle and Agent Cody Banks before racing full-time in NASCAR.",
+  metaDescription: "Born on December 5, 1985, in New Jersey, actor Frankie Muniz starred in Malcolm in the Middle and Agent Cody Banks before racing full-time in NASCAR.",
   introduction: "Francisco James Muniz IV was born on December 5, 1985, in Wood-Ridge, New Jersey, to nurse Denise and restaurateur Francisco Muniz III before spending much of his childhood in Knightdale, North Carolina. Spotted at age eight by talent scouts while playing Tiny Tim in a Raleigh community theater production of A Christmas Carol, Muniz relocated to Burbank, California, with his mother after his parents divorced.\n\nTelevision roles arrived rapidly before creator Linwood Boomer cast thirteen-year-old Muniz in the title role of Fox's groundbreaking single-camera comedy Malcolm in the Middle in 2000. After winning global youth stardom across film and television, Muniz famously stepped away from Hollywood sets to chase a lifelong dream behind the wheel in professional auto racing.",
   sections: [
     {
@@ -475,9 +475,9 @@ const frankieMunizArticle: ArticleContent = {
     {
       heading: "ARCA Menards Breakout, NASCAR Truck Series, and Malcolm Revival",
       content: [
-        "Determined to test himself in stock cars rather than settle for nostalgia appearances, Muniz entered the full 2023 ARCA Menards Series driving the No. 30 Ford for Rette Jones Racing. Steady top-ten finishes—including a career-best fifth at Michigan International Speedway—earned him fourth place in the final season standings.",
+        "Determined to test himself in stock cars rather than settle for nostalgia appearances, Muniz entered the full 2023 ARCA Menards Series driving the No. 30 Ford for Rette Jones Racing. Steady top-ten finishes, including a career-best fifth at Michigan International Speedway, earned him fourth place in the final season standings.",
         "After partial NASCAR Xfinity and Craftsman Truck Series starts during 2024, he secured a full-time seat driving the No. 33 Ford F-150 for Reaume Brothers Racing in the 2025 NASCAR Craftsman Truck Series, opening the season with a top-ten finish at Daytona.",
-        "Balancing garage schedules with scripted reunions, Muniz also agreed to reprise his signature role alongside Cranston and Kaczmarek for a four-episode Malcolm in the Middle revival ordered by Disney+, uniting his two lifelong careers."
+        "Alongside garage schedules, Muniz also agreed to reprise his signature role opposite Cranston and Kaczmarek for a four-episode Malcolm in the Middle revival ordered by Disney+, uniting his two lifelong careers."
       ]
     }
   ],
@@ -486,7 +486,7 @@ const frankieMunizArticle: ArticleContent = {
 
 const conanGrayArticle: ArticleContent = {
   title: "Conan Gray Turns Small-Town Texas Bedroom Songs Into Global Pop Anthems",
-  seoTitle: "Conan Gray Pop Singer Born December 5, 1998",
+  seoTitle: "Conan Gray Pop Singer and Songwriter Born December 5, 1998",
   year: "1998",
   urlSlug: "conan-gray-biography-born-december-5-1998",
   metaDescription: "Born on December 5, 1998, in California, singer-songwriter Conan Gray rose from bedroom YouTube tracks to global success with Heather and Kid Krow.",
@@ -495,7 +495,7 @@ const conanGrayArticle: ArticleContent = {
     {
       heading: "Hiroshima Childhood, Georgetown Diaries, and YouTube Roots",
       content: [
-        "Frequent childhood moves between California, Hiroshima, and central Texas left Gray observing peers from the outside—an perspective that later sharpened his candid songwriting on loneliness and adolescent longing. Launching his YouTube channel in 2013 with inexpensive editing tools, he treated the internet as an unfiltered creative diary.",
+        "Frequent childhood moves between California, Hiroshima, and central Texas left Gray observing peers from the outside, a perspective that later sharpened his candid songwriting on loneliness and adolescent longing. Launching his YouTube channel in 2013 with inexpensive editing tools, he treated the internet as an unfiltered creative diary.",
         "Original acoustic tracks uploaded between high school classes resonated deeply with teenagers who recognized themselves in his understated Texas backdrops. When 'Idle Town' arrived independently in March 2017, millions of organic streams persuaded Gray to prioritize studio songwriting shortly after entering the University of California, Los Angeles.",
         "Leaving UCLA after a single year to focus wholly on music, he signed with Republic Records and issued his five-track debut EP Sunset Season in November 2018."
       ]
@@ -504,7 +504,7 @@ const conanGrayArticle: ArticleContent = {
       heading: "Kid Krow, Dan Nigro Partnership, and the Heather Phenomenon",
       content: [
         "Working closely in Los Angeles with producer and former As Tall As Lions frontman Dan Nigro, Gray crafted twelve sharply personal songs spanning bedroom indie-pop, driving pop-punk guitars, and aching piano ballads. Released on March 20, 2020 just as pandemic lockdowns shut global concert venues, Kid Krow nonetheless debuted at number five on the US Billboard 200.",
-        "Lead single 'Maniac' established radio momentum, yet it was the quiet album cut 'Heather'—an unvarnished acoustic confession about watching a crush fall in love with someone else—that erupted globally across social media platforms in mid-2020.",
+        "Lead single 'Maniac' established radio momentum, yet it was the quiet album cut 'Heather,' an unvarnished acoustic confession about watching a crush fall in love with someone else, that erupted globally across social media platforms in mid-2020.",
         "Achieving multi-platinum certification across multiple continents without heavy traditional promotion, 'Heather' transformed Gray from niche internet favorite into an arena-touring pop star."
       ]
     },
@@ -519,9 +519,9 @@ const conanGrayArticle: ArticleContent = {
     {
       heading: "Wishbone Return and Global Arena Connection",
       content: [
-        "Continuing an unusually rapid artistic output, Gray circled back toward intimate storytelling with his 2025 studio project Wishbone while anchoring sold-out theater and arena dates across North America, Europe, Asia, and Australia.",
-        "Fans worldwide adopted 'Heather Day' on December 3—a reference to the song's opening lyric—trading knit sweaters in a grassroots annual tradition rarely seen outside legacy pop fandoms.",
-        "From filming watercolor videos on a teenage Texas laptop to commanding festival main stages globally, Gray built one of contemporary pop's strongest artist-to-listener bonds."
+        "Maintaining an unusually rapid artistic output, Gray circled back toward intimate storytelling with his 2025 studio project Wishbone while anchoring sold-out theater and arena dates across North America, Europe, Asia, and Australia.",
+        "Fans worldwide adopted 'Heather Day' on December 3, a reference to the song's opening lyric, trading knit sweaters in a grassroots annual tradition rarely seen outside legacy pop fandoms.",
+        "That arc took him from watercolor clips on a teenage Texas laptop to festival main stages worldwide, building one of contemporary pop's strongest artist-to-listener bonds."
       ]
     }
   ],
@@ -548,16 +548,16 @@ const wolfgangAmadeusMozartArticle: ArticleContent = {
       heading: "Breaking Free in Vienna and Triumph With Da Ponte Operas",
       content: [
         "Dismissed from Colloredo's service in Vienna in May 1781 following bitter disputes over independent concerts, twenty-five-year-old Mozart gambled on surviving as one of Europe's first freelance composers. A year later he married soprano Constanze Weber at St. Stephen's Cathedral shortly after his German Singspiel The Abduction from the Seraglio drew enthusiastic Viennese crowds.",
-        "Between 1784 and 1786 Mozart anchored subscription academies in Vienna with dazzling piano concertos—from the stormy D Minor, K. 466 to the luminous C Major, K. 467—while joining Joseph Haydn in string quartet evenings that inspired six masterworks dedicated to his older friend.",
+        "Between 1784 and 1786 Mozart anchored subscription academies in Vienna with dazzling piano concertos, including the stormy D Minor, K. 466 and the luminous C Major, K. 467, while joining Joseph Haydn in string quartet evenings that inspired six masterworks dedicated to his older friend.",
         "Teaming next with Venetian poet Lorenzo Da Ponte produced three cornerstones of operatic theater: The Marriage of Figaro (1786), Don Giovanni (premiered triumphantly in Prague in 1787), and Così fan tutte (1790)."
       ]
     },
     {
       heading: "Final Summerburst of Symphonies and The Magic Flute",
       content: [
-        "Despite declining aristocrat subscriptions after Austria entered war with the Ottoman Empire in 1788, Mozart composed his monumental final trilogy of symphonies—Numbers 39, 40 in G minor, and 41 'Jupiter'—during a single six-week creative torrent that summer.",
+        "Despite declining aristocrat subscriptions after Austria entered war with the Ottoman Empire in 1788, Mozart composed his monumental final trilogy of symphonies (Numbers 39, 40 in G minor, and 41 'Jupiter') during a single six-week creative torrent that summer.",
         "Income recovered noticeably during 1791 as theater impresario Emanuel Schikaneder staged The Magic Flute at the suburban Theater auf der Wieden on September 30, with Mozart conducting the joyful German fairytale himself. Weeks earlier he had traveled to Prague for the coronation opera La clemenza di Tito.",
-        "Meanwhile, an anonymous intermediary acting for Count Franz von Walsegg commissioned a Requiem Mass in D minor that absorbed Mozart's final weeks as sudden fever struck in late November."
+        "Around the same time, an anonymous intermediary acting for Count Franz von Walsegg commissioned a Requiem Mass in D minor that absorbed Mozart's final weeks as sudden fever struck in late November."
       ]
     },
     {
@@ -565,11 +565,11 @@ const wolfgangAmadeusMozartArticle: ArticleContent = {
       content: [
         "Modern medical historians have largely dismissed dramatic rumors of poisoning by rival court composer Antonio Salieri, attributing Mozart's rapid decline instead to acute rheumatic fever, streptococcal kidney infection, or severe bacterial endocarditis worsened by heavy bloodletting.",
         "Widow Constanze arranged a modest third-class funeral service at St. Stephen's Cathedral followed by interment in a standard common grave at St. Marx Cemetery outside Vienna, conforming completely to Emperor Joseph II's hygiene laws rather than signifying abandonment.",
-        "Protected and copied by Constanze, pupil Franz Xaver Süssmayr—who completed the Requiem—and nineteenth-century cataloguer Ludwig Ritter von Köchel, Mozart's six hundred plus compositions became bedrock repertoire for orchestras and opera houses across the globe."
+        "Protected and copied by Constanze, pupil Franz Xaver Süssmayr (who completed the Requiem), and nineteenth-century cataloguer Ludwig Ritter von Köchel, Mozart's six hundred plus compositions became bedrock repertoire for orchestras and opera houses across the globe."
       ]
     }
   ],
-  conclusion: "Dying in Vienna on December 5, 1791 at thirty-five, Wolfgang Amadeus Mozart left behind Don Giovanni, The Marriage of Figaro, The Magic Flute, and the Requiem—an output whose technical clarity and emotional insight still define Western classical music.",
+  conclusion: "Dying in Vienna on December 5, 1791 at thirty-five, Wolfgang Amadeus Mozart left behind Don Giovanni, The Marriage of Figaro, The Magic Flute, and the Requiem, an output whose technical clarity and emotional insight still define Western classical music.",
 };
 
 const alexandreDumasArticle: ArticleContent = {
@@ -599,7 +599,7 @@ const alexandreDumasArticle: ArticleContent = {
     {
       heading: "Château de Monte-Cristo Extravagance and Revolutionary Sympathies",
       content: [
-        "Flush with unprecedented royalties, Dumas commissioned an ornate Renaissance-style country residence at Port-Marly west of Paris—dubbed the Château de Monte-Cristo—complete with a neo-Gothic writing pavilion inscribed with eighty-eight literary titles carved in stone. Reckless generosity and theatrical losses soon forced creditors to seize the estate in 1848.",
+        "Flush with unprecedented royalties, Dumas commissioned an ornate Renaissance-style country residence at Port-Marly west of Paris, dubbed the Château de Monte-Cristo, complete with a neo-Gothic writing pavilion inscribed with eighty-eight literary titles carved in stone. Reckless generosity and theatrical losses soon forced creditors to seize the estate in 1848.",
         "Briefly exiled in Brussels after Napoleon III seized imperial power in 1851, Dumas traveled restlessly across Russia, the Caucasus, and Italy, sailing to Sicily in 1860 with shiploads of arms to back Giuseppe Garibaldi's Italian unification campaign.",
         "In Naples, Garibaldi named the French author honorary director of excavations and museums, where Dumas edited an anti-Bourbon newspaper for several lively years."
       ]
@@ -607,7 +607,7 @@ const alexandreDumasArticle: ArticleContent = {
     {
       heading: "Normandy Final Months and 2002 Paris Panthéon Honors",
       content: [
-        "Returning to France worn down by decades of nonstop writing and failing health, Dumas was cared for lovingly during his final autumn by his son, successful playwright Alexandre Dumas fils, author of La Dame aux Camélias. Even weakened at Puys, he dictated notes for his sweeping Grand Dictionnaire de Cuisine, published posthumously.",
+        "Back in France and worn down by decades of nonstop writing and failing health, Dumas was cared for lovingly during his final autumn by his son, successful playwright Alexandre Dumas fils, author of La Dame aux Camélias. Even weakened at Puys, he dictated notes for his sweeping Grand Dictionnaire de Cuisine, published posthumously.",
         "Buried initially in his birthplace of Villers-Cotterêts amid wartime chaos, his remains rested there until President Jacques Chirac presided over a ceremonial state reburial at the Panthéon in Paris in November 2002.",
         "Wrapped in blue velvet emblazoned with the Musketeers' motto 'All for one, one for all,' Dumas entered France's highest pantheon alongside Hugo and Zola."
       ]
@@ -621,13 +621,13 @@ const claudeMonetArticle: ArticleContent = {
   seoTitle: "Claude Monet Died December 5, 1926 Impressionist Painter",
   year: "1926",
   urlSlug: "claude-monet-died-december-5-1926",
-  metaDescription: "Dying at Giverny on December 5, 1926, Claude Monet co-founded Impressionism with Impression, Sunrise and painted his famed Rouen Cathedral and Water Lilies.",
-  introduction: "On December 5, 1926, French painter Claude Monet died peacefully at age eighty-six inside his rose-walled home in Giverny, Normandy, succumbing to lung cancer after decades working outdoors in rain, snow, and blazing summer glare. At his side stood longtime friend and former French Prime Minister Georges Clemenceau, who insisted on draping a colorful flowered cloth over the casket instead of somber black mourning.\n\nBorn in Paris in November 1840 and raised on Normandy's windswept channel coast in Le Havre, Monet revolutionized Western art by leaving dim indoor studios behind to paint fleeting daylight directly on canvas. From his landmark 1872 harbor study Impression, Sunrise to the luminous Water Lilies murals installed in Paris after his death, he redefined how modern artists see color and time.",
+  metaDescription: "Dying at Giverny on December 5, 1926, Claude Monet co-founded Impressionism with Impression, Sunrise and painted Rouen Cathedral and Water Lilies.",
+  introduction: "On December 5, 1926, French painter Claude Monet died peacefully at age eighty-six inside his rose-walled home in Giverny, Normandy, succumbing to lung cancer after decades working outdoors in rain, snow, and blazing summer glare. At his side stood longtime friend and former French Prime Minister Georges Clemenceau, who insisted on draping a colorful flowered cloth over the casket instead of somber black mourning.\n\nBorn in Paris in November 1840 and raised on Normandy's windswept channel coast in Le Havre, Monet revolutionized Western art by leaving dim indoor studios behind to paint fleeting daylight directly on canvas. His celebrated 1872 harbor study Impression, Sunrise and the luminous Water Lilies murals installed in Paris after his death redefined how modern artists see color and time.",
   sections: [
     {
       heading: "Le Havre Caricatures, Eugène Boudin, and Paris Studios",
       content: [
-        "As a teenager in the port city of Le Havre, young Monet earned local pocket money selling sharp charcoal caricatures of townsfolk hung in a stationery shop window. That window caught the eye of marine landscape painter Eugène Boudin, who invited the reluctant boy onto Normandy beaches to paint shifting clouds directly in open air.",
+        "As a teenager in the port city of Le Havre, young Monet earned local pocket money selling sharp charcoal caricatures of townsfolk hung in a stationery shop window. That window caught the eye of marine painter Eugène Boudin, who invited the reluctant boy onto Normandy beaches to paint shifting clouds directly in open air.",
         "Moving to Paris against his grocer father's expectations, Monet connected at the Académie Suisse and Charles Gleyre's studio with fellow rebels Pierre-Auguste Renoir, Frédéric Bazille, and Alfred Sisley.",
         "When war broke out between France and Prussia in 1870, Monet took refuge in London with Camille Doncieux, studying atmospheric sea and fog canvases by J. M. W. Turner and John Constable before returning to settle north of Paris at Argenteuil."
       ]
@@ -636,7 +636,7 @@ const claudeMonetArticle: ArticleContent = {
       heading: "Impression, Sunrise and the 1874 Rebel Exhibition",
       content: [
         "Rejected persistently by the conservative state-backed Paris Salon, Monet and thirty independent painters formed an artist cooperative and staged their own group show inside photographer Nadar's former boulevard studio in April 1874.",
-        "Among Monet's submissions hung a rapid dawn view of Le Havre harbor mist featuring a blazing orange sun reflected across slate-blue ripples, titled Impression, Sunrise. Satirical critic Louis Leroy mocked the sketchy brushstrokes in the journal Le Charivari under the headline 'The Exhibition of the Impressionists'—accidentally handing modern painting its enduring banner.",
+        "Among Monet's submissions hung a rapid dawn view of Le Havre harbor mist featuring a blazing orange sun reflected across slate-blue ripples, titled Impression, Sunrise. Satirical critic Louis Leroy mocked the sketchy brushstrokes in the journal Le Charivari under the headline 'The Exhibition of the Impressionists,' accidentally handing modern painting its lasting banner.",
         "Financial hardship persisted bitterly through the 1870s, culminating in Camille's death in 1879 after illness left Monet painting icy winter thaw scenes along the Seine at Vétheuil."
       ]
     },
@@ -651,8 +651,8 @@ const claudeMonetArticle: ArticleContent = {
     {
       heading: "Giverny Water Lilies, Cataracts, and the Orangerie Donation",
       content: [
-        "Purchasing marshland across the road from his farmhouse in 1893, Monet diverted a small branch of the Epte River to construct an asymmetrical water garden crossed by a green Japanese wooden bridge and planted thickly with hybrid water lilies.",
-        "Over his final twenty-five years, he rarely left Giverny except for painting trips to London and Venice, focusing overwhelmingly on vast panoramic Nymphéas canvases celebrating water reflections free from any horizon line. Even after double cataracts yellowed his vision after 1912—partially relieved by 1923 eye surgery—he kept painting boldly until months before dying.",
+        "In 1893, Monet bought marshland across the road from his farmhouse and diverted a small branch of the Epte River to construct an asymmetrical water garden crossed by a green Japanese wooden bridge and planted thickly with hybrid water lilies.",
+        "Over his final twenty-five years, he rarely left Giverny except for painting trips to London and Venice, focusing overwhelmingly on vast panoramic Nymphéas canvases celebrating water reflections free from any horizon line. Even after double cataracts yellowed his vision after 1912 (partially relieved by 1923 eye surgery), he kept painting boldly until months before dying.",
         "Promised to the French Republic immediately after the 1918 Armistice to honor peace, Monet's immense oval Water Lilies cycle opened permanently at Paris's Musée de l'Orangerie in May 1927."
       ]
     }
@@ -662,16 +662,16 @@ const claudeMonetArticle: ArticleContent = {
 
 const robertWatsonWattArticle: ArticleContent = {
   title: "Robert Watson-Watt Builds the Chain Home Radar Network That Shielded Britain",
-  seoTitle: "Robert Watson-Watt Died December 5, 1973 Radar Pioneer",
+  seoTitle: "Sir Robert Watson-Watt Died December 5, 1973 Radar Pioneer",
   year: "1973",
   urlSlug: "robert-watson-watt-died-december-5-1973",
   metaDescription: "Dying in Inverness on December 5, 1973, Scottish physicist Sir Robert Watson-Watt developed Britain's Chain Home radar defense system before World War II.",
-  introduction: "On December 5, 1973, Scottish physicist and electrical engineer Sir Robert Alexander Watson-Watt died in Inverness, Scotland, at age eighty-one, closing the life of the inventor credited with turning experimental radio echoes into operational wartime radar. Born in Brechin in April 1892, the quiet carpenter's son built a scientific career tracking thunderstorms across southern England before an urgent 1935 military memo altered modern warfare.\n\nAsked by British defense officials whether radio beams could disable enemy bomber pilots in midair, Watson-Watt proved destructive 'death rays' impossible—and simultaneously showed how reflected shortwave pulses could pinpoint incoming aircraft miles beyond sight. His Chain Home coastal radar stations gave Royal Air Force pilots decisive early warning throughout the 1940 Battle of Britain.",
+  introduction: "On December 5, 1973, Scottish physicist and electrical engineer Sir Robert Alexander Watson-Watt died in Inverness, Scotland, at age eighty-one, closing the life of the inventor credited with turning experimental radio echoes into operational wartime radar. Born in Brechin in April 1892, the quiet carpenter's son built a scientific career tracking thunderstorms across southern England before an urgent 1935 military memo altered modern warfare.\n\nAsked by British defense officials whether radio beams could disable enemy bomber pilots in midair, Watson-Watt proved destructive 'death rays' impossible, and simultaneously showed how reflected shortwave pulses could pinpoint incoming aircraft miles beyond sight. His Chain Home coastal radar stations gave Royal Air Force pilots decisive early warning throughout the 1940 Battle of Britain.",
   sections: [
     {
       heading: "Dundee Engineering and Lightning Storms at Ditton Park",
       content: [
-        "Educated at Brechin High School and University College, Dundee—then part of the University of St Andrews—Watson-Watt earned distinction in electrical engineering in 1912 before working as an assistant physics instructor. Seeking wartime applied work in 1915, he joined Britain's Meteorological Office at Farnborough and Aldershot to warn aviators of dangerous electrical storms.",
+        "Educated at Brechin High School and University College, Dundee (then part of the University of St Andrews), Watson-Watt earned distinction in electrical engineering in 1912 before working as an assistant physics instructor. Seeking wartime applied work in 1915, he joined Britain's Meteorological Office at Farnborough and Aldershot to warn aviators of dangerous electrical storms.",
         "Through the 1920s at the Radio Research Station in Ditton Park near Slough, Watson-Watt and colleagues used crossed loop antennas connected to cathode-ray oscilloscopes to pinpoint lightning strikes instantaneously across hundreds of miles.",
         "That practical mastery of high-frequency direction finding and visual CRT displays placed him uniquely ahead of continental rivals once European rearmament accelerated."
       ]
@@ -689,15 +689,15 @@ const robertWatsonWattArticle: ArticleContent = {
       content: [
         "Moved into urgent secret development at Bawdsey Manor on the Suffolk coast, Watson-Watt pushed British industry to rush steel-lattice transmission masts into operational service despite stubborn technical hurdles. Often repeating his rule to give military forces 'the third best to go on with; the second best comes too late, the best never comes,' he prioritized rugged deployment over laboratory perfection.",
         "When war began in September 1939, twenty Chain Home stations already swept Britain's eastern and southern approaches, linking directly into Air Chief Marshal Hugh Dowding's centralized Fighter Command filter rooms at Bentley Priory.",
-        "During the summer of 1940, instead of exhausting scarce Spitfires and Hurricanes on blind patrols, British controllers scrambled squadrons precisely onto incoming Luftwaffe bomber formations—turning radar and Dowding's communications grid into Britain's vital survival shield."
+        "During the summer of 1940, instead of exhausting scarce Spitfires and Hurricanes on blind patrols, British controllers scrambled squadrons precisely onto incoming Luftwaffe bomber formations, turning radar and Dowding's communications grid into Britain's vital survival shield."
       ]
     },
     {
       heading: "Knighthood, Cavity Magnetron Sharing, and Postwar Years",
       content: [
         "Knighted in 1942 after Britain's Tizard Mission also carried the compact cavity magnetron across the Atlantic to accelerate Allied airborne and shipboard microwave radar, Watson-Watt earned Fellowship of the Royal Society and the United States Medal for Merit in 1946.",
-        "Leaving direct government laboratories after the war to consult in telecommunications across Britain and Canada, he famously savored an encounter near Toronto in 1954 when a police officer clocked him speeding with roadside radar—inspiring him to write witty verse lamenting his own invention.",
-        "Retiring home to Scotland near Inverness in the 1960s, Sir Robert spent his final years respected globally alongside pioneer air defense engineers."
+        "After leaving direct government laboratories after the war to consult in telecommunications across Britain and Canada, he famously savored an encounter near Toronto in 1954 when a police officer clocked him speeding with roadside radar, inspiring him to write witty verse lamenting his own invention.",
+        "After retiring home to Scotland near Inverness in the 1960s, Sir Robert spent his final years respected globally alongside pioneer air defense engineers."
       ]
     }
   ],
@@ -709,7 +709,7 @@ const daveBrubeckArticle: ArticleContent = {
   seoTitle: "Dave Brubeck Died December 5, 2012 Jazz Pianist Biography",
   year: "2012",
   urlSlug: "dave-brubeck-died-december-5-2012",
-  metaDescription: "Dying in Connecticut on December 5, 2012, jazz pianist Dave Brubeck pioneered odd time signatures on the 1959 landmark album Time Out and Take Five.",
+  metaDescription: "Dying in Connecticut on December 5, 2012, jazz pianist Dave Brubeck pioneered odd time signatures on the classic 1959 album Time Out and Take Five.",
   introduction: "On December 5, 2012, American jazz pianist and composer Dave Brubeck died of heart failure in Norwalk, Connecticut, just one day shy of his ninety-second birthday while traveling to a cardiology checkup with his musician son Darius. Over a seven-decade career spanning smoky West Coast clubs, university auditoriums, and White House stages, Brubeck brought contrapuntal classical structure and polyrhythmic experimentation into mainstream American jazz.\n\nBorn on a sprawling California cattle ranch in December 1920 and trained in composition under French modernist Darius Milhaud, Brubeck formed his famous quartet with alto saxophonist Paul Desmond in 1951. Their 1959 album Time Out defied record-label skepticism over unusual meters like 5/4 and 9/8 to yield 'Take Five' and become the first jazz LP ever certified platinum.",
   sections: [
     {
@@ -717,7 +717,7 @@ const daveBrubeckArticle: ArticleContent = {
       content: [
         "Raised across 45,000 acres near Ione in California's Sierra foothills, young David Warren Brubeck learned piano basics from his classically trained mother Elizabeth while planning initially to become a veterinarian alongside cattleman father Howard. Entering the College of the Pacific in Stockton, he switched quickly to music conservatory study despite struggling for years to sight-read sheet notation smoothly because his ear outran printed pages.",
         "Drafted into the United States Army during World War II, Brubeck volunteered to entertain troops overseas rather than abandon music, leading a racially integrated military jazz ensemble called The Wolf Pack across General George Patton's Third Army sector near the Battle of the Bulge.",
-        "Returning under the GI Bill to Mills College in Oakland, he studied counterpoint with expatriate French composer Darius Milhaud, whose polytonal ideas permanently expanded Brubeck's harmonic palette."
+        "Back in California under the GI Bill at Mills College in Oakland, he studied counterpoint with expatriate French composer Darius Milhaud, whose polytonal ideas permanently expanded Brubeck's harmonic palette."
       ]
     },
     {
@@ -725,13 +725,13 @@ const daveBrubeckArticle: ArticleContent = {
       content: [
         "In 1951 Brubeck united his percussive block-chord piano style with the dry, lyrical alto saxophone voice of San Francisco friend Paul Desmond, launching the Dave Brubeck Quartet alongside rotating rhythm players before settling cleanly with drummer Joe Morello and bassist Eugene Wright.",
         "Rather than lingering solely in smoky late-night taverns, manager and wife Iola Brubeck booked the group onto college campuses across America, producing the wildly popular 1954 live LP Jazz Goes to College.",
-        "That grassroots student enthusiasm propelled Brubeck onto the cover of Time magazine in November 1954—only the second jazz artist honored there after Louis Armstrong—even as the pianist insisted on canceling dozens of lucrative Southern university dates whenever venues demanded he replace Black bassist Eugene Wright."
+        "That grassroots student enthusiasm propelled Brubeck onto the cover of Time magazine in November 1954, only the second jazz artist honored there after Louis Armstrong, even as the pianist insisted on canceling dozens of lucrative Southern university dates whenever venues demanded he replace Black bassist Eugene Wright."
       ]
     },
     {
       heading: "Defying Doubters With Time Out and Take Five in 1959",
       content: [
-        "Returning from a 1958 United States State Department cultural tour spanning Poland, Turkey, India, and Pakistan, Brubeck carried home melodies built around irregular rhythmic cycles unheard in American swing. Overheard Turkish street musicians hammering nine-beat phrases inspired 'Blue Rondo à la Turk,' while Brubeck challenged Desmond to improvise over Joe Morello's hypnotic 5/4 drum groove on 'Take Five.'",
+        "Fresh from a 1958 United States State Department cultural tour spanning Poland, Turkey, India, and Pakistan, Brubeck carried home melodies built around irregular rhythmic cycles unheard in American swing. Overheard Turkish street musicians hammering nine-beat phrases inspired 'Blue Rondo à la Turk,' while Brubeck challenged Desmond to improvise over Joe Morello's hypnotic 5/4 drum groove on 'Take Five.'",
         "Columbia Records executives resisted releasing Time Out in 1959, convinced dancers could never tap feet to odd meters or tracks devoid of standard blues forms. Listeners proved executives wrong immediately.",
         "Time Out soared into the Billboard pop top ten, turning 'Take Five' into an international jukebox staple and making the album the first million-selling platinum release in jazz history."
       ]
@@ -741,7 +741,7 @@ const daveBrubeckArticle: ArticleContent = {
       content: [
         "Closing his classic quartet amicably in 1967 to devote quiet time to large-scale sacred works including the oratorio The Light in the Wilderness and To Hope! A Celebration, Brubeck continued touring warmly across Europe and North America for another forty years, frequently sharing stages with four musical sons.",
         "Celebrated globally as an unofficial cultural ambassador who performed for presidents and popes alike, he received the National Medal of Arts in 1994, a Grammy Lifetime Achievement Award in 1996, and Kennedy Center Honors alongside President Barack Obama in December 2009.",
-        "To the end of his ninety-one years, Brubeck maintained that jazz embodied democratic conversation—giving every soloist equal space while keeping complex rhythm joyful."
+        "To the end of his ninety-one years, Brubeck maintained that jazz embodied democratic conversation, giving every soloist equal space while keeping complex rhythm joyful."
       ]
     }
   ],
@@ -759,32 +759,32 @@ const nelsonMandelaArticle: ArticleContent = {
     {
       heading: "Eastern Cape Youth, Johannesburg Law Practice, and ANC Defiance",
       content: [
-        "Given the clan name Rolihlahla—meaning troublemaker—at birth before a Methodist mission teacher assigned him the English name Nelson in Qunu, Mandela spent childhood herdsman afternoons listening to Thembu elders describe precolonial councils. Leaving Fort Hare University after student protests, he settled in Johannesburg in 1941, finishing legal studies at Witwatersrand and forming the African National Congress Youth League alongside Walter Sisulu and Oliver Tambo in 1944.",
+        "Given the clan name Rolihlahla (meaning troublemaker) at birth before a Methodist mission teacher assigned him the English name Nelson in Qunu, Mandela spent childhood herdsman afternoons listening to Thembu elders describe precolonial councils. Leaving Fort Hare University after student protests, he settled in Johannesburg in 1941, finishing legal studies at Witwatersrand and forming the African National Congress Youth League alongside Walter Sisulu and Oliver Tambo in 1944.",
         "In 1952 Mandela and Tambo opened South Africa's first Black-owned law partnership, defending Black citizens bruised by newly enacted pass laws and forced removals under National Party apartheid rule.",
-        "Co-directing the nonviolent 1952 Defiance Campaign against unjust statutes, Mandela endured repeated arrests and a marathon 1956–1961 Treason Trial ending in his complete acquittal just as state violence hardened."
+        "Co-directing the nonviolent 1952 Defiance Campaign against unjust statutes, Mandela endured repeated arrests and a marathon 1956 to 1961 Treason Trial ending in his complete acquittal just as state violence hardened."
       ]
     },
     {
       heading: "The Rivonia Trial and Twenty-Seven Years Behind Bars",
       content: [
         "After police gunned down sixty-nine unarmed pass-law protesters in the March 1960 Sharpeville Massacre and outlawed the ANC, Mandela concluded nonviolent petitions alone could no longer halt tyranny. Going underground across safe houses as 'The Black Pimpernel,' he co-founded uMkhonto we Sizwe in 1961 to mount targeted sabotage against infrastructure while avoiding civilian casualties.",
-        "Captured near Howick in August 1962 and tried alongside fellow activists in the 1963–1964 Rivonia Trial, Mandela delivered a four-hour closing statement declaring he cherished the ideal of a free democratic society—an ideal for which, if needs be, he was prepared to die.",
+        "Captured near Howick in August 1962 and tried alongside fellow activists in the 1963 to 1964 Rivonia Trial, Mandela delivered a four-hour closing statement declaring he cherished the ideal of a free democratic society, an ideal for which, if needs be, he was prepared to die.",
         "Sentenced to life imprisonment instead of execution, prisoner number 46664 spent eighteen harsh years quarrying lime on windswept Robben Island before transfers to Pollsmoor and Victor Verster prisons kept his unbowed stature alive globally."
       ]
     },
     {
       heading: "1990 Release, Nobel Peace Prize, and First Democratic Presidency",
       content: [
-        "Bowing finally to domestic township resistance, international economic sanctions, and secret back-channel talks initiated inside prison by Mandela, State President F. W. de Klerk unbanned the ANC and released seventy-one-year-old Mandela on February 11, 1990.",
-        "Navigating four perilous years of political assassinations and constitutional brinkmanship, Mandela and de Klerk finalized an interim multiracial constitution, winning the 1993 Nobel Peace Prize together months before South Africa's first all-race vote on April 27, 1994.",
+        "Under mounting domestic township resistance, international economic sanctions, and secret back-channel talks initiated inside prison by Mandela, State President F. W. de Klerk unbanned the ANC and released seventy-one-year-old Mandela on February 11, 1990.",
+        "Through four perilous years of political assassinations and constitutional brinkmanship, Mandela and de Klerk finalized an interim multiracial constitution, winning the 1993 Nobel Peace Prize together months before South Africa's first all-race vote on April 27, 1994.",
         "Inaugurated before cheering crowds at Pretoria's Union Buildings on May 10, 1994, President Mandela appointed Archbishop Desmond Tutu to chair the Truth and Reconciliation Commission and donned a Springbok jersey at the 1995 Rugby World Cup final to bind deeply divided citizens."
       ]
     },
     {
       heading: "Voluntary Exit From Power, Post-Presidency Advocacy, and Qunu Burial",
       content: [
-        "Setting an enduring African democratic precedent, Mandela honored his single-term promise and stepped down voluntarily in 1999, handing executive duties to Thabo Mbeki rather than clinging to office.",
-        "Even in formal retirement he spoke candidly on public health, channeling his prestige into raising global urgency against Southern Africa's HIV/AIDS epidemic—breaking stigma publicly after his son Makgatho died of AIDS-related illness in 2005—while expanding rural schools through the Nelson Mandela Foundation.",
+        "Mandela set a lasting African democratic precedent by honoring his single-term promise and stepping down voluntarily in 1999, handing executive duties to Thabo Mbeki rather than clinging to office.",
+        "Even in formal retirement he spoke candidly on public health, channeling his prestige into raising global urgency against Southern Africa's HIV/AIDS epidemic and breaking stigma publicly after his son Makgatho died of AIDS-related illness in 2005, while expanding rural schools through the Nelson Mandela Foundation.",
         "Following ten days of national mourning attended by heads of state in Johannesburg and Pretoria, Madiba was laid to rest beside his parents and children on ancestral family hills in Qunu on December 15, 2013."
       ]
     }
@@ -1868,7 +1868,7 @@ export const December5Data: DayData = {
             heading: "Oprah Winfrey's Harpo Films Assembles Cast and Teleplay",
             content: [
               "Executive producer Oprah Winfrey acquired television adaptation rights through her Chicago-based Harpo Films banner alongside Kate Forte, envisioning a stripped-down broadcast drama faithful to the book's conversational intimacy. Writer Thomas Rickman preserved the structure of Albom's weekly flights to Boston alongside brief flashback memories of Morrie's warm Brandeis seminars and youthful hardships.",
-              "Selecting an actor for Morrie Schwartz demanded a performer capable of conveying warmth, razor-sharp humor, and gradual physical deterioration across consecutive scenes without slipping into mawkish sentimentality. Jack Lemmon, celebrated since the 1950s for Some Like It Hot, The Apartment, and Save the Tiger, embraced the role wholeheartedly despite facing quiet health struggles of his own.",
+              "To play Morrie Schwartz, producers needed a performer capable of conveying warmth, razor-sharp humor, and gradual physical deterioration across consecutive scenes without slipping into mawkish sentimentality. Jack Lemmon, celebrated since the 1950s for Some Like It Hot, The Apartment, and Save the Tiger, embraced the role wholeheartedly despite facing quiet health struggles of his own.",
               "Hank Azaria, widely recognized at the time for comedic voice roles on The Simpsons and supporting film parts, portrayed Mitch Albom's awkward transformation from cell-phone-tethered columnist into an attentive listener sitting beside Schwartz's armchair."
             ]
           },
@@ -1999,7 +1999,7 @@ export const December5Data: DayData = {
         year: "1998",
         urlSlug: "cheung-tze-keung-executed-guangzhou-december-5-1998",
         metaDescription: "On December 5, 1998, Chinese authorities executed Hong Kong crime boss Cheung Tze-keung in Guangzhou after rejecting his appeal over tycoon kidnappings.",
-        introduction: "On the morning of Saturday, December 5, 1998, the Guangdong Provincial Higher People's Court rejected final appeals filed by notorious Hong Kong crime boss Cheung Tze-keung and four close associates, clearing the way for their immediate execution in Guangzhou. Known across Chinese tabloid headlines as Big Spender for flashy sports cars and reckless gambling sprees, forty-three-year-old Cheung had orchestrated unprecedented armored-car heists and ransom kidnappings targeting Hong Kong's wealthiest real-estate dynasties.\n\nAlthough Cheung carried out his biggest abductions inside Hong Kong just before and after the territory's 1997 handover from Britain, mainland prosecutors tried him in Guangdong province rather than returning him to Hong Kong courts where capital punishment no longer existed. His execution on December 5 ended one of East Asia's boldest criminal careers while igniting fierce constitutional debate over cross-border jurisdiction under Hong Kong's One Country, Two Systems framework.",
+        introduction: "On the morning of Saturday, December 5, 1998, the Guangdong Provincial Higher People's Court rejected final appeals filed by notorious Hong Kong crime boss Cheung Tze-keung and four close associates, clearing the way for their immediate execution in Guangzhou. Known across Chinese tabloid headlines as Big Spender for flashy sports cars and reckless gambling sprees, forty-three-year-old Cheung had planned unprecedented armored-car heists and ransom kidnappings targeting Hong Kong's wealthiest real-estate dynasties.\n\nAlthough Cheung carried out his biggest abductions inside Hong Kong just before and after the territory's 1997 handover from Britain, mainland prosecutors tried him in Guangdong province rather than returning him to Hong Kong courts where capital punishment no longer existed. His execution on December 5 ended one of East Asia's boldest criminal careers while igniting fierce constitutional debate over cross-border jurisdiction under Hong Kong's One Country, Two Systems framework.",
         sections: [
           {
             heading: "Kai Tak Armored Car Heists and Billionaire Kidnappings",

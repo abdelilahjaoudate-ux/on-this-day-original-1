@@ -1476,7 +1476,7 @@ export const December7Data: DayData = {
             content: [
               "Formal recording opened May 30, 1968 inside EMI Studios on Abbey Road amid visibly strained personal dynamics. Lennon arrived regularly beside mixing desks with avant-garde artist Yoko Ono, breaking the band's long-standing custom keeping romantic partners outside working control rooms.",
               "Bitter arguments over arrangements boiled over on July 16, 1968 during another grueling marathon session for Paul McCartney's ska-styled track 'Ob-La-Di, Ob-La-Da.' When McCartney clashed sharply with producer George Martin over vocal phrasing, celebrated chief engineer Geoff Emerick walked out abruptly, unwilling to stomach swearing matches inside Studio Two (though he later returned in 1969 for Abbey Road). Young engineer Ken Scott stepped immediately into Emerick's seat, while assistant Chris Thomas played harpsichord on 'Piggies' and guided overdub dates during Martin's summer holiday.",
-              "Because EMI still used older four-track desks through early summer, the band frequently booked nearby Trident Studios for modern eight-track machines on dense tracks such as 'Dear Prudence.' Tension peaked in August 1968 when Ringo Starr walked out for two weeks and sailed to Sardinia (writing 'Don't Pass Me By'), leaving McCartney to play drums on 'Back in the U.S.S.R.' and 'Dear Prudence.' Welcoming flowers later draped Starr's returning Ludwig drum kit, and on September 6, 1968 Harrison coaxed hesitant guitarist Eric Clapton—who warned that outsiders never played on Beatles records—into playing soaring lead guitar on 'While My Guitar Gently Weeps,' visibly calming tempers across the room."
+              "Because EMI still used older four-track desks through early summer, the band frequently booked nearby Trident Studios for modern eight-track machines on dense tracks such as 'Dear Prudence.' Tension peaked in August 1968 when Ringo Starr walked out for two weeks and sailed to Sardinia (writing 'Don't Pass Me By'), leaving McCartney to play drums on 'Back in the U.S.S.R.' and 'Dear Prudence.' Welcoming flowers later draped Starr's returning Ludwig drum kit, and on September 6, 1968 Harrison coaxed hesitant guitarist Eric Clapton (who warned that outsiders never played on Beatles records) into playing soaring lead guitar on 'While My Guitar Gently Weeps,' visibly calming tempers across the room."
             ]
           },
           {
@@ -2185,7 +2185,7 @@ export const December7Data: DayData = {
         seoTitle: "Noam Chomsky Biography: Linguist and Author Born December 7, 1928",
         year: "1928",
         urlSlug: "noam-chomsky-linguist-philosopher-biography-december-7-1928",
-        metaDescription: "Born on December 7, 1928, Noam Chomsky revolutionized modern linguistics with generative grammar and became a prominent critic of global media and foreign policy.",
+        metaDescription: "Born December 7, 1928, Noam Chomsky reshaped modern linguistics with generative grammar and became a vocal critic of global media and U.S. foreign policy.",
         introduction: "Avram Noam Chomsky was born in Philadelphia, Pennsylvania on December 7, 1928, the son of Hebrew scholar William Chomsky and schoolteacher Elsie Simonofsky. Growing up during the Great Depression in an intellectual household steeped in Jewish tradition and radical labor politics, young Chomsky showed prodigious academic curiosity, editing his first serious political essay on the fall of Barcelona during the Spanish Civil War at age ten.\n\nAfter entering the University of Pennsylvania at sixteen, he studied philosophy and linguistics under Zellig Harris, earning a doctorate in 1955. His 1957 monograph Syntactic Structures shattered prevailing behavioral assumptions about language acquisition, establishing human speech as an innate biological faculty and sparking the cognitive revolution. Alongside his towering academic legacy at the Massachusetts Institute of Technology, Chomsky emerged globally as a formidable critic of corporate media and American foreign policy.",
         sections: [
           {
@@ -2213,9 +2213,9 @@ export const December7Data: DayData = {
             ]
           },
           {
-            heading: "Enduring Global Legacy and Intellectual Vitality",
+            heading: "Lasting Global Influence and Intellectual Vitality",
             content: [
-              "Entering his tenth decade, Chomsky continued commenting on world affairs, climate change, and artificial intelligence, offering sharp critiques of modern digital communication and political polarization.",
+              "Into his tenth decade, Chomsky continued commenting on world affairs, climate change, and artificial intelligence, offering sharp critiques of modern digital communication and political polarization.",
               "While critics challenged his foreign policy positions on conflicts in the Balkans and Eastern Europe, his towering stature as both a scientific pioneer and a moral conscience remained secure.",
               "Noam Chomsky stands among the most cited scholars in modern history, credited with forever altering both how humans understand language and how citizens question institutional authority."
             ]
@@ -2231,16 +2231,16 @@ export const December7Data: DayData = {
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Ellen_Burstyn_2009_portrait.jpg/330px-Ellen_Burstyn_2009_portrait.jpg",
       article: {
         title: "Ellen Burstyn: Acclaimed Triple Crown-Winning Stage and Screen Icon",
-        seoTitle: "Ellen Burstyn Biography: Actress Born December 7, 1932",
+        seoTitle: "Ellen Burstyn Biography: Oscar Actress Born December 7, 1932",
         year: "1932",
         urlSlug: "ellen-burstyn-actress-biography-december-7-1932",
         metaDescription: "Born on December 7, 1932, Oscar winner Ellen Burstyn overcame a difficult childhood to become one of Hollywood's most revered dramatic actresses.",
-        introduction: "Ellen Burstyn was born Edna Rae Gilhooley in Detroit, Michigan on December 7, 1932. Enduring a turbulent, itinerant childhood marked by family instability and strict convent schooling, she found escape in dance and performance before leaving home as a teenager to work as a commercial model and touring dancer.\n\nAfter relocating to New York City and studying method acting under Lee Strasberg at the Actors Studio, Burstyn established herself on Broadway and television before making a permanent cinematic imprint. Winning an Academy Award for Alice Doesn't Live Here Anymore, a Tony Award, and multiple Emmys, she achieved the rare Triple Crown of Acting while serving as the first female president of Actors Equity.",
+        introduction: "Ellen Burstyn was born Edna Rae Gilhooley in Detroit, Michigan on December 7, 1932. She weathered a turbulent, itinerant childhood marked by family instability and strict convent schooling, finding escape in dance and performance before leaving home as a teenager to work as a commercial model and touring dancer.\n\nAfter relocating to New York City and studying method acting under Lee Strasberg at the Actors Studio, Burstyn established herself on Broadway and television before making a permanent cinematic imprint. Winning an Academy Award for Alice Doesn't Live Here Anymore, a Tony Award, and multiple Emmys, she achieved the rare Triple Crown of Acting while serving as the first female president of Actors Equity.",
         sections: [
           {
             heading: "Early Struggle and Migration to New York Stage",
             content: [
-              "Surviving a difficult upbringing in Detroit, young Edna Rae worked under professional pseudonyms as a fashion model and nightclub dancer across Texas and Montreal before arriving in New York City during the 1950s.",
+              "After a difficult upbringing in Detroit, young Edna Rae worked under professional pseudonyms as a fashion model and nightclub dancer across Texas and Montreal before arriving in New York City during the 1950s.",
               "She secured early television commercial roles and Broadway appearances under the name Ellen McRae before joining the prestigious Actors Studio in 1967, where rigorous method training transformed her dramatic range.",
               "Her breakout stage performance in the Broadway comedy The Red Eye of Love showcased her timing and earned critical attention from New York theater producers."
             ]
@@ -2249,7 +2249,7 @@ export const December7Data: DayData = {
             heading: "Cinematic Breakthrough in The Last Picture Show and The Exorcist",
             content: [
               "Film director Peter Bogdanovich cast Burstyn as the neurotic, neglected mother in his 1971 Texas drama The Last Picture Show, earning her an Academy Award nomination for Best Supporting Actress and establishing her Hollywood reputation.",
-              "Two years later, William Friedkin selected her to portray terrified actress Chris MacNeil in the supernatural horror landmark The Exorcist (1973). Sustaining a permanent spinal injury during wire-stunt sequences, her raw emotional panic grounded the film's terrifying supernatural events in heartbreaking maternal reality, earning her a second Oscar nomination.",
+              "Two years later, William Friedkin selected her to portray terrified actress Chris MacNeil in the supernatural horror classic The Exorcist (1973). She sustained a permanent spinal injury during wire-stunt sequences, yet her raw emotional panic grounded the film's terrifying supernatural events in maternal reality and earned her a second Oscar nomination.",
               "Her ability to convey fierce independence and vulnerability made her a leading voice for complex female protagonists during 1970s American cinema."
             ]
           },
@@ -2258,7 +2258,7 @@ export const December7Data: DayData = {
             content: [
               "When Martin Scorsese prepared to direct Alice Doesn't Live Here Anymore (1974), Burstyn personally championed Kris Kristofferson and insisted on injecting feminist independence into the story of a widowed mother restarting life as a singer.",
               "Her nuanced portrayal of Alice Hyatt resonated deeply with audiences and critics alike, earning her the Academy Award for Best Actress in 1975.",
-              "Demonstrating her extraordinary versatility that same year, she won the Tony Award for Best Actress in a Play for her performance opposite Charles Grodin in Bernard Slade's Broadway romance Same Time, Next Year."
+              "That same year, her extraordinary versatility earned the Tony Award for Best Actress in a Play opposite Charles Grodin in Bernard Slade's Broadway romance Same Time, Next Year."
             ]
           },
           {
@@ -2266,11 +2266,11 @@ export const December7Data: DayData = {
             content: [
               "Burstyn continued challenging audiences across independent cinema and television, earning an Oscar nomination for Requiem for a Dream (2000) and Emmy wins for guest television performances.",
               "In 1982, she broke professional barriers by serving as the first female president of Actors' Equity Association, advocating vigorously for better wages and rehearsal conditions for stage performers.",
-              "Remaining active on stage and screen well into her nineties, Ellen Burstyn remains a pillar of American acting excellence."
+              "Still active on stage and screen well into her nineties, Ellen Burstyn remains a pillar of American acting excellence."
             ]
           }
         ],
-        conclusion: "Born on December 7, 1932, Ellen Burstyn redefined female autonomy in American film. Her unforgettable performances in The Last Picture Show, The Exorcist, and Alice Doesn't Live Here Anymore secured her enduring place among the masters of dramatic art.",
+        conclusion: "Born on December 7, 1932, Ellen Burstyn redefined female autonomy in American film. Her unforgettable performances in The Last Picture Show, The Exorcist, and Alice Doesn't Live Here Anymore secured her lasting place among the masters of dramatic art.",
       }
     },
     {
@@ -2280,10 +2280,10 @@ export const December7Data: DayData = {
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Tom_Waits_%281974%E2%80%9375_Asylum_publicity_photo_-_headshot%29.jpg/330px-Tom_Waits_%281974%E2%80%9375_Asylum_publicity_photo_-_headshot%29.jpg",
       article: {
         title: "Tom Waits: Idiosyncratic Songwriter and Gritty American Vocal Stylist",
-        seoTitle: "Tom Waits Biography: Musician Born December 7, 1949",
+        seoTitle: "Tom Waits Biography: American Singer Born December 7, 1949",
         year: "1949",
         urlSlug: "tom-waits-musician-biography-december-7-1949",
-        metaDescription: "Born on December 7, 1949, Grammy-winning songwriter Tom Waits forged a legendary career with his gravelly voice, jazz piano ballads, and eccentric experimental rock.",
+        metaDescription: "Born December 7, 1949, Grammy-winning songwriter Tom Waits built a singular career with his gravelly voice, piano ballads, and experimental rock music.",
         introduction: "Thomas Alan Waits was born in Pomona, California on December 7, 1949. Growing up in southern California amidst Spanish-language radio broadcasts and beatnik literature, young Waits worked odd jobs as a pizza cook and nightclub doorkeeper at the Heritage nightclub in San Diego, absorbing the nocturnal rhythms of drifters and bartenders.\n\nMoving to Los Angeles, he signed with Asylum Records and released his 1973 debut Closing Time. Over five decades, Waits evolved from a bourbon-soaked piano balladeer into a celebrated sonic avant-gardist utilizing detuned percussion, circus instruments, and his unmistakable raspy growl, earning induction into the Rock and Roll Hall of Fame.",
         sections: [
           {
@@ -2311,9 +2311,9 @@ export const December7Data: DayData = {
             ]
           },
           {
-            heading: "Rock and Roll Hall of Fame and Enduring Influence",
+            heading: "Rock and Roll Hall of Fame and Lasting Influence",
             content: [
-              "Refusing to compromise his artistic independence for commercial radio formats, Waits built an uncompromising catalog that influenced generations of alternative rock and indie folk artists.",
+              "Waits refused to compromise his artistic independence for commercial radio formats, building an uncompromising catalog that influenced generations of alternative rock and indie folk artists.",
               "Neil Young inducted him into the Rock and Roll Hall of Fame in 2011, praising his stubborn integrity and unique musical vision.",
               "Tom Waits remains a towering figure in American songwriting, celebrated for finding beauty in the rust and ruins of modern life."
             ]
@@ -2332,7 +2332,7 @@ export const December7Data: DayData = {
         seoTitle: "Larry Bird Biography: Basketball Star Born December 7, 1956",
         year: "1956",
         urlSlug: "larry-bird-basketball-legend-biography-december-7-1956",
-        metaDescription: "Born on December 7, 1956, Larry Bird led the Boston Celtics to three NBA titles and earned three consecutive regular-season MVP honors.",
+        metaDescription: "Born December 7, 1956, Larry Bird led the Boston Celtics to three NBA championships and won three straight regular-season MVP awards in the 1980s.",
         introduction: "Larry Joe Bird was born in West Baden Springs, Indiana on December 7, 1956, and raised in French Lick. Growing up in a working-class family, young Bird honed his peerless shooting touch on local asphalt courts through relentless practice.\n\nAfter a legendary collegiate career at Indiana State University culminating in the historic 1979 NCAA title game against Magic Johnson, Bird joined the Boston Celtics. His arrival revitalized the NBA franchise, leading the team to three NBA championships and earning three consecutive regular-season MVP awards through exceptional passing, clutch shooting, and unmatched competitive fire.",
         sections: [
           {
@@ -2355,7 +2355,7 @@ export const December7Data: DayData = {
             heading: "Fierce Rivalry With Magic Johnson and Three MVP Awards",
             content: [
               "Bird's intense professional rivalry and personal friendship with Los Angeles Lakers star Magic Johnson defined NBA competition throughout the decade, meeting repeatedly in classic championship series.",
-              "Displaying extraordinary court vision, lethal three-point shooting, and relentless trash talk, Bird became only the second player in NBA history to win three consecutive Most Valuable Player awards (1984, 1985, and 1986).",
+              "With extraordinary court vision, lethal three-point shooting, and relentless trash talk, Bird became only the second player in NBA history to win three consecutive Most Valuable Player awards (1984, 1985, and 1986).",
               "His knack for sinking game-winning shots under heavy defensive pressure earned him legendary status as one of basketball's most feared clutch competitors."
             ]
           },
@@ -2378,7 +2378,7 @@ export const December7Data: DayData = {
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/John_Terry_4612.jpg/330px-John_Terry_4612.jpg",
       article: {
         title: "John Terry: Chelsea Captain and Decorated English Central Defender",
-        seoTitle: "John Terry Biography: Footballer Born December 7, 1980",
+        seoTitle: "John Terry Biography: Chelsea Star Born December 7, 1980",
         year: "1980",
         urlSlug: "john-terry-football-captain-biography-december-7-1980",
         metaDescription: "Born on December 7, 1980, John Terry captained Chelsea FC to five Premier League titles and won the UEFA Champions League during a legendary career.",
@@ -2387,7 +2387,7 @@ export const December7Data: DayData = {
           {
             heading: "Academy Rise and Early Breakthrough at Stamford Bridge",
             content: [
-              "Joining Chelsea as a fourteen-year-old trainee, Terry initially played as a central midfielder before dropping back into central defense, where his reading of the game and aerial dominance flourished.",
+              "Terry joined Chelsea as a fourteen-year-old trainee, initially playing as a central midfielder before dropping back into central defense, where his reading of the game and aerial dominance flourished.",
               "He made his senior club debut in October 1998 under manager Gianluca Vialli, gaining valuable experience during a brief loan spell with Nottingham Forest before securing a permanent spot in Chelsea's starting lineup.",
               "Following billionaire Roman Abramovich's 2003 club takeover, incoming manager José Mourinho appointed twenty-three-year-old Terry as club captain ahead of the 2004-2005 season."
             ]
@@ -2396,7 +2396,7 @@ export const December7Data: DayData = {
             heading: "Premier League Dominance Under José Mourinho",
             content: [
               "Terry formed a legendary central defensive partnership with Portuguese teammate Ricardo Carvalho, anchoring a backline that conceded a record-low fifteen goals during the 2004-2005 Premier League campaign.",
-              "His inspirational leadership and crucial headed goals propelled Chelsea to back-to-back league titles in 2005 and 2006.",
+              "His inspirational leadership and vital headed goals propelled Chelsea to back-to-back league titles in 2005 and 2006.",
               "Named PFA Players' Player of the Year in 2005 and UEFA Club Defender of the Year multiple times, Terry established himself as the defensive heartbeat of English football."
             ]
           },
@@ -2413,7 +2413,7 @@ export const December7Data: DayData = {
             content: [
               "Terry earned seventy-eight caps for the England national team, captaining the Three Lions across the 2006 and 2010 FIFA World Cups.",
               "After retiring from playing following a stint with Aston Villa, he transitioned immediately into coaching, serving as assistant head coach at Aston Villa and helping guide the club back to the Premier League.",
-              "His fierce competitive spirit and defensive mastery left an indelible mark on English club and international football."
+              "His fierce competitive spirit and defensive mastery left a lasting mark on English club and international football."
             ]
           }
         ],
@@ -2427,7 +2427,7 @@ export const December7Data: DayData = {
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Nicholas_Hoult-67849.jpg/330px-Nicholas_Hoult-67849.jpg",
       article: {
         title: "Nicholas Hoult: Versatile British Film and Television Actor",
-        seoTitle: "Nicholas Hoult Biography: Actor Born December 7, 1989",
+        seoTitle: "Nicholas Hoult Biography: Film Actor Born December 7, 1989",
         year: "1989",
         urlSlug: "nicholas-hoult-actor-biography-december-7-1989",
         metaDescription: "Born on December 7, 1989, English actor Nicholas Hoult transitioned from child stardom in About a Boy to acclaimed roles in X-Men, Mad Max, and The Great.",
@@ -2466,7 +2466,7 @@ export const December7Data: DayData = {
             ]
           }
         ],
-        conclusion: "Born on December 7, 1989, Nicholas Hoult evolved seamlessly from child actor into a versatile cinematic leading man. His memorable performances in About a Boy, Mad Max: Fury Road, and The Great secured his standing among elite actors of his generation.",
+        conclusion: "Born on December 7, 1989, Nicholas Hoult moved smoothly from child actor into a versatile cinematic leading man. His memorable performances in About a Boy, Mad Max: Fury Road, and The Great secured his standing among elite actors of his generation.",
       }
     }
   ],
@@ -2481,7 +2481,7 @@ export const December7Data: DayData = {
         seoTitle: "Thomas Nast Biography: Cartoonist Who Died December 7, 1902",
         year: "1902",
         urlSlug: "thomas-nast-editorial-cartoonist-biography-1902",
-        metaDescription: "Died on December 7, 1902, German-born Thomas Nast revolutionized American political cartooning at Harper's Weekly, bringing down Boss Tweed.",
+        metaDescription: "Died December 7, 1902, German-born illustrator Thomas Nast reshaped American political cartooning at Harper's Weekly and helped bring down Boss Tweed.",
         introduction: "Thomas Nast was born in Landau, Germany on September 27, 1840, arriving in New York City with his mother at age six. Showing early artistic talent, he studied at the National Academy of Design before joining Frank Leslie's Illustrated Newspaper and Harper's Weekly as a teenager.\n\nWorking throughout the American Civil War, Reconstruction, and the Gilded Age, Nast's biting visual satires transformed political journalism. He popularized the Republican elephant and Democratic donkey symbols, created the modern heartwarming depiction of Santa Claus, and brought down corrupt New York political boss William Marcy Tweed before passing away on December 7, 1902.",
         sections: [
           {
@@ -2497,13 +2497,13 @@ export const December7Data: DayData = {
             content: [
               "Nast's most consequential campaign targeted New York City's corrupt political machine led by William Marcy 'Boss' Tweed and Tammany Hall.",
               "Through relentless weekly caricatures depicting Tweed and his cronies as ravenous thieves plundering public treasuries, Nast exposed municipal graft with devastating visual clarity.",
-              "Fleeing prosecution in Spain years later, Tweed famously complained that his illiterate constituents could not read anti-Tweed editorials, but those damned pictures were impossible to miss."
+              "Years later while fleeing prosecution in Spain, Tweed famously complained that his illiterate constituents could not read anti-Tweed editorials, but those damned pictures were impossible to miss."
             ]
           },
           {
             heading: "Creating the Modern Santa Claus and Political Party Symbols",
             content: [
-              "Beyond hardball politics, Nast shaped enduring American cultural iconography by publishing heartwarming holiday illustrations of Santa Claus during the Civil War.",
+              "Beyond hardball politics, Nast shaped lasting American cultural iconography by publishing heartwarming holiday illustrations of Santa Claus during the Civil War.",
               "His detailed engravings of St. Nick delivering toys to Union soldiers established the jolly, bearded northern figure familiar today.",
               "He also cemented lasting partisan imagery by drawing a frightened elephant labeled 'The Republican Vote' in 1874 alongside a stubborn donkey kicking a dead lion."
             ]
@@ -2517,7 +2517,7 @@ export const December7Data: DayData = {
             ]
           }
         ],
-        conclusion: "Died on December 7, 1902, Thomas Nast left an indelible mark on American visual culture. His sharp ink strokes toppled corrupt political machines and created cultural symbols that remain active across public life today.",
+        conclusion: "Died on December 7, 1902, Thomas Nast left a permanent mark on American visual culture. His sharp ink strokes toppled corrupt political machines and created cultural symbols that remain active across public life today.",
       }
     },
     {
@@ -2530,7 +2530,7 @@ export const December7Data: DayData = {
         seoTitle: "Kirsten Flagstad Biography: Soprano Who Died December 7, 1962",
         year: "1962",
         urlSlug: "kirsten-flagstad-opera-soprano-biography-1962",
-        metaDescription: "Died on December 7, 1962, Norwegian soprano Kirsten Flagstad was celebrated globally for her peerless performances in Richard Wagner's operatic masterpieces.",
+        metaDescription: "Died December 7, 1962, Norwegian dramatic soprano Kirsten Flagstad earned global acclaim for her powerful performances in Richard Wagner's operas.",
         introduction: "Kirsten Malfrid Flagstad was born in Hamar, Norway on July 12, 1895, into a musical family where her mother coached operatic scores and her father played violin. Studying voice in Oslo and Stockholm, she made her professional stage debut in Norway in 1913.\n\nAfter years singing lighter operatic roles across Scandinavia, her artistic breakthrough arrived at the Bayreuth Festival in 1933 and her legendary 1935 Metropolitan Opera debut in New York as Sieglinde in Die Walküre. Possessing a golden, soaring voice of unmatched stamina and warmth, Flagstad became the defining Wagnerian dramatic soprano of the twentieth century before passing away on December 7, 1962.",
         sections: [
           {
@@ -2552,7 +2552,7 @@ export const December7Data: DayData = {
           {
             heading: "Wartime Controversy and Triumphant Return to New York",
             content: [
-              "Returning to occupied Norway in 1941 to join her husband Henry Johansen, Flagstad spent World War years in neutral and occupied Scandinavia, leading to postwar public criticism in America despite her husband's later exoneration.",
+              "In 1941 Flagstad returned to occupied Norway to join her husband Henry Johansen, spending war years in neutral and occupied Scandinavia and facing postwar public criticism in America despite her husband's later exoneration.",
               "By 1950, enthusiastic New York audiences welcomed her triumphant return to Carnegie Hall and the Metropolitan Opera, where her voice retained its majestic beauty.",
               "She retired from staged opera in 1952 with a heartbreaking performance as Dido in Purcell's Dido and Aeneas in London."
             ]
@@ -2580,7 +2580,7 @@ export const December7Data: DayData = {
         year: "1975",
         urlSlug: "thornton-wilder-playwright-novelist-biography-1975",
         metaDescription: "Died on December 7, 1975, American author Thornton Wilder won three Pulitzer Prizes for Our Town, The Skin of Our Teeth, and The Bridge of San Luis Rey.",
-        introduction: "Thornton Niven Wilder was born in Madison, Wisconsin on April 17, 1897, spending part of his childhood in Hong Kong where his father served as a U.S. diplomat. Returning to America, he studied at Yale University and Princeton before publishing his early fiction.\n\nWilder achieved international renown as both a novelist and dramatist, earning three Pulitzer Prizes—two for drama and one for fiction—a feat matched by few American writers. His timeless stage masterpiece Our Town and novels such as The Bridge of San Luis Rey explored universal themes of human mortality and community before his passing on December 7, 1975.",
+        introduction: "Thornton Niven Wilder was born in Madison, Wisconsin on April 17, 1897, spending part of his childhood in Hong Kong where his father served as a U.S. diplomat. Returning to America, he studied at Yale University and Princeton before publishing his early fiction.\n\nWilder achieved international renown as both a novelist and dramatist, earning three Pulitzer Prizes (two for drama and one for fiction), a feat matched by few American writers. His timeless stage masterpiece Our Town and novels such as The Bridge of San Luis Rey explored universal themes of human mortality and community before his passing on December 7, 1975.",
         sections: [
           {
             heading: "Early Literary Success With The Bridge of San Luis Rey",
@@ -2593,7 +2593,7 @@ export const December7Data: DayData = {
           {
             heading: "Our Town and Revolutionary Metatheatrical Staging",
             content: [
-              "Rejecting elaborate painted scenery and conventional nineteenth-century realism, Wilder published his revolutionary play Our Town in 1938.",
+              "Wilder rejected elaborate painted scenery and conventional nineteenth-century realism when he published his innovative play Our Town in 1938.",
               "Set in the fictional New Hampshire village of Grover's Corners, the play utilized a Stage Manager who broke the fourth wall to address audiences directly while actors mimed everyday household chores without props.",
               "Our Town won Wilder his second Pulitzer Prize and became one of the most frequently produced plays in global theatrical history."
             ]
@@ -2602,7 +2602,7 @@ export const December7Data: DayData = {
             heading: "Wartime Service and Third Pulitzer Prize",
             content: [
               "During World War II, Wilder served as an intelligence officer in North Africa and Italy within the United States Army Air Forces, reaching the rank of lieutenant colonel.",
-              "Returning to civilian life, he wrote The Skin of Our Teeth (1942), an allegorical comedy depicting humanity surviving ice ages and wars, which earned him a third Pulitzer Prize for Drama.",
+              "After returning to civilian life, he wrote The Skin of Our Teeth (1942), an allegorical comedy depicting humanity surviving ice ages and wars, which earned him a third Pulitzer Prize for Drama.",
               "He also translated foreign plays, wrote Hollywood screenplays including Alfred Hitchcock's thriller Shadow of a Doubt (1943), and taught comparative literature."
             ]
           },
@@ -2615,17 +2615,17 @@ export const December7Data: DayData = {
             ]
           }
         ],
-        conclusion: "Died on December 7, 1975, Thornton Wilder left an enduring legacy across American literature and theater. His Pulitzer-winning plays and novels continue moving audiences with profound reflections on daily life and eternity.",
+        conclusion: "Died on December 7, 1975, Thornton Wilder left a lasting legacy across American literature and theater. His Pulitzer-winning plays and novels continue moving audiences with profound reflections on daily life and eternity.",
       }
     },
     {
       year: "1900 — 1979",
       name: "Cecilia Payne-Gaposchkin",
-      description: "British-born American astrophysicist whose landmark doctoral thesis proved stars are composed primarily of hydrogen and helium.",
+      description: "British-born American astrophysicist whose doctoral thesis proved stars are composed primarily of hydrogen and helium.",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Cecilia_Helena_Payne-Gaposchkin_%281900-1979%29_-_Science_Service.jpg/330px-Cecilia_Helena_Payne-Gaposchkin_%281900-1979%29_-_Science_Service.jpg",
       article: {
         title: "Cecilia Payne-Gaposchkin: Pioneering Astronomer Who Discovered Stellar Composition",
-        seoTitle: "Cecilia Payne-Gaposchkin Biography: Astronomer Who Died December 7, 1979",
+        seoTitle: "Cecilia Payne-Gaposchkin Biography, Died on December 7, 1979",
         year: "1979",
         urlSlug: "cecilia-payne-gaposchkin-astronomer-biography-1979",
         metaDescription: "Died on December 7, 1979, British-born astronomer Cecilia Payne-Gaposchkin proved in her 1925 thesis that stars consist mainly of hydrogen and helium.",
@@ -2635,14 +2635,14 @@ export const December7Data: DayData = {
             heading: "Cambridge Studies and Migration to Harvard",
             content: [
               "Studying natural sciences at Newnham College, Cambridge, Payne attended lectures on stellar spectra and astrophysics, though Cambridge refused to grant degrees to women at that time.",
-              "Realizing American observatories offered greater research freedom for women, she secured a fellowship at Harvard College Observatory in Cambridge, Massachusetts, arriving in 1923.",
+              "Once she recognized that American observatories offered greater research freedom for women, she secured a fellowship at Harvard College Observatory in Cambridge, Massachusetts, arriving in 1923.",
               "Working under director Harlow Shapley, she immersed herself in classifying stellar absorption lines using photographic glass plates."
             ]
           },
           {
             heading: "Revolutionary 1925 Doctoral Thesis on Stellar Composition",
             content: [
-              "In her landmark 1925 Radcliffe College doctoral dissertation, Payne applied quantum mechanics to relate stellar spectral absorption lines to temperature.",
+              "In her famous 1925 Radcliffe College doctoral dissertation, Payne applied quantum mechanics to relate stellar spectral absorption lines to temperature.",
               "She calculated that hydrogen and helium were abundances millions of times greater than heavier elements, proving hydrogen was the most common element in the universe.",
               "Prominent astronomer Henry Norris Russell persuaded her that such a radical conclusion must be erroneous because it contradicted Earth's elemental makeup, causing her to describe her result as spurious in her published thesis, though Russell later confirmed her calculations."
             ]
@@ -2652,7 +2652,7 @@ export const December7Data: DayData = {
             content: [
               "Despite her monumental theoretical discovery, Payne remained in low-paid, unofficial research roles at Harvard for decades, analyzing millions of variable stars alongside her husband, Russian astronomer Sergei Gaposchkin.",
               "She formally became a lecturer in astronomy in 1956 and was appointed the first female department chair and full professor at Harvard University in 1956.",
-              "Her meticulous stellar catalogs formed the foundation for modern variable star astronomy."
+              "Her thorough stellar catalogs formed the foundation for modern variable star astronomy."
             ]
           },
           {
@@ -2674,7 +2674,7 @@ export const December7Data: DayData = {
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Houphouet-Boigny.jpg/330px-Houphouet-Boigny.jpg",
       article: {
         title: "Félix Houphouët-Boigny: Founding President and Statesman of Ivory Coast",
-        seoTitle: "Félix Houphouët-Boigny Biography: Leader Who Died December 7, 1993",
+        seoTitle: "Félix Houphouët-Boigny, Ivorian Leader Died December 7, 1993",
         year: "1993",
         urlSlug: "felix-houphouet-boigny-president-biography-1993",
         metaDescription: "Died on December 7, 1993, Félix Houphouët-Boigny served thirty-three years as the first president of Ivory Coast, fostering economic development.",
@@ -2691,7 +2691,7 @@ export const December7Data: DayData = {
           {
             heading: "Guiding Ivory Coast to Independence in 1960",
             content: [
-              "Advocating initially for federal partnership with France rather than immediate balkanized separation, Houphouët-Boigny shifted toward sovereign independence as geopolitical realities evolved.",
+              "Though he initially advocated a federal partnership with France rather than immediate balkanized separation, Houphouët-Boigny shifted toward sovereign independence as geopolitical realities evolved.",
               "He became the inaugural prime minister and was elected as the first president of the Republic of Côte d'Ivoire (Ivory Coast) upon independence on August 7, 1960.",
               "He maintained close economic and security ties with France, earning praise from Western leaders while navigating Cold War tensions."
             ]
@@ -2707,7 +2707,7 @@ export const December7Data: DayData = {
           {
             heading: "Political Transition and Passing in Yamoussoukro",
             content: [
-              "Facing economic downturns during the late 1980s due to plummeting global cocoa prices, Houphouët-Boigny reluctantly legalized opposition parties and held multiparty elections in 1990.",
+              "When plummeting global cocoa prices triggered economic downturns during the late 1980s, Houphouët-Boigny reluctantly legalized opposition parties and held multiparty elections in 1990.",
               "He passed away in office in Yamoussoukro on December 7, 1993, after serving thirty-three consecutive years as head of state.",
               "Félix Houphouët-Boigny remains remembered as the foundational architect of modern Ivorian stability and economic development."
             ]
@@ -2726,14 +2726,14 @@ export const December7Data: DayData = {
         seoTitle: "Chuck Yeager Biography: Pilot Who Died December 7, 2020",
         year: "2020",
         urlSlug: "chuck-yeager-test-pilot-biography-2020",
-        metaDescription: "Died on December 7, 2020, General Chuck Yeager became the first human to break the sound barrier in level flight aboard the Bell X-1 in 1947.",
+        metaDescription: "Died December 7, 2020, General Chuck Yeager became the first pilot to break the sound barrier in level flight aboard the Bell X-1 rocket plane in 1947.",
         introduction: "Charles Elwood Yeager was born in Myra, West Virginia, on February 13, 1923. Enlisting in the United States Army Air Forces during World War II, he demonstrated natural flying instincts and combat grit, shooting down thirteen German aircraft flying P-51 Mustangs over Europe.\n\nSelected as a military test pilot after the war, Captain Yeager climbed into the rocket-powered Bell X-1 experimental aircraft named Glamour Glennis on October 14, 1947, over the Mojave Desert. Igniting its liquid-fuel rocket chambers, he reached Mach 1.06, becoming the first human to break the sound barrier in level flight before passing away on December 7, 2020.",
         sections: [
           {
             heading: "World War II Fighter Ace and Daring Escape",
             content: [
               "Yeager enlisted in the Army Air Forces in September 1941, rising from aircraft mechanic to flight cadet before earning his pilot wings in 1943.",
-              "Flying Mustang fighters with the 357th Fighter Group in England, he shot down five German planes in a single day to achieve ace status, finishing World War II with thirteen victories.",
+              "In Mustang fighters with the 357th Fighter Group in England, he shot down five German planes in a single day to achieve ace status, finishing World War II with thirteen victories.",
               "After being shot down over occupied France in March 1944, he evaded capture with the help of the French Resistance, slipping across the Pyrenees into neutral Spain before returning to combat."
             ]
           },
@@ -2750,7 +2750,7 @@ export const December7Data: DayData = {
             content: [
               "Promoted through officer ranks, Yeager commanded fighter squadrons in Germany and later led the Aerospace Research Pilot School at Edwards AFB, training future astronauts including Neil Armstrong.",
               "During the Vietnam War, he commanded the 405th Tactical Fighter Wing flying Martin B-57 Canberra bombers across Southeast Asia.",
-              "Retiring as a brigadier general in 1975, he remained a beloved figure in aviation history, celebrated for his fearless demeanor and supreme piloting skill."
+              "Yeager retired as a brigadier general in 1975, remaining a celebrated figure in aviation history known for fearless composure and supreme piloting skill."
             ]
           },
           {

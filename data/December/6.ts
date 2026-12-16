@@ -71,7 +71,7 @@ const iraGershwinArticle: ArticleContent = {
     {
       heading: "Porgy and Bess Plus California Days Before Tragedy",
       content: [
-        "Seeking ambitious operatic scope in 1934, George teamed with Charleston novelist DuBose Heyward to adapt Heyward's novel Porgy for the stage, inviting Ira to help shape ensembles and popular arias. Traveling to Folly Island off South Carolina briefly to listen to local Gullah cadences, Ira polished lyrics including 'It Ain't Necessarily So' and 'Bess, You Is My Woman Now' alongside Heyward's poetic lines for the October 1935 premiere of Porgy and Bess.",
+        "In pursuit of ambitious operatic scope in 1934, George teamed with Charleston novelist DuBose Heyward to adapt Heyward's novel Porgy for the stage, inviting Ira to help shape ensembles and popular arias. Traveling to Folly Island off South Carolina briefly to listen to local Gullah cadences, Ira polished lyrics including 'It Ain't Necessarily So' and 'Bess, You Is My Woman Now' alongside Heyward's poetic lines for the October 1935 premiere of Porgy and Bess.",
         "Looking for steadier cinema work in 1936, both brothers relocated to Beverly Hills, writing gleaming scores for Fred Astaire and Ginger Rogers in Shall We Dance and A Damsel in Distress. Songs such as 'They Can't Take That Away from Me' and 'A Foggy Day' captured understated romantic polish.",
         "Sudden tragedy struck in summer 1937 when thirty-eight-year-old George developed a fatal glioblastoma brain tumor and died on July 11 following emergency surgery in Los Angeles. Devastated, Ira stepped away from writing almost completely for three years before carefully sorting through George's unpublished piano notebooks."
       ]
@@ -100,22 +100,22 @@ const gunnarMyrdalArticle: ArticleContent = {
       heading: "Stockholm School Theory and Swedish Welfare Reform",
       content: [
         "After visiting Britain, Germany, and the United States on Rockefeller fellowships at the close of the 1920s, Myrdal watched global markets collapse during the Great Depression. Orthodox economists insisted governments cut spending during downturns, yet Myrdal argued instead that deliberate public deficits during slumps stabilized investment and protected household demand. His 1931 treatise Monetary Equilibrium distinguished clearly between planned ex ante expectations and realized ex post outcomes, a vocabulary later absorbed into macroeconomics before John Maynard Keynes published his General Theory.",
-        "Entering Stockholm University as Lars Hierta Professor of Political Economy in 1933, Myrdal joined Sweden's Social Democratic Party and gained election to the Swedish Senate the following year. He treated academic policy analysis as a civic obligation rather than detached blackboard exercise.",
+        "Upon joining Stockholm University as Lars Hierta Professor of Political Economy in 1933, Myrdal entered Sweden's Social Democratic Party and gained election to the Swedish Senate the following year. He treated academic policy analysis as a civic obligation rather than detached blackboard exercise.",
         "During 1934 he collaborated closely with his wife, sociologist and future Nobel Peace laureate Alva Reimer Myrdal, on Crisis in the Population Question. Warning that plummeting Swedish birthrates reflected housing shortages and financial strain on young families, the pair championed state-backed child allowances, universal healthcare, and affordable modern apartments rather than nationalist rhetoric."
       ]
     },
     {
       heading: "Carnegie Commission and An American Dilemma in 1944",
       content: [
-        "Seeking an impartial foreign scholar unburdened by American sectional loyalties, the Carnegie Corporation of New York invited Gunnar Myrdal in 1937 to lead a sweeping empirical inquiry into race relations across the United States. Myrdal arrived in New York in September 1938 and spent months driving through Southern towns alongside Black social scientists, recruiting a team that included Ralph Bunche, E. Franklin Frazier, and St. Clair Drake.",
-        "Drawing on thousands of interviews, wage tables, court decisions, and housing statistics interrupted briefly by the German invasion of Norway in 1940, Myrdal published his two-volume masterwork An American Dilemma in January 1944. His thesis struck readers directly: white Americans professed allegiance to the egalitarian American Creed of liberty and constitutional equality while enforcing racial segregation, disenfranchisement, and economic exclusion against Black citizens.",
+        "In search of an impartial foreign scholar unburdened by American sectional loyalties, the Carnegie Corporation of New York invited Gunnar Myrdal in 1937 to lead a sweeping empirical inquiry into race relations across the United States. Myrdal arrived in New York in September 1938 and spent months driving through Southern towns alongside Black social scientists, recruiting a team that included Ralph Bunche, E. Franklin Frazier, and St. Clair Drake.",
+        "Working from thousands of interviews, wage tables, court decisions, and housing statistics interrupted briefly by the German invasion of Norway in 1940, Myrdal published his two-volume masterwork An American Dilemma in January 1944. His thesis struck readers directly: white Americans professed allegiance to the egalitarian American Creed of liberty and constitutional equality while enforcing racial segregation, disenfranchisement, and economic exclusion against Black citizens.",
         "Myrdal traced how discrimination reinforced itself through cumulative causation, keeping education low and poverty entrenched unless deliberate law and public policy intervened. Ten years later, Chief Justice Earl Warren cited An American Dilemma explicitly inside footnote 11 of Brown v. Board of Education when the United States Supreme Court declared segregated public schools unconstitutional."
       ]
     },
     {
       heading: "European Reconstruction, Asian Drama, and Institutional Economics",
       content: [
-        "Returning to Stockholm during the late war years, Myrdal re-entered Parliament and served as Sweden's Minister of Commerce between 1945 and 1947, resigning after controversial bilateral trade credit disputes with the Soviet Union. He moved next to Geneva as founding Executive Secretary of the United Nations Economic Commission for Europe between 1947 and 1957, striving quietly across early Cold War divisions to rebuild continental coal, rail, and trade links.",
+        "Once back in Stockholm during the late war years, Myrdal re-entered Parliament and served as Sweden's Minister of Commerce between 1945 and 1947, resigning after controversial bilateral trade credit disputes with the Soviet Union. He moved next to Geneva as founding Executive Secretary of the United Nations Economic Commission for Europe between 1947 and 1957, striving quietly across early Cold War divisions to rebuild continental coal, rail, and trade links.",
         "His focus shifted afterward toward decolonizing Asia. Directing a ten-year field investigation across India, Pakistan, Ceylon, and Southeast Asia, Myrdal released his sprawling three-volume study Asian Drama in 1968. Rejecting cold postwar growth models borrowed mechanically from Western factories, he emphasized land reform, literacy, clean governance, and agricultural productivity.",
         "Rather than hiding behind technical neutrality, Myrdal urged social scientists to declare their moral premises openly. Institutional arrangements shaped markets deeply, whether in Stockholm housing offices or rural Asian villages."
       ]
@@ -125,7 +125,7 @@ const gunnarMyrdalArticle: ArticleContent = {
       content: [
         "When Sweden's central bank committee awarded the 1974 Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel jointly to Gunnar Myrdal and Austrian libertarian Friedrich Hayek, economists everywhere noted the irony. One laureate advocated active social planning and welfare redistribution; the other condemned state economic intervention as a road toward serfdom.",
         "Myrdal accepted the Stockholm medal in December 1974 while voicing characteristic skepticism that economics deserved a prize alongside physics or medicine, arguing social choices rested on human values rather than fixed natural constants. Both he and Alva suffered strained political disagreements at times with family members, recorded later in candid memoirs by their son, writer Jan Myrdal.",
-        "Suffering from Parkinson's disease and failing health through the 1980s, Gunnar Myrdal lived long enough to celebrate Alva's 1982 Nobel Peace Prize before dying at Danderyd Hospital near Stockholm on May 17, 1987, at eighty-eight."
+        "Despite Parkinson's disease and failing health through the 1980s, Gunnar Myrdal lived long enough to celebrate Alva's 1982 Nobel Peace Prize before dying at Danderyd Hospital near Stockholm on May 17, 1987, at eighty-eight."
       ]
     }
   ],
@@ -145,7 +145,7 @@ const daveBrubeckDec6Article: ArticleContent = {
       content: [
         "Both elder brothers, Henry and Howard Brubeck, pursued professional music, yet Dave resisted structured piano drills throughout childhood because printed notes slowed his spontaneous harmonies. When he enrolled at the College of the Pacific in Stockton, California, during 1938 to prepare for veterinary medicine, his zoology advisor bluntly advised him to cross the quad into the music conservatory where his heart clearly lived. He graduated in 1942 despite nearly failing senior examinations when professors realized he played assigned pieces strictly by ear rather than sight-reading.",
         "Drafted into the United States Army during World War II, Brubeck narrowly avoided front-line infantry combat after a Red Cross concert assignment in Europe placed him at the helm of The Wolf Pack, one of the Army's first racially integrated military bands entertaining General George Patton's Third Army sector.",
-        "Returning to Oakland on the GI Bill after 1946, Brubeck entered Mills College to study formal composition under expatriate French modernist Darius Milhaud. Milhaud encouraged the young Californian not to copy European idioms awkwardly, urging him instead to anchor polytonal chords inside living American jazz improvisation."
+        "Back in Oakland on the GI Bill after 1946, Brubeck entered Mills College to study formal composition under expatriate French modernist Darius Milhaud. Milhaud encouraged the young Californian not to copy European idioms awkwardly, urging him instead to anchor polytonal chords inside living American jazz improvisation."
       ]
     },
     {
@@ -160,7 +160,7 @@ const daveBrubeckDec6Article: ArticleContent = {
       heading: "Global State Department Tours and Time Out in 1959",
       content: [
         "Selected in spring 1958 by the United States State Department to tour Poland, Turkey, India, and Pakistan as cultural ambassadors, Brubeck listened intently to local folk drummers and street singers. On a street corner in Istanbul, musicians clapping irregular nine-beat patterns prompted him to ask why European dance floors stuck stubbornly to four beats per measure.",
-        "Returning to New York City's Columbia 30th Street Studio in summer 1959, Brubeck convinced label head Goddard Lieberson to record an album built entirely outside standard 4/4 swing. Track one opened with 'Blue Rondo à la Turk' alternating bars of 9/8 with brief blues breaks, while 'Take Five' handed Paul Desmond an alto melody hovering gently over Joe Morello's rolling 5/4 drumbeat and Brubeck's two-chord piano ostinato.",
+        "Back at New York City's Columbia 30th Street Studio in summer 1959, Brubeck convinced label head Goddard Lieberson to record an album built entirely outside standard 4/4 swing. Track one opened with 'Blue Rondo à la Turk' alternating bars of 9/8 with brief blues breaks, while 'Take Five' handed Paul Desmond an alto melody hovering gently over Joe Morello's rolling 5/4 drumbeat and Brubeck's two-chord piano ostinato.",
         "Columbia distributors warned that radio stations ignored jazz instrumentals lacking danceable four-square beats. Listeners shattered that prediction overnight. Time Out climbed to number two on Billboard's pop album chart and became the first jazz LP in history certified platinum with over one million copies sold."
       ]
     },
@@ -168,7 +168,7 @@ const daveBrubeckDec6Article: ArticleContent = {
       heading: "Segregation Stands, Sacred Oratorios, and Late Career",
       content: [
         "Offstage integrity matched his musical courage. During the late 1950s and early 1960s, segregationist university boards across the American South repeatedly tried to enforce contracts banning Black bassist Eugene Wright from appearing onstage with white bandmates. Brubeck stood firmly alongside Wright, abruptly canceling over twenty lucrative campus bookings rather than perform with a substitute player.",
-        "Dissolving his classic quartet amicably in 1967 to devote steady months to large-scale choral scores, Brubeck composed serious religious works including the cantata The Light in the Wilderness and the Mass To Hope! A Celebration. Later tours routinely featured four of his musician sons alongside veteran sidemen, earning him a Grammy Lifetime Achievement Award in 1996 and Kennedy Center Honors in December 2009.",
+        "After dissolving his classic quartet amicably in 1967 to devote steady months to large-scale choral scores, Brubeck composed serious religious works including the cantata The Light in the Wilderness and the Mass To Hope! A Celebration. Later tours routinely featured four of his musician sons alongside veteran sidemen, earning him a Grammy Lifetime Achievement Award in 1996 and Kennedy Center Honors in December 2009.",
         "On December 5, 2012, one day before his ninety-second birthday, Dave Brubeck died of heart failure in Norwalk, Connecticut, en route to a routine medical appointment with his eldest son Darius."
       ]
     }
@@ -188,7 +188,7 @@ const henrykGoreckiArticle: ArticleContent = {
       heading: "Silesian Childhood Loss and the Katowice Avant Garde",
       content: [
         "Grief shadowed Górecki early. His mother passed away on December 6, 1935, while his father later remarried and discouraged young Henryk from touching the family's locked parlor upright piano. Only during adolescence after 1945 did Górecki attend formal teacher training in Rybnik, working briefly as an elementary school instructor in Radoszowy before persuasive relatives secured him conservatory composition lessons under Bolesław Szabelski in Katowice.",
-        "Graduating with top honors in 1960, Górecki erupted onto European festivals as an uncompromising modernist. Works like Epitaph, Scontri, and Genesis assaulted polite postwar listeners with jagged brass clusters, dense rhythmic shocks, and stark serial structures alongside Polish contemporaries Witold Lutosławski and Krzysztof Penderecki.",
+        "After graduating with top honors in 1960, Górecki erupted onto European festivals as an uncompromising modernist. Works like Epitaph, Scontri, and Genesis assaulted polite postwar listeners with jagged brass clusters, dense rhythmic shocks, and stark serial structures alongside Polish contemporaries Witold Lutosławski and Krzysztof Penderecki.",
         "During a brief Parisian study residency on a French scholarship, Górecki studied alongside avant-garde peers yet felt growing discomfort with purely cerebral orchestral complexity. Returning to Katowice to teach harmony and eventually serve as conservatory rector between 1975 and 1979, he quietly began peeling decorative technique away."
       ]
     },
@@ -231,7 +231,7 @@ const satoruIwataArticle: ArticleContent = {
     {
       heading: "Tokyo Computer Studies and Programming at HAL Laboratory",
       content: [
-        "Enrolling at the Tokyo Institute of Technology in 1978, Iwata frequented early Akihabara microcomputer counters inside Seibu Department Store alongside hobbyists building software for Commodore PET machines. Rather than treat programming as dry office labor, he joined tiny startup HAL Laboratory as a part-time student coder in 1980 before accepting full-time employment upon graduating in 1982 as its fifth staff member.",
+        "Once enrolled at the Tokyo Institute of Technology in 1978, Iwata frequented early Akihabara microcomputer counters inside Seibu Department Store alongside hobbyists building software for Commodore PET machines. Rather than treat programming as dry office labor, he joined tiny startup HAL Laboratory as a part-time student coder in 1980 before accepting full-time employment upon graduating in 1982 as its fifth staff member.",
         "During the 1980s boom around Nintendo's Family Computer home console, Iwata became HAL's indispensable technical problem solver. He coded or debugged early releases including Balloon Fight, Pinball, and NES Open Tournament Golf, earning quiet respect inside Kyoto engineering teams for writing compact assembly routines under tight cartridge memory limits.",
         "By the early 1990s, speculative real-estate investments and delayed titles brought HAL Laboratory to the edge of bankruptcy. Nintendo president Hiroshi Yamauchi stepped in with rescue loans on one firm condition: young programmer Satoru Iwata had to take over immediately as HAL president. Taking charge in 1993, Iwata stabilized studio finances completely within six years while still helping code classics."
       ]
@@ -321,21 +321,21 @@ const yoshihideSugaArticle: ArticleContent = {
       content: [
         "Life in Tokyo began brutally. Suga spent months sorting boxes at a corrugated factory in Itabashi before discovering Hosei University offered lower tuition fees than rival private campuses, allowing him to earn a Bachelor of Laws in political science in 1973. Short corporate stints in electrical maintenance quickly left him yearning to understand how legislation shaped ordinary workers.",
         "In 1975 Suga approached Hosei alumni contacts and won an apprenticeship as private secretary to veteran Yokohama lawmaker Hikosaburo Okonogi. For eleven years he walked neighborhoods, organized local rallies, and mastered backroom municipal administration without ever commanding media cameras.",
-        "Breaking out onto the ballot himself at age thirty-eight in 1987, Suga won a seat on the Yokohama City Council. Knocking relentlessly on tens of thousands of household doors regardless of weather, he gained a reputation in Kanagawa Prefecture as a relentless grassroots organizer and earned national election to the House of Representatives in 1996 for the Liberal Democratic Party."
+        "When Suga ran on the ballot himself at age thirty-eight in 1987, he won a seat on the Yokohama City Council. Knocking relentlessly on tens of thousands of household doors regardless of weather, he gained a reputation in Kanagawa Prefecture as a relentless grassroots organizer and earned national election to the House of Representatives in 1996 for the Liberal Democratic Party."
       ]
     },
     {
       heading: "Hometown Tax Reforms and Internal Affairs Ministry",
       content: [
         "Rather than align lazily with grand hereditary party factions inside Nagatacho, Suga cultivated fellow self-made lawmakers and mastered bureaucratic budgets. When Shinzo Abe formed his first brief government in September 2006, he named Suga Minister for Internal Affairs and Communications.",
-        "Drawing squarely on memories of depopulated Akita villages like his birthplace, Suga championed the 'furusato nozei' hometown tax system launched in 2008. Taxpayers living inside dense Tokyo wards could redirect portions of municipal residence taxes directly toward rural municipalities in exchange for agricultural goods such as fruit or beef, funneling billions of yen back into struggling prefectures.",
+        "Guided squarely by memories of depopulated Akita villages like his birthplace, Suga championed the 'furusato nozei' hometown tax system launched in 2008. Taxpayers living inside dense Tokyo wards could redirect portions of municipal residence taxes directly toward rural municipalities in exchange for agricultural goods such as fruit or beef, funneling billions of yen back into struggling prefectures.",
         "After the Liberal Democratic Party lost power sharply in 2009, Suga helped encourage former boss Shinzo Abe to seek a party comeback in 2012 rather than fade quietly into backbench retirement."
       ]
     },
     {
       heading: "Eight Years as Japan's Longest-Serving Chief Cabinet Secretary",
       content: [
-        "Returning to office in December 2012, Abe appointed Suga Chief Cabinet Secretary, the central political coordinator holding daily morning and afternoon press briefings while managing ministerial personnel across Japan's sprawling civil service. Suga held the chair uninterrupted until September 2020, surpassing Takeo Fukuda's deputy records to become the longest-serving chief spokesperson in modern Japanese parliamentary history.",
+        "Back in office in December 2012, Abe appointed Suga Chief Cabinet Secretary, the central political coordinator holding daily morning and afternoon press briefings while managing ministerial personnel across Japan's sprawling civil service. Suga held the chair uninterrupted until September 2020, surpassing Takeo Fukuda's deputy records to become the longest-serving chief spokesperson in modern Japanese parliamentary history.",
         "Quietly imposing discipline over stubborn ministries through the Cabinet Bureau of Personnel Affairs established in 2014, Suga drove signature domestic priorities including expanded inbound tourism visas, cell-phone carrier fee reductions, and administrative deregulation.",
         "On April 1, 2019, Suga stepped before global cameras inside the Prime Minister's Office holding a framed calligraphy plaque unveiling 'Reiwa' as the new imperial era name ahead of Emperor Naruhito's accession, earning the affectionate national nickname 'Uncle Reiwa' across newspapers."
       ]
@@ -371,7 +371,7 @@ const juddApatowArticle: ArticleContent = {
     {
       heading: "Television Heartbreak on Freaks and Geeks and Undeclared",
       content: [
-        "Teaming with young creator Paul Feig in 1999, Apatow served as executive producer on NBC's teen dramedy Freaks and Geeks, set in suburban Michigan during the 1980 school year. Rejecting glossy soap-opera cliches, the writers treated teen rejection, heavy-metal basements, and high school guidance offices with aching honesty.",
+        "Together with young creator Paul Feig in 1999, Apatow served as executive producer on NBC's teen dramedy Freaks and Geeks, set in suburban Michigan during the 1980 school year. Rejecting glossy soap-opera cliches, the writers treated teen rejection, heavy-metal basements, and high school guidance offices with aching honesty.",
         "NBC shuffled schedules and canceled Freaks and Geeks after only twelve aired broadcasts in early 2000, followed closely by Fox shelving Apatow's college follow-up Undeclared after one season in 2002. Both disappointments stung deeply inside Hollywood offices.",
         "Yet those brief casts launched an extraordinary comedic repertory troupe: Seth Rogen, Jason Segel, James Franco, Linda Cardellini, Jay Baruchel, and Martin Starr all moved directly into Apatow's upcoming movie scripts."
       ]
@@ -415,7 +415,7 @@ const richardKrajicekArticle: ArticleContent = {
     {
       heading: "A Rainy Seeded Twist Before Wimbledon in 1996",
       content: [
-        "Arriving in London prior to the 1996 Championships, twenty-four-year-old Krajicek had barely escaped the first round at Wimbledon a year earlier and carried modest grass expectations. Tournament officials placed him on the seeded list originally at number seventeen, just outside the official top-sixteen bracket.",
+        "Upon his arrival in London prior to the 1996 Championships, twenty-four-year-old Krajicek had barely escaped the first round at Wimbledon a year earlier and carried modest grass expectations. Tournament officials placed him on the seeded list originally at number seventeen, just outside the official top-sixteen bracket.",
         "When Austrian clay-court specialist Thomas Muster withdrew abruptly days before opening Monday play, tournament referees shifted Krajicek into the seventeenth-seed vacancy directly in the upper half of the draw alongside three-time defending champion Pete Sampras. Rather than wilt in heavy damp London grass conditions, Krajicek tuned his delivery ruthlessly across early rounds.",
         "Victories over Javier Frana, Derrick Rostagno, Brett Steven, and young German Michael Stich set up a quarterfinal clash on Court One against Pete Sampras, who had lifted three straight Wimbledon trophies without losing a match at SW19 since 1992."
       ]
@@ -452,7 +452,7 @@ const giannisAntetokounmpoArticle: ArticleContent = {
       heading: "Stateless Youth in Sepolia and Greece's Second Division",
       content: [
         "Under Greek nationality law at the time, children born to foreign parents did not receive automatic citizenship at birth, leaving Giannis and his brothers Francis, Thanasis, Kostas, and Alex stateless throughout adolescence. Fear of police paperwork checks and repeated eviction threats made organized basketball both refuge and financial hope inside Sepolia.",
-        "Joining local club Filathlitikos alongside older brother Thanasis, Giannis often slept on gym mats beside the court after late evening practices because returning across Athens took over an hour on foot and late buses. Coaches fed him warm meals and gradually watched him shoot up from six-foot-three guard toward an agile six-foot-nine forward capable of handling the ball end to end.",
+        "At local club Filathlitikos alongside older brother Thanasis, Giannis often slept on gym mats beside the court after late evening practices because returning across Athens took over an hour on foot and late buses. Coaches fed him warm meals and gradually watched him shoot up from six-foot-three guard toward an agile six-foot-nine forward capable of handling the ball end to end.",
         "Only weeks before the 2013 NBA Draft, on May 9, 2013, Greek authorities officially granted Giannis Greek citizenship, updating his passport surname out of Nigerian Adetokunbo into the Greek transliteration Antetokounmpo just in time to board a flight to New York."
       ]
     },
@@ -468,7 +468,7 @@ const giannisAntetokounmpoArticle: ArticleContent = {
       heading: "Surviving Knee Hyperextension to Score Fifty in Game Six",
       content: [
         "Playoff disappointments against Toronto in 2019 and Miami in 2020 prompted critics to question whether Antetokounmpo's lack of a steady three-point shot could survive May half-court defenses, especially after he signed a five-year supermax extension staying loyal to small-market Milwaukee rather than chasing bigger coastal franchises. During Game 4 of the 2021 Eastern Conference Finals in Atlanta, a frightening left knee hyperextension threatened to end his postseason completely.",
-        "Skipping just two games while teammates Khris Middleton and Jrue Holiday eliminated the Hawks, Antetokounmpo returned immediately for the 2021 NBA Finals against the Phoenix Suns. Trailing two games to zero after Phoenix protected home court, Milwaukee stormed back cleanly across Games 3, 4, and 5, highlighted by Antetokounmpo's soaring Game 4 block on Deandre Ayton and Holiday's Game 5 strip.",
+        "After skipping just two games while teammates Khris Middleton and Jrue Holiday eliminated the Hawks, Antetokounmpo returned immediately for the 2021 NBA Finals against the Phoenix Suns. Trailing two games to zero after Phoenix protected home court, Milwaukee stormed back cleanly across Games 3, 4, and 5, highlighted by Antetokounmpo's soaring Game 4 block on Deandre Ayton and Holiday's Game 5 strip.",
         "Before packed crowds at Fiserv Forum on July 20, 2021, Antetokounmpo delivered a performance for the ages in Game 6: fifty points, fourteen rebounds, five blocked shots, and seventeen free throws made out of nineteen attempts after weeks of loud arena countdown taunts. Milwaukee topped Phoenix 105-98 to lift its first Larry O'Brien Trophy in fifty years, earning Antetokounmpo unanimous Finals MVP honors."
       ]
     },
@@ -505,7 +505,7 @@ const sabrinaIonescuArticle: ArticleContent = {
       content: [
         "Over four unforgettable winters in Eugene, Ionescu shattered collegiate statistical milestones thought unreachable. On December 20, 2018, she surpassed men's record holder Kyle Collinsworth on the all-time NCAA triple-double list before running her final count to twenty-six triple-doubles across women's Division I play, twice the previous women's standard, while also becoming the first NCAA basketball player ever to exceed 2,000 points, 1,000 rebounds, and 1,000 assists.",
         "Outside box scores, Ionescu formed a close mentoring bond with Los Angeles Lakers legend Kobe Bryant and his daughter Gianna. After their tragic helicopter crash in January 2020, Ionescu spoke tearfully at Staples Center's public memorial in February before flying directly back to Stanford the very same night to post her milestone 2,000-1,000-1,000 outing against the Cardinal.",
-        "Sweeping the 2020 Wooden Award, Naismith Trophy, and Wade Trophy before the COVID-19 pandemic abruptly canceled March Madness right as Oregon stood favored for a national title, Ionescu declared for the WNBA Draft."
+        "Ionescu swept the 2020 Wooden Award, Naismith Trophy, and Wade Trophy before the COVID-19 pandemic abruptly canceled March Madness right as Oregon stood favored for a national title, then declared for the WNBA Draft."
       ]
     },
     {
@@ -520,7 +520,7 @@ const sabrinaIonescuArticle: ArticleContent = {
       heading: "Olympic Gold in Paris and Delivering the 2024 WNBA Title",
       content: [
         "Named to the United States Olympic women's basketball squad for the 2024 Paris Summer Games alongside veteran Liberty forward Breanna Stewart, Ionescu helped Team USA edge host France 67-66 on August 11, 2024, capturing her maiden Olympic gold medal.",
-        "Returning straight to Barclays Center in Brooklyn alongside Stewart and Jonquel Jones, Ionescu steered the Liberty back into a brutal five-game WNBA Finals showdown against the Minnesota Lynx. In Game 3 at Minneapolis on October 16, she buried a deep twenty-eight-foot three-pointer with one second remaining to lift New York to an 80-77 victory.",
+        "Back at Barclays Center in Brooklyn alongside Stewart and Jonquel Jones, Ionescu steered the Liberty back into a brutal five-game WNBA Finals showdown against the Minnesota Lynx. In Game 3 at Minneapolis on October 16, she buried a deep twenty-eight-foot three-pointer with one second remaining to lift New York to an 80-77 victory.",
         "Although she struggled shooting from the perimeter during the decisive Game 5 overtime finale in Brooklyn four nights later, her five assists, defense, and season-long poise secured a 67-62 win, bringing New York City its very first WNBA championship banner."
       ]
     }
@@ -761,7 +761,7 @@ const tabareVazquezArticle: ArticleContent = {
       content: [
         "Growing up inside Montevideo's working-class La Teja barrio (where his father Héctor worked at state oil utility ANCAP and was imprisoned briefly during labor strikes), young Tabaré learned solidarity early after tuberculosis and cancer claimed his mother, sister, and brother within a few short years. Determined to master cancer care, he earned his medical doctorate in 1972 and specialized cleanly in oncology radiotherapy in Uruguay and France while helping run La Teja's beloved Club Atlético Progreso, guiding the neighborhood football side to its sole Uruguayan league title in 1989.",
         "Entering municipal politics behind the left-of-center Broad Front coalition five years after Uruguay emerged from military dictatorship, Vázquez stunned the ruling Colorado and National parties in November 1989 by winning election as Intendant of Montevideo.",
-        "Decentralizing neighborhood councils, modernizing municipal trash routes, and expanding primary clinics across poor outer districts earned Vázquez broad respect beyond traditional socialist voters. Twice defeated narrowly in national presidential bids in 1994 and 1999, he stayed patiently atop the Broad Front coalition until economic banking collapse hit Uruguay in 2002."
+        "Vázquez decentralized neighborhood councils, modernized municipal trash routes, and expanded primary clinics across poor outer districts, earning broad respect beyond traditional socialist voters. Twice defeated narrowly in national presidential bids in 1994 and 1999, he stayed patiently atop the Broad Front coalition until economic banking collapse hit Uruguay in 2002."
       ]
     },
     {
@@ -783,7 +783,7 @@ const tabareVazquezArticle: ArticleContent = {
     {
       heading: "Second Term Plain Packaging, Cancer Diagnosis, and Farewell",
       content: [
-        "Returning to office at age seventy-five in 2015, Vázquez kept advancing public health benchmarks by becoming South America's first leader to mandate uniform plain tobacco packaging stripped of corporate logos in 2019 while steering renewable wind farms past ninety percent of Uruguay's electricity grid.",
+        "Back in office at age seventy-five in 2015, Vázquez kept advancing public health benchmarks by becoming South America's first leader to mandate uniform plain tobacco packaging stripped of corporate logos in 2019 while steering renewable wind farms past ninety percent of Uruguay's electricity grid.",
         "Though never shying from principled stands, even vetoing a 2008 abortion decriminalization bill on personal medical conscience grounds while José Mujica later signed it, Vázquez closed his second term guiding Uruguay's economy smoothly despite regional turbulence across Argentina and Brazil.",
         "Diagnosed publicly in August 2019 with a malignant pulmonary nodule, Vázquez remained at his desk until peacefully transferring the presidential sash to conservative rival Luis Lacalle Pou on March 1, 2020, dying at home in Montevideo nine months later on December 6."
       ]
@@ -1810,7 +1810,7 @@ export const December6Data: DayData = {
           {
             heading: "General Electric Sponsorship and the 1964 NBC Broadcast",
               content: [
-              "Corporate sponsor General Electric backed the entire broadcast on Sunday, December 6, 1964, tying appliance commercials seamlessly into the special's animated cast. Custom introductory spots showed Rudolph alongside Santa Claus and North Pole elves demonstrating GE electric carving knives plus tabletop mixers ahead of Christmas shopping weeks.",
+              "Corporate sponsor General Electric backed the entire broadcast on Sunday, December 6, 1964, tying appliance commercials directly into the special's animated cast. Custom introductory spots showed Rudolph alongside Santa Claus and North Pole elves demonstrating GE electric carving knives plus tabletop mixers ahead of Christmas shopping weeks.",
               "Ratings exploded beyond NBC expectations. Contemporary broadcast surveys estimated that roughly fifty-two percent of American television sets tuned in during the initial Sunday night airing, delivering an astonishing audience share that stunned network programmers.",
               "Families embraced the gentle misfit fable, yet one abrupt plot omission upset young viewers immediately. In the original December 1964 broadcast, Rudolph safely guided Santa's sleigh through fog while King Moonracer's Misfit Toys stayed stranded on their lonely island without ever receiving a promised rescue. Angry letters poured into NBC mailrooms within days. Kids wanted answers."
             ]
@@ -2155,7 +2155,7 @@ export const December6Data: DayData = {
           {
             heading: "Al-Qaeda Propaganda Cites Iraq War Battles",
             content: [
-              "Within twenty-four hours, internet statements posted by Al-Qaeda in the Arabian Peninsula claimed formal credit for orchestrating the Jeddah assault. Militant communiqués labeled the operation retaliation for American military campaigns in Fallujah, Iraq alongside Western political presence inside the Kingdom.",
+              "Within twenty-four hours, internet statements posted by Al-Qaeda in the Arabian Peninsula claimed formal credit for staging the Jeddah assault. Militant communiqués labeled the operation retaliation for American military campaigns in Fallujah, Iraq alongside Western political presence inside the Kingdom.",
               "Counterterrorism analysts noted that targeting a heavily fortified American diplomatic post represented a sharp tactical shift away from unguarded housing compounds and individual foreign engineers attacked earlier in 2004. Even with blast walls and armed gates, rapid vehicle tailgating proved dangerous.",
               "Interrogation of the two surviving captives handed Saudi intelligence valuable leads across western Hejaz sleeper networks. Security commanders swept surrounding Jeddah districts over subsequent days to track logistical facilitators who had stockpiled explosives and tactical uniforms. Arrests followed swiftly."
             ]
@@ -2197,7 +2197,7 @@ export const December6Data: DayData = {
             heading: "Allen Weisselberg and Jeffrey McConney Testify Under Oath",
             content: [
               "Prosecution success hinged squarely upon Weisselberg himself. Arrested in July 2021, the seventy-five-year-old executive pleaded guilty in August 2022 to fifteen felony tax counts in exchange for an agreement capping his jail time at five months inside Rikers Island provided he testified truthfully against his former employers.",
-              "At the witness stand inside New York State Supreme Court during November 2022, Weisselberg acknowledged orchestrating the concealed perks alongside longtime Trump Organization controller Jeffrey McConney. Under cross-examination, Weisselberg admitted acting out of personal greed yet confirmed corporate payroll staff routinely adjusted executive compensation ledgers inside Trump Tower.",
+              "At the witness stand inside New York State Supreme Court during November 2022, Weisselberg acknowledged arranging the concealed perks alongside longtime Trump Organization controller Jeffrey McConney. Under cross-examination, Weisselberg admitted acting out of personal greed yet confirmed corporate payroll staff routinely adjusted executive compensation ledgers inside Trump Tower.",
               "Defense lawyers led by Susan Necheles countered fiercely that New York law should not punish an entire company for one rogue officer's secret self-dealing, repeating the courtroom refrain that \"Weisselberg did it for Weisselberg.\" Jurors studied complex corporate-intent rules closely."
             ]
           },

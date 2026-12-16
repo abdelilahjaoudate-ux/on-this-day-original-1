@@ -284,7 +284,7 @@ export const December9Data: DayData = {
           {
             heading: "Inside the Mérida High-Level Signing Conference",
             content: [
-              "Mexican officials proposed Mérida as host city to underscore regional commitment following decades of authoritarian embezzlement and banking secrecy across Latin America. Foreign ministry organizers coordinated delegations inside the Yucatán capital as legal officers and ministers arrived from every inhabited continent.",
+              "Mexican officials proposed Mérida as host city to highlight regional commitment following decades of authoritarian embezzlement and banking secrecy across Latin America. Foreign ministry organizers coordinated delegations inside the Yucatán capital as legal officers and ministers arrived from every inhabited continent.",
               "When President Vicente Fox opened plenary proceedings on December 9 beside senior UNODC officials, speakers stressed that graft drained public funds reserved for public hospitals alongside rural schools. UN Secretary-General Kofi Annan transmitted a formal message to the hall warning that corruption undermined democratic institutions and slowed economic development wherever officials abused public trust.",
               "Country representatives stepped forward in alphabetical order across seventy-two hours inside the Siglo XXI convention complex to sign the bound treaty parchment. Forty-five states signed during December 9 alone before the tally reached ninety-five signatories by December 11. Early signers included the United States, Mexico, the United Kingdom, France, China, Brazil, Nigeria, and Indonesia, reflecting rare diplomatic convergence between major financial centers seeking regulatory integrity and developing states pursuing asset recoveries."
             ]
@@ -699,7 +699,7 @@ export const December9Data: DayData = {
             content: [
               "Captain Samuel Leslie pulled shattered British survivors back inside Fort Murray under covering artillery fire once Captain Fordyce lay dead and supporting officers fell wounded. Total British losses reached between sixty-two and one hundred two dead or wounded alongside prisoners; Patriot troops recorded a single wounded soldier.",
               "Woodford ordered respectful military honors when burying Captain Fordyce beside Great Bridge while British morale collapsed north of the river. Abandoning Fort Murray under cover of darkness that very night, Dunmore pulled British regulars and Loyalist families together with the Ethiopian Regiment back into overcrowded vessels anchored off Norfolk.",
-              "Joining Colonel Robert Howe's advancing North Carolina regiments days later, Virginia Patriots marched unopposed into Norfolk on December 14. Stalemate along the waterfront ended catastrophically on January 1, 1776, when Royal Navy warships shelled port warehouses and Patriot troops burned remaining buildings to deny Britain winter shelter."
+              "Virginia Patriots linked up with Colonel Robert Howe's advancing North Carolina regiments days later and marched unopposed into Norfolk on December 14. Stalemate along the waterfront ended catastrophically on January 1, 1776, when Royal Navy warships shelled port warehouses and Patriot troops burned remaining buildings to deny Britain winter shelter."
             ]
           }
         ],
@@ -877,7 +877,7 @@ export const December9Data: DayData = {
           {
             heading: "Costly Urban Sieges Across Northern and Western Iraq",
             content: [
-              "Reclaiming occupied cities demanded slow, destructive block-by-block fighting against entrenched fighters wielding armored truck bombs alongside sniper networks and commercial drones. Iraqi elite Counter-Terrorism Service brigades spearheaded difficult urban assaults that recaptured Tikrit in spring 2015 before retaking Ramadi in early 2016 and Fallujah that June.",
+              "Urban recapture campaigns demanded slow, destructive block-by-block fighting against entrenched fighters wielding armored truck bombs alongside sniper networks and commercial drones. Iraqi elite Counter-Terrorism Service brigades spearheaded difficult urban assaults that recaptured Tikrit in spring 2015 before retaking Ramadi in early 2016 and Fallujah that June.",
               "Campaign momentum culminated in October 2016 when Baghdad initiated the nine-month Battle of Mosul, the largest urban siege since the Second World War across the region. House-to-house combat across eastern Mosul and medieval alleyways in the Old City west of the Tigris River left thousands dead before Abadi declared Mosul liberated in July 2017.",
               "Barely pausing to regroup, Iraqi forces broke Islamic State defenses around Tal Afar in August 2017 and eliminated the isolated northern pocket around Hawija in October. Depleted militant remnants retreated steadily down the Euphrates River valley toward barren western borderlands adjoining eastern Syria."
             ]

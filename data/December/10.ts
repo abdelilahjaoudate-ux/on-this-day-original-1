@@ -9,13 +9,13 @@ export const December10Data: DayData = {
       year: "1948",
       title: "Universal Declaration of Human Rights",
       imageLabel: "Universal Declaration of Human Rights",
-      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Eleanor_Roosevelt_at_United_Nations_for_Human_Rights_Commission_meeting_in_Lake_Success%2C_New_York_-_NARA_-_196772.jpg/500px-Eleanor_Roosevelt_at_United_Nations_for_Human_Rights_Commission_meeting_in_Lake_Success%2C_New_York_-_NARA_-_196772.jpg",
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/91/Eleanor_Roosevelt_at_United_Nations_for_Human_Rights_Commission_meeting_in_Lake_Success%2C_New_York_-_NARA_-_196772.jpg",
       featuredImage: {
         title: "Universal Declaration of Human Rights",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Eleanor_Roosevelt_at_United_Nations_for_Human_Rights_Commission_meeting_in_Lake_Success%2C_New_York_-_NARA_-_196772.jpg/500px-Eleanor_Roosevelt_at_United_Nations_for_Human_Rights_Commission_meeting_in_Lake_Success%2C_New_York_-_NARA_-_196772.jpg",
+        imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/91/Eleanor_Roosevelt_at_United_Nations_for_Human_Rights_Commission_meeting_in_Lake_Success%2C_New_York_-_NARA_-_196772.jpg",
         wikipediaPage: "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
       },
-      text: "United Nations delegates vote at the Palais de Chaillot in Paris to adopt the Universal Declaration of Human Rights, establishing modern human freedoms worldwide.\n[FEATURED_IMAGE]\nTitle: Universal Declaration of Human Rights\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Eleanor_Roosevelt_at_United_Nations_for_Human_Rights_Commission_meeting_in_Lake_Success%2C_New_York_-_NARA_-_196772.jpg/500px-Eleanor_Roosevelt_at_United_Nations_for_Human_Rights_Commission_meeting_in_Lake_Success%2C_New_York_-_NARA_-_196772.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights\n[/FEATURED_IMAGE]",
+      text: "United Nations delegates vote at the Palais de Chaillot in Paris to adopt the Universal Declaration of Human Rights and define universal civil liberties worldwide.\n[FEATURED_IMAGE]\nTitle: Universal Declaration of Human Rights\nImage URL: https://upload.wikimedia.org/wikipedia/commons/9/91/Eleanor_Roosevelt_at_United_Nations_for_Human_Rights_Commission_meeting_in_Lake_Success%2C_New_York_-_NARA_-_196772.jpg\nWikipedia Page: https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights\n[/FEATURED_IMAGE]",
       article: {
         title: "United Nations Delegates Adopt Universal Declaration of Human Rights in Postwar Paris Assembly",
         seoTitle: "Universal Declaration of Human Rights Adopted December 10, 1948",
@@ -64,7 +64,7 @@ export const December10Data: DayData = {
       id: "dec10_2",
       year: "1520",
       title: "Martin Luther Burns Papal Bull Exsurge Domine in Wittenberg",
-      text: "German reformer Martin Luther publicly burns Pope Leo X's papal bull Exsurge Domine alongside canon law books outside the Elster Gate in Wittenberg, Germany.",
+      text: "Protestant reformer Martin Luther publicly burns Pope Leo X's papal bull Exsurge Domine alongside canon law books outside the Elster Gate in Wittenberg, Germany.",
       article: {
         title: "Martin Luther Burns Papal Bull Exsurge Domine Outside the Elster Gate of Wittenberg",
         seoTitle: "Martin Luther Burns Papal Bull Exsurge Domine December 10, 1520",
@@ -113,7 +113,7 @@ export const December10Data: DayData = {
       id: "dec10_3",
       year: "1901",
       title: "Inaugural Nobel Prizes Awarded in Sweden and Norway",
-      text: "Norwegian and Swedish academies present the inaugural Nobel Prizes in Stockholm and Christiania across physics, chemistry, medicine, literature, and global peace.",
+      text: "Academies in Stockholm and Christiania present the inaugural Nobel Prizes across physics, chemistry, medicine, literature, and peace to global pioneers and writers.",
       article: {
         title: "Swedish and Norwegian Academies Present Inaugural Nobel Prizes Across Two Nordic Capitals",
         seoTitle: "Inaugural Nobel Prizes Awarded in Sweden on December 10, 1901",
@@ -162,14 +162,14 @@ export const December10Data: DayData = {
       id: "dec10_4",
       year: "1996",
       title: "Nelson Mandela Signs Democratic South African Constitution",
-      text: "President Nelson Mandela signs South Africa's post-apartheid Constitution into law in Sharpeville, enshrining democratic rights and equal justice for citizens.",
+      text: "President Nelson Mandela signs South Africa's post-apartheid Constitution into law in Sharpeville to establish democratic rights and equal justice for all citizens.",
       article: {
         title: "President Nelson Mandela Signs Democratic South African Constitution Into Law in Sharpeville Township",
         seoTitle: "Mandela Signs South Africa Constitution on December 10, 1996",
         year: "1996",
         urlSlug: "nelson-mandela-signs-south-african-constitution-sharpeville-1996",
         metaDescription: "On December 10, 1996, President Nelson Mandela signed South Africa's post-apartheid Constitution into law in Sharpeville before thousands of guests.",
-        introduction: "On Tuesday, December 10, 1996, President Nelson Mandela walked onto a stage erected across George Thabe Cricket Ground in Sharpeville, a township roughly fifty-five kilometers south of Johannesburg near Vereeniging. Before an audience of cabinet ministers and constitutional negotiators alongside residents of the Vaal Triangle, Mandela affixed his signature to Act 108 of 1996, formally promulgating South Africa's permanent democratic Constitution. Choosing December 10 linked South Africa's founding charter directly to International Human Rights Day.\n\nHolding the signing ceremony inside Sharpeville carried deliberate historical weight across the young republic. On March 21, 1960, South African police had opened fire on an unarmed anti-pass demonstration outside Sharpeville's municipal police station, killing sixty-nine protesters and wounding nearly two hundred more. Returning to that very community thirty-six years later signaled a formal legal transition from minority rule to constitutional supremacy.",
+        introduction: "On Tuesday, December 10, 1996, President Nelson Mandela walked onto a stage erected across George Thabe Cricket Ground in Sharpeville, a township roughly fifty-five kilometers south of Johannesburg near Vereeniging. Before an audience of cabinet ministers and constitutional negotiators alongside residents of the Vaal Triangle, Mandela affixed his signature to Act 108 of 1996, formally promulgating South Africa's permanent democratic Constitution. Choosing December 10 linked South Africa's founding charter directly to International Human Rights Day.\n\nThe decision to stage that signing ceremony inside Sharpeville carried deliberate historical weight across the young republic. On March 21, 1960, South African police had opened fire on an unarmed anti-pass demonstration outside Sharpeville's municipal police station, killing sixty-nine protesters and wounding nearly two hundred more. Returning to that very community thirty-six years later signaled a formal legal transition from minority rule to constitutional supremacy.",
         sections: [
           {
             heading: "The Interim Charter and Elected Constitutional Assembly",
@@ -211,7 +211,7 @@ export const December10Data: DayData = {
       id: "dec10_5",
       year: "2007",
       title: "Cristina Fernandez de Kirchner Sworn In as President of Argentina",
-      text: "Argentine lawyer Cristina Fernandez de Kirchner takes the presidential oath of office in Buenos Aires as the country's first directly elected female head of state.",
+      text: "Lawmaker Cristina Fernandez de Kirchner takes the presidential oath of office in Buenos Aires as Argentina's first directly elected female national head of state.",
       article: {
         title: "Cristina Fernández de Kirchner Assumes Presidency in Buenos Aires After Outright Electoral Victory",
         seoTitle: "Cristina Fernández de Kirchner Sworn In on December 10, 2007",
@@ -458,7 +458,7 @@ export const December10Data: DayData = {
       id: "dec10_fte_4",
       year: "1989",
       title: "Sanjaasurengiin Zorig Leads Mongolia's First Open Democracy Rally",
-      text: "Activist Sanjaasurengiin Zorig leads Mongolia's first open pro-democracy public demonstration in Ulaanbaatar, launching peaceful pressure for multiparty elections.",
+      text: "Activist Sanjaasurengiin Zorig leads Mongolia's first open pro-democracy public demonstration in Ulaanbaatar to press the communist government for multiparty elections.",
       article: {
         title: "Sanjaasürengiin Zorig Leads Mongolia's First Open Public Rally for Democracy",
         seoTitle: "Mongolia Holds First Open Democracy Rally December 10, 1989",
@@ -507,7 +507,7 @@ export const December10Data: DayData = {
       id: "dec10_fte_5",
       year: "2013",
       title: "General Motors Names Mary Barra First Female Automaker CEO",
-      text: "American automaker General Motors appoints veteran engineer Mary Barra as chief executive officer, making her the first woman to lead a major global carmaker.",
+      text: "Automaker General Motors names veteran engineer Mary Barra as its next chief executive officer and becomes the first major global carmaker led by a female executive.",
       article: {
         title: "General Motors Appoints Veteran Engineer Mary Barra as Chief Executive Officer",
         seoTitle: "General Motors Names Mary Barra CEO on December 10, 2013",
@@ -656,7 +656,7 @@ export const December10Data: DayData = {
       id: "dec10_war_2",
       year: "1877",
       title: "Russian and Romanian Armies Capture Fortress of Plevna",
-      text: "Russian and Romanian forces capture the fortified Ottoman stronghold of Plevna in northern Bulgaria after Osman Pasha's desperate breakout fails under heavy fire.",
+      text: "Allied Russian and Romanian troops capture the fortified Ottoman stronghold of Plevna in northern Bulgaria after Osman Pasha's desperate breakout fails under gunfire.",
       article: {
         title: "Russian and Romanian Forces Capture Plevna After Long Ottoman Siege",
         seoTitle: "Siege of Plevna Ends in Ottoman Surrender December 10, 1877",
@@ -705,7 +705,7 @@ export const December10Data: DayData = {
       id: "dec10_war_3",
       year: "1898",
       title: "United States and Spain Sign Treaty of Paris",
-      text: "American and Spanish peace commissioners sign the Treaty of Paris in France to end the Spanish-American War and transfer Puerto Rico, Guam, and the Philippines.",
+      text: "Peace commissioners from Washington and Madrid sign the Treaty of Paris in France to end the Spanish-American War and transfer Puerto Rico, Guam, and the Philippines.",
       article: {
         title: "United States and Spain Sign Treaty of Paris Ending Spanish American War",
         seoTitle: "United States and Spain Sign Treaty of Paris December 10, 1898",
@@ -754,7 +754,7 @@ export const December10Data: DayData = {
       id: "dec10_war_4",
       year: "1941",
       title: "Japanese Torpedo Bombers Sink HMS Prince of Wales and Repulse",
-      text: "Imperial Japanese naval torpedo bombers sink British capital ships HMS Prince of Wales and HMS Repulse off eastern Malaya, shattering Allied naval power in Asia.",
+      text: "Imperial Japanese naval torpedo bombers sink British capital ships HMS Prince of Wales and HMS Repulse off eastern Malaya to shatter Allied naval power in East Asia.",
       article: {
         title: "Japanese Torpedo Bombers Sink HMS Prince of Wales and Repulse Off Malaya",
         seoTitle: "Sinking of HMS Prince of Wales and Repulse December 10, 1941",
@@ -803,7 +803,7 @@ export const December10Data: DayData = {
       id: "dec10_war_5",
       year: "2012",
       title: "Seleka Rebel Coalition Launches Northern Offensive in CAR",
-      text: "Seleka rebel coalition fighters launch an armed offensive across the northern Central African Republic, capturing Ndele and several towns on their march southward.",
+      text: "Seleka rebel coalition fighters launch an armed offensive across the northern Central African Republic and capture Ndele plus nearby towns on their march southward.",
       article: {
         title: "Séléka Rebel Coalition Launches Northern Offensive Across Central African Republic",
         seoTitle: "Seleka Rebel Coalition Opens CAR Offensive on December 10, 2012",
@@ -852,7 +852,7 @@ export const December10Data: DayData = {
       id: "dec10_war_6",
       year: "2024",
       title: "Israeli Forces Strike Syrian Naval Craft and Weapon Depots",
-      text: "Israeli naval and air forces strike Syrian missile boats at Latakia harbor alongside abandoned military weapon depots nationwide to prevent arms seizures by rebels.",
+      text: "Naval and air strikes from Israel hit Syrian missile boats at Latakia harbor alongside abandoned military weapon depots nationwide to prevent arms seizures by rebels.",
       article: {
         title: "Israeli Navy and Air Force Strike Syrian Missile Boats and Depots",
         seoTitle: "Israeli Forces Strike Syrian Navy and Depots December 10, 2024",
@@ -903,7 +903,7 @@ export const December10Data: DayData = {
       id: "dec10_film_1",
       year: "1962",
       title: "Lawrence of Arabia Holds Royal World Premiere in London",
-      text: "David Lean's sweeping historical epic Lawrence of Arabia celebrates its royal world premiere at the Odeon Leicester Square in London starring Peter O'Toole on screen.",
+      text: "David Lean's historical epic Lawrence of Arabia celebrates its royal world premiere at the Odeon Leicester Square in London starring Peter O'Toole on screen.",
       article: {
         title: "David Lean's Lawrence of Arabia Holds Royal World Premiere in London",
         seoTitle: "Lawrence of Arabia Royal World Premiere on December 10, 1962",
@@ -952,7 +952,7 @@ export const December10Data: DayData = {
       id: "dec10_film_2",
       year: "1982",
       title: "Sophie's Choice Opens Wide Across North American Cinemas",
-      text: "Director Alan J. Pakula's postwar drama Sophie's Choice opens across North American cinemas, showcasing Meryl Streep's Oscar-winning lead performance as a survivor.",
+      text: "Director Alan J. Pakula's postwar drama Sophie's Choice opens across North American cinemas and showcases Meryl Streep's Oscar-winning lead performance as a survivor.",
       article: {
         title: "Alan J. Pakula's Sophie's Choice Opens Across North American Cinemas",
         seoTitle: "Sophie's Choice Opens in US Theaters on December 10, 1982",
@@ -1050,7 +1050,7 @@ export const December10Data: DayData = {
       id: "dec10_film_4",
       year: "2009",
       title: "James Cameron's Avatar Holds World Premiere in London",
-      text: "James Cameron's three-dimensional science-fiction blockbuster Avatar holds its world premiere in London, introducing motion-capture visuals set on alien Pandora.",
+      text: "James Cameron's three-dimensional science-fiction blockbuster Avatar holds its world premiere in London with digital motion-capture visuals set on alien Pandora.",
       article: {
         title: "James Cameron's Avatar Holds World Premiere at Odeon Leicester Square in London",
         seoTitle: "James Cameron's Avatar World Premiere on December 10, 2009",
@@ -1099,7 +1099,7 @@ export const December10Data: DayData = {
       id: "dec10_film_5",
       year: "2017",
       title: "Starz Airs Early Broadcast Premiere of Thriller Counterpart",
-      text: "American cable network Starz broadcasts the premiere episode of espionage thriller Counterpart starring J. K. Simmons ahead of its scheduled regular winter rollout.",
+      text: "Cable network Starz broadcasts the special preview premiere of espionage thriller Counterpart starring J. K. Simmons ahead of its scheduled regular winter rollout.",
       article: {
         title: "Starz Broadcasts Surprise Early Preview of Espionage Thriller Series Counterpart",
         seoTitle: "Starz Premieres Espionage Thriller Counterpart December 10, 2017",
@@ -1150,7 +1150,7 @@ export const December10Data: DayData = {
       id: "dec10_crime_1",
       year: "1541",
       title: "Thomas Culpeper and Francis Dereham Executed at Tyburn",
-      text: "English courtiers Thomas Culpeper and Francis Dereham are executed at Tyburn in London for treasonable misconduct involving Queen Catherine Howard at Henry VIII's court.",
+      text: "Courtiers Thomas Culpeper and Francis Dereham die by execution at Tyburn in London for treasonable misconduct involving Queen Catherine Howard at Henry VIII's court.",
       article: {
         title: "Thomas Culpeper and Francis Dereham Executed at Tyburn Over Royal Treason",
         seoTitle: "Culpeper and Dereham Executed at Tyburn December 10, 1541",
@@ -1248,7 +1248,7 @@ export const December10Data: DayData = {
       id: "dec10_crime_3",
       year: "1979",
       title: "Security Forces Clash With Kaohsiung Democracy Rally",
-      text: "Taiwanese security troops clash with Formosa Magazine democracy demonstrators at a Human Rights Day rally in Kaohsiung, sparking sweeping arrests of opposition leaders.",
+      text: "Security troops in Taiwan clash with Formosa Magazine democracy demonstrators at a Human Rights Day rally in Kaohsiung and spark sweeping arrests of dissenters.",
       article: {
         title: "Taiwan Security Troops Clash With Democracy Protesters at Kaohsiung Human Rights Rally",
         seoTitle: "Kaohsiung Democracy Rally Clashes Erupt December 10, 1979",
@@ -1297,7 +1297,7 @@ export const December10Data: DayData = {
       id: "dec10_crime_4",
       year: "2003",
       title: "Staged Sugar Land Ambush Orchestrated by Bart Whitaker",
-      text: "Gunman Chris Brashear ambushes the Whitaker family inside their Sugar Land, Texas home in a staged burglary orchestrated by Bart Whitaker that kills his mother and brother.",
+      text: "Gunman Chris Brashear ambushes the Whitaker family inside their Sugar Land, Texas home in a staged burglary planned by Bart Whitaker that kills his mother and brother.",
       article: {
         title: "Bart Whitaker Stages Fatal Sugar Land Home Ambush Against His Family",
         seoTitle: "Whitaker Family Shooting Plot Unfolds on December 10, 2003",
@@ -1346,7 +1346,7 @@ export const December10Data: DayData = {
       id: "dec10_crime_5",
       year: "2016",
       title: "Twin Bombings Strike Outside Vodafone Arena in Istanbul",
-      text: "Twin bomb blasts strike outside Besiktas's Vodafone Arena stadium in Istanbul shortly after a football match, killing forty-eight police officers and civilian bystanders.",
+      text: "Twin bomb blasts strike outside Besiktas's Vodafone Arena stadium in Istanbul shortly after a football match and kill forty-eight police officers and civilian bystanders.",
       article: {
         title: "Twin Bomb Blasts Strike Police Outside Vodafone Arena in Istanbul After Match",
         seoTitle: "Twin Bombings Strike Outside Vodafone Arena December 10, 2016",
@@ -1397,7 +1397,7 @@ export const December10Data: DayData = {
       id: "dec10_music_1",
       year: "1910",
       title: "Puccini's La fanciulla del West Premieres at Metropolitan Opera",
-      text: "Italian composer Giacomo Puccini's American Wild West opera La fanciulla del West receives its triumphant world premiere at the Metropolitan Opera House in New York.",
+      text: "Composer Giacomo Puccini's American Wild West opera La fanciulla del West receives its celebrated world premiere at the Metropolitan Opera House in New York City.",
       article: {
         title: "Puccini Operatic Western La fanciulla del West Premieres at Metropolitan Opera",
         seoTitle: "La fanciulla del West Premieres at the Met December 10, 1910",
@@ -1446,7 +1446,7 @@ export const December10Data: DayData = {
       id: "dec10_music_2",
       year: "1927",
       title: "George D. Hay Coins Grand Ole Opry Name on Station WSM",
-      text: "Nashville announcer George D. Hay spontaneously coins the enduring Grand Ole Opry name during a Saturday night country barn dance radio broadcast on station WSM.",
+      text: "Nashville announcer George D. Hay spontaneously coins the famous Grand Ole Opry name during a Saturday night country barn dance radio broadcast on station WSM.",
       article: {
         title: "Announcer George D. Hay Names the Grand Ole Opry on Nashville Radio",
         seoTitle: "George D. Hay Names the Grand Ole Opry December 10, 1927",
@@ -1495,7 +1495,7 @@ export const December10Data: DayData = {
       id: "dec10_music_3",
       year: "1966",
       title: "The Beach Boys Reach #1 With Good Vibrations",
-      text: "The Beach Boys climb to number one on the Billboard Hot 100 singles chart with Brian Wilson's intricate orchestral pop production Good Vibrations across America.",
+      text: "The Beach Boys climb to number one on the Billboard Hot 100 singles chart with Brian Wilson's layered orchestral pop production Good Vibrations across America.",
       article: {
         title: "The Beach Boys Reach Number One With Layered Studio Single Good Vibrations",
         seoTitle: "Beach Boys Good Vibrations Hits No. 1 on December 10, 1966",
@@ -1544,7 +1544,7 @@ export const December10Data: DayData = {
       id: "dec10_music_4",
       year: "2002",
       title: "Common Releases Experimental Hip-Hop Album Electric Circus",
-      text: "Chicago hip-hop artist Common releases his fifth studio album Electric Circus on MCA Records, blending live neo-soul instrumentation with experimental rock textures.",
+      text: "Chicago hip-hop artist Common releases his fifth studio album Electric Circus on MCA Records and pairs live neo-soul instrumentation with experimental rock textures.",
       article: {
         title: "Chicago Rapper Common Releases Experimental Soulquarians Album Electric Circus With Guests",
         seoTitle: "Common Releases Experimental Electric Circus December 10, 2002",
@@ -2815,42 +2815,42 @@ export const December10Data: DayData = {
   recordsBroken: [
     {
       year: "1954",
-      title: "John Paul Stapp Reaches 632 MPH Land Speed Record on Rocket Sled",
-      text: "Air Force colonel John Paul Stapp rides a rocket sled at Holloman Air Force Base to a land speed record of 632 miles per hour, enduring extreme deceleration forces."
+      title: "John Paul Stapp Reaches 632 MPH Speed Record on Rocket Sled",
+      text: "Air Force colonel John Paul Stapp rides a rocket sled at Holloman Air Force Base to a 632 mph speed record while withstanding extreme forces."
     },
     {
       year: "1999",
       title: "Jockey Laffit Pincay Jr. Claims Record 8,834th Thoroughbred Victory",
-      text: "Panamanian Hall of Fame jockey Laffit Pincay Jr. rides Irish Nip to victory at Hollywood Park for his 8,834th career win, breaking Bill Shoemaker's all-time world record."
+      text: "Jockey Laffit Pincay Jr. rides Irish Nip to victory at Hollywood Park for his 8,834th career win and breaks Bill Shoemaker's all-time world record."
     },
     {
       year: "2010",
       title: "Edurne Pasaban Confirmed First Woman to Climb All 14 Eight-Thousanders",
-      text: "Spanish mountaineer Edurne Pasaban collects Guinness recognition after becoming the first woman confirmed to summit all fourteen of Earth's eight-thousand-meter Himalayan peaks."
+      text: "Mountaineer Edurne Pasaban receives official ExplorersWeb confirmation as the first woman to summit all fourteen Himalayan and Karakoram peaks above eight thousand meters."
     },
     {
       year: "2018",
       title: "India's Kaiga Unit 1 Sets 941-Day Continuous Nuclear Reactor Record",
-      text: "India's Kaiga Atomic Power Station Unit 1 surpasses 941 consecutive days of continuous electricity generation, breaking the world operational endurance record for nuclear reactors."
+      text: "India's Kaiga Atomic Power Station Unit 1 surpasses 941 consecutive days of continuous electricity generation and sets a world operational record for nuclear reactors."
     },
     {
       year: "2019",
       title: "Sanna Marin Becomes World's Youngest Sitting National Head of Government",
-      text: "Social Democrat leader Sanna Marin takes office in Helsinki at age thirty-four, becoming Finland's youngest prime minister and the youngest sitting national head of government."
+      text: "Social Democrat leader Sanna Marin takes office in Helsinki at age thirty-four as Finland's youngest prime minister and youngest sitting national head of government."
     }
   ],
   weddings: [
     {
       year: "1945",
-      text: "Pulitzer Prize-winning novelist Herman Wouk marries literary agent Betty Sarah Brown in New York City, beginning a devoted seventy-one-year union."
+      text: "Pulitzer Prize-winning novelist Herman Wouk marries literary agent Betty Sarah Brown in New York City for a seventy-one-year union."
     },
     {
       year: "2005",
-      text: "Country music superstars Garth Brooks and Trisha Yearwood wed at their Oklahoma ranch in Owasso beside family after years of musical collaboration."
+      text: "Country music superstars Garth Brooks and Trisha Yearwood wed at their Oklahoma ranch in Owasso beside family and friends."
     },
     {
       year: "2008",
-      text: "British television presenter Amanda Holden enters into marriage with record producer Chris Hughes at a historic countryside church in Somerset."
+      text: "Television presenter Amanda Holden enters into marriage with record producer Chris Hughes at historic St Margaret's Church in Somerset."
     },
     {
       year: "2016",
@@ -2858,17 +2858,17 @@ export const December10Data: DayData = {
     },
     {
       year: "2022",
-      text: "Shortstop Dansby Swanson unites in marriage with World Cup soccer forward Mallory Pugh during an elegant mountain ceremony at Ritz-Carlton Reynolds."
+      text: "Baseball shortstop Dansby Swanson unites in marriage with soccer forward Mallory Pugh during a winter mountain ceremony in Greensboro, Georgia."
     }
   ],
   divorces: [
     {
       year: "1783",
-      text: "Dutch colonial statesman Jacob Abraham de Mist divorces Amalia Elisabeth Wilhelmina Strubberg in Leiden before his later South African legal career."
+      text: "Statesman Jacob Abraham de Mist divorces Amalia Elisabeth Wilhelmina Strubberg in Leiden before launching his later South African legal career."
     },
     {
       year: "1927",
-      text: "American socialite Wallis Simpson finalizes divorce from naval aviator Earl Winfield Spencer Jr. in Warrenton, Virginia prior to marrying King Edward VIII."
+      text: "Socialite Wallis Simpson finalizes divorce from naval aviator Earl Winfield Spencer Jr. in Warrenton, Virginia prior to marrying King Edward VIII."
     },
     {
       year: "2004",
@@ -2876,7 +2876,7 @@ export const December10Data: DayData = {
     },
     {
       year: "2007",
-      text: "Detective Conan manga creator Gosho Aoyama ends marriage to voice actress Minami Takayama after two years following busy production schedules."
+      text: "Detective Conan manga creator Gosho Aoyama ends marriage to voice actress Minami Takayama after two years following heavy production schedules."
     },
     {
       year: "2019",
@@ -2955,11 +2955,11 @@ export const December10Data: DayData = {
   ],
   didYouKnow: {
     year: "1907",
-    text: "Medical students and anti-vivisection activists clashed violently near London's Trafalgar Square in the Brown Dog riots over a bronze terrier memorial in Battersea Park. Opposing crowds battled police for weeks after surgeons objected to an inscription accusing university physiology demonstrators of cruel animal experiments."
+    text: "Medical students and anti-vivisection activists clashed near London's Trafalgar Square in the Brown Dog riots over a bronze terrier memorial in Battersea Park. Crowds fought police for weeks after surgeons objected to a plaque accusing university teachers of cruel animal experiments."
   },
   funFact: {
     year: "1932",
-    text: "Royal Australian Artillery gunners formally ended the Great Emu War in Western Australia after failing to curb twenty thousand roaming flightless birds with truck-mounted machine guns. Fast-running emus repeatedly split into small groups under heavy gunfire and left far more spent ammunition than captured birds across dry farmland."
+    text: "Artillery gunners in Western Australia ended the Great Emu War after failing to stop twenty thousand roaming flightless birds with machine guns. Fast emus repeatedly split into small bands under gunfire and wasted far more ammunition than soldiers ever captured."
   },
   sidebar: {
     famousBirthdaysThroughAges: [
@@ -3002,7 +3002,7 @@ export const December10Data: DayData = {
     ],
     historicalFact: {
       year: "1884",
-      text: "Mark Twain's classic novel Adventures of Huckleberry Finn first went on sale in Britain and Canada rather than the United States after a prankster defaced an original New York printing plate and forced American publishers to delay."
+      text: "Mark Twain's novel Adventures of Huckleberry Finn first went on sale in Britain and Canada rather than the United States after someone defaced a New York printing plate."
     },
     todaysStars: [
       {
@@ -3046,59 +3046,59 @@ export const December10Data: DayData = {
       {
         year: "1845",
         title: "Robert William Thomson Invents Hollow Pneumatic Rubber Tire",
-        text: "Scottish engineer Robert William Thomson invents the hollow pneumatic rubber tire in London, patenting an air-filled leather-sheathed tube that revolutionizes carriage wheel suspension."
+        text: "Engineer Robert William Thomson invents the hollow pneumatic rubber tire in London after securing legal protection for an air-filled leather-sheathed wheel tube."
       },
       {
         year: "1902",
-        title: "Engineers Formally Open Aswan Low Dam Across Nile River",
-        text: "Egyptian and British engineers formally open the original Aswan Low Dam across the Nile River, unveiling a masonry barrage built to regulate annual Nile valley floods."
+        title: "Egypt Opens Original Aswan Low Dam Across Nile River",
+        text: "Egypt opens the original Aswan Low Dam across the Nile River to unveil a masonry granite barrage built to regulate annual Nile valley floods."
       },
       {
         year: "1938",
         title: "James H. Wyld Designs Regenerative Liquid-Fuel Rocket Engine",
-        text: "American Rocket Society member James H. Wyld designs the regenerative liquid-fuel rocket engine in New York, circulating propellant fuel around the nozzle to prevent meltdown."
+        text: "Rocket Society member James H. Wyld designs the regenerative liquid-fuel rocket engine in New York and circulates propellant fuel around the nozzle against heat."
       },
       {
         year: "1945",
-        title: "University of Pennsylvania Engineers Demonstrate ENIAC Computer",
-        text: "University of Pennsylvania engineers demonstrate the electronic ENIAC computer during classified Los Alamos thermonuclear calculations before formal public unveiling in Philadelphia."
+        title: "University of Pennsylvania Demonstrates Electronic ENIAC Computer",
+        text: "The University of Pennsylvania demonstrates the electronic ENIAC computer during classified Los Alamos thermonuclear calculations prior to its public Philadelphia unveiling."
       },
       {
         year: "2008",
         title: "International Launch Services Launches Ciel-2 Communications Satellite",
-        text: "International Launch Services launches the Ciel-2 direct-broadcast communications satellite atop a Proton-M rocket from Baikonur Cosmodrome to relay high-definition television across North America."
+        text: "International Launch Services launches the Ciel-2 direct-broadcast communications satellite atop a Proton-M rocket from Baikonur Cosmodrome for North American high-definition television."
       },
       {
         year: "2014",
         title: "China Railway Introduces Hangzhou-Changsha High-Speed Service",
-        text: "China Railway introduces high-speed passenger service along the Hangzhou-Changsha rail corridor, slashing eastern cross-province travel times across mountainous southern regions dramatically."
+        text: "China Railway introduces high-speed passenger service along the Hangzhou-Changsha rail corridor and cuts eastern cross-province travel times across southern mountains dramatically."
       }
     ],
     historicalRecords: [
       {
         year: "1954",
-        title: "John Paul Stapp Reaches 632 MPH Land Speed Record on Rocket Sled",
-        text: "Air Force colonel John Paul Stapp rides a rocket sled at Holloman Air Force Base to a land speed record of 632 miles per hour, enduring extreme deceleration forces."
+        title: "John Paul Stapp Reaches 632 MPH Speed Record on Rocket Sled",
+        text: "Air Force colonel John Paul Stapp rides a rocket sled at Holloman Air Force Base to a 632 mph speed record while withstanding extreme forces."
       },
       {
         year: "1999",
         title: "Jockey Laffit Pincay Jr. Claims Record 8,834th Thoroughbred Victory",
-        text: "Panamanian Hall of Fame jockey Laffit Pincay Jr. rides Irish Nip to victory at Hollywood Park for his 8,834th career win, breaking Bill Shoemaker's all-time world record."
+        text: "Jockey Laffit Pincay Jr. rides Irish Nip to victory at Hollywood Park for his 8,834th career win and breaks Bill Shoemaker's all-time world record."
       },
       {
         year: "2010",
         title: "Edurne Pasaban Confirmed First Woman to Climb All 14 Eight-Thousanders",
-        text: "Spanish mountaineer Edurne Pasaban collects Guinness recognition after becoming the first woman confirmed to summit all fourteen of Earth's eight-thousand-meter Himalayan peaks."
+        text: "Mountaineer Edurne Pasaban receives official ExplorersWeb confirmation as the first woman to summit all fourteen Himalayan and Karakoram peaks above eight thousand meters."
       },
       {
         year: "2018",
         title: "India's Kaiga Unit 1 Sets 941-Day Continuous Nuclear Reactor Record",
-        text: "India's Kaiga Atomic Power Station Unit 1 surpasses 941 consecutive days of continuous electricity generation, breaking the world operational endurance record for nuclear reactors."
+        text: "India's Kaiga Atomic Power Station Unit 1 surpasses 941 consecutive days of continuous electricity generation and sets a world operational record for nuclear reactors."
       },
       {
         year: "2019",
         title: "Sanna Marin Becomes World's Youngest Sitting National Head of Government",
-        text: "Social Democrat leader Sanna Marin takes office in Helsinki at age thirty-four, becoming Finland's youngest prime minister and the youngest sitting national head of government."
+        text: "Social Democrat leader Sanna Marin takes office in Helsinki at age thirty-four as Finland's youngest prime minister and youngest sitting national head of government."
       }
     ]
   }

@@ -498,7 +498,7 @@ export const December8Data: DayData = {
           {
             heading: "Seventy-Nine-Day Voyage Home to Visakhapatnam",
             content: [
-              "Once winter sea acceptance tests concluded in early 1968, INS Kalvari embarked on a demanding surface transit from the Baltic Sea across the North Atlantic, around the Cape of Good Hope, and northward into the Bay of Bengal because the Suez Canal remained closed following the 1967 Arab-Israeli war.",
+              "Once winter sea acceptance tests concluded in early 1968, INS Kalvari began a demanding surface transit from the Baltic Sea across the North Atlantic, around the Cape of Good Hope, and northward into the Bay of Bengal because the Suez Canal remained closed following the 1967 Arab-Israeli war.",
               "Rough Atlantic swells and tropical heat tested ventilation systems alongside crew endurance across seventy-nine days at sea. Kalvari sailed triumphantly into Visakhapatnam on India's eastern coast on July 6, 1968, welcomed by senior fleet commanders and cheering dockworkers.",
               "Visakhapatnam became headquarters of India's Submarine Arm under Eastern Naval Command, where specialized pier workshops and training school INS Satavahana prepared crews for sister submarines Khanderi, Karanj, and Kursura arriving between 1968 and 1970. Soviet technical advisers initially helped establish battery-charging depots and torpedo maintenance bays."
             ]
@@ -1317,7 +1317,7 @@ export const December8Data: DayData = {
         year: "2016",
         urlSlug: "emmanuel-nwude-granted-bail-awka-anambra-december-8-2016",
         metaDescription: "On December 8, 2016, Nigerian businessman Emmanuel Nwude left Awka Prison on bail amid land charges years after his famous Abuja airport fraud case.",
-        introduction: "On December 8, 2016, Nigerian businessman Emmanuel Nwude walked out of Awka Prison on court-approved bail in Anambra State after four months in custody over a deadly communal land conflict. Known internationally for orchestrating one of history's largest advance-fee banking scams during the late 1990s, Nwude faced twenty-seven fresh state charges including conspiracy and murder.\n\nHis December release occurred alongside long-running Lagos court appeals challenging the seizure of real estate and financial assets from his earlier conviction. Both tracks kept Nigeria's most notorious white-collar defendant under intense national scrutiny for years.",
+        introduction: "On December 8, 2016, Nigerian businessman Emmanuel Nwude walked out of Awka Prison on court-approved bail in Anambra State after four months in custody over a deadly communal land conflict. Known internationally for engineering one of history's largest advance-fee banking scams during the late 1990s, Nwude faced twenty-seven fresh state charges including conspiracy and murder.\n\nHis December release occurred alongside long-running Lagos court appeals challenging the seizure of real estate and financial assets from his earlier conviction. Both tracks kept Nigeria's most notorious white-collar defendant under intense national scrutiny for years.",
         sections: [
           {
             heading: "The $242 Million Fictitious Abuja Airport Scam",
@@ -1518,7 +1518,7 @@ export const December8Data: DayData = {
         introduction: "On December 8, 1986, New York hip-hop trio Salt-N-Pepa released their debut studio album Hot, Cool & Vicious through independent label Next Plateau Records. Formed by Queens college friends Cheryl James and Sandra Denton alongside producer Hurby Azor and DJ Pamela Greene, later succeeded by Deidra Roper as DJ Spinderella, the group challenged an almost entirely male rap industry with razor-sharp confidence.\n\nAlthough initial 1986 sales moved modestly across urban radio, a fateful 1987 B-side remix turned the album into a historic breakthrough. Hot, Cool & Vicious went on to become the first album by a female rap act certified gold and platinum in the United States.",
         sections: [
           {
-            heading: "From Sears Telemarketing Desks to Studio Microphones",
+            heading: "Sears Telemarketing Desks Lead to Studio Microphones",
             content: [
               "Before taking the stage names Salt and Pepa, Cheryl James and Sandra Denton attended Queensborough Community College in New York while working part-time as telephone customer service clerks at Sears. When coworker and student producer Hurby Luv Bug Azor needed voices for a class recording assignment in 1985, he recruited both friends.",
               "Their very first track, The Show Stoppa, answered Doug E. Fresh and Slick Rick's smash single The Show and earned immediate rotation on New York's WBLS radio under their early name Super Nature. Independent Next Plateau founder Eddie O'Loughlin noticed their chemistry right away and signed the act as Salt-N-Pepa.",
@@ -1616,7 +1616,7 @@ export const December8Data: DayData = {
         introduction: "On December 8, 2008, East London MC and producer Wiley placed his fifth studio album See Clear Now into wider United Kingdom retail circulation on Asylum Records following an initial November digital rollout. Known across Bow and underground pirate radio as the Godfather of Grime, Richard Cowie deliberately pivoted away from raw instrumental beats toward glossy dance-pop hooks and major-label collaborations.\n\nWith production by Mark Ronson, Bless Beats, and indie synth band Hot Chip, the record split underground purists while propelling grime vocalists onto daytime British radio. Its commercial crossover previewed how UK street rap would soon dominate national pop charts.",
         sections: [
           {
-            heading: "From Pirate Radio Eskibeat to Major Label Pop",
+            heading: "Pirate Radio Eskibeat and Major Label Pop",
             content: [
               "During the early 2000s, Wiley helped forge grime out of East London council estates through icy 140-beats-per-minute instrumentals he dubbed Eskibeat alongside collective Roll Deep. Underground anthems such as Wot Do U Call It? and 2007's Playtime Is Over earned fierce critical respect without delivering sustained Top 10 radio hits.",
               "Inspired as peers like Dizzee Rascal scored mainstream success with electronic dance singles, Wiley signed with Warner-owned Asylum Records to test how far his rapid-fire East London delivery could travel inside commercial pop structures.",

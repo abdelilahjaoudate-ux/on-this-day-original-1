@@ -1312,7 +1312,7 @@ export const December4Data: DayData = {
       id: "dec4_crime_4",
       year: "2019",
       title: "Florida Jury Convicts Mark Sievers in Wife's Murder Plot",
-      text: "A Florida jury convicts Mark Sievers of first-degree murder after prosecutors prove he orchestrated the brutal 2015 killing of his physician wife Teresa Sievers.",
+      text: "A Florida jury convicts Mark Sievers of first-degree murder after prosecutors prove he planned the brutal 2015 killing of his physician wife Teresa Sievers.",
       article: {
         title: "Florida Jury Finds Mark Sievers Guilty In Murder Plot Against Physician Wife",
         seoTitle: "Florida Jury Convicts Mark Sievers of Murder on December 4, 2019",
@@ -1412,7 +1412,7 @@ export const December4Data: DayData = {
       id: "dec4_music_1",
       year: "1927",
       title: "Duke Ellington Launches Legendary Cotton Club Residency in Harlem",
-      text: "Bandleader Duke Ellington and his orchestra open their landmark residency at Harlem's Cotton Club, broadcasting jazz nationwide and launching his rise to stardom.",
+      text: "Bandleader Duke Ellington and his orchestra open their defining residency at Harlem's Cotton Club, broadcasting jazz nationwide and launching his rise to stardom.",
       article: {
         title: "Duke Ellington Launches Transformative Big Band Residency Inside Harlem Nightclub",
         seoTitle: "Duke Ellington Opens Cotton Club Residency on December 4, 1927",
@@ -1705,7 +1705,7 @@ export const December4Data: DayData = {
             ]
           }
         ],
-        conclusion: "When Ambrose O'Brien signed the founding charter of Le Club de Hockey Canadien on December 4, 1909, he created an enduring professional counterweight for Montreal's French-speaking public inside a new rival league. Transferred to George Kennedy's Club Athlétique Canadien eleven months later and incorporated into the National Hockey League in 1917, the club remains the oldest continuously operating franchise in professional hockey.",
+        conclusion: "When Ambrose O'Brien signed the founding charter of Le Club de Hockey Canadien on December 4, 1909, he created a lasting professional counterweight for Montreal's French-speaking public inside a new rival league. Transferred to George Kennedy's Club Athlétique Canadien eleven months later and incorporated into the National Hockey League in 1917, the club remains the oldest continuously operating franchise in professional hockey.",
       }
     },
     {
@@ -1859,7 +1859,7 @@ export const December4Data: DayData = {
             content: [
               "Sports highlights played Bryant's one-legged buzzer-beater endlessly over the winter, ranking it alongside his sharpest regular-season finishes in a twenty-year Hall of Fame career. More tangibly for Los Angeles, surviving Miami extended an eight-game winning streak that soon stretched to eleven straight victories, anchoring the Lakers to the Western Conference's best overall record at fifty-seven wins.",
               "Bryant went on that spring to lead Los Angeles past Oklahoma City, Utah, and Phoenix before outlasting the rival Boston Celtics in seven gritty games to claim the 2010 NBA Championship and his second consecutive Finals MVP award.",
-              "Meanwhile in Miami, Wade's heartbreaking loss underscored how desperately the Heat needed a deeper supporting cast around their franchise guard. Seven months later, in July 2010, Wade teamed up with LeBron James and Chris Bosh in Miami, launching a four-year Finals dynasty that transformed the Eastern Conference.",
+              "In Miami, Wade's heartbreaking loss pointed to how desperately the Heat needed a deeper supporting cast around their franchise guard. Seven months later, in July 2010, Wade teamed up with LeBron James and Chris Bosh in Miami, launching a four-year Finals dynasty that transformed the Eastern Conference.",
               "Though Bryant hit twenty-six regular-season and playoff game-winners or game-tying shots across his career, few combined higher degree of difficulty with pure improbable physics than his falling bank shot over Dwyane Wade on December 4, 2009."
             ]
           }
@@ -1910,7 +1910,7 @@ export const December4Data: DayData = {
           {
             heading: "Holding On Late and Cementing a Franchise Standard",
             content: [
-              "Four minutes remained on the Georgia Dome clock after Berry's remarkable sprint, giving Atlanta one last drive to reclaim the lead with a field goal. Kansas City's defensive front tightened immediately under coordinator Bob Sutton, forcing two crucial third-down stops and sealing the 29 to 28 win when Atlanta failed on fourth down late.",
+              "Four minutes remained on the Georgia Dome clock after Berry's remarkable sprint, giving Atlanta one last drive to reclaim the lead with a field goal. Kansas City's defensive front tightened immediately under coordinator Bob Sutton, forcing two vital third-down stops and sealing the 29 to 28 win when Atlanta failed on fourth down late.",
               "Berry finished the afternoon with six tackles, two passes defended, one interception returned for a touchdown, and the unforgettable ninety-nine-yard interception on a two-point try. Teammates mobbed him afterward, while NFL statisticians verified that his return stood as the league's first game-winning defensive two-point conversion.",
               "Kansas City rode that road triumph to a 12 to 4 regular-season record and the AFC West division crown, earning Berry his fifth Pro Bowl selection and a long-term franchise extension early in 2017. Atlanta recovered quickly as well, marching all the way to Super Bowl LI behind MVP quarterback Matt Ryan.",
               "When sports historians look back at how the 2015 extra-point rule revision changed modern pro football strategy, Eric Berry's December 4, 2016 homecoming stands out as its defining highlight."
@@ -1925,7 +1925,7 @@ export const December4Data: DayData = {
     {
       year: "1795 — 1881",
       name: "Thomas Carlyle",
-      description: "Influential Scottish historian and essayist whose landmark volumes on the French Revolution and Victorian social criticism shaped nineteenth-century British prose.",
+      description: "Influential Scottish historian and essayist whose acclaimed volumes on the French Revolution and Victorian social criticism shaped nineteenth-century British prose.",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Portrait_of_Thomas_Carlyle.jpg/330px-Portrait_of_Thomas_Carlyle.jpg",
       article: {
         title: "Thomas Carlyle Scottish Essayist Who Redefined History and Social Thought",
@@ -1963,7 +1963,7 @@ export const December4Data: DayData = {
             heading: "Rectorship at Edinburgh and Final Years in Chelsea",
             content: [
               "Scottish students honored Carlyle in November 1865 by electing him Rector of the University of Edinburgh, where his celebrated April 1866 address on intellectual perseverance won warm applause. Weeks later, however, Jane Welsh Carlyle died suddenly in London while out riding in her carriage, shattering Thomas Carlyle's daily life.",
-              "Publishing little original prose across his final fifteen years, he spent quiet afternoons walking Hyde Park and editing Jane's letters while mentoring younger biographers.",
+              "He published little original prose across his final fifteen years, spending quiet afternoons walking Hyde Park and editing Jane's letters while mentoring younger biographers.",
               "Thomas Carlyle died at Cheyne Row on February 5, 1881, declining burial inside Westminster Abbey so his body could rest beside his parents in Ecclefechan."
             ]
           }
@@ -2046,7 +2046,7 @@ export const December4Data: DayData = {
             content: [
               "Under Prime Minister Indira Gandhi, Gujral handled portfolios spanning housing, works, parliamentary affairs, and information and broadcasting during the late 1960s and early 1970s. When Gandhi declared the national Emergency in June 1975, however, Gujral refused pressure to enforce sweeping censorship directives over Indian newspapers.",
               "Removed from the Information Ministry, he accepted appointment as India's Ambassador to the Soviet Union in 1976, serving across four critical years of Cold War realignment until 1980 under both Indira Gandhi and Morarji Desai's Janata government.",
-              "Returning home into opposition politics during the mid-1980s, Gujral joined V. P. Singh's Janata Dal and guided Indian diplomacy during the turbulent 1989 to 1990 Gulf crisis, personally traveling to Baghdad to oversee the airlift of over one hundred thousand stranded Indian citizens."
+              "Gujral moved home into opposition politics during the mid-1980s, joined V. P. Singh's Janata Dal, and guided Indian diplomacy during the turbulent 1989 to 1990 Gulf crisis, personally traveling to Baghdad to oversee the airlift of over one hundred thousand stranded Indian citizens."
             ]
           },
           {
@@ -2062,7 +2062,7 @@ export const December4Data: DayData = {
             content: [
               "When Congress withdrew support from Deve Gowda in April 1997, coalition partners selected Gujral as consensus Prime Minister on April 21, 1997. Heading a fragile minority government while simultaneously retaining External Affairs, he reopened senior bilateral talks with Pakistan and signed confidence-building accords despite intense domestic coalition strains.",
               "Fresh political crises erupted later that autumn over a judicial commission report linking regional coalition allies to the assassination investigation of Rajiv Gandhi, forcing Gujral to resign in November 1997 and stay on as caretaker until March 1998.",
-              "Retiring from active electoral politics after 1999 to write his memoirs, Matters of Discretion, Inder Kumar Gujral died of lung complications in Gurgaon near Delhi on November 30, 2012."
+              "After retiring from active electoral politics in 1999 to write his memoirs, Matters of Discretion, Inder Kumar Gujral died of lung complications in Gurgaon near Delhi on November 30, 2012."
             ]
           }
         ],
@@ -2094,7 +2094,7 @@ export const December4Data: DayData = {
             heading: "Three Smart Girls Saves Universal From Bankruptcy",
             content: [
               "Released in December 1936, Three Smart Girls cast Durbin as Penny Craig, a cheerful youngest sister scheming across New York to reunite her estranged parents. Audiences fatigued by bleak Depression news embraced her unaffected teenage charm and effortless high notes.",
-              "Grossing more than two million dollars against a modest budget, the musical comedy rescued Universal Pictures from collapse outright and earned an Academy Award nomination for Best Picture.",
+              "The musical comedy grossed more than two million dollars against a modest budget, rescuing Universal Pictures from collapse outright and earning an Academy Award nomination for Best Picture.",
               "Follow-up hits including One Hundred Men and a Girl (1937) opposite conductor Leopold Stokowski, Mad About Music (1938), and That Certain Age (1938) turned Durbin into a global box-office pillar. In February 1939, the Academy presented Durbin and Mickey Rooney special miniature Juvenile Oscars recognizing their contributions to screen youth."
             ]
           },
@@ -2135,7 +2135,7 @@ export const December4Data: DayData = {
             heading: "Edinburgh Childhood, Royal Air Force Service, and London Clubs",
             content: [
               "Educated at Edinburgh's James Gillespie's School and Royal High School, Corbett initially worked clerical shifts at the Ministry of Agriculture before military service changed his horizons. Commissioned in the Royal Air Force in 1950, he discovered quick timing entertaining fellow airmen during off-duty shows.",
-              "Arriving in London afterward, he appeared in small bit parts on stage and early television while pouring drinks at Winston's nightclub to pay bills. Club revues trained him to handle noisy late-night audiences cleanly using polite charm and self-deprecating remarks about his small height.",
+              "Once he arrived in London afterward, he appeared in small bit parts on stage and early television while pouring drinks at Winston's nightclub to pay bills. Club revues trained him to handle noisy late-night audiences cleanly using polite charm and self-deprecating remarks about his small height.",
               "A turning point came in 1963 when comedian Danny La Rue cast Corbett as regular resident foil at his Hanover Square club, sharpening the dapper suit-and-glasses persona audiences came to recognize immediately."
             ]
           },
@@ -2144,7 +2144,7 @@ export const December4Data: DayData = {
             content: [
               "Television producer David Frost spotted Corbett's nimble timing in 1966 and cast him alongside towering John Cleese and stocky Ronnie Barker inside a famous class-system sketch on The Frost Report. Playing the working-class man looking upward toward both taller partners cemented Corbett's national recognition overnight.",
               "In April 1971, BBC One premiered The Two Ronnies, pairing Barker's rich character voices with Corbett's warm verbal precision. Across twelve series spanning sixteen years, the Saturday night variety show regularly drew fifteen million British viewers with musical parodies, mock news bulletins, and unforgettable wordplay.",
-              "Their most famous routine, the 1976 'Four Candles' hardware shop sketch written by Barker, showcased how seamlessly Corbett could play the exasperated shopkeeper opposite Barker's deadpan customer."
+              "Their most famous routine, the 1976 'Four Candles' hardware shop sketch written by Barker, showed how smoothly Corbett could play the exasperated shopkeeper opposite Barker's deadpan customer."
             ]
           },
           {
@@ -2184,7 +2184,7 @@ export const December4Data: DayData = {
             heading: "Hawthorne Roots and Sparking the California Surf Sound",
             content: [
               "While Brian Wilson studied studio harmony arrangements and Carl mastered Chuck Berry guitar riffs, teenage Dennis spent afternoons paddling out at Manhattan Beach and Hermosa Beach. His weathered stories of wax, woodies, and coastal swells supplied the authentic spark that turned a neighborhood vocal group into American pop icons.",
-              "Forming The Beach Boys in autumn 1961 with brothers Brian and Carl, cousin Mike Love, and friend Al Jardine, Dennis learned basic rock drumming fast through relentless local dances and studio sessions.",
+              "When he formed The Beach Boys in autumn 1961 with brothers Brian and Carl, cousin Mike Love, and friend Al Jardine, Dennis learned basic rock drumming fast through relentless local dances and studio sessions.",
               "Though Brian frequently hired veteran session drummers such as Hal Blaine for layered Pet Sounds studio tracks during the mid-1960s, Dennis drove the group's fierce live rhythm section and sang upbeat early hits including 'Do You Wanna Dance?' and 'In the Back of My Mind.'"
             ]
           },
@@ -2199,7 +2199,7 @@ export const December4Data: DayData = {
           {
             heading: "Pacific Ocean Blue and Solo Triumph in 1977",
             content: [
-              "Channeling years of romantic heartbreak, heavy living, and coastal melancholy into his own studio sessions, Dennis Wilson became the first Beach Boy to issue a full solo album when Caribou Records released Pacific Ocean Blue on August 22, 1977. Produced closely with collaborator Gregg Jakobson, the record blended swelling strings, gospel keyboards, and gritty rasped vocals across haunting anthems including 'River Song' and 'Time.'",
+              "Dennis Wilson poured years of romantic heartbreak, heavy living, and coastal melancholy into his own studio sessions to become the first Beach Boy to issue a full solo album when Caribou Records released Pacific Ocean Blue on August 22, 1977. Produced closely with collaborator Gregg Jakobson, the record blended swelling strings, gospel keyboards, and gritty rasped vocals across haunting anthems including 'River Song' and 'Time.'",
               "Critics cheered its vulnerability and muscle, pushing the record past two hundred thousand copies sold despite chaotic follow-up sessions for an unfinished second solo project titled Bambu.",
               "Increasing battles with alcohol and substance abuse gradually eroded Wilson's vocal cords and strained onstage relations with bandmates throughout the early 1980s."
             ]
@@ -2308,7 +2308,7 @@ export const December4Data: DayData = {
             heading: "Record Longevity and Leadership in Global Athletics",
             content: [
               "Both pinnacle heights outlasted entire generations of challengers well into the twenty-first century. France's Renaud Lavillenie finally surpassed Bubka's indoor standard in Donetsk in February 2014, while Swedish prodigy Armand Duplantis topped his outdoor mark twenty-six years after Sestriere in September 2020.",
-              "Retiring from competitive jumping in 2001 after persistent Achilles injuries, Bubka earned election to the International Olympic Committee and later led the National Olympic Committee of Ukraine from 2005 until 2022.",
+              "After retiring from competitive jumping in 2001 due to persistent Achilles injuries, Bubka earned election to the International Olympic Committee and later led the National Olympic Committee of Ukraine from 2005 until 2022.",
               "Remembered by fellow athletes for transforming pole vault mechanics, Bubka remained a forceful ambassador for Ukrainian sport during national independence and later wartime upheaval."
             ]
           }
@@ -2334,7 +2334,7 @@ export const December4Data: DayData = {
             content: [
               "Exposed early to dramatic diction by parents who loved classic New York stage productions, Tomei spent one year studying at Boston University before transferring to NYU and dropping out in 1983 for steady television work. Two seasons playing Marcy Thompson on CBS daytime serial As the World Turns funded neighborhood acting workshops and Off-Broadway auditions.",
               "A comedic break followed in 1987 when producer Bill Cosby cast her as Maggie Lauten, one of the few white students at fictional Hillman College in the opening season of A Different World.",
-              "Seeking bolder screen material, she left the sitcom after one year and earned supporting film parts in Sylvester Stallone comedy Oscar and John Landis productions before auditioning for Jonathan Lynn."
+              "In pursuit of bolder screen material, she left the sitcom after one year and earned supporting film parts in Sylvester Stallone comedy Oscar and John Landis productions before auditioning for Jonathan Lynn."
             ]
           },
           {
@@ -2383,7 +2383,7 @@ export const December4Data: DayData = {
             content: [
               "Gloria Carter bought Shawn a portable boombox for his birthday after hearing him tap kitchen-table beats before dawn, giving him an outlet amid rough Bedford-Stuyvesant streets. Attending George Westinghouse Career and Technical Education High School alongside future rap icons The Notorious B.I.G. and Busta Rhymes, Carter absorbed rapid-fire vocal cadences from local mentor Jaz-O.",
               "Rather than signing a traditional major-label contract after executives doubted his commercial appeal, Carter joined music promoters Damon Dash and Kareem 'Biggs' Burke in 1995 to establish Roc-A-Fella Records.",
-              "Operating initially out of car trunks with Priority Records distribution, the trio issued Reasonable Doubt in June 1996, earning immediate underground respect for crisp storytelling on tracks like 'Dead Presidents II.'"
+              "Initially selling tapes out of car trunks with Priority Records distribution, the trio issued Reasonable Doubt in June 1996, earning immediate underground respect for crisp storytelling on tracks like 'Dead Presidents II.'"
             ]
           },
           {
@@ -2391,7 +2391,7 @@ export const December4Data: DayData = {
             content: [
               "Commercial stardom erupted in 1998 when Vol. 2... Hard Knock Life sampled the Broadway musical Annie and swept mainstream radio across five-times-platinum sales. Famous for composing verses entirely inside his head rather than writing words on paper, Jay-Z pushed his rhythmic fluency forward year after year.",
               "Released on September 11, 2001, The Blueprint paired his confident wordplay with warm soul-sampled production by young beatmakers Kanye West and Just Blaze, redefining East Coast hip-hop sound. Two years later, he announced an apparent recording retirement with 2003's The Black Album, bowing out temporarily after a sold-out Madison Square Garden concert.",
-              "Returning in 2006, he later joined Kanye West on Watch the Throne (2011) and earned broad critical respect for his deeply personal 2017 confession album 4:44."
+              "He returned to recording in 2006, later joined Kanye West on Watch the Throne (2011), and earned broad critical respect for his deeply personal 2017 confession album 4:44."
             ]
           },
           {
@@ -2407,7 +2407,7 @@ export const December4Data: DayData = {
             content: [
               "Jay-Z married global pop star Beyoncé Knowles on April 4, 2008 after years of musical collaborations starting with '03 Bonnie & Clyde' and 'Crazy in Love.' Together they raised three children while touring arenas side by side on On the Run stadium bills.",
               "Music institutions recognized his lyricism when he became the first rapper inducted into the Songwriters Hall of Fame in 2017, followed by induction into the Rock and Roll Hall of Fame in 2021.",
-              "Accumulating twenty-five Grammy Awards across four decades, Jay-Z also invested in criminal justice reform organizations and partnered Roc Nation with the National Football League on social justice outreach and Super Bowl entertainment."
+              "Alongside twenty-five Grammy Awards across four decades, Jay-Z invested in criminal justice reform organizations and partnered Roc Nation with the National Football League on social justice outreach and Super Bowl entertainment."
             ]
           }
         ],
@@ -2431,7 +2431,7 @@ export const December4Data: DayData = {
             heading: "Paris Runway Breakthrough and Historic Magazine Covers",
             content: [
               "Signed by Elite Model Management while still finishing senior year in Los Angeles, seventeen-year-old Banks put college plans at Loyola Marymount University on hold to fly to Paris in late 1991. Casting directors marveled at her poise, booking her immediately for Christian Dior and Yves Saint Laurent couture showcases.",
-              "Returning stateside as athletic silhouettes replaced extreme grunge minimalism, Banks made publishing history twice within two years. She became the first African American woman featured on a solo GQ cover in February 1996 and shared the cover of that year's Sports Illustrated Swimsuit Issue with Valeria Mazza.",
+              "Back stateside as athletic silhouettes replaced extreme grunge minimalism, Banks made publishing history twice within two years. She became the first African American woman featured on a solo GQ cover in February 1996 and shared the cover of that year's Sports Illustrated Swimsuit Issue with Valeria Mazza.",
               "In 1997, Sports Illustrated placed Banks alone on its Swimsuit cover, just as Victoria's Secret signed her as one of its original runway Angels through 2005."
             ]
           },
@@ -2439,8 +2439,8 @@ export const December4Data: DayData = {
             heading: "Acting Roles and Creating America's Next Top Model",
             content: [
               "Screen auditions gave Banks early experience before the camera as recurring love interest Jackie Ames on The Fresh Prince of Bel-Air during 1993 and college activist Deja in John Singleton's drama Higher Learning (1995). Lighter family fame followed opposite Lindsay Lohan in Disney's 2000 television movie Life-Size and Coyote Ugly.",
-              "Recognizing how short most modeling careers proved, Banks founded Bankable Productions and pitched an unscripted fashion competition built around insider runway challenges. Premiering on UPN in May 2003, America's Next Top Model quickly turned into a cultural juggernaut.",
-              "Presiding over twenty-two regular cycles as host and head judge, Banks coined phrases like 'smize' while exporting the format to dozens of international television editions."
+              "Aware of how short most modeling careers proved, Banks founded Bankable Productions and pitched an unscripted fashion competition built around insider runway challenges. Premiering on UPN in May 2003, America's Next Top Model quickly turned into a cultural juggernaut.",
+              "Across twenty-two regular cycles as host and head judge, Banks coined phrases like 'smize' while exporting the format to dozens of international television editions."
             ]
           },
           {
@@ -2448,7 +2448,7 @@ export const December4Data: DayData = {
             content: [
               "Banks broadened her broadcast footprint further in September 2005 by launching the syndicated daytime hour The Tyra Banks Show. Blending celebrity interviews with candid conversations about body image and self-esteem alongside debates on beauty standards, the show resonated strongly with young women viewers.",
               "Across five seasons running until 2010, her production team earned two Daytime Emmy Awards for Outstanding Talk Show Informative in 2008 and 2009.",
-              "Seeking sharp executive training to scale her media ventures, Banks completed a three-week Owner/President Management certificate program at Harvard Business School in 2012."
+              "For sharper executive training to scale her media ventures, Banks completed a three-week Owner/President Management certificate program at Harvard Business School in 2012."
             ]
           },
           {
@@ -2480,7 +2480,7 @@ export const December4Data: DayData = {
             heading: "University Acting Dreams and Joining Big Hit Entertainment",
             content: [
               "Unlike bandmates discovered through underground rap battles or regional dance studios, Jin arrived at Big Hit Entertainment strictly through an acting aspiration. Having already passed competitive university auditions at Konkuk University, he took vocal and dance fundamentals from scratch alongside younger trainees inside modest Seoul practice rooms.",
-              "Graduating from Konkuk University in February 2017 despite exhausting world tour itineraries, he later enrolled in graduate coursework at Hanyang Cyber University.",
+              "He graduated from Konkuk University in February 2017 despite exhausting world tour itineraries and later enrolled in graduate coursework at Hanyang Cyber University.",
               "When BTS debuted on June 13, 2013 with the single album 2 Cool 4 Skool, twenty-year-old Jin stood out as the group's eldest member and visual center while steadily expanding his vocal range."
             ]
           },
@@ -2497,13 +2497,13 @@ export const December4Data: DayData = {
             content: [
               "On October 28, 2022, just weeks before departing temporarily for South Korea's mandatory military conscription, Jin issued his official debut solo single, The Astronaut. Co-written with British rock band Coldplay after both groups collaborated on 'My Universe,' the dreamy synth-rock farewell debuted on the Billboard Hot 100 and crossed one million domestic copies sold.",
               "Jin performed the song live alongside Coldplay in Buenos Aires during an emotional broadcast beamed globally to cinemas before returning to South Korea.",
-              "Enlisting on December 13, 2022 at the 5th Infantry Division recruit training center in Yeoncheon, he earned promotion to corporal and sergeant early while serving as an assistant drill instructor."
+              "On December 13, 2022, Jin enlisted at the 5th Infantry Division recruit training center in Yeoncheon, earning early promotion to corporal and sergeant while serving as an assistant drill instructor."
             ]
           },
           {
             heading: "Torchbearer in Paris and Solo Mini-Albums Happy and Echo",
             content: [
-              "Completing active duty cleanly on June 12, 2024 as the first BTS member discharged, Jin greeted thousands of joyful fans the next day at Seoul's Jamsil Arena during the group's eleventh anniversary Festa celebration.",
+              "Jin completed active duty cleanly on June 12, 2024 as the first BTS member discharged and greeted thousands of joyful fans the next day at Seoul's Jamsil Arena during the group's eleventh anniversary Festa celebration.",
               "Weeks later, Paris organizers selected him to represent South Korea as an official torchbearer ahead of the 2024 Summer Olympic Games, drawing massive crowds along Rue de Rivoli.",
               "Channeling band-driven pop energy into full solo projects, Jin released debut EP Happy in November 2024 followed by second EP Echo in 2025 while launching solo fan concerts across Asia, North America, and Europe."
             ]
@@ -2597,7 +2597,7 @@ export const December4Data: DayData = {
             content: [
               "Rather than grounding royal legitimacy in inherited divine right, Hobbes built political obedience out of individual human self-preservation. Because people fear violent death above all else, rational beings surrender private weapons and judgment through a collective covenant to an undivided sovereign charged with upholding laws and public peace.",
               "Both Royalists and Parliamentarians found troubling material inside his pages. Royalists disliked his secular rejection of divine right, whereas Anglican bishops condemned his materialist view of the soul and subordination of church authority to the civil ruler.",
-              "Returning peacefully to Cromwell's England late in 1651, Hobbes remained welcome at court after Charles II reclaimed the throne in 1660, receiving an annual royal pension even as Parliamentary committees burned his books during plague-panic investigations."
+              "Hobbes returned peacefully to Cromwell's England late in 1651 and remained welcome at court after Charles II reclaimed the throne in 1660, receiving an annual royal pension even as Parliamentary committees burned his books during plague-panic investigations."
             ]
           },
           {
@@ -2646,7 +2646,7 @@ export const December4Data: DayData = {
             content: [
               "Though annual television broadcasts of The Wizard of Oz starting in 1956 sealed Lahr's immortality for generations of families, Hollywood studios rarely offered him leading roles afterward. Worried about being remembered strictly as a roaring comic lion or Lay's potato-chip pitchman, he sought substantial New York theatrical challenges during the 1950s.",
               "A surprising gamble arrived in April 1956 when Lahr took the part of shabby tramp Estragon opposite E. G. Marshall in the Broadway premiere of Samuel Beckett's minimalist tragicomedy Waiting for Godot at the John Golden Theatre.",
-              "Critics marveled at how seamlessly his lifetime of burlesque sorrow illuminated Beckett's bleak dialogue, proving that ancient clown instincts suited avant-garde drama."
+              "Critics marveled at how effortlessly his lifetime of burlesque sorrow illuminated Beckett's bleak dialogue, proving that ancient clown instincts suited avant-garde drama."
             ]
           },
           {
@@ -2664,7 +2664,7 @@ export const December4Data: DayData = {
     {
       year: "1913 — 1976",
       name: "Benjamin Britten",
-      description: "Twentieth-century English composer, conductor, and pianist acclaimed for enduring operas including Peter Grimes and the War Requiem.",
+      description: "Twentieth-century English composer, conductor, and pianist acclaimed for celebrated operas including Peter Grimes and the War Requiem.",
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Benjamin_Britten%2C_London_Records_1968_publicity_photo_for_Wikipedia_%28restored%29.jpg/330px-Benjamin_Britten%2C_London_Records_1968_publicity_photo_for_Wikipedia_%28restored%29.jpg",
       article: {
         title: "Benjamin Britten English Composer Who Revitalized Native Opera With Peter Grimes",
@@ -2679,7 +2679,7 @@ export const December4Data: DayData = {
             content: [
               "Exposed to choral singing by his amateur musician mother Edith and dental-surgeon father Robert, young Britten met composer Frank Bridge at the 1927 Norwich Festival and gained disciplined harmonic craft rarely taught inside British conservatories. Disappointed by conservative attitudes during his years at the Royal College of Music, he found stimulating work scoring modernist documentary films for the General Post Office Film Unit alongside poet W. H. Auden.",
               "Alarmed by approaching world war and seeking pacifist clarity, Britten traveled to the United States in 1939 accompanied by gifted English tenor Peter Pears. While living in New York and California, he read an essay by E. M. Forster about eighteenth-century Suffolk poet George Crabbe, triggering sharp homesickness for the harsh grey East Anglian shingle beaches.",
-              "Returning aboard a wartime cargo ship in 1942 as registered conscientious objectors, Britten and Pears spent the rest of their lives building music around Suffolk's coast."
+              "They returned aboard a wartime cargo ship in 1942 as registered conscientious objectors, and Britten and Pears spent the rest of their lives building music around Suffolk's coast."
             ]
           },
           {
@@ -2695,7 +2695,7 @@ export const December4Data: DayData = {
             content: [
               "Equally committed to amateur performers and youth ensembles, Britten wrote transparent educational scores including The Young Person's Guide to the Orchestra (1945) and the community church opera Noye's Fludde (1958). His crisp, economical orchestral writing gave schools and local choirs challenging music without condescending simplification.",
               "His grandest public statement arrived in May 1962 for the consecration of Coventry Cathedral, rebuilt beside the bombed ruins of its medieval predecessor. Weaving the traditional Latin Mass for the Dead around bitter World War I anti-war poems by Wilfred Owen, the War Requiem blended full symphony forces, boys' choir, and intimate chamber accompaniment.",
-              "Britten specifically imagined English, German, and Russian soloists uniting onstage for reconciliation; although Soviet officials blocked soprano Galina Vishnevskaya from traveling to Coventry, Heather Harper stepped in seamlessly before Vishnevskaya joined the famed studio recording."
+              "Britten specifically imagined English, German, and Russian soloists uniting onstage for reconciliation; although Soviet officials blocked soprano Galina Vishnevskaya from traveling to Coventry, Heather Harper stepped in smoothly before Vishnevskaya joined the famed studio recording."
             ]
           },
           {
@@ -2727,7 +2727,7 @@ export const December4Data: DayData = {
             heading: "Medical Studies in Ribeirão Preto and Botafogo-SP Origins",
             content: [
               "Named after ancient Greek thinker Socrates by his self-taught father Raimundo, whose home library survived harsh childhood anxiety during Brazil's 1964 military coup, Sócrates valued education as fiercely as football. Turning professional with hometown club Botafogo-SP in Ribeirão Preto, he refused to abandon classes at the University of São Paulo's Faculty of Medicine there.",
-              "Balancing daytime training with hospital rotations and anatomy exams, he graduated as a licensed physician in 1977, earning his lifelong Brazilian nickname 'O Doutor.'",
+              "While balancing daytime training with hospital rotations and anatomy exams, he graduated as a licensed physician in 1977, earning his lifelong Brazilian nickname 'O Doutor.'",
               "Tall, lean, and calmly unhurried across midfield grass, he transferred to São Paulo giant Sport Club Corinthians Paulista in 1978 and quickly became the club's intellectual heartbeat."
             ]
           },
@@ -2736,7 +2736,7 @@ export const December4Data: DayData = {
             content: [
               "Starting in 1982 under club football director Adílson Monteiro Alves, Sócrates joined teammates Wladimir, Walter Casagrande, and Zenon to transform team governance inside Corinthians into a bold democratic experiment known as Democracia Corintiana. Every club member from star strikers down to kit attendants held an equal vote on training schedules, team curfews, hiring decisions, and match bonuses.",
               "Beyond winning consecutive Paulista state championships in 1982 and 1983, the players printed political messages straight onto white matchday jerseys urging Brazilians to vote in 1982 gubernatorial elections and later supporting the nationwide Diretas Já movement for direct presidential polls.",
-              "Addressing crowded civic rallies across Brazil, Sócrates famously pledged to abandon European transfer offers if Congress passed direct democratic presidential voting in 1984."
+              "At crowded civic rallies across Brazil, Sócrates famously pledged to abandon European transfer offers if Congress passed direct democratic presidential voting in 1984."
             ]
           },
           {
@@ -2751,7 +2751,7 @@ export const December4Data: DayData = {
             heading: "Season in Florence, Medical Practice, and 2011 Title Dedication",
             content: [
               "When Brazil's Congress defeated the 1984 direct-election amendment, Sócrates honored his public vow by moving briefly to Italian Serie A club Fiorentina before returning home to play for Flamengo, Santos, and briefly English non-league side Garforth Town in 2004.",
-              "Retiring mostly around age thirty-five, he opened a medical clinic in Ribeirão Preto, composed newspaper columns on politics and culture, and spoke candidly about lifelong alcohol dependence that damaged his liver.",
+              "After retiring mostly around age thirty-five, he opened a medical clinic in Ribeirão Preto, composed newspaper columns on politics and culture, and spoke candidly about lifelong alcohol dependence that damaged his liver.",
               "After his December 4, 2011 death in São Paulo's Albert Einstein Hospital, Corinthians drew nil-nil with Palmeiras later that afternoon to capture the Série A championship as players and sixty thousand fans raised clenched fists skyward in salute."
             ]
           }
@@ -2792,7 +2792,7 @@ export const December4Data: DayData = {
             heading: "Dancing on the Giant Piano in Big and Comedy Delights",
             content: [
               "Audiences who knew Loggia primarily as mobsters and hard-boiled cops delighted in watching his warm comedic side bloom in Penny Marshall's 1988 fantasy hit Big. Playing approachable toy company owner MacMillan, Loggia instantly bonds with Tom Hanks's boy-in-a-man's-body Josh inside Manhattan's flagship FAO Schwarz store.",
-              "Stepping up in dress shoes onto the store's enormous touch-sensitive floor keyboard, Hanks and Loggia gleefully tapped out 'Heart and Soul' followed by 'Chopsticks' without computer trickery, creating one of late-1980s cinema's happiest moments.",
+              "In dress shoes atop the store's enormous touch-sensitive floor keyboard, Hanks and Loggia gleefully tapped out 'Heart and Soul' followed by 'Chopsticks' without computer trickery, creating one of late-1980s cinema's happiest moments.",
               "That exuberant scene earned Loggia a Saturn Award for Best Supporting Actor while reminding casting directors of his effortless comic charm."
             ]
           },
