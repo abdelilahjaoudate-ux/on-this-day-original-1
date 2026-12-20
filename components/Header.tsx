@@ -1,8 +1,10 @@
 import React, { useState } from 'react';
 import { AVAILABLE_MONTHS, getAvailableDaysForMonth } from '../services/sharedConstants';
 
+const ALL_YEARS_OPTIONS = Array.from({ length: 2026 }, (_, i) => String(2026 - i));
+
 interface HeaderProps {
-  onSearch: (day: string, month: string, query?: string) => void;
+  onSearch: (day: string, month: string) => void;
   isLoading: boolean;
   headline?: string;
   onCategoryClick?: (categoryCode: string) => void;
@@ -25,6 +27,7 @@ const Header: React.FC<HeaderProps> = ({
 
   const [selectedDay, setSelectedDay] = useState<string>(normalizedDay);
   const [selectedMonth, setSelectedMonth] = useState<string>(normalizedMonth);
+  const [selectedYear, setSelectedYear] = useState<string>('All Years');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   React.useEffect(() => {
@@ -216,10 +219,10 @@ const Header: React.FC<HeaderProps> = ({
         <div className="absolute inset-0 bg-black/55 md:bg-black/45"></div>
         <div className="relative z-10 w-full max-w-[1000px] flex flex-col items-center">
              
-             <form onSubmit={handleSearch} className="w-full h-auto md:h-[64px] bg-[#23292f]/95 backdrop-blur-sm rounded-[6px] md:rounded-[4px] shadow-2xl flex flex-col md:flex-row items-stretch md:items-center overflow-hidden border border-white/20 transition-colors">
+              <form onSubmit={handleSearch} className="w-full h-auto md:h-[64px] bg-[#23292f]/95 backdrop-blur-sm rounded-[6px] md:rounded-[4px] shadow-2xl flex flex-col md:flex-row items-stretch md:items-center overflow-hidden border border-white/20 transition-colors">
 
-                {/* Day & Month Selects Row */}
-                <div className="grid grid-cols-[90px_1fr] md:contents border-b md:border-b-0 border-white/15">
+                {/* Day, Month & Year Selects Row */}
+                <div className="grid grid-cols-[72px_1fr_116px] md:contents border-b md:border-b-0 border-white/15">
                   {/* Day Select */}
                   <div className="md:flex-[1] h-[46px] md:h-full flex items-center justify-center border-r border-white/15 hover:bg-[#2b3239] cursor-pointer transition-colors relative">
                       <select 
@@ -230,13 +233,13 @@ const Header: React.FC<HeaderProps> = ({
                       >
                           {currentMonthDays.map(d => <option key={d} value={d} className="bg-[#23292f] text-white">{d}</option>)}
                       </select>
-                      <div className="absolute right-2.5 md:right-3 pointer-events-none text-white/70">
+                      <div className="absolute right-2 md:right-3 pointer-events-none text-white/70">
                           <svg className="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7"></path></svg>
                       </div>
                   </div>
 
                   {/* Month Select */}
-                  <div className="md:flex-[2] h-[46px] md:h-full flex items-center justify-center hover:bg-[#2b3239] cursor-pointer transition-colors relative">
+                  <div className="md:flex-[2] h-[46px] md:h-full flex items-center justify-center border-r border-white/15 hover:bg-[#2b3239] cursor-pointer transition-colors relative">
                       <select 
                           aria-label="Select Month"
                           value={selectedMonth}
@@ -245,7 +248,23 @@ const Header: React.FC<HeaderProps> = ({
                       >
                           {AVAILABLE_MONTHS.map(m => <option key={m} value={m} className="bg-[#23292f] text-white">{m}</option>)}
                       </select>
-                      <div className="absolute right-2.5 md:right-3 pointer-events-none text-white/70">
+                      <div className="absolute right-2 md:right-3 pointer-events-none text-white/70">
+                          <svg className="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7"></path></svg>
+                      </div>
+                  </div>
+
+                  {/* Year Select */}
+                  <div className="md:flex-[1.5] h-[46px] md:h-full flex items-center justify-center hover:bg-[#2b3239] cursor-pointer transition-colors relative">
+                      <select 
+                          aria-label="Select Year"
+                          value={selectedYear}
+                          onChange={(e) => setSelectedYear(e.target.value)}
+                          className="w-full h-full bg-transparent text-[13.5px] md:text-[15px] text-white/90 appearance-none cursor-pointer focus:outline-none pl-2.5 pr-6 md:px-4 font-black uppercase tracking-tight truncate"
+                      >
+                          <option value="All Years" className="bg-[#23292f] text-white">All Years</option>
+                          {ALL_YEARS_OPTIONS.map(y => <option key={y} value={y} className="bg-[#23292f] text-white">{y}</option>)}
+                      </select>
+                      <div className="absolute right-2 md:right-3 pointer-events-none text-white/70">
                           <svg className="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7"></path></svg>
                       </div>
                   </div>

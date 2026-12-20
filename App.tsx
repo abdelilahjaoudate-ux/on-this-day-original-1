@@ -972,7 +972,6 @@ const App: React.FC = () => {
         <div className="max-w-[1500px] mx-auto grid grid-cols-1 lg:grid-cols-[1fr_350px] gap-8">
           <div className="min-w-0">
 
-
             <div id="section-history">
               <TodayInHistory 
                 onReadMore={(e) => handleReadMore(e, "General")} 
