@@ -1,7 +1,7 @@
 import fs from 'fs/promises';
 import { statSync } from 'fs';
 import path from 'path';
-import { DECEMBER_DATA } from '../constants';
+import { ALL_MONTHS_DATA } from '../constants';
 import {
   buildRobotsTxt,
   buildSitemapIndexXml,
@@ -26,17 +26,20 @@ async function main() {
   const origin = (process.env.PUBLIC_SITE_URL || 'https://onthisdayarchive.com').replace(/\/+$/, '');
   const todayIso = new Date().toISOString().slice(0, 10);
 
-  const decLastmods: Record<string, string> = {};
-  for (const day of Object.keys(DECEMBER_DATA)) {
-    decLastmods[day] = getDayFileLastmod('December', day, todayIso);
+  const datasets: SitemapMonthDataset[] = [];
+  let latestLastmod = '';
+
+  for (const [month, map] of Object.entries(ALL_MONTHS_DATA)) {
+    const lastmodByDay: Record<string, string> = {};
+    for (const day of Object.keys(map)) {
+      lastmodByDay[day] = getDayFileLastmod(month, day, todayIso);
+    }
+    const monthLatest = Object.values(lastmodByDay).sort().pop() || todayIso;
+    if (monthLatest > latestLastmod) latestLastmod = monthLatest;
+    datasets.push({ month, map, lastmodByDay });
   }
 
-  const latestLastmod =
-    Object.values(decLastmods).sort().pop() || todayIso;
-
-  const datasets: SitemapMonthDataset[] = [
-    { month: 'December', map: DECEMBER_DATA, lastmodByDay: decLastmods },
-  ];
+  if (!latestLastmod) latestLastmod = todayIso;
 
   const publicDir = path.join(process.cwd(), 'public');
   await fs.mkdir(publicDir, { recursive: true });

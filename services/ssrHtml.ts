@@ -1,7 +1,7 @@
 import path from "path";
 import { statSync } from "fs";
 import { DayData, ArticleContent } from "../types";
-import { DECEMBER_DATA } from "../constants";
+import { ALL_MONTHS_DATA } from "../constants";
 import { parseRoute, buildDayPath, buildArticlePath } from "./router";
 import {
   buildDaySeoPayload,
@@ -30,8 +30,10 @@ export function escapeHtml(value: string): string {
 }
 
 export function getServerDayData(month: string, day: string): DayData | null {
-  let raw: DayData | null = null;
-  if (month === "December" && DECEMBER_DATA[day]) raw = DECEMBER_DATA[day];
+  const monthKey = Object.keys(ALL_MONTHS_DATA).find(
+    (m) => m.toLowerCase() === (month || "").toLowerCase()
+  );
+  const raw = monthKey ? ALL_MONTHS_DATA[monthKey]?.[day] || null : null;
   return raw ? normalizeDayDataImages(raw) : null;
 }
 

@@ -2,7 +2,7 @@ import express from "express";
 import path from "path";
 import { createServer as createViteServer } from "vite";
 import { DayData, ArticleContent, SavedArticle } from "./types";
-import { DECEMBER_DATA, DEFAULT_HISTORY_DATA } from "./constants";
+import { ALL_MONTHS_DATA, DEFAULT_HISTORY_DATA } from "./constants";
 import { normalizeDayDataImages } from "./services/imageUtils";
 import { ensureArticleWordCount, generateHighQualityFallbackArticle } from "./services/articleGenerator";
 import { injectRouteMetadata } from "./services/ssrHtml";
@@ -61,15 +61,23 @@ function getDayLastmodMap(month: string, map: Record<string, DayData>, fallback:
 
 function getNormalizedSitemapDatasets(): { datasets: SitemapMonthDataset[]; latestLastmod: string } {
   const todayIso = new Date().toISOString().slice(0, 10);
-  const normalizedDec: Record<string, DayData> = {};
-  for (const [day, raw] of Object.entries(DECEMBER_DATA)) {
-    normalizedDec[day] = normalizeDayDataImages(raw);
+  const datasets: SitemapMonthDataset[] = [];
+  let latestLastmod = "";
+
+  for (const [month, monthMap] of Object.entries(ALL_MONTHS_DATA)) {
+    const normalizedMap: Record<string, DayData> = {};
+    for (const [day, raw] of Object.entries(monthMap)) {
+      normalizedMap[day] = normalizeDayDataImages(raw);
+    }
+    const lastmodByDay = getDayLastmodMap(month, normalizedMap, todayIso);
+    const monthLatest = Object.values(lastmodByDay).sort().pop() || todayIso;
+    if (monthLatest > latestLastmod) latestLastmod = monthLatest;
+    datasets.push({ month, map: normalizedMap, lastmodByDay });
   }
-  const decLastmods = getDayLastmodMap("December", normalizedDec, todayIso);
-  const latestLastmod = Object.values(decLastmods).sort().pop() || todayIso;
+
   return {
-    datasets: [{ month: "December", map: normalizedDec, lastmodByDay: decLastmods }],
-    latestLastmod,
+    datasets,
+    latestLastmod: latestLastmod || todayIso,
   };
 }
 
@@ -239,8 +247,11 @@ app.get("/api/history", (req, res) => {
   const monthStr = month as string;
   const dayStr = day as string;
 
-  if (monthStr === "December" && DECEMBER_DATA[dayStr]) {
-    res.json(DECEMBER_DATA[dayStr]);
+  const monthKey = Object.keys(ALL_MONTHS_DATA).find(
+    (m) => m.toLowerCase() === monthStr.toLowerCase()
+  );
+  if (monthKey && ALL_MONTHS_DATA[monthKey]?.[dayStr]) {
+    res.json(ALL_MONTHS_DATA[monthKey][dayStr]);
     return;
   }
 

@@ -1,6 +1,6 @@
 import fs from "fs/promises";
 import path from "path";
-import { DECEMBER_DATA } from "../constants";
+import { ALL_MONTHS_DATA } from "../constants";
 import {
   buildDayPath,
   buildArticlePath,
@@ -68,31 +68,33 @@ async function main() {
     renderedCount++;
   }
 
-  // 4. Day pages and all article pages
-  const sortedDays = Object.keys(DECEMBER_DATA).sort((a, b) => Number(a) - Number(b));
-  for (const day of sortedDays) {
-    const dayData = DECEMBER_DATA[day];
-    if (!dayData || !dayData.events || dayData.events.length === 0) continue;
+  // 4. Day pages and all article pages across every registered month
+  for (const [month, monthMap] of Object.entries(ALL_MONTHS_DATA)) {
+    const sortedDays = Object.keys(monthMap).sort((a, b) => Number(a) - Number(b));
+    for (const day of sortedDays) {
+      const dayData = monthMap[day];
+      if (!dayData || !dayData.events || dayData.events.length === 0) continue;
 
-    // Day page: /december/:day -> dist/december/:day.html
-    const dayPath = buildDayPath("December", day);
-    {
-      const { html } = injectRouteMetadata(templateHtml, dayPath, origin, {
-        compactArticlePayload: true,
-      });
-      await writeRouteHtml(distDir, dayPath, html);
-      renderedCount++;
-    }
+      // Day page: /:month/:day -> dist/:month/:day.html
+      const dayPath = buildDayPath(month, day);
+      {
+        const { html } = injectRouteMetadata(templateHtml, dayPath, origin, {
+          compactArticlePayload: true,
+        });
+        await writeRouteHtml(distDir, dayPath, html);
+        renderedCount++;
+      }
 
-    // Individual article pages: /december/:day/article/:slug -> dist/december/:day/article/:slug.html
-    const articles = collectDayArticleEntries(dayData);
-    for (const entry of articles) {
-      const articlePath = buildArticlePath("December", day, entry.slug);
-      const { html } = injectRouteMetadata(templateHtml, articlePath, origin, {
-        compactArticlePayload: true,
-      });
-      await writeRouteHtml(distDir, articlePath, html);
-      renderedCount++;
+      // Individual article pages: /:month/:day/article/:slug -> dist/:month/:day/article/:slug.html
+      const articles = collectDayArticleEntries(dayData);
+      for (const entry of articles) {
+        const articlePath = buildArticlePath(month, day, entry.slug);
+        const { html } = injectRouteMetadata(templateHtml, articlePath, origin, {
+          compactArticlePayload: true,
+        });
+        await writeRouteHtml(distDir, articlePath, html);
+        renderedCount++;
+      }
     }
   }
 
